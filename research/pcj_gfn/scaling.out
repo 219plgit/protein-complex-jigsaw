@@ -1,0 +1,6 @@
+{"n": 10, "interfaces": 29, "connected_subcomplexes": 950, "splits": 19689, "trees": 9534501.0, "seconds": 0.01}
+{"n": 12, "interfaces": 34, "connected_subcomplexes": 3539, "splits": 130979, "trees": 1134722619.0, "seconds": 0.05}
+{"n": 14, "interfaces": 40, "connected_subcomplexes": 13984, "splits": 986669, "trees": 208920396127.0, "seconds": 0.57}
+{"n": 16, "interfaces": 46, "connected_subcomplexes": 53597, "splits": 6704769, "trees": 39208107080775.0, "seconds": 3.84}
+{"n": 18, "interfaces": 52, "connected_subcomplexes": 201999, "splits": 45275337, "trees": 8916935930985781.0, "seconds": 31.21}
+{"n": 20, "interfaces": 58, "connected_subcomplexes": 696576, "splits": 245145734, "trees": 1.703077235246096e+18, "seconds": 235.83}

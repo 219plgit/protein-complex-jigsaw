@@ -1,0 +1,484 @@
+{
+ "1A0R": {
+  "trees": 2,
+  "loops": 0,
+  "uniform": 0.5,
+  "atom_pairs": 0.5,
+  "polar_apolar": 0.5,
+  "apolar_apolar": 0.5,
+  "ygs": 0.5
+ },
+ "1IKN": {
+  "trees": 3,
+  "loops": 1,
+  "uniform": 0.3333333333333333,
+  "atom_pairs": 0.35379051185618937,
+  "polar_apolar": 0.29316725809688776,
+  "apolar_apolar": 0.3868204766433183,
+  "ygs": 0.27114982176120406
+ },
+ "1VCB": {
+  "trees": 2,
+  "loops": 0,
+  "uniform": 0.5,
+  "atom_pairs": 0.5,
+  "polar_apolar": 0.5,
+  "apolar_apolar": 0.5,
+  "ygs": 0.5
+ },
+ "2AZE": {
+  "trees": 3,
+  "loops": 1,
+  "uniform": 0.3333333333333333,
+  "atom_pairs": 0.4040533778656888,
+  "polar_apolar": 0.40331170484090145,
+  "apolar_apolar": 0.40029156250859316,
+  "ygs": 0.3930323686158727
+ },
+ "2E9X": {
+  "trees": 15,
+  "loops": 3,
+  "uniform": 0.06666666666666667,
+  "atom_pairs": 0.07031769358692191,
+  "polar_apolar": 0.07019113646058975,
+  "apolar_apolar": 0.06971469967937807,
+  "ygs": 0.07294114619299408
+ },
+ "1KF6": {
+  "trees": 12,
+  "loops": 2,
+  "uniform": 0.08333333333333333,
+  "atom_pairs": 0.0909716455927951,
+  "polar_apolar": 0.08729285701389271,
+  "apolar_apolar": 0.09748333540319253,
+  "ygs": 0.08791362318454791
+ },
+ "2BQ1": {
+  "trees": 5,
+  "loops": 0,
+  "uniform": 0.2,
+  "atom_pairs": 0.19999999999999998,
+  "polar_apolar": 0.2,
+  "apolar_apolar": 0.19999999999999998,
+  "ygs": 0.2
+ },
+ "2QSP": {
+  "trees": 15,
+  "loops": 3,
+  "uniform": 0.06666666666666667,
+  "atom_pairs": 0.1070643990628023,
+  "polar_apolar": 0.12400659307694811,
+  "apolar_apolar": 0.13705094789708658,
+  "ygs": 0.10300894815183487
+ },
+ "3FH6": {
+  "trees": 12,
+  "loops": 2,
+  "uniform": 0.25,
+  "atom_pairs": 0.2658456133785185,
+  "polar_apolar": 0.23967446972538087,
+  "apolar_apolar": 0.2594217348705785,
+  "ygs": 0.28757054823279554
+ },
+ "spearman_with_size": {
+  "polar_apolar": [
+   0.97,
+   0.0
+  ],
+  "apolar_apolar": [
+   0.85,
+   0.0
+  ],
+  "ygs": [
+   0.87,
+   0.0
+  ]
+ },
+ "interfaces": [
+  {
+   "pdb": "1A0R",
+   "i": 0,
+   "j": 1,
+   "name": "B-G",
+   "atom_pairs": 1285,
+   "residue_pairs": 178,
+   "polar_apolar": 80,
+   "apolar_apolar": 59,
+   "ygs": 12
+  },
+  {
+   "pdb": "1A0R",
+   "i": 0,
+   "j": 2,
+   "name": "B-P",
+   "atom_pairs": 1329,
+   "residue_pairs": 153,
+   "polar_apolar": 65,
+   "apolar_apolar": 32,
+   "ygs": 23
+  },
+  {
+   "pdb": "1IKN",
+   "i": 0,
+   "j": 1,
+   "name": "A-C",
+   "atom_pairs": 442,
+   "residue_pairs": 40,
+   "polar_apolar": 20,
+   "apolar_apolar": 8,
+   "ygs": 1
+  },
+  {
+   "pdb": "1IKN",
+   "i": 0,
+   "j": 2,
+   "name": "A-D",
+   "atom_pairs": 466,
+   "residue_pairs": 62,
+   "polar_apolar": 32,
+   "apolar_apolar": 5,
+   "ygs": 8
+  },
+  {
+   "pdb": "1IKN",
+   "i": 1,
+   "j": 2,
+   "name": "C-D",
+   "atom_pairs": 350,
+   "residue_pairs": 38,
+   "polar_apolar": 21,
+   "apolar_apolar": 2,
+   "ygs": 5
+  },
+  {
+   "pdb": "1VCB",
+   "i": 0,
+   "j": 1,
+   "name": "A-B",
+   "atom_pairs": 640,
+   "residue_pairs": 71,
+   "polar_apolar": 35,
+   "apolar_apolar": 14,
+   "ygs": 8
+  },
+  {
+   "pdb": "1VCB",
+   "i": 1,
+   "j": 2,
+   "name": "B-C",
+   "atom_pairs": 409,
+   "residue_pairs": 58,
+   "polar_apolar": 17,
+   "apolar_apolar": 28,
+   "ygs": 8
+  },
+  {
+   "pdb": "2AZE",
+   "i": 0,
+   "j": 1,
+   "name": "A-B",
+   "atom_pairs": 1740,
+   "residue_pairs": 210,
+   "polar_apolar": 88,
+   "apolar_apolar": 87,
+   "ygs": 11
+  },
+  {
+   "pdb": "2AZE",
+   "i": 0,
+   "j": 2,
+   "name": "A-C",
+   "atom_pairs": 343,
+   "residue_pairs": 38,
+   "polar_apolar": 15,
+   "apolar_apolar": 7,
+   "ygs": 3
+  },
+  {
+   "pdb": "2AZE",
+   "i": 1,
+   "j": 2,
+   "name": "B-C",
+   "atom_pairs": 382,
+   "residue_pairs": 46,
+   "polar_apolar": 20,
+   "apolar_apolar": 16,
+   "ygs": 6
+  },
+  {
+   "pdb": "2E9X",
+   "i": 0,
+   "j": 1,
+   "name": "A-B",
+   "atom_pairs": 25,
+   "residue_pairs": 5,
+   "polar_apolar": 2,
+   "apolar_apolar": 3,
+   "ygs": 0
+  },
+  {
+   "pdb": "2E9X",
+   "i": 0,
+   "j": 2,
+   "name": "A-C",
+   "atom_pairs": 928,
+   "residue_pairs": 113,
+   "polar_apolar": 45,
+   "apolar_apolar": 44,
+   "ygs": 11
+  },
+  {
+   "pdb": "2E9X",
+   "i": 0,
+   "j": 3,
+   "name": "A-D",
+   "atom_pairs": 839,
+   "residue_pairs": 109,
+   "polar_apolar": 47,
+   "apolar_apolar": 31,
+   "ygs": 13
+  },
+  {
+   "pdb": "2E9X",
+   "i": 1,
+   "j": 2,
+   "name": "B-C",
+   "atom_pairs": 791,
+   "residue_pairs": 96,
+   "polar_apolar": 44,
+   "apolar_apolar": 35,
+   "ygs": 10
+  },
+  {
+   "pdb": "2E9X",
+   "i": 1,
+   "j": 3,
+   "name": "B-D",
+   "atom_pairs": 1009,
+   "residue_pairs": 124,
+   "polar_apolar": 45,
+   "apolar_apolar": 41,
+   "ygs": 13
+  },
+  {
+   "pdb": "2E9X",
+   "i": 2,
+   "j": 3,
+   "name": "C-D",
+   "atom_pairs": 92,
+   "residue_pairs": 12,
+   "polar_apolar": 4,
+   "apolar_apolar": 7,
+   "ygs": 0
+  },
+  {
+   "pdb": "1KF6",
+   "i": 0,
+   "j": 1,
+   "name": "A-B",
+   "atom_pairs": 1319,
+   "residue_pairs": 187,
+   "polar_apolar": 91,
+   "apolar_apolar": 37,
+   "ygs": 24
+  },
+  {
+   "pdb": "1KF6",
+   "i": 0,
+   "j": 2,
+   "name": "A-C",
+   "atom_pairs": 76,
+   "residue_pairs": 7,
+   "polar_apolar": 3,
+   "apolar_apolar": 0,
+   "ygs": 1
+  },
+  {
+   "pdb": "1KF6",
+   "i": 1,
+   "j": 2,
+   "name": "B-C",
+   "atom_pairs": 808,
+   "residue_pairs": 87,
+   "polar_apolar": 46,
+   "apolar_apolar": 15,
+   "ygs": 7
+  },
+  {
+   "pdb": "1KF6",
+   "i": 1,
+   "j": 3,
+   "name": "B-D",
+   "atom_pairs": 421,
+   "residue_pairs": 48,
+   "polar_apolar": 23,
+   "apolar_apolar": 8,
+   "ygs": 5
+  },
+  {
+   "pdb": "1KF6",
+   "i": 2,
+   "j": 3,
+   "name": "C-D",
+   "atom_pairs": 1022,
+   "residue_pairs": 144,
+   "polar_apolar": 42,
+   "apolar_apolar": 90,
+   "ygs": 12
+  },
+  {
+   "pdb": "2BQ1",
+   "i": 0,
+   "j": 1,
+   "name": "E-F",
+   "atom_pairs": 539,
+   "residue_pairs": 79,
+   "polar_apolar": 32,
+   "apolar_apolar": 16,
+   "ygs": 8
+  },
+  {
+   "pdb": "2BQ1",
+   "i": 0,
+   "j": 2,
+   "name": "E-I",
+   "atom_pairs": 597,
+   "residue_pairs": 66,
+   "polar_apolar": 27,
+   "apolar_apolar": 10,
+   "ygs": 5
+  },
+  {
+   "pdb": "2BQ1",
+   "i": 2,
+   "j": 3,
+   "name": "I-J",
+   "atom_pairs": 754,
+   "residue_pairs": 108,
+   "polar_apolar": 53,
+   "apolar_apolar": 27,
+   "ygs": 14
+  },
+  {
+   "pdb": "2QSP",
+   "i": 0,
+   "j": 1,
+   "name": "A-B",
+   "atom_pairs": 486,
+   "residue_pairs": 56,
+   "polar_apolar": 24,
+   "apolar_apolar": 19,
+   "ygs": 5
+  },
+  {
+   "pdb": "2QSP",
+   "i": 0,
+   "j": 2,
+   "name": "A-C",
+   "atom_pairs": 22,
+   "residue_pairs": 3,
+   "polar_apolar": 2,
+   "apolar_apolar": 0,
+   "ygs": 2
+  },
+  {
+   "pdb": "2QSP",
+   "i": 0,
+   "j": 3,
+   "name": "A-D",
+   "atom_pairs": 306,
+   "residue_pairs": 21,
+   "polar_apolar": 10,
+   "apolar_apolar": 2,
+   "ygs": 3
+  },
+  {
+   "pdb": "2QSP",
+   "i": 1,
+   "j": 2,
+   "name": "B-C",
+   "atom_pairs": 268,
+   "residue_pairs": 18,
+   "polar_apolar": 7,
+   "apolar_apolar": 2,
+   "ygs": 3
+  },
+  {
+   "pdb": "2QSP",
+   "i": 1,
+   "j": 3,
+   "name": "B-D",
+   "atom_pairs": 41,
+   "residue_pairs": 4,
+   "polar_apolar": 1,
+   "apolar_apolar": 0,
+   "ygs": 0
+  },
+  {
+   "pdb": "2QSP",
+   "i": 2,
+   "j": 3,
+   "name": "C-D",
+   "atom_pairs": 474,
+   "residue_pairs": 53,
+   "polar_apolar": 23,
+   "apolar_apolar": 18,
+   "ygs": 5
+  },
+  {
+   "pdb": "3FH6",
+   "i": 0,
+   "j": 1,
+   "name": "F-G",
+   "atom_pairs": 981,
+   "residue_pairs": 155,
+   "polar_apolar": 49,
+   "apolar_apolar": 97,
+   "ygs": 12
+  },
+  {
+   "pdb": "3FH6",
+   "i": 0,
+   "j": 3,
+   "name": "F-B",
+   "atom_pairs": 217,
+   "residue_pairs": 37,
+   "polar_apolar": 14,
+   "apolar_apolar": 19,
+   "ygs": 6
+  },
+  {
+   "pdb": "3FH6",
+   "i": 1,
+   "j": 2,
+   "name": "G-A",
+   "atom_pairs": 193,
+   "residue_pairs": 28,
+   "polar_apolar": 17,
+   "apolar_apolar": 9,
+   "ygs": 4
+  },
+  {
+   "pdb": "3FH6",
+   "i": 1,
+   "j": 3,
+   "name": "G-B",
+   "atom_pairs": 80,
+   "residue_pairs": 17,
+   "polar_apolar": 9,
+   "apolar_apolar": 7,
+   "ygs": 1
+  },
+  {
+   "pdb": "3FH6",
+   "i": 2,
+   "j": 3,
+   "name": "A-B",
+   "atom_pairs": 237,
+   "residue_pairs": 44,
+   "polar_apolar": 12,
+   "apolar_apolar": 12,
+   "ygs": 8
+  }
+ ]
+}

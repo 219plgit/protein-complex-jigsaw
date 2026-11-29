@@ -253,9 +253,57 @@ def sec_cryoem() -> None:
     check(s, "impossible under imposed order", 2, len(imp))
 
 
+def sec_tool() -> None:
+    """Bottlenecks, sensitivity to two sources of evidence, backward policies and orders of joins (Sections 3.3, 3.7, S7, S10.13, S12)."""
+    import json, os
+    here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(here, "src"))
+    from pcjigsaw.analyse import read_model, analyse, sensitivity
+    s = "tool"; ex = os.path.join(here, "examples", "analyse"); res = os.path.join(here, "research", "pcj_gfn")
+    # eIF3 core, seven AlphaFold 3 interfaces, two sources of evidence
+    m = read_model(os.path.join(ex, "eif3_af3_interactions.csv"), score_column="interface_residues", dependencies=[("Tif34", "Tif35")])
+    check(s, "eIF3 AlphaFold network: assembly trees", 27, analyse(m)["modular"]["assembly_trees"])
+    v = sensitivity(m, [("Prt1", "Tif35"), ("Prt1", "Nip1"), ("Tif32", "Tif35")], [["Tif34", "Tif35"], ["Prt1", "Tif34"]], steps=11)
+    a, b = v["intermediates"]
+    check(s, "support of Tif34-Tif35, interface size as score", 0.43, round(a["support_with_scores"], 2))
+    check(s, "support of Prt1-Tif34", 0.30, round(b["support_with_scores"], 2))
+    check(s, "order holds for computational scores up to (rho)", 1.0, max(h["rho"] for h in v["comparison"]["holds_up_to"] if h["largest_gamma"] is not None))
+    check(s, "order holds for experimental scores up to (gamma), every rho", 0.6, min(h["largest_gamma"] for h in v["comparison"]["holds_up_to"]))
+    check(s, "Tif34-Tif35 range, computational scores uncertain: low", 0.41, round(a["lower"][0][-1], 2))
+    check(s, "Tif34-Tif35 range, computational scores uncertain: high", 0.46, round(a["upper"][0][-1], 2))
+    check(s, "Tif34-Tif35 range, experimental scores uncertain: low", 0.30, round(a["lower"][-1][0], 2))
+    check(s, "Tif34-Tif35 range, experimental scores uncertain: high", 0.60, round(a["upper"][-1][0], 2))
+    # 7ARC bottlenecks (exact)
+    m7 = read_model(os.path.join(here, "research", "results", "7arc_contacts_annotated.csv"), columns=("chain_a", "chain_b"), score_column="atom_pairs")
+    bt = analyse(m7, bottlenecks=True)["bottlenecks"]
+    check(s, "7ARC: interfaces needed by every pathway", 2, len(bt["indispensable_interfaces"]))
+    check(s, "7ARC: obligatory intermediates", 0, len(bt["obligatory_intermediates"]))
+    check(s, "7ARC: most shared intermediate, support", 0.137, round(bt["most_shared_intermediate"]["support_with_scores"], 3))
+    check(s, "7ARC: a single subunit is added last", 0.83, round(bt["last_join"]["adds_one_subunit"], 2))
+    # stored results of the long runs
+    v7 = json.load(open(os.path.join(ex, "7arc_sensitivity.json")))["sensitivity"]
+    check(s, "7ARC sensitivity: order of the two pairs holds up to gamma", 0.4, v7["comparison"]["holds_up_to"][0]["largest_gamma"])
+    check(s, "7ARC sensitivity: exact calculations", 20091, v7["exact_calculations"])
+    pol = {k: [json.load(open(os.path.join(res, "joinflow", "results_pb7ard", f"7ARD_pb_{k}_s{x}.json")))["result"] for x in (22, 23)] for k in ("orders", "learned")}
+    lz = [r["logZ_importance"] for k in pol for r in pol[k]]; ess = [r["ess"] for k in pol for r in pol[k]]
+    check(s, "7ARD: log Z of the two further policies, lowest", 146.50, round(min(lz), 2))
+    check(s, "7ARD: log Z of the two further policies, highest", 146.53, round(max(lz), 2))
+    check(s, "7ARD: effective sample size, lowest (%)", 50, round(100 * min(ess)))
+    check(s, "7ARD: effective sample size, highest (%)", 56, round(100 * max(ess)))
+    jo = json.load(open(os.path.join(res, "joinflow", "results", "join_orders.json")))
+    check(s, "orders of joins per tree, 7ARC (two significant figures)", 160, round(sum(10 ** r["mean_log10_orders"] for r in jo["7ARC"]["runs"]) / 2, -1))
+    check(s, "orders of joins per tree, 7ARD (millions)", 2, round(sum(10 ** r["mean_log10_orders"] for r in jo["7ARD"]["runs"]) / 2e6))
+    bn = json.load(open(os.path.join(res, "joinflow", "results", "bottlenecks.json")))["7ARD"]
+    check(s, "7ARD: interfaces needed by every pathway", 1, len(bn["bridge_interfaces"]))
+    check(s, "7ARD: a single chain is added last", 0.93, round(sum(r["last_join_smaller_part"]["1"] for r in bn["runs"]) / 2, 2))
+    ps = json.load(open(os.path.join(res, "composition", "pilot_sensitivity.json")))
+    hold = {(p, r["intermediate"]): r["same_side_up_to_gamma"] for p, c in ps.items() for r in c["intermediates"]}
+    check(s, "pilot: firm cases hold up to gamma 0.5-0.6", [0.6, 0.6, 0.6, 0.5], [hold[k] for k in (("2AZE", "AB"), ("2QSP", "AB"), ("2QSP", "CD"), ("2E9X", "BD"))])
+    check(s, "pilot: complexes independent of the scores", 3, sum(all(r["enriched"] is None for r in c["intermediates"]) for c in ps.values()))
+
+
 SECTIONS: Dict[str, Callable[[], None]] = {
     "eif3": sec_eif3, "additivity": sec_additivity, "deletion": sec_deletion,
-    "attribution": sec_attribution, "cases": sec_cases, "cryoem": sec_cryoem,
+    "attribution": sec_attribution, "cases": sec_cases, "cryoem": sec_cryoem, "tool": sec_tool,
 }
 
 

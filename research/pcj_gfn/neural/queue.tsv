@@ -1,0 +1,41 @@
+recursive_distill_scalars_22	train_recursive.py --mode distill --seed 22 --steps 3000 --ablate scalars
+recursive_distill_scalars_23	train_recursive.py --mode distill --seed 23 --steps 3000 --ablate scalars
+recursive_distill_scalars_24	train_recursive.py --mode distill --seed 24 --steps 3000 --ablate scalars
+recursive_distill_size_22	train_recursive.py --mode distill --seed 22 --steps 3000 --ablate size
+recursive_distill_size_23	train_recursive.py --mode distill --seed 23 --steps 3000 --ablate size
+recursive_distill_size_24	train_recursive.py --mode distill --seed 24 --steps 3000 --ablate size
+recursive_distill_22	train_recursive.py --mode distill --seed 22 --steps 3000
+recursive_distill_23	train_recursive.py --mode distill --seed 23 --steps 3000
+recursive_distill_24	train_recursive.py --mode distill --seed 24 --steps 3000
+recursive_distill_19	train_recursive.py --mode distill --seed 19 --steps 3000
+distill_hier_released_22	train_distill.py --arch hier --protocol released --seed 22
+distill_hier_large_22	train_distill.py --arch hier --protocol large --seed 22
+distill_flat_released_22	train_distill.py --arch flat --protocol released --seed 22
+distill_flat_large_22	train_distill.py --arch flat --protocol large --seed 22
+distill_hier_released_23	train_distill.py --arch hier --protocol released --seed 23
+distill_hier_large_23	train_distill.py --arch hier --protocol large --seed 23
+distill_flat_released_23	train_distill.py --arch flat --protocol released --seed 23
+distill_flat_large_23	train_distill.py --arch flat --protocol large --seed 23
+distill_hier_released_24	train_distill.py --arch hier --protocol released --seed 24
+distill_hier_large_24	train_distill.py --arch hier --protocol large --seed 24
+distill_flat_released_24	train_distill.py --arch flat --protocol released --seed 24
+distill_flat_large_24	train_distill.py --arch flat --protocol large --seed 24
+distill_hier_large_19	train_distill.py --arch hier --protocol large --seed 19
+recursive_flow_22	train_recursive.py --mode flow --seed 22 --steps 1500 --batch 4
+recursive_flow_23	train_recursive.py --mode flow --seed 23 --steps 1500 --batch 4
+flow_tb_22	train_flow.py --objective tb --seed 22 --steps 2000 --batch 8
+flow_tb_23	train_flow.py --objective tb --seed 23 --steps 2000 --batch 8
+flow_tb_24	train_flow.py --objective tb --seed 24 --steps 2000 --batch 8
+flow_tb_19	train_flow.py --objective tb --seed 19 --steps 2000 --batch 8
+recursive_flow_24	train_recursive.py --mode flow --seed 24 --steps 1500 --batch 4
+recursive_flow_scalars_22	train_recursive.py --mode flow --seed 22 --steps 1500 --batch 4 --ablate scalars
+flow_db_22	train_flow.py --objective db --seed 22 --steps 2000 --batch 8
+flow_db_23	train_flow.py --objective db --seed 23 --steps 2000 --batch 8
+flow_db_24	train_flow.py --objective db --seed 24 --steps 2000 --batch 8
+flow_hier_tb_22	train_flow_v2.py --arch hier --objective tb --seed 22 --steps 14000 --batch 8
+recursive_flow_size_22	train_recursive.py --mode flow --seed 22 --steps 1500 --batch 4 --ablate size
+recursive_flow_beta3_22	train_recursive.py --mode flow --seed 22 --steps 1500 --batch 4 --beta 3
+recursive_flow_scalars_beta3_22	train_recursive.py --mode flow --seed 22 --steps 1500 --batch 4 --ablate scalars --beta 3
+flow_flat_db_22	train_flow_v2.py --arch flat --objective db --seed 22 --steps 600 --batch 4
+flow_flat_db_23	train_flow_v2.py --arch flat --objective db --seed 23 --steps 600 --batch 4
+flow_flat_db_24	train_flow_v2.py --arch flat --objective db --seed 24 --steps 600 --batch 4

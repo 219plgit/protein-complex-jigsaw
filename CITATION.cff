@@ -6,20 +6,23 @@ authors:
   - family-names: "Liò"
     given-names: "Pietro"
     email: "pl219@cam.ac.uk"
+    orcid: "https://orcid.org/0000-0002-0540-5053"
   - family-names: "Liò"
     given-names: "Maria Teresa"
     email: "maria.lio@edu.unifi.it"
-version: "4.2.0rc1"
+version: "4.3.0rc1"
+date-released: "2026-11-29"
 url: "https://github.com/219plgit/protein-complex-jigsaw"
 repository-code: "https://github.com/219plgit/protein-complex-jigsaw"
 license: MIT
 preferred-citation:
   type: article
-  title: "Protein Complex Jigsaw: evidence-constrained exact and hierarchical inference of protein-complex assembly pathways"
+  title: "Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways"
   authors:
     - family-names: "Liò"
       given-names: "Pietro"
       email: "pl219@cam.ac.uk"
+      orcid: "https://orcid.org/0000-0002-0540-5053"
     - family-names: "Liò"
       given-names: "Maria Teresa"
       email: "maria.lio@edu.unifi.it"

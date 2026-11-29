@@ -1,0 +1,23 @@
+Reported in,Result,Script (path in this package),Command,Output
+Main 3.1; abstract,eIF3: Tif34-Tif35 in 5 of 14 modular assembly trees; excluded when assembly starts from Prt1,reproduce_all.py; verify_paper.py,python reproduce_all.py,(printed) reproduce_all.log
+Main 3.3,VAMP2 model: 252 allowed binding orders; revised model,reproduce_all.py; verify_paper.py,python reproduce_all.py,(printed) reproduce_all.log
+Main 3.3; Supplement,Weighting by GTEx brain expression,scijigsaw_gtex_weighting.py; scripts/analyse_gtex_abundance.py,python scijigsaw_gtex_weighting.py,printed
+Main 3.4; Supplement,Disassembly evidence,scripts/analyse_disassembly.py,python scripts/analyse_disassembly.py,printed
+Main 3.5; abstract,Proteasome: four resolved intermediates need two pathways,reproduce_all.py; verify_paper.py; run_cryoem_real.py,python verify_paper.py,(printed) verify_paper.log
+Main (all),54 numerical checks; 11 reported values; test suite,verify_paper.py; scripts/reproduce_numbers.py; tests/,python verify_paper.py; python scripts/reproduce_numbers.py; python -m pytest -q tests,(printed) verify_paper.log; reproduce_numbers.log; pytest.log
+"Supplement (structure extraction, pilot complexes)",Interfaces from deposited structures against curated labels,benchmark/run_benchmark.py,python benchmark/run_benchmark.py,benchmark/results.csv
+Main 3.6; Supplement S9,Synthetic checks of a neural sampler against exact answers (pre-release prototype),research/,see research/README.md,research/results; research/benchmark_results
+Main 3.7; Fig. 1; Table 1,"7ARC exact: 16 chains, 46 interfaces, 30,846 subcomplexes, 1.2e13 trees, log Z 30.9458",research/pcj_gfn/exact_7arc.py,python exact_7arc.py ../results/7arc_contacts_annotated.csv,exact_7arc.pkl; (printed) exact_7arc.log
+Supplement S11,Cost of the exact calculation on random networks,research/pcj_gfn/scaling.py,python scaling.py 10 12 14 16 18 20,research/pcj_gfn/scaling.out
+Supplement S10,Released pre-release checkpoints against the exact answer,research/pcj_gfn/validate_port.py; hgt_vs_exact_7arc.py; check_released_teacher.py; diagnose_without_exact.py,see research/pcj_gfn/README.txt,hgt_vs_exact_7arc.json; diagnose_without_exact.json
+Main 3.7; Table 1; abstract; Supplement S10.5,PCJ-GFN: mean total variation 0.029-0.031 (six runs); distilled 0.041-0.059; network without the recursion 0.132-0.151,research/pcj_gfn/neural/train_recursive.py; train_flow_v2.py; train_distill.py; aggregate.py,"see neural/README.txt (run_all.sh, run_queue.sh)",neural/results; neural/results_rerun
+Main 3.7; Supplement S10.6-S10.7,"Controls and ablations: tripled scores, equal computing time, no encoder; audit; baselines without a network",research/pcj_gfn/neural/; research/pcj_gfn/check/,see neural/README.txt,neural/results_rerun; check/*.json
+Main 3.7; Supplement S10 (Table S16),"Networks of 8, 12 and 16 subunits, three densities: 174 runs",research/pcj_gfn/sweep/sweep.py; summarise.py,see sweep/README.txt,sweep/results; sweep/results_long
+Main 3.2; Supplement S5,Incomplete evidence: each of the 46 interfaces of 7ARC removed; pilot complexes,research/pcj_gfn/incomplete/,see incomplete/README.txt,incomplete/*.json
+Supplement S7 (Table S10),Interface composition and affinity descriptors as scores,research/pcj_gfn/composition/,see composition/README.txt (structures in <structures>),composition/*.json
+Supplement S10,Complex I modules on 7ARC: ranks of the N and Q modules; last join; membrane arm as nucleus,research/pcj_gfn/modules/modules_7arc.py; last_join.py; nucleated_7arc.py,python modules_7arc.py,modules/*.json; (printed) modules_7arc.log
+Supplement S10,"Interface networks of 7ARC and of the complete complex I (7ARD): 51 chains, 189 interfaces, 139 loops",research/pcj_gfn/modules/c1_contacts.py,python -I c1_contacts.py <structures>,modules/c1_contacts.json; (printed) c1_contacts.log
+"Main 2.9, 3.7; Table 1; abstract; Supplement S10.13",GFlowNet that proposes joins: 7ARC log Z 30.946 and 30.949 (exact 30.946); 7ARD log Z 146.51 and 146.50; all trees equal 144.80 and 144.77 (about 1e63 trees); order of the modules,research/pcj_gfn/joinflow/joinflow.py; analyse_7ard.py,"see joinflow/README.txt (run_7arc.sh, run_7ard*.sh)","joinflow/results/*.json, *.pt; (printed) joinflow_7arc_seed22_reeval.log"
+Main Fig. 1,Overview figure,figures/make_fig_workflow_6.py,python make_fig_workflow_6.py,fig_pcj_workflow_6.pdf
+Main Fig. 2,Worked example and teaching pieces,figures/make_fig_teaching_example.py,python make_fig_teaching_example.py,fig_pcj_example_teaching.pdf
+Main 3.8; Supplement,"Printable pieces, exercises and answer keys",education/; scripts/fig_kit_sheets.py,python scripts/fig_kit_sheets.py,education/

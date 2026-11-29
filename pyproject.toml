@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "protein-complex-jigsaw"
-version = "4.2.0rc1"
+version = "4.3.0rc1"
 description = "Protein Complex Jigsaw: exact generative flow over admissible protein-complex assembly mechanisms"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -35,6 +35,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=7.0", "pytest-cov"]
 hgtflow = ["torch>=2.1", "scipy>=1.10"]
+gfn = ["torch>=2.1", "scipy>=1.10"]
 
 [project.scripts]
 pcjigsaw-count   = "scijigsaw.cli:_assembly"
@@ -43,6 +44,8 @@ pcjigsaw-extract = "scijigsaw.cli:_extract"
 pcjigsaw-render  = "scijigsaw.cli:_render"
 pcjigsaw-tiles   = "scijigsaw.cli:_tiles"
 pcjigsaw-variant = "pcjigsaw.cli:variant_main"
+pcjigsaw-analyse = "pcjigsaw.analyse:main"
+pcjigsaw-contacts = "pcjigsaw.contacts:main"
 pcjigsaw-teach   = "pcjigsaw.education.cli:main"
 
 # Backward-compatible command aliases for existing users and old notebooks.

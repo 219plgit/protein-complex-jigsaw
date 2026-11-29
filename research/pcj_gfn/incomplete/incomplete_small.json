@@ -1,0 +1,737 @@
+{
+ "1A0R": {
+  "chains": [
+   "B",
+   "G",
+   "P"
+  ],
+  "residues": {
+   "B": 339,
+   "G": 65,
+   "P": 188
+  },
+  "interfaces": [
+   {
+    "a": "B",
+    "b": "G",
+    "atom_pairs": 1285,
+    "residue_pairs": 178,
+    "accepted": true
+   },
+   {
+    "a": "B",
+    "b": "P",
+    "atom_pairs": 1329,
+    "residue_pairs": 153,
+    "accepted": true
+   },
+   {
+    "a": "G",
+    "b": "P",
+    "atom_pairs": 1,
+    "residue_pairs": 1,
+    "accepted": false
+   }
+  ],
+  "trees": 2,
+  "expected": 2,
+  "removals": [
+   {
+    "interface": "B-G",
+    "atom_pairs": 1285,
+    "residue_pairs": 178,
+    "essential": true,
+    "trees_left": 0,
+    "support_shift": null
+   },
+   {
+    "interface": "B-P",
+    "atom_pairs": 1329,
+    "residue_pairs": 153,
+    "essential": true,
+    "trees_left": 0,
+    "support_shift": null
+   }
+  ]
+ },
+ "1IKN": {
+  "chains": [
+   "A",
+   "C",
+   "D"
+  ],
+  "residues": {
+   "A": 283,
+   "C": 113,
+   "D": 216
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 442,
+    "residue_pairs": 40,
+    "accepted": true
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 466,
+    "residue_pairs": 62,
+    "accepted": true
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 350,
+    "residue_pairs": 38,
+    "accepted": true
+   }
+  ],
+  "trees": 3,
+  "expected": 3,
+  "removals": [
+   {
+    "interface": "A-C",
+    "atom_pairs": 442,
+    "residue_pairs": 40,
+    "essential": false,
+    "trees_left": 2,
+    "support_shift": 0.33333331843217257
+   },
+   {
+    "interface": "A-D",
+    "atom_pairs": 466,
+    "residue_pairs": 62,
+    "essential": false,
+    "trees_left": 2,
+    "support_shift": 0.33333331843217257
+   },
+   {
+    "interface": "C-D",
+    "atom_pairs": 350,
+    "residue_pairs": 38,
+    "essential": false,
+    "trees_left": 2,
+    "support_shift": 0.33333331843217257
+   }
+  ]
+ },
+ "1VCB": {
+  "chains": [
+   "A",
+   "B",
+   "C"
+  ],
+  "residues": {
+   "A": 98,
+   "B": 88,
+   "C": 142
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 640,
+    "residue_pairs": 71,
+    "accepted": true
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 409,
+    "residue_pairs": 58,
+    "accepted": true
+   }
+  ],
+  "trees": 2,
+  "expected": 2,
+  "removals": [
+   {
+    "interface": "A-B",
+    "atom_pairs": 640,
+    "residue_pairs": 71,
+    "essential": true,
+    "trees_left": 0,
+    "support_shift": null
+   },
+   {
+    "interface": "B-C",
+    "atom_pairs": 409,
+    "residue_pairs": 58,
+    "essential": true,
+    "trees_left": 0,
+    "support_shift": null
+   }
+  ]
+ },
+ "2AZE": {
+  "chains": [
+   "A",
+   "B",
+   "C"
+  ],
+  "residues": {
+   "A": 149,
+   "B": 101,
+   "C": 44
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 1740,
+    "residue_pairs": 210,
+    "accepted": true
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 343,
+    "residue_pairs": 38,
+    "accepted": true
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 382,
+    "residue_pairs": 46,
+    "accepted": true
+   }
+  ],
+  "trees": 3,
+  "expected": 3,
+  "removals": [
+   {
+    "interface": "A-B",
+    "atom_pairs": 1740,
+    "residue_pairs": 210,
+    "essential": false,
+    "trees_left": 2,
+    "support_shift": 0.33333331843217257
+   },
+   {
+    "interface": "A-C",
+    "atom_pairs": 343,
+    "residue_pairs": 38,
+    "essential": false,
+    "trees_left": 2,
+    "support_shift": 0.33333331843217257
+   },
+   {
+    "interface": "B-C",
+    "atom_pairs": 382,
+    "residue_pairs": 46,
+    "essential": false,
+    "trees_left": 2,
+    "support_shift": 0.33333331843217257
+   }
+  ]
+ },
+ "2E9X": {
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "residues": {
+   "A": 144,
+   "B": 175,
+   "C": 186,
+   "D": 197
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 25,
+    "residue_pairs": 5,
+    "accepted": true
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 928,
+    "residue_pairs": 113,
+    "accepted": true
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 839,
+    "residue_pairs": 109,
+    "accepted": true
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 791,
+    "residue_pairs": 96,
+    "accepted": true
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 1009,
+    "residue_pairs": 124,
+    "accepted": true
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 92,
+    "residue_pairs": 12,
+    "accepted": true
+   }
+  ],
+  "trees": 15,
+  "expected": 15,
+  "removals": [
+   {
+    "interface": "A-B",
+    "atom_pairs": 25,
+    "residue_pairs": 5,
+    "essential": false,
+    "trees_left": 12,
+    "support_shift": 0.1499999938656888
+   },
+   {
+    "interface": "A-C",
+    "atom_pairs": 928,
+    "residue_pairs": 113,
+    "essential": false,
+    "trees_left": 12,
+    "support_shift": 0.1499999938656888
+   },
+   {
+    "interface": "A-D",
+    "atom_pairs": 839,
+    "residue_pairs": 109,
+    "essential": false,
+    "trees_left": 12,
+    "support_shift": 0.1499999938656888
+   },
+   {
+    "interface": "B-C",
+    "atom_pairs": 791,
+    "residue_pairs": 96,
+    "essential": false,
+    "trees_left": 12,
+    "support_shift": 0.1499999938656888
+   },
+   {
+    "interface": "B-D",
+    "atom_pairs": 1009,
+    "residue_pairs": 124,
+    "essential": false,
+    "trees_left": 12,
+    "support_shift": 0.1499999938656888
+   },
+   {
+    "interface": "C-D",
+    "atom_pairs": 92,
+    "residue_pairs": 12,
+    "essential": false,
+    "trees_left": 12,
+    "support_shift": 0.1499999938656888
+   }
+  ]
+ },
+ "1KF6": {
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "residues": {
+   "A": 577,
+   "B": 243,
+   "C": 130,
+   "D": 119
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 1319,
+    "residue_pairs": 187,
+    "accepted": true
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 76,
+    "residue_pairs": 7,
+    "accepted": true
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 808,
+    "residue_pairs": 87,
+    "accepted": true
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 421,
+    "residue_pairs": 48,
+    "accepted": true
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 1022,
+    "residue_pairs": 144,
+    "accepted": true
+   }
+  ],
+  "trees": 12,
+  "expected": 12,
+  "removals": [
+   {
+    "interface": "A-B",
+    "atom_pairs": 1319,
+    "residue_pairs": 187,
+    "essential": false,
+    "trees_left": 8,
+    "support_shift": 0.2083333302289248
+   },
+   {
+    "interface": "A-C",
+    "atom_pairs": 76,
+    "residue_pairs": 7,
+    "essential": false,
+    "trees_left": 8,
+    "support_shift": 0.2083333302289248
+   },
+   {
+    "interface": "B-C",
+    "atom_pairs": 808,
+    "residue_pairs": 87,
+    "essential": false,
+    "trees_left": 10,
+    "support_shift": 0.13333332613110557
+   },
+   {
+    "interface": "B-D",
+    "atom_pairs": 421,
+    "residue_pairs": 48,
+    "essential": false,
+    "trees_left": 8,
+    "support_shift": 0.2083333302289248
+   },
+   {
+    "interface": "C-D",
+    "atom_pairs": 1022,
+    "residue_pairs": 144,
+    "essential": false,
+    "trees_left": 8,
+    "support_shift": 0.2083333302289248
+   }
+  ]
+ },
+ "2BQ1": {
+  "chains": [
+   "E",
+   "F",
+   "I",
+   "J"
+  ],
+  "residues": {
+   "E": 676,
+   "F": 685,
+   "I": 294,
+   "J": 281
+  },
+  "interfaces": [
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 539,
+    "residue_pairs": 79,
+    "accepted": true
+   },
+   {
+    "a": "E",
+    "b": "I",
+    "atom_pairs": 597,
+    "residue_pairs": 66,
+    "accepted": true
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 754,
+    "residue_pairs": 108,
+    "accepted": true
+   }
+  ],
+  "trees": 5,
+  "expected": 5,
+  "removals": [
+   {
+    "interface": "E-F",
+    "atom_pairs": 539,
+    "residue_pairs": 79,
+    "essential": true,
+    "trees_left": 0,
+    "support_shift": null
+   },
+   {
+    "interface": "E-I",
+    "atom_pairs": 597,
+    "residue_pairs": 66,
+    "essential": true,
+    "trees_left": 0,
+    "support_shift": null
+   },
+   {
+    "interface": "I-J",
+    "atom_pairs": 754,
+    "residue_pairs": 108,
+    "essential": true,
+    "trees_left": 0,
+    "support_shift": null
+   }
+  ]
+ },
+ "2QSP": {
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "residues": {
+   "A": 141,
+   "B": 145,
+   "C": 141,
+   "D": 145
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 486,
+    "residue_pairs": 56,
+    "accepted": true
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 22,
+    "residue_pairs": 3,
+    "accepted": true
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 306,
+    "residue_pairs": 21,
+    "accepted": true
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 268,
+    "residue_pairs": 18,
+    "accepted": true
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 41,
+    "residue_pairs": 4,
+    "accepted": true
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 474,
+    "residue_pairs": 53,
+    "accepted": true
+   }
+  ],
+  "trees": 15,
+  "expected": 15,
+  "removals": [
+   {
+    "interface": "A-B",
+    "atom_pairs": 486,
+    "residue_pairs": 56,
+    "essential": false,
+    "trees_left": 12,
+    "support_shift": 0.1499999938656888
+   },
+   {
+    "interface": "A-C",
+    "atom_pairs": 22,
+    "residue_pairs": 3,
+    "essential": false,
+    "trees_left": 12,
+    "support_shift": 0.1499999938656888
+   },
+   {
+    "interface": "A-D",
+    "atom_pairs": 306,
+    "residue_pairs": 21,
+    "essential": false,
+    "trees_left": 12,
+    "support_shift": 0.1499999938656888
+   },
+   {
+    "interface": "B-C",
+    "atom_pairs": 268,
+    "residue_pairs": 18,
+    "essential": false,
+    "trees_left": 12,
+    "support_shift": 0.1499999938656888
+   },
+   {
+    "interface": "B-D",
+    "atom_pairs": 41,
+    "residue_pairs": 4,
+    "essential": false,
+    "trees_left": 12,
+    "support_shift": 0.1499999938656888
+   },
+   {
+    "interface": "C-D",
+    "atom_pairs": 474,
+    "residue_pairs": 53,
+    "essential": false,
+    "trees_left": 12,
+    "support_shift": 0.1499999938656888
+   }
+  ]
+ },
+ "3FH6": {
+  "chains": [
+   "F",
+   "G",
+   "A",
+   "B"
+  ],
+  "residues": {
+   "F": 316,
+   "G": 254,
+   "A": 371,
+   "B": 372
+  },
+  "interfaces": [
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 981,
+    "residue_pairs": 155,
+    "accepted": true
+   },
+   {
+    "a": "F",
+    "b": "B",
+    "atom_pairs": 217,
+    "residue_pairs": 37,
+    "accepted": true
+   },
+   {
+    "a": "G",
+    "b": "A",
+    "atom_pairs": 193,
+    "residue_pairs": 28,
+    "accepted": true
+   },
+   {
+    "a": "G",
+    "b": "B",
+    "atom_pairs": 80,
+    "residue_pairs": 17,
+    "accepted": true
+   },
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 237,
+    "residue_pairs": 44,
+    "accepted": true
+   }
+  ],
+  "trees": 12,
+  "expected": 12,
+  "removals": [
+   {
+    "interface": "F-G",
+    "atom_pairs": 981,
+    "residue_pairs": 155,
+    "essential": false,
+    "trees_left": 8,
+    "support_shift": 0.2083333302289248
+   },
+   {
+    "interface": "F-B",
+    "atom_pairs": 217,
+    "residue_pairs": 37,
+    "essential": false,
+    "trees_left": 8,
+    "support_shift": 0.2083333302289248
+   },
+   {
+    "interface": "G-A",
+    "atom_pairs": 193,
+    "residue_pairs": 28,
+    "essential": false,
+    "trees_left": 8,
+    "support_shift": 0.2083333302289248
+   },
+   {
+    "interface": "G-B",
+    "atom_pairs": 80,
+    "residue_pairs": 17,
+    "essential": false,
+    "trees_left": 10,
+    "support_shift": 0.13333332613110557
+   },
+   {
+    "interface": "A-B",
+    "atom_pairs": 237,
+    "residue_pairs": 44,
+    "essential": false,
+    "trees_left": 8,
+    "support_shift": 0.2083333302289248
+   }
+  ]
+ },
+ "1AJ8": {
+  "chains": [
+   "A",
+   "B"
+  ],
+  "residues": {
+   "A": 371,
+   "B": 370
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 3428,
+    "residue_pairs": 365,
+    "accepted": true
+   }
+  ],
+  "trees": 1,
+  "expected": null,
+  "removals": [
+   {
+    "interface": "A-B",
+    "atom_pairs": 3428,
+    "residue_pairs": 365,
+    "essential": true,
+    "trees_left": 0,
+    "support_shift": null
+   }
+  ]
+ }
+}

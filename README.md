@@ -1,125 +1,134 @@
 # Protein Complex Jigsaw (PCJ)
 
-**From typed evidence to inspectable assembly, variant perturbation and misassembly.**
+**Exact counting and evidence-based weighting of protein complex assembly pathways.**
 
-Protein Complex Jigsaw (PCJ) is an exact, inspectable framework for reasoning about protein-complex assembly from heterogeneous evidence. It separates evidence typing and provenance from model admission, enumerates admissible assembly mechanisms under declared constraints, and supports downstream perturbation analysis of variants or other molecular changes.
+PCJ takes the evidence about a protein complex that you decide to accept (interfaces, binding dependencies,
+competitions between partners, each with its source) and computes, exactly:
 
-> **Naming note.** The project was previously distributed as `scijigsaw`. From v4.0.0 the preferred public software name is **Protein Complex Jigsaw**, the preferred Python namespace is `pcjigsaw`, and preferred command-line tools use the `pcjigsaw-` prefix. The historical `scijigsaw` namespace and commands remain available as compatibility aliases so existing analyses do not break.
+- which assembly pathways the evidence **allows**, under two assembly modes:
+  **nucleated** (one subunit at a time joins the subcomplex that contains a nucleus; a pathway is a *binding order*) and
+  **modular** (subcomplexes are built independently and joined in pairs; a pathway is an *assembly tree*);
+- the **support** of any intermediate (the share of allowed pathways that pass through it) and, when the support
+  is zero, **why** the intermediate is excluded;
+- how **scores** (interface size, abundance) change the probabilities of the allowed pathways, without removing any;
+- what happens when a subunit or an interface is **removed**.
 
-## What PCJ does
+The same accepted model is drawn as printable jigsaw-like pieces with exercises and answer keys
+(method → tool → education). For complexes too large for the exact calculation, `research/pcj_gfn/` contains
+neural GFlowNets that were checked against the exact answers.
 
-PCJ represents evidence without silently converting one evidence type into another. The core model distinguishes physical contacts, temporal prerequisites, exclusions/competition and observed states or subcomplexes. It can then enumerate two complementary mechanism spaces:
-
-- **seed-anchored assembly orders**, in which components join a growing seed-containing assembly;
-- **binary merger trees**, in which independently formed subcomplexes can merge.
-
-Exact queries include intermediate support, route admissibility, evidence/model diagnostics and minimum route-cover analyses.
-
-## Variant perturbation and failure analysis
-
-The `pcjigsaw.variant` module accepts an **explicitly declared molecular effect** — for example a component made unavailable, a lost interface, or a newly introduced exclusion — and recomputes the mechanism space. It reports mechanistic consequences including:
-
-- whether the full productive target remains reachable;
-- the largest reachable/trapped intermediate;
-- first blocked transitions and their declared reasons;
-- unavailable interfaces;
-- whether any productive route survives.
-
-PCJ does **not** infer the molecular consequence of a genomic variant from sequence alone. Variant-effect predictors, structural analysis or experiments should be used upstream to justify the perturbation supplied to PCJ.
-
-## Misassembly is evidence-gated
-
-Failure of productive assembly is **not** treated as evidence of aggregation. The `pcjigsaw.misassembly` layer evaluates off-pathway outcomes only when the user supplies an explicit rule with provenance. Thus a blocked productive route may be reported without any aggregation claim, while independently supported off-pathway interactions can be analysed separately.
-
-PCJ does not infer pathogenicity, penetrance, tumour clonality, phylogeny or treatment response.
+Counts are exact **for the accepted model**. They are not measured frequencies of assembly pathways in the cell.
 
 ## Install
 
 ```bash
-python -m pip install -e ".[dev]"
-pytest -q
+python -m pip install -e .            # exact engine, command line, teaching material
+python -m pip install -e ".[dev]"     # adds the test suite:  pytest -q
+python -m pip install -e ".[dev,gfn]" # adds PyTorch, needed only by research/pcj_gfn
 ```
 
-Preferred imports:
+## Analyse your own complex
+
+Write one interface per row in a CSV file (`protein_a,protein_b`), or extract the interfaces from structure files,
+and run `pcjigsaw-analyse`:
+
+```bash
+pcjigsaw-analyse examples/analyse/eif3_interactions.csv --nucleus Prt1 --dependency "Tif34>Tif35" \
+    --intermediate "Tif34+Tif35" --intermediate "Prt1+Tif34" --remove-each-interface
+```
+
+```text
+Accepted model: 5 subunits, 4 interfaces, 0 independent loops, 1 binding dependencies, 0 competitions
+Nucleated assembly from Prt1: 6 of 24 conceivable binding orders are allowed
+Modular assembly: 14 assembly trees; 15 allowed subcomplexes
+Intermediate Tif34 + Tif35
+  nucleated: on 0 of 6 (support 0.000)
+    excluded because it does not contain the nucleus Prt1; in nucleated assembly every intermediate contains the nucleus
+  modular: on 5 of 14 (support 0.357)
+...
+```
+
+| Option | Meaning |
+|---|---|
+| `--nucleus A` | subunit from which nucleated assembly starts |
+| `--dependency "A>B"` | binding dependency: A must be bound before B (repeat as needed) |
+| `--competition "A\|B"` | A and B cannot be in the same complex |
+| `--intermediate "A+B+C"` | subcomplex whose support is wanted; an excluded one comes with the reason |
+| `--module "A+B+C"` | (modular assembly, repeatable) a module known to assemble first: each module is built on its own and then joins as one unit; the report gives the share of all assembly trees that respect the modules, the last join and the first pairs of units |
+| `--bottlenecks` | (modular assembly) three kinds of bottleneck: interfaces and subunits that every pathway needs; the best-supported subcomplex of each size and any obligatory intermediate; the last join |
+| `--sensitivity` with `--intermediate`, and `--computational "A+B"` or `--evidence-column COL` | (modular assembly, at most 16 subunits) how far the supports, and the order of the first two intermediates, hold when interface scores are uncertain: experimental interfaces within a fraction gamma of their score, computational-only interfaces within a fraction rho |
+| `--unavailable A` | subunit removed: what can still form, and which subunits can no longer be incorporated |
+| `--remove-each-interface` | recompute with each interface removed in turn |
+| `--score-column COL` | interface score (for example `atom_pairs` or `n_interface_res`) for the join weighting of the manuscript |
+| `--proteins FILE --abundance-column COL` | abundances for nucleated assembly (the next subunit is drawn in proportion to its abundance) |
+| `--columns A B`, `--json` | other column names; machine-readable output |
+
+From a structure of the complex (mmCIF or PDB format) to an analysis:
+
+```bash
+pcjigsaw-contacts 7ARC.cif --out interactions.csv       # 16 chains, 46 interfaces
+pcjigsaw-analyse interactions.csv --score-column atom_pairs
+```
+
+`pcjigsaw-contacts` lists the pairs of chains in contact (heavy atoms within 5 Å; at least three residues in contact
+on each chain, the rule of the manuscript). Give it the biological assembly when that differs from the asymmetric
+unit; a file with several copies of the complex gives a disconnected network, which the analysis reports.
+`pcjigsaw-extract` does the same for a folder of pairwise predicted models named `HUB__PARTNER.pdb`.
+
+In Python:
 
 ```python
-from pcjigsaw import Assembly, VAMP2
-from pcjigsaw import Perturbation, analyse_perturbation
+from pcjigsaw.analyse import Model, read_model, analyse
+model = Model(["A", "B", "C"], [("A", "B"), ("B", "C"), ("A", "C")], dependencies=[("A", "C")])
+result = analyse(model, nucleus="A", intermediates=[["B", "C"]])
 ```
 
-Legacy imports continue to work:
+The modular calculation is limited here to 22 subunits. The 16-chain peripheral arm of complex I
+(PDB 7ARC; 1.2 × 10¹³ assembly trees) takes a few seconds; densely connected complexes of more than about 18
+subunits take minutes. More examples are in `examples/analyse/README.md`.
 
-```python
-from scijigsaw import Assembly, VAMP2
-```
-
-## Command line
-
-Existing deterministic tools are available under the new preferred prefix:
+## Other commands
 
 ```bash
-pcjigsaw-count all
-pcjigsaw-extract examples/structures --contact-cutoff 5.0 --out interactions.csv
-pcjigsaw-render examples/vamp2/proteins.csv examples/vamp2/interactions.csv --out board.svg
-pcjigsaw-tiles examples/vamp2/proteins.csv examples/vamp2/interactions.csv --out kit.pdf
-pcjigsaw-bench
+pcjigsaw-render examples/vamp2/proteins.csv examples/vamp2/interactions.csv --out board.svg   # the model drawn as pieces
+pcjigsaw-tiles  examples/vamp2/proteins.csv examples/vamp2/interactions.csv --out kit.pdf     # printable pieces, student and teacher sets
+pcjigsaw-teach  vamp2 my_pack/        # worksheets and answer keys, every number computed exactly
+pcjigsaw-variant vamp2 --label "syntaxin-1A not available" --unavailable Syntaxin-1A          # built-in models
+pcjigsaw-count all                    # built-in models: VAMP2, NLRP3 inflammasome, 30S subunit
+pcjigsaw-bench                        # how strongly binding dependencies reduce the number of binding orders
 ```
 
-The old `scijigsaw-*` spellings remain as compatibility aliases.
+A declared perturbation is never interpreted for you: PCJ does not infer the molecular effect of a sequence
+variant, and failure of assembly is not treated as evidence of aggregation. An off-pathway state is reported only
+when a documented rule for it is accepted (`pcjigsaw.misassembly`).
 
-A declared perturbation can be analysed with:
+## Reproducing the manuscript
+
+`REPRODUCIBILITY.md` and `RESULTS_INDEX.csv` list every reported result with its script, command and output.
 
 ```bash
-pcjigsaw-variant vamp2 \
-  --label "declared component loss" \
-  --unavailable "Syntaxin-1A" \
-  --provenance "experiment or upstream variant-effect analysis" \
-  --json
+python reproduce_all.py     # counts and supports for eIF3, VAMP2/SNARE and the proteasome
+python verify_paper.py      # 79 numerical checks
+python -m pytest -q
 ```
 
-## Reproduce the paper
+## Neural GFlowNets
 
-The deterministic reproduction scripts remain unchanged:
+`research/pcj_gfn/` contains the neural samplers of the manuscript: PCJ-GFN, which mirrors the exact recursion and
+was compared with the exact answer on 7ARC, and a GFlowNet that proposes joins with a fixed backward policy, which
+recovers the exact log Z of 7ARC and was run on the complete 51-chain complex I (PDB 7ARD). They use interfaces
+only and are research code for the two networks analysed, not a general command. `research/hgtflow/` is the earlier
+prototype, kept for the record.
 
-```bash
-python analysis/reproduce_all.py
-python scripts/reproduce_numbers.py
-python scripts/reproduce_figures.py
-```
+## Words used in earlier versions
 
-The repository also contains the structure-extraction benchmark, AlphaFold ensemble analyses, cryo-EM observation-set analyses, probabilistic extensions and the educational tile renderer used in the manuscript and supplement.
+Earlier releases and some older scripts use other words for the same things: *seed* or *seed-anchored* for
+nucleus and nucleated assembly, *merger* for modular assembly, *contact* for interface, *prerequisite* for binding
+dependency, *exclusion* for competition. The package was first distributed as `scijigsaw`; that import name and the
+`scijigsaw-*` commands still work.
 
-**Teaching pack.** `education/` turns any small model into printable tile kits, a school activity and an undergraduate worksheet with answer key, with every number computed by exact enumeration (`pcjigsaw-teach vamp2 my_pack/`, `pcjigsaw-teach pack eif3 my_pack/`; `pcjigsaw-teach check` recomputes every answer-key number against the paper). The code is the `pcjigsaw.education` subpackage of the release. See `education/README.md`.
+## Citation and licence
 
-## Experimental hierarchical graph-attention inference (research preview)
-
-The optional research code in [`research/`](research/README.md) includes a
-synthetic-trained PCJ-HGTFlow **prototype**, synthetic teacher comparisons,
-and a coordinate-derived 7ARC interface-graph workflow. It uses a truncated
-candidate-action shortlist and does **not** yet implement a validated
-trajectory-balance GFlowNet or estimate cellular assembly frequencies.
-The stable exact solver remains the default for tractable problems.
-
-Install optional dependencies with `python -m pip install -e '.[hgtflow]'`.
-
-## Exactness and interpretation
-
-Counts are exact **for the declared model**. They are not measured cellular pathway frequencies. Likewise, normalized branch shares in a weighted mechanism space are model-derived shares of remaining weighted completions, not direct estimates of biological population frequencies.
-
-The physical/graphical jigsaw representation is an explanatory encoding of declared relations, not a molecular-shape prediction.
-
-## Repository
-
-Project repository: https://github.com/219plgit/protein-complex-jigsaw
-
-Manuscript working title:
-
-**Protein Complex Jigsaw: evidence-constrained exact and hierarchical inference of protein-complex assembly pathways**
-
-## Citation
-
-Please cite the manuscript and the versioned software release used in your analysis. See `CITATION.cff`.
-
-## License
-
-MIT License. See `LICENSE`.
+Please cite the manuscript and the version of the software you used; see `CITATION.cff`.
+*Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways*
+(Liò and Liò). Repository: https://github.com/219plgit/protein-complex-jigsaw. MIT licence, see `LICENSE`.

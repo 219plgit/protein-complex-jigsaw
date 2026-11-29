@@ -1,0 +1,41 @@
+{
+ "kind": "gfn",
+ "dens": 2.0,
+ "beta": 1.0,
+ "g": 0,
+ "problem": {
+  "n": 16,
+  "interfaces": 47,
+  "loops": 32,
+  "subcomplexes": 46919,
+  "states_with_choice": 46856,
+  "splits": 5339133,
+  "max_splits": 15793,
+  "exact_logZ": 28.102380084172932
+ },
+ "trees": 300,
+ "learned_logZ": 27.682533264160156,
+ "steps": 75,
+ "train_seconds": 909.4,
+ "minutes": 15.0,
+ "seed": 22,
+ "parameters": 17665,
+ "history": [
+  [
+   50,
+   0.03896033391356468,
+   597
+  ]
+ ],
+ "logZ_error": -0.4198468200127756,
+ "flow": {
+  "mean_tv": 0.11133048692672746,
+  "visit_weighted_tv": 0.09289387593295263,
+  "tv_full": 0.14758265044522909,
+  "tree_kl": 0.5095360107231569,
+  "ess_exact": 0.3001806340556319,
+  "pair_corr": 0.9596976943069871,
+  "pair_max_err": 0.028451130710072645
+ },
+ "seconds": 914.0
+}

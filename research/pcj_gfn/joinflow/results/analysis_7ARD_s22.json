@@ -1,0 +1,40 @@
+{
+ "seed": "22",
+ "samples": 12000,
+ "logZ": 146.511586168945,
+ "ess": 0.3526916473976153,
+ "kl": 0.4724882443946399,
+ "support": {
+  "N_core": 0.0007759181070559503,
+  "Q_module": 0.00021962341194362625,
+  "Q_core": 6.927260915307993e-05,
+  "V1_V2_S1": 0.0032408422515458764,
+  "peripheral_arm": 0.0,
+  "membrane_arm": 0.0,
+  "N_core_plus_Q": 0.0
+ },
+ "support_unweighted": {
+  "N_core": 0.0003333333333333333,
+  "Q_module": 8.333333333333333e-05,
+  "Q_core": 0.00025,
+  "V1_V2_S1": 0.0035,
+  "peripheral_arm": 0.0,
+  "membrane_arm": 0.0,
+  "N_core_plus_Q": 0.0
+ },
+ "order_of_three": {
+  "QP_then_N": 0.4385696900506589,
+  "NQ_then_P": 0.26786310590504037,
+  "NP_then_Q": 0.29356720404430314
+ },
+ "order_of_three_unweighted": {
+  "QP_then_N": 0.44650223214286733,
+  "NQ_then_P": 0.2689479166666703,
+  "NP_then_Q": 0.28454985119047865
+ },
+ "last_join": {
+  "single_chain": 0.929790547457739,
+  "N_core_side_without_Q": 0.0
+ },
+ "last_join_mean_smaller_side": 1.0908732422105987
+}

@@ -1,0 +1,16 @@
+Protein Complex Jigsaw: exact analysis of examples/analyse/eif3_af3_interactions.csv
+Accepted model: 5 subunits, 7 interfaces, 3 independent loops, 1 binding dependencies, 0 competitions
+Modular assembly: 27 assembly trees; 20 allowed subcomplexes
+  with interface scores: log Z = 3.3433, effective number of trees 26.71
+Intermediate Tif34 + Tif35
+  modular: on 12 of 27 (support 0.444); with scores 0.432
+Intermediate Prt1 + Tif34
+  modular: on 8 of 27 (support 0.296); with scores 0.298
+Sensitivity to the interface scores. Experimental interfaces may be off by a fraction gamma, computational-only ones by rho:
+  computational-only: Nip1 - Prt1; Prt1 - Tif35; Tif32 - Tif35
+  support of [Tif34 + Tif35]: 0.432 at the declared scores; 0.410 to 0.465 when computational-only scores are off by up to 100%; 0.296 to 0.603 when experimental scores are
+  support of [Prt1 + Tif34]: 0.298 at the declared scores; 0.282 to 0.311 when computational-only scores are off by up to 100%; 0.221 to 0.364 when experimental scores are
+  [Tif34 + Tif35] is better supported than [Prt1 + Tif34] (by 0.134). This holds for every score in the range up to:
+    rho 0.0: gamma 0.6  rho 0.1: gamma 0.6  rho 0.2: gamma 0.6  rho 0.3: gamma 0.6  rho 0.4: gamma 0.6  rho 0.5: gamma 0.6  rho 0.6: gamma 0.6  rho 0.7: gamma 0.6  rho 0.8: gamma 0.6  rho 0.9: gamma 0.6  rho 1.0: gamma 0.6
+  Bounds were searched at every corner of the range, then a refinement inside it from the three best corners.
+Counts are exact for the accepted model; they are not measured frequencies in the cell.

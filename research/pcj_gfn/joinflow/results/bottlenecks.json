@@ -1,0 +1,2269 @@
+{
+ "7ARC": {
+  "chains": 16,
+  "interfaces": 46,
+  "bridge_interfaces": [
+   "75 kDa-B8",
+   "SDAP2-B14"
+  ],
+  "cut_chains": [
+   "75 kDa",
+   "B14"
+  ],
+  "runs": [
+   {
+    "seed": "22",
+    "ess": 0.9194236267123046,
+    "best_by_size": {
+     "2": {
+      "support": 0.1405,
+      "missing": null,
+      "members": [
+       "SDAP2",
+       "B14"
+      ]
+     },
+     "3": {
+      "support": 0.0239,
+      "missing": null,
+      "members": [
+       "ND9",
+       "B13",
+       "B14.5a"
+      ]
+     },
+     "4": {
+      "support": 0.007,
+      "missing": null,
+      "members": [
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "B8"
+      ]
+     },
+     "5": {
+      "support": 0.0036,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND9",
+       "ND7",
+       "B13",
+       "B14.5a"
+      ]
+     },
+     "6": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND9",
+       "ND7",
+       "39 kDa",
+       "B13",
+       "B14.5a"
+      ]
+     },
+     "7": {
+      "support": 0.0017,
+      "missing": null,
+      "members": [
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "18 kDa",
+       "13 kDa",
+       "B8",
+       "B17.2"
+      ]
+     },
+     "8": {
+      "support": 0.0012,
+      "missing": null,
+      "members": [
+       "ND9",
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "39 kDa",
+       "18 kDa",
+       "B14",
+       "B17.2"
+      ]
+     },
+     "9": {
+      "support": 0.0012,
+      "missing": [
+       "PSST",
+       "24 kDa",
+       "51 kDa",
+       "13 kDa",
+       "B8",
+       "SDAP2",
+       "B17.2"
+      ],
+      "members": null
+     },
+     "10": {
+      "support": 0.0013,
+      "missing": [
+       "24 kDa",
+       "51 kDa",
+       "TYKY",
+       "13 kDa",
+       "B8",
+       "SDAP2"
+      ],
+      "members": null
+     },
+     "11": {
+      "support": 0.0021,
+      "missing": [
+       "PSST",
+       "TYKY",
+       "13 kDa",
+       "B8",
+       "SDAP2"
+      ],
+      "members": null
+     },
+     "12": {
+      "support": 0.0033,
+      "missing": [
+       "B8",
+       "SDAP2",
+       "B13",
+       "B14.5a"
+      ],
+      "members": null
+     },
+     "13": {
+      "support": 0.0078,
+      "missing": [
+       "B8",
+       "SDAP2",
+       "B14.5a"
+      ],
+      "members": null
+     },
+     "14": {
+      "support": 0.0349,
+      "missing": [
+       "B8",
+       "SDAP2"
+      ],
+      "members": null
+     },
+     "15": {
+      "support": 0.1385,
+      "missing": [
+       "SDAP2"
+      ],
+      "members": null
+     }
+    },
+    "last_join_smaller_part": {
+     "1": 0.8275,
+     "2": 0.0815,
+     "3": 0.0351,
+     "4": 0.0208,
+     "5": 0.0129,
+     "6": 0.0102,
+     "7": 0.008,
+     "8": 0.004
+    }
+   },
+   {
+    "seed": "23",
+    "ess": 0.9052276391044234,
+    "best_by_size": {
+     "2": {
+      "support": 0.1387,
+      "missing": null,
+      "members": [
+       "SDAP2",
+       "B14"
+      ]
+     },
+     "3": {
+      "support": 0.0234,
+      "missing": null,
+      "members": [
+       "ND9",
+       "B13",
+       "B14.5a"
+      ]
+     },
+     "4": {
+      "support": 0.0108,
+      "missing": null,
+      "members": [
+       "ND9",
+       "ND7",
+       "B13",
+       "B14.5a"
+      ]
+     },
+     "5": {
+      "support": 0.0034,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND9",
+       "39 kDa",
+       "B13",
+       "B14"
+      ]
+     },
+     "6": {
+      "support": 0.0024,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND9",
+       "ND7",
+       "TYKY",
+       "B13",
+       "B14.5a"
+      ]
+     },
+     "7": {
+      "support": 0.0017,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND9",
+       "ND7",
+       "39 kDa",
+       "B13",
+       "B14",
+       "B14.5a"
+      ]
+     },
+     "8": {
+      "support": 0.0014,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND9",
+       "ND7",
+       "39 kDa",
+       "18 kDa",
+       "B13",
+       "B14",
+       "B14.5a"
+      ]
+     },
+     "9": {
+      "support": 0.0016,
+      "missing": [
+       "24 kDa",
+       "51 kDa",
+       "TYKY",
+       "13 kDa",
+       "B8",
+       "SDAP2",
+       "B17.2"
+      ],
+      "members": null
+     },
+     "10": {
+      "support": 0.0015,
+      "missing": [
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "13 kDa",
+       "B8",
+       "B17.2"
+      ],
+      "members": null
+     },
+     "11": {
+      "support": 0.002,
+      "missing": [
+       "24 kDa",
+       "B8",
+       "SDAP2",
+       "B13",
+       "B14.5a"
+      ],
+      "members": null
+     },
+     "12": {
+      "support": 0.0041,
+      "missing": [
+       "24 kDa",
+       "51 kDa",
+       "B8",
+       "SDAP2"
+      ],
+      "members": null
+     },
+     "13": {
+      "support": 0.0084,
+      "missing": [
+       "24 kDa",
+       "51 kDa",
+       "SDAP2"
+      ],
+      "members": null
+     },
+     "14": {
+      "support": 0.0323,
+      "missing": [
+       "B8",
+       "SDAP2"
+      ],
+      "members": null
+     },
+     "15": {
+      "support": 0.1394,
+      "missing": [
+       "SDAP2"
+      ],
+      "members": null
+     }
+    },
+    "last_join_smaller_part": {
+     "1": 0.8304,
+     "2": 0.0809,
+     "3": 0.0339,
+     "4": 0.0213,
+     "5": 0.0116,
+     "6": 0.01,
+     "7": 0.0073,
+     "8": 0.0047
+    }
+   }
+  ]
+ },
+ "7ARD": {
+  "chains": 51,
+  "interfaces": 189,
+  "bridge_interfaces": [
+   "75 kDa-B8"
+  ],
+  "cut_chains": [
+   "75 kDa"
+  ],
+  "runs": [
+   {
+    "seed": "22",
+    "ess": 0.3480883489519048,
+    "best_by_size": {
+     "2": {
+      "support": 0.0796,
+      "missing": null,
+      "members": [
+       "ND4",
+       "ND2"
+      ]
+     },
+     "3": {
+      "support": 0.0133,
+      "missing": null,
+      "members": [
+       "CAL",
+       "CA2",
+       "CA3"
+      ]
+     },
+     "4": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "ND2",
+       "B16.6",
+       "B9",
+       "15 kDa"
+      ]
+     },
+     "5": {
+      "support": 0.0062,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "13 kDa",
+       "B14.5a"
+      ]
+     },
+     "6": {
+      "support": 0.0052,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND1",
+       "13 kDa",
+       "B14.5a"
+      ]
+     },
+     "7": {
+      "support": 0.0034,
+      "missing": null,
+      "members": [
+       "ND9",
+       "ND7",
+       "ND6",
+       "ND4",
+       "B16.6",
+       "CAL",
+       "CA2"
+      ]
+     },
+     "8": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "B16.6",
+       "B9",
+       "B14.5b",
+       "15 kDa",
+       "NUOP4"
+      ]
+     },
+     "9": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND1",
+       "13 kDa",
+       "B14",
+       "B15",
+       "B14.5a",
+       "CAL"
+      ]
+     },
+     "10": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND7",
+       "24 kDa",
+       "75 kDa",
+       "ND1",
+       "13 kDa",
+       "B14",
+       "B15",
+       "B14.5a",
+       "CAL"
+      ]
+     },
+     "11": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND7",
+       "24 kDa",
+       "75 kDa",
+       "ND1",
+       "13 kDa",
+       "B14",
+       "B14.7",
+       "B15",
+       "B14.5a",
+       "CAL"
+      ]
+     },
+     "12": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND7",
+       "24 kDa",
+       "75 kDa",
+       "ND1",
+       "ND6",
+       "13 kDa",
+       "B14",
+       "B14.7",
+       "B15",
+       "B14.5a",
+       "CAL"
+      ]
+     },
+     "13": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND7",
+       "24 kDa",
+       "75 kDa",
+       "ND1",
+       "ND6",
+       "13 kDa",
+       "B14",
+       "B14.7",
+       "B15",
+       "B14.5a",
+       "NUOP8",
+       "CAL"
+      ]
+     },
+     "14": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND7",
+       "24 kDa",
+       "75 kDa",
+       "ND1",
+       "ND6",
+       "13 kDa",
+       "B14",
+       "B14.7",
+       "B15",
+       "B14.5a",
+       "NUOP8",
+       "CAL",
+       "CA2"
+      ]
+     },
+     "15": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND7",
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "ND1",
+       "ND6",
+       "13 kDa",
+       "B14",
+       "B14.7",
+       "B15",
+       "B14.5a",
+       "NUOP8",
+       "CAL",
+       "CA2"
+      ]
+     },
+     "16": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND7",
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "ND1",
+       "ND6",
+       "13 kDa",
+       "B14",
+       "B14.7",
+       "B15",
+       "B14.5a",
+       "NUOP8",
+       "unknown",
+       "CAL",
+       "CA2"
+      ]
+     },
+     "17": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND7",
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "ND1",
+       "ND6",
+       "13 kDa",
+       "B14",
+       "B14.7",
+       "B15",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown",
+       "CAL",
+       "CA2"
+      ]
+     },
+     "18": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND7",
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "ND1",
+       "ND6",
+       "13 kDa",
+       "B14",
+       "B14.7",
+       "ASHI",
+       "B15",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown",
+       "CAL",
+       "CA2"
+      ]
+     },
+     "19": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND7",
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "ND1",
+       "ND6",
+       "13 kDa",
+       "B14",
+       "B14.7",
+       "ASHI",
+       "B15",
+       "B17.2",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown",
+       "CAL",
+       "CA2"
+      ]
+     },
+     "20": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND9",
+       "ND7",
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "ND1",
+       "ND6",
+       "13 kDa",
+       "B14",
+       "B14.7",
+       "ASHI",
+       "B15",
+       "B17.2",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown",
+       "CAL",
+       "CA2"
+      ]
+     },
+     "21": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND9",
+       "ND7",
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "ND1",
+       "ND6",
+       "13 kDa",
+       "B14",
+       "B14.7",
+       "NUOP5",
+       "ASHI",
+       "B15",
+       "B17.2",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown",
+       "CAL",
+       "CA2"
+      ]
+     },
+     "22": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND9",
+       "ND7",
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "ND1",
+       "ND6",
+       "13 kDa",
+       "B14",
+       "B14.7",
+       "NUOP5",
+       "ASHI",
+       "B15",
+       "Complex I-B22",
+       "B17.2",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown",
+       "CAL",
+       "CA2"
+      ]
+     },
+     "23": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND9",
+       "ND7",
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "ND1",
+       "TYKY",
+       "ND6",
+       "13 kDa",
+       "B14",
+       "B14.7",
+       "NUOP5",
+       "ASHI",
+       "B15",
+       "Complex I-B22",
+       "B17.2",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown",
+       "CAL",
+       "CA2"
+      ]
+     },
+     "24": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND9",
+       "ND7",
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "ND1",
+       "TYKY",
+       "ND6",
+       "13 kDa",
+       "B13",
+       "B14",
+       "B14.7",
+       "NUOP5",
+       "ASHI",
+       "B15",
+       "Complex I-B22",
+       "B17.2",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown",
+       "CAL",
+       "CA2"
+      ]
+     },
+     "25": {
+      "support": 0.005,
+      "missing": null,
+      "members": [
+       "PSST",
+       "ND9",
+       "ND7",
+       "24 kDa",
+       "51 kDa",
+       "75 kDa",
+       "ND1",
+       "TYKY",
+       "ND6",
+       "13 kDa",
+       "B13",
+       "B14",
+       "B14.7",
+       "ESSS",
+       "NUOP5",
+       "ASHI",
+       "B15",
+       "Complex I-B22",
+       "B17.2",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown",
+       "CAL",
+       "CA2"
+      ]
+     },
+     "26": {
+      "support": 0.005,
+      "missing": [
+       "ND3",
+       "ND4L",
+       "ND5",
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "39 kDa",
+       "18 kDa",
+       "B8",
+       "SDAP1",
+       "PGIV",
+       "B16.6",
+       "MWFE",
+       "B9",
+       "KFYI",
+       "B14.5b",
+       "15 kDa",
+       "MNLL",
+       "NUOP4",
+       "AGGG",
+       "B12",
+       "B18",
+       "PDSW",
+       "unknown",
+       "CA3"
+      ],
+      "members": null
+     },
+     "27": {
+      "support": 0.005,
+      "missing": [
+       "ND3",
+       "ND4L",
+       "ND5",
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "39 kDa",
+       "18 kDa",
+       "B8",
+       "SDAP1",
+       "PGIV",
+       "B16.6",
+       "B9",
+       "KFYI",
+       "B14.5b",
+       "15 kDa",
+       "MNLL",
+       "NUOP4",
+       "AGGG",
+       "B12",
+       "B18",
+       "PDSW",
+       "unknown",
+       "CA3"
+      ],
+      "members": null
+     },
+     "28": {
+      "support": 0.005,
+      "missing": [
+       "ND3",
+       "ND4L",
+       "ND5",
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "39 kDa",
+       "B8",
+       "SDAP1",
+       "PGIV",
+       "B16.6",
+       "B9",
+       "KFYI",
+       "B14.5b",
+       "15 kDa",
+       "MNLL",
+       "NUOP4",
+       "AGGG",
+       "B12",
+       "B18",
+       "PDSW",
+       "unknown",
+       "CA3"
+      ],
+      "members": null
+     },
+     "29": {
+      "support": 0.005,
+      "missing": [
+       "ND3",
+       "ND4L",
+       "ND5",
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "39 kDa",
+       "B8",
+       "SDAP1",
+       "B16.6",
+       "B9",
+       "KFYI",
+       "B14.5b",
+       "15 kDa",
+       "MNLL",
+       "NUOP4",
+       "AGGG",
+       "B12",
+       "B18",
+       "PDSW",
+       "unknown",
+       "CA3"
+      ],
+      "members": null
+     },
+     "30": {
+      "support": 0.005,
+      "missing": [
+       "ND3",
+       "ND5",
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "39 kDa",
+       "B8",
+       "SDAP1",
+       "B16.6",
+       "B9",
+       "KFYI",
+       "B14.5b",
+       "15 kDa",
+       "MNLL",
+       "NUOP4",
+       "AGGG",
+       "B12",
+       "B18",
+       "PDSW",
+       "unknown",
+       "CA3"
+      ],
+      "members": null
+     },
+     "31": {
+      "support": 0.0034,
+      "missing": [
+       "TYKY",
+       "ND4L",
+       "ND2",
+       "C1-FDX",
+       "13 kDa",
+       "B8",
+       "SDAP2",
+       "B13",
+       "PGIV",
+       "KFYI",
+       "15 kDa",
+       "NUOP4",
+       "NUOP5",
+       "AGGG",
+       "B12",
+       "B15",
+       "PDSW",
+       "B17.2",
+       "unknown",
+       "CA3"
+      ],
+      "members": null
+     },
+     "32": {
+      "support": 0.005,
+      "missing": [
+       "ND3",
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "39 kDa",
+       "B8",
+       "SDAP1",
+       "B16.6",
+       "B9",
+       "B14.5b",
+       "15 kDa",
+       "MNLL",
+       "NUOP4",
+       "AGGG",
+       "B12",
+       "B18",
+       "PDSW",
+       "unknown",
+       "CA3"
+      ],
+      "members": null
+     },
+     "33": {
+      "support": 0.005,
+      "missing": [
+       "ND3",
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "B8",
+       "SDAP1",
+       "B16.6",
+       "B9",
+       "B14.5b",
+       "15 kDa",
+       "MNLL",
+       "NUOP4",
+       "AGGG",
+       "B12",
+       "B18",
+       "PDSW",
+       "unknown",
+       "CA3"
+      ],
+      "members": null
+     },
+     "34": {
+      "support": 0.005,
+      "missing": [
+       "ND3",
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "B8",
+       "SDAP1",
+       "B16.6",
+       "B9",
+       "B14.5b",
+       "15 kDa",
+       "MNLL",
+       "NUOP4",
+       "AGGG",
+       "B12",
+       "B18",
+       "unknown",
+       "CA3"
+      ],
+      "members": null
+     },
+     "35": {
+      "support": 0.005,
+      "missing": [
+       "ND3",
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "B8",
+       "SDAP1",
+       "B16.6",
+       "B9",
+       "B14.5b",
+       "15 kDa",
+       "MNLL",
+       "NUOP4",
+       "AGGG",
+       "B12",
+       "B18",
+       "CA3"
+      ],
+      "members": null
+     },
+     "36": {
+      "support": 0.005,
+      "missing": [
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "B8",
+       "SDAP1",
+       "B16.6",
+       "B9",
+       "B14.5b",
+       "15 kDa",
+       "MNLL",
+       "NUOP4",
+       "AGGG",
+       "B12",
+       "B18",
+       "CA3"
+      ],
+      "members": null
+     },
+     "37": {
+      "support": 0.005,
+      "missing": [
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "B8",
+       "SDAP1",
+       "B16.6",
+       "B9",
+       "B14.5b",
+       "15 kDa",
+       "MNLL",
+       "NUOP4",
+       "B12",
+       "B18",
+       "CA3"
+      ],
+      "members": null
+     },
+     "38": {
+      "support": 0.005,
+      "missing": [
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "B8",
+       "SDAP1",
+       "B16.6",
+       "B9",
+       "B14.5b",
+       "15 kDa",
+       "MNLL",
+       "NUOP4",
+       "B12",
+       "B18"
+      ],
+      "members": null
+     },
+     "39": {
+      "support": 0.005,
+      "missing": [
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "B8",
+       "SDAP1",
+       "B16.6",
+       "B9",
+       "B14.5b",
+       "15 kDa",
+       "MNLL",
+       "NUOP4",
+       "B12"
+      ],
+      "members": null
+     },
+     "40": {
+      "support": 0.0034,
+      "missing": [
+       "ND4L",
+       "C1-FDX",
+       "13 kDa",
+       "B8",
+       "SDAP2",
+       "KFYI",
+       "NUOP4",
+       "NUOP5",
+       "B15",
+       "PDSW",
+       "unknown"
+      ],
+      "members": null
+     },
+     "41": {
+      "support": 0.005,
+      "missing": [
+       "ND4",
+       "ND2",
+       "C1-FDX",
+       "B8",
+       "B16.6",
+       "B9",
+       "B14.5b",
+       "15 kDa",
+       "MNLL",
+       "NUOP4"
+      ],
+      "members": null
+     },
+     "42": {
+      "support": 0.0034,
+      "missing": [
+       "ND4L",
+       "13 kDa",
+       "SDAP2",
+       "KFYI",
+       "NUOP4",
+       "NUOP5",
+       "B15",
+       "PDSW",
+       "unknown"
+      ],
+      "members": null
+     },
+     "43": {
+      "support": 0.0034,
+      "missing": [
+       "ND4L",
+       "13 kDa",
+       "SDAP2",
+       "KFYI",
+       "NUOP4",
+       "NUOP5",
+       "B15",
+       "PDSW"
+      ],
+      "members": null
+     },
+     "44": {
+      "support": 0.0034,
+      "missing": [
+       "13 kDa",
+       "SDAP2",
+       "KFYI",
+       "NUOP4",
+       "NUOP5",
+       "B15",
+       "PDSW"
+      ],
+      "members": null
+     },
+     "45": {
+      "support": 0.003,
+      "missing": [
+       "ND4",
+       "C1-FDX",
+       "KFYI",
+       "ESSS",
+       "AGGG",
+       "CA3"
+      ],
+      "members": null
+     },
+     "46": {
+      "support": 0.0034,
+      "missing": [
+       "13 kDa",
+       "SDAP2",
+       "NUOP4",
+       "NUOP5",
+       "B15"
+      ],
+      "members": null
+     },
+     "47": {
+      "support": 0.0034,
+      "missing": [
+       "13 kDa",
+       "NUOP4",
+       "NUOP5",
+       "B15"
+      ],
+      "members": null
+     },
+     "48": {
+      "support": 0.0034,
+      "missing": [
+       "13 kDa",
+       "NUOP5",
+       "B15"
+      ],
+      "members": null
+     },
+     "49": {
+      "support": 0.004,
+      "missing": [
+       "AGGG",
+       "unknown"
+      ],
+      "members": null
+     },
+     "50": {
+      "support": 0.0392,
+      "missing": [
+       "B8"
+      ],
+      "members": null
+     }
+    },
+    "last_join_smaller_part": {
+     "1": 0.9273,
+     "2": 0.0599,
+     "3": 0.0083,
+     "4": 0.0029,
+     "5": 0.0012,
+     "6": 0.0005
+    }
+   },
+   {
+    "seed": "23",
+    "ess": 0.42014970097520893,
+    "best_by_size": {
+     "2": {
+      "support": 0.0765,
+      "missing": null,
+      "members": [
+       "ND4",
+       "ND2"
+      ]
+     },
+     "3": {
+      "support": 0.0118,
+      "missing": null,
+      "members": [
+       "ND7",
+       "75 kDa",
+       "B16.6"
+      ]
+     },
+     "4": {
+      "support": 0.0035,
+      "missing": null,
+      "members": [
+       "ND9",
+       "ND7",
+       "75 kDa",
+       "CAL"
+      ]
+     },
+     "5": {
+      "support": 0.0046,
+      "missing": null,
+      "members": [
+       "ND7",
+       "75 kDa",
+       "B14",
+       "B16.6",
+       "CAL"
+      ]
+     },
+     "6": {
+      "support": 0.0033,
+      "missing": null,
+      "members": [
+       "ND3",
+       "ND7",
+       "75 kDa",
+       "B14",
+       "B16.6",
+       "CAL"
+      ]
+     },
+     "7": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND9",
+       "ND7",
+       "75 kDa",
+       "ND1",
+       "ND5",
+       "B15",
+       "CAL"
+      ]
+     },
+     "8": {
+      "support": 0.0025,
+      "missing": null,
+      "members": [
+       "ND9",
+       "ND7",
+       "75 kDa",
+       "ND1",
+       "ND5",
+       "ESSS",
+       "B15",
+       "CAL"
+      ]
+     },
+     "9": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND5",
+       "B14",
+       "B16.6",
+       "B15",
+       "CAL"
+      ]
+     },
+     "10": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND5",
+       "B8",
+       "B14",
+       "B16.6",
+       "B15",
+       "CAL"
+      ]
+     },
+     "11": {
+      "support": 0.0025,
+      "missing": null,
+      "members": [
+       "ND9",
+       "ND7",
+       "51 kDa",
+       "75 kDa",
+       "ND1",
+       "ND5",
+       "B14.5b",
+       "ESSS",
+       "B15",
+       "B18",
+       "CAL"
+      ]
+     },
+     "12": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND5",
+       "B8",
+       "B14",
+       "B16.6",
+       "B14.5b",
+       "B15",
+       "CAL",
+       "CA3"
+      ]
+     },
+     "13": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND5",
+       "B8",
+       "SDAP2",
+       "B14",
+       "B16.6",
+       "B14.5b",
+       "B15",
+       "CAL",
+       "CA3"
+      ]
+     },
+     "14": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND5",
+       "ND4",
+       "B8",
+       "SDAP2",
+       "B14",
+       "B16.6",
+       "B14.5b",
+       "B15",
+       "CAL",
+       "CA3"
+      ]
+     },
+     "15": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND5",
+       "ND4",
+       "B8",
+       "SDAP2",
+       "B14",
+       "B16.6",
+       "B14.5b",
+       "15 kDa",
+       "B15",
+       "CAL",
+       "CA3"
+      ]
+     },
+     "16": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND5",
+       "ND4",
+       "B8",
+       "SDAP2",
+       "B14",
+       "B16.6",
+       "B14.5b",
+       "15 kDa",
+       "NUOP5",
+       "B15",
+       "CAL",
+       "CA3"
+      ]
+     },
+     "17": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND5",
+       "ND4",
+       "B8",
+       "SDAP2",
+       "B14",
+       "B16.6",
+       "B14.5b",
+       "15 kDa",
+       "NUOP5",
+       "B15",
+       "B17.2",
+       "CAL",
+       "CA3"
+      ]
+     },
+     "18": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND5",
+       "ND4",
+       "B8",
+       "SDAP1",
+       "SDAP2",
+       "B14",
+       "B16.6",
+       "B14.5b",
+       "15 kDa",
+       "NUOP5",
+       "B15",
+       "B17.2",
+       "CAL",
+       "CA3"
+      ]
+     },
+     "19": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND6",
+       "ND5",
+       "ND4",
+       "B8",
+       "SDAP1",
+       "SDAP2",
+       "B14",
+       "B16.6",
+       "B14.5b",
+       "15 kDa",
+       "NUOP5",
+       "B15",
+       "B17.2",
+       "CAL",
+       "CA3"
+      ]
+     },
+     "20": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND6",
+       "ND5",
+       "ND4",
+       "B8",
+       "SDAP1",
+       "SDAP2",
+       "B14",
+       "B16.6",
+       "B14.5b",
+       "15 kDa",
+       "NUOP5",
+       "B15",
+       "PDSW",
+       "B17.2",
+       "CAL",
+       "CA3"
+      ]
+     },
+     "21": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND6",
+       "ND5",
+       "ND4",
+       "B8",
+       "SDAP1",
+       "SDAP2",
+       "B14",
+       "B16.6",
+       "KFYI",
+       "B14.5b",
+       "15 kDa",
+       "NUOP5",
+       "B15",
+       "PDSW",
+       "B17.2",
+       "CAL",
+       "CA3"
+      ]
+     },
+     "22": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND6",
+       "ND5",
+       "ND4",
+       "B8",
+       "SDAP1",
+       "SDAP2",
+       "B14",
+       "B16.6",
+       "KFYI",
+       "B14.5b",
+       "15 kDa",
+       "NUOP5",
+       "B15",
+       "PDSW",
+       "B17.2",
+       "unknown",
+       "CAL",
+       "CA3"
+      ]
+     },
+     "23": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND6",
+       "ND5",
+       "ND4",
+       "ND2",
+       "B8",
+       "SDAP1",
+       "SDAP2",
+       "B14",
+       "B16.6",
+       "KFYI",
+       "B14.5b",
+       "15 kDa",
+       "NUOP5",
+       "B15",
+       "PDSW",
+       "B17.2",
+       "unknown",
+       "CAL",
+       "CA3"
+      ]
+     },
+     "24": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND6",
+       "ND5",
+       "ND4",
+       "ND2",
+       "B8",
+       "SDAP1",
+       "SDAP2",
+       "B14",
+       "B16.6",
+       "MWFE",
+       "KFYI",
+       "B14.5b",
+       "15 kDa",
+       "NUOP5",
+       "B15",
+       "PDSW",
+       "B17.2",
+       "unknown",
+       "CAL",
+       "CA3"
+      ]
+     },
+     "25": {
+      "support": 0.0026,
+      "missing": null,
+      "members": [
+       "ND3",
+       "PSST",
+       "ND7",
+       "75 kDa",
+       "ND6",
+       "ND5",
+       "ND4",
+       "ND2",
+       "B8",
+       "SDAP1",
+       "SDAP2",
+       "B14",
+       "PGIV",
+       "B16.6",
+       "MWFE",
+       "KFYI",
+       "B14.5b",
+       "15 kDa",
+       "NUOP5",
+       "B15",
+       "PDSW",
+       "B17.2",
+       "unknown",
+       "CAL",
+       "CA3"
+      ]
+     },
+     "26": {
+      "support": 0.0026,
+      "missing": [
+       "ND9",
+       "24 kDa",
+       "51 kDa",
+       "ND1",
+       "TYKY",
+       "ND4L",
+       "C1-FDX",
+       "39 kDa",
+       "18 kDa",
+       "13 kDa",
+       "B13",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "NUOP4",
+       "AGGG",
+       "B12",
+       "ASHI",
+       "Complex I-B22",
+       "B18",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown",
+       "CA2"
+      ],
+      "members": null
+     },
+     "27": {
+      "support": 0.0026,
+      "missing": [
+       "ND9",
+       "24 kDa",
+       "51 kDa",
+       "ND1",
+       "TYKY",
+       "ND4L",
+       "C1-FDX",
+       "39 kDa",
+       "18 kDa",
+       "13 kDa",
+       "B13",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "NUOP4",
+       "AGGG",
+       "B12",
+       "Complex I-B22",
+       "B18",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown",
+       "CA2"
+      ],
+      "members": null
+     },
+     "28": {
+      "support": 0.0026,
+      "missing": [
+       "ND9",
+       "24 kDa",
+       "51 kDa",
+       "ND1",
+       "TYKY",
+       "ND4L",
+       "C1-FDX",
+       "39 kDa",
+       "18 kDa",
+       "13 kDa",
+       "B13",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "NUOP4",
+       "B12",
+       "Complex I-B22",
+       "B18",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown",
+       "CA2"
+      ],
+      "members": null
+     },
+     "29": {
+      "support": 0.0026,
+      "missing": [
+       "ND9",
+       "24 kDa",
+       "51 kDa",
+       "ND1",
+       "TYKY",
+       "ND4L",
+       "C1-FDX",
+       "39 kDa",
+       "18 kDa",
+       "13 kDa",
+       "B13",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "NUOP4",
+       "B12",
+       "B18",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown",
+       "CA2"
+      ],
+      "members": null
+     },
+     "30": {
+      "support": 0.0026,
+      "missing": [
+       "ND9",
+       "24 kDa",
+       "51 kDa",
+       "ND1",
+       "TYKY",
+       "ND4L",
+       "C1-FDX",
+       "39 kDa",
+       "18 kDa",
+       "13 kDa",
+       "B13",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "NUOP4",
+       "B12",
+       "B18",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown"
+      ],
+      "members": null
+     },
+     "31": {
+      "support": 0.0026,
+      "missing": [
+       "24 kDa",
+       "51 kDa",
+       "ND1",
+       "TYKY",
+       "ND4L",
+       "C1-FDX",
+       "39 kDa",
+       "18 kDa",
+       "13 kDa",
+       "B13",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "NUOP4",
+       "B12",
+       "B18",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8",
+       "unknown"
+      ],
+      "members": null
+     },
+     "32": {
+      "support": 0.0026,
+      "missing": [
+       "24 kDa",
+       "51 kDa",
+       "ND1",
+       "TYKY",
+       "ND4L",
+       "C1-FDX",
+       "39 kDa",
+       "18 kDa",
+       "13 kDa",
+       "B13",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "NUOP4",
+       "B12",
+       "B18",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8"
+      ],
+      "members": null
+     },
+     "33": {
+      "support": 0.0026,
+      "missing": [
+       "24 kDa",
+       "51 kDa",
+       "ND1",
+       "TYKY",
+       "ND4L",
+       "C1-FDX",
+       "18 kDa",
+       "13 kDa",
+       "B13",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "NUOP4",
+       "B12",
+       "B18",
+       "B14.5a",
+       "NUOP7",
+       "NUOP8"
+      ],
+      "members": null
+     },
+     "34": {
+      "support": 0.0026,
+      "missing": [
+       "24 kDa",
+       "51 kDa",
+       "ND1",
+       "TYKY",
+       "ND4L",
+       "C1-FDX",
+       "18 kDa",
+       "13 kDa",
+       "B13",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "NUOP4",
+       "B12",
+       "B18",
+       "B14.5a",
+       "NUOP7"
+      ],
+      "members": null
+     },
+     "35": {
+      "support": 0.0026,
+      "missing": [
+       "24 kDa",
+       "51 kDa",
+       "ND1",
+       "TYKY",
+       "ND4L",
+       "C1-FDX",
+       "18 kDa",
+       "13 kDa",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "NUOP4",
+       "B12",
+       "B18",
+       "B14.5a",
+       "NUOP7"
+      ],
+      "members": null
+     },
+     "36": {
+      "support": 0.0026,
+      "missing": [
+       "24 kDa",
+       "51 kDa",
+       "ND1",
+       "TYKY",
+       "ND4L",
+       "C1-FDX",
+       "18 kDa",
+       "13 kDa",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "NUOP4",
+       "B12",
+       "B18",
+       "NUOP7"
+      ],
+      "members": null
+     },
+     "37": {
+      "support": 0.0026,
+      "missing": [
+       "24 kDa",
+       "51 kDa",
+       "ND1",
+       "TYKY",
+       "C1-FDX",
+       "18 kDa",
+       "13 kDa",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "NUOP4",
+       "B12",
+       "B18",
+       "NUOP7"
+      ],
+      "members": null
+     },
+     "38": {
+      "support": 0.0025,
+      "missing": [
+       "TYKY",
+       "ND6",
+       "ND4L",
+       "ND4",
+       "ND2",
+       "PGIV",
+       "MWFE",
+       "KFYI",
+       "MNLL",
+       "B17.2",
+       "B14.5a",
+       "NUOP8",
+       "CA3"
+      ],
+      "members": null
+     },
+     "39": {
+      "support": 0.0026,
+      "missing": [
+       "ND1",
+       "TYKY",
+       "C1-FDX",
+       "18 kDa",
+       "13 kDa",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "NUOP4",
+       "B12",
+       "B18",
+       "NUOP7"
+      ],
+      "members": null
+     },
+     "40": {
+      "support": 0.0026,
+      "missing": [
+       "ND1",
+       "TYKY",
+       "C1-FDX",
+       "18 kDa",
+       "13 kDa",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "B12",
+       "B18",
+       "NUOP7"
+      ],
+      "members": null
+     },
+     "41": {
+      "support": 0.0026,
+      "missing": [
+       "ND1",
+       "TYKY",
+       "C1-FDX",
+       "18 kDa",
+       "13 kDa",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "B18",
+       "NUOP7"
+      ],
+      "members": null
+     },
+     "42": {
+      "support": 0.0026,
+      "missing": [
+       "ND1",
+       "TYKY",
+       "C1-FDX",
+       "18 kDa",
+       "13 kDa",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "B18"
+      ],
+      "members": null
+     },
+     "43": {
+      "support": 0.0026,
+      "missing": [
+       "ND1",
+       "TYKY",
+       "C1-FDX",
+       "13 kDa",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "B18"
+      ],
+      "members": null
+     },
+     "44": {
+      "support": 0.0026,
+      "missing": [
+       "ND1",
+       "TYKY",
+       "13 kDa",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "B18"
+      ],
+      "members": null
+     },
+     "45": {
+      "support": 0.0026,
+      "missing": [
+       "ND1",
+       "TYKY",
+       "B14.7",
+       "B9",
+       "ESSS",
+       "B18"
+      ],
+      "members": null
+     },
+     "46": {
+      "support": 0.0026,
+      "missing": [
+       "ND1",
+       "TYKY",
+       "B9",
+       "ESSS",
+       "B18"
+      ],
+      "members": null
+     },
+     "47": {
+      "support": 0.0026,
+      "missing": [
+       "ND1",
+       "B9",
+       "ESSS",
+       "B18"
+      ],
+      "members": null
+     },
+     "48": {
+      "support": 0.0028,
+      "missing": [
+       "ND1",
+       "B9",
+       "B18"
+      ],
+      "members": null
+     },
+     "49": {
+      "support": 0.0052,
+      "missing": [
+       "TYKY",
+       "13 kDa"
+      ],
+      "members": null
+     },
+     "50": {
+      "support": 0.0368,
+      "missing": [
+       "B8"
+      ],
+      "members": null
+     }
+    },
+    "last_join_smaller_part": {
+     "1": 0.93,
+     "2": 0.0513,
+     "3": 0.0115,
+     "4": 0.0037,
+     "5": 0.0022,
+     "6": 0.0007,
+     "7": 0.0006
+    }
+   }
+  ]
+ }
+}

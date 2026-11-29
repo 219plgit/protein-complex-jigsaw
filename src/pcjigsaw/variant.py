@@ -51,8 +51,25 @@ def _canonical_edge(a: str, b: str) -> frozenset[str]:
     return frozenset((a, b))
 
 
+def _blocked_by_unavailable(model: Assembly, unavailable) -> dict:
+    """Components that can no longer be incorporated because a dependency is unavailable, directly or through
+    another blocked component: {component: missing dependencies}.  (Before v4.3.0rc1 such dependencies were
+    dropped, which wrongly freed the dependent components.)"""
+    gone = set(unavailable); blocked: dict = {}
+    changed = True
+    while changed:
+        changed = False
+        for u, ps in model.requires.items():
+            if u in gone or u in blocked:
+                continue
+            miss = sorted(x for x in ps if x in gone or x in blocked)
+            if miss:
+                blocked[u] = miss; changed = True
+    return blocked
+
+
 def _clone_with_perturbation(model: Assembly, p: Perturbation) -> Assembly:
-    unavailable = set(p.unavailable_components)
+    unavailable = set(p.unavailable_components) | set(_blocked_by_unavailable(model, p.unavailable_components))
     lost = {_canonical_edge(a, b) for a, b in p.lost_contacts}
 
     req = {}
@@ -94,7 +111,7 @@ def _clone_with_perturbation(model: Assembly, p: Perturbation) -> Assembly:
     )
 
 
-def _reachable_states(model: Assembly) -> set[frozenset[str]]:
+def _reachable_states(model: Assembly, never: frozenset = frozenset()) -> set[frozenset[str]]:
     """Enumerate states reachable by legal singleton additions.
 
     This is the seed-anchored state graph corresponding to the declared
@@ -108,7 +125,7 @@ def _reachable_states(model: Assembly) -> set[frozenset[str]]:
         for u in units:
             if u in s:
                 continue
-            req = {x for x in model.requires.get(u, set()) if x in units}
+            req = {x for x in model.requires.get(u, set()) if x in units or x in never}
             if not req.issubset(s):
                 continue
             blocked = False
@@ -126,8 +143,8 @@ def _reachable_states(model: Assembly) -> set[frozenset[str]]:
     return seen
 
 
-def _block_reason(model: Assembly, state: frozenset[str], u: str) -> str:
-    missing = sorted(x for x in model.requires.get(u, set()) if x in model.units and x not in state)
+def _block_reason(model: Assembly, state: frozenset[str], u: str, never: frozenset = frozenset()) -> str:
+    missing = sorted(x for x in model.requires.get(u, set()) if (x in model.units or x in never) and x not in state)
     if missing:
         return "missing prerequisite(s): " + ", ".join(missing)
     for a, b in model.excludes:
@@ -141,21 +158,24 @@ def _block_reason(model: Assembly, state: frozenset[str], u: str) -> str:
 def analyse_perturbation(model: Assembly, perturbation: Perturbation) -> VariantImpactReport:
     """Compare a declared perturbation with the wild-type mechanism space."""
     pert = _clone_with_perturbation(model, perturbation)
+    never = frozenset(perturbation.unavailable_components)
+    blocked_units = _blocked_by_unavailable(model, never)
     wt_orders = model.n_orders_permitted()
-    pert_orders = pert.n_orders_permitted()
+    # with a component unavailable the original target cannot be completed: no complete order or tree remains
+    pert_orders = 0 if never else pert.n_orders_permitted()
 
     try:
         wt_trees = model.n_trees()
     except Exception:
         wt_trees = None
     try:
-        pert_trees = pert.n_trees()
+        pert_trees = 0 if never else pert.n_trees()
     except Exception:
         pert_trees = None
 
-    states = _reachable_states(pert)
+    states = _reachable_states(pert, never)
     target = frozenset(pert.units)
-    full = target in states
+    full = (not never) and target in states
     max_n = max((len(s) for s in states), default=0)
     maximal = sorted((tuple(sorted(s)) for s in states if len(s) == max_n))
 
@@ -165,7 +185,7 @@ def analyse_perturbation(model: Assembly, perturbation: Perturbation) -> Variant
             continue
         for u in pert.units:
             if u not in s:
-                reason = _block_reason(pert, s, u)
+                reason = _block_reason(pert, s, u, never)
                 if reason != "not blocked":
                     blocked.append((tuple(sorted(s)), u, reason))
 
@@ -173,11 +193,13 @@ def analyse_perturbation(model: Assembly, perturbation: Perturbation) -> Variant
     # touching a component declared unavailable.
     unavailable_ifaces = {_canonical_edge(a, b) for a, b in perturbation.lost_contacts}
     for fs in model._contacts:
-        if set(fs) & set(perturbation.unavailable_components):
+        if len(fs) == 2 and set(fs) & set(perturbation.unavailable_components):
             unavailable_ifaces.add(fs)
     unavailable_ifaces_t = tuple(sorted(tuple(sorted(e)) for e in unavailable_ifaces if len(e) == 2))
 
     largest = maximal[0] if maximal else ()
+    for u, miss in sorted(blocked_units.items()):
+        blocked.append((largest, u, "missing prerequisite(s): " + ", ".join(miss) + " (not available)"))
     return VariantImpactReport(
         label=perturbation.label,
         wt_orders=wt_orders,

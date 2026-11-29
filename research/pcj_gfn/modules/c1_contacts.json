@@ -1,0 +1,2267 @@
+{
+ "7ARC": {
+  "chains": {
+   "B": "PSST",
+   "C": "ND9",
+   "D": "ND7",
+   "E": "24 kDa",
+   "F": "51 kDa",
+   "G": "75 kDa",
+   "I": "TYKY",
+   "P": "39 kDa",
+   "Q": "18 kDa",
+   "R": "13 kDa",
+   "S": "B8",
+   "U": "SDAP2",
+   "V": "B13",
+   "W": "B14",
+   "q": "B17.2",
+   "r": "B14.5a"
+  },
+  "residues": {
+   "B": 154,
+   "C": 216,
+   "D": 395,
+   "E": 235,
+   "F": 430,
+   "G": 682,
+   "I": 199,
+   "P": 347,
+   "Q": 162,
+   "R": 108,
+   "S": 95,
+   "U": 84,
+   "V": 134,
+   "W": 127,
+   "q": 28,
+   "r": 60
+  },
+  "interfaces": [
+   {
+    "a": "B",
+    "b": "C",
+    "protein_a": "PSST",
+    "protein_b": "ND9",
+    "residues_a": 13,
+    "residues_b": 24,
+    "atom_pairs": 429
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "protein_a": "PSST",
+    "protein_b": "ND7",
+    "residues_a": 32,
+    "residues_b": 33,
+    "atom_pairs": 714
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "protein_a": "PSST",
+    "protein_b": "TYKY",
+    "residues_a": 36,
+    "residues_b": 28,
+    "atom_pairs": 836
+   },
+   {
+    "a": "B",
+    "b": "P",
+    "protein_a": "PSST",
+    "protein_b": "39 kDa",
+    "residues_a": 21,
+    "residues_b": 17,
+    "atom_pairs": 385
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "protein_a": "ND9",
+    "protein_b": "ND7",
+    "residues_a": 73,
+    "residues_b": 61,
+    "atom_pairs": 1610
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "protein_a": "ND9",
+    "protein_b": "75 kDa",
+    "residues_a": 9,
+    "residues_b": 12,
+    "atom_pairs": 214
+   },
+   {
+    "a": "C",
+    "b": "I",
+    "protein_a": "ND9",
+    "protein_b": "TYKY",
+    "residues_a": 7,
+    "residues_b": 7,
+    "atom_pairs": 117
+   },
+   {
+    "a": "C",
+    "b": "P",
+    "protein_a": "ND9",
+    "protein_b": "39 kDa",
+    "residues_a": 11,
+    "residues_b": 18,
+    "atom_pairs": 262
+   },
+   {
+    "a": "C",
+    "b": "Q",
+    "protein_a": "ND9",
+    "protein_b": "18 kDa",
+    "residues_a": 48,
+    "residues_b": 56,
+    "atom_pairs": 994
+   },
+   {
+    "a": "C",
+    "b": "V",
+    "protein_a": "ND9",
+    "protein_b": "B13",
+    "residues_a": 41,
+    "residues_b": 48,
+    "atom_pairs": 1021
+   },
+   {
+    "a": "C",
+    "b": "W",
+    "protein_a": "ND9",
+    "protein_b": "B14",
+    "residues_a": 23,
+    "residues_b": 18,
+    "atom_pairs": 385
+   },
+   {
+    "a": "C",
+    "b": "r",
+    "protein_a": "ND9",
+    "protein_b": "B14.5a",
+    "residues_a": 25,
+    "residues_b": 26,
+    "atom_pairs": 441
+   },
+   {
+    "a": "D",
+    "b": "G",
+    "protein_a": "ND7",
+    "protein_b": "75 kDa",
+    "residues_a": 19,
+    "residues_b": 24,
+    "atom_pairs": 456
+   },
+   {
+    "a": "D",
+    "b": "I",
+    "protein_a": "ND7",
+    "protein_b": "TYKY",
+    "residues_a": 58,
+    "residues_b": 51,
+    "atom_pairs": 1023
+   },
+   {
+    "a": "D",
+    "b": "Q",
+    "protein_a": "ND7",
+    "protein_b": "18 kDa",
+    "residues_a": 7,
+    "residues_b": 9,
+    "atom_pairs": 91
+   },
+   {
+    "a": "D",
+    "b": "R",
+    "protein_a": "ND7",
+    "protein_b": "13 kDa",
+    "residues_a": 5,
+    "residues_b": 10,
+    "atom_pairs": 89
+   },
+   {
+    "a": "D",
+    "b": "V",
+    "protein_a": "ND7",
+    "protein_b": "B13",
+    "residues_a": 18,
+    "residues_b": 13,
+    "atom_pairs": 250
+   },
+   {
+    "a": "D",
+    "b": "r",
+    "protein_a": "ND7",
+    "protein_b": "B14.5a",
+    "residues_a": 24,
+    "residues_b": 15,
+    "atom_pairs": 351
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "protein_a": "24 kDa",
+    "protein_b": "51 kDa",
+    "residues_a": 68,
+    "residues_b": 92,
+    "atom_pairs": 1599
+   },
+   {
+    "a": "E",
+    "b": "G",
+    "protein_a": "24 kDa",
+    "protein_b": "75 kDa",
+    "residues_a": 17,
+    "residues_b": 18,
+    "atom_pairs": 413
+   },
+   {
+    "a": "E",
+    "b": "Q",
+    "protein_a": "24 kDa",
+    "protein_b": "18 kDa",
+    "residues_a": 7,
+    "residues_b": 10,
+    "atom_pairs": 220
+   },
+   {
+    "a": "E",
+    "b": "R",
+    "protein_a": "24 kDa",
+    "protein_b": "13 kDa",
+    "residues_a": 8,
+    "residues_b": 6,
+    "atom_pairs": 102
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "protein_a": "51 kDa",
+    "protein_b": "75 kDa",
+    "residues_a": 35,
+    "residues_b": 35,
+    "atom_pairs": 716
+   },
+   {
+    "a": "F",
+    "b": "Q",
+    "protein_a": "51 kDa",
+    "protein_b": "18 kDa",
+    "residues_a": 24,
+    "residues_b": 17,
+    "atom_pairs": 390
+   },
+   {
+    "a": "G",
+    "b": "I",
+    "protein_a": "75 kDa",
+    "protein_b": "TYKY",
+    "residues_a": 13,
+    "residues_b": 16,
+    "atom_pairs": 317
+   },
+   {
+    "a": "G",
+    "b": "P",
+    "protein_a": "75 kDa",
+    "protein_b": "39 kDa",
+    "residues_a": 9,
+    "residues_b": 4,
+    "atom_pairs": 87
+   },
+   {
+    "a": "G",
+    "b": "Q",
+    "protein_a": "75 kDa",
+    "protein_b": "18 kDa",
+    "residues_a": 55,
+    "residues_b": 42,
+    "atom_pairs": 847
+   },
+   {
+    "a": "G",
+    "b": "R",
+    "protein_a": "75 kDa",
+    "protein_b": "13 kDa",
+    "residues_a": 35,
+    "residues_b": 29,
+    "atom_pairs": 513
+   },
+   {
+    "a": "G",
+    "b": "S",
+    "protein_a": "75 kDa",
+    "protein_b": "B8",
+    "residues_a": 40,
+    "residues_b": 33,
+    "atom_pairs": 677
+   },
+   {
+    "a": "G",
+    "b": "W",
+    "protein_a": "75 kDa",
+    "protein_b": "B14",
+    "residues_a": 19,
+    "residues_b": 11,
+    "atom_pairs": 324
+   },
+   {
+    "a": "G",
+    "b": "q",
+    "protein_a": "75 kDa",
+    "protein_b": "B17.2",
+    "residues_a": 24,
+    "residues_b": 10,
+    "atom_pairs": 315
+   },
+   {
+    "a": "G",
+    "b": "r",
+    "protein_a": "75 kDa",
+    "protein_b": "B14.5a",
+    "residues_a": 14,
+    "residues_b": 10,
+    "atom_pairs": 233
+   },
+   {
+    "a": "I",
+    "b": "P",
+    "protein_a": "TYKY",
+    "protein_b": "39 kDa",
+    "residues_a": 3,
+    "residues_b": 3,
+    "atom_pairs": 52
+   },
+   {
+    "a": "I",
+    "b": "Q",
+    "protein_a": "TYKY",
+    "protein_b": "18 kDa",
+    "residues_a": 7,
+    "residues_b": 4,
+    "atom_pairs": 85
+   },
+   {
+    "a": "I",
+    "b": "R",
+    "protein_a": "TYKY",
+    "protein_b": "13 kDa",
+    "residues_a": 30,
+    "residues_b": 39,
+    "atom_pairs": 799
+   },
+   {
+    "a": "I",
+    "b": "V",
+    "protein_a": "TYKY",
+    "protein_b": "B13",
+    "residues_a": 7,
+    "residues_b": 8,
+    "atom_pairs": 96
+   },
+   {
+    "a": "I",
+    "b": "q",
+    "protein_a": "TYKY",
+    "protein_b": "B17.2",
+    "residues_a": 9,
+    "residues_b": 7,
+    "atom_pairs": 135
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "protein_a": "39 kDa",
+    "protein_b": "18 kDa",
+    "residues_a": 10,
+    "residues_b": 9,
+    "atom_pairs": 126
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "protein_a": "39 kDa",
+    "protein_b": "B14",
+    "residues_a": 21,
+    "residues_b": 20,
+    "atom_pairs": 356
+   },
+   {
+    "a": "P",
+    "b": "q",
+    "protein_a": "39 kDa",
+    "protein_b": "B17.2",
+    "residues_a": 11,
+    "residues_b": 8,
+    "atom_pairs": 165
+   },
+   {
+    "a": "Q",
+    "b": "W",
+    "protein_a": "18 kDa",
+    "protein_b": "B14",
+    "residues_a": 18,
+    "residues_b": 15,
+    "atom_pairs": 236
+   },
+   {
+    "a": "Q",
+    "b": "q",
+    "protein_a": "18 kDa",
+    "protein_b": "B17.2",
+    "residues_a": 8,
+    "residues_b": 8,
+    "atom_pairs": 150
+   },
+   {
+    "a": "Q",
+    "b": "r",
+    "protein_a": "18 kDa",
+    "protein_b": "B14.5a",
+    "residues_a": 4,
+    "residues_b": 4,
+    "atom_pairs": 63
+   },
+   {
+    "a": "R",
+    "b": "q",
+    "protein_a": "13 kDa",
+    "protein_b": "B17.2",
+    "residues_a": 14,
+    "residues_b": 11,
+    "atom_pairs": 263
+   },
+   {
+    "a": "U",
+    "b": "W",
+    "protein_a": "SDAP2",
+    "protein_b": "B14",
+    "residues_a": 17,
+    "residues_b": 13,
+    "atom_pairs": 289
+   },
+   {
+    "a": "V",
+    "b": "r",
+    "protein_a": "B13",
+    "protein_b": "B14.5a",
+    "residues_a": 32,
+    "residues_b": 27,
+    "atom_pairs": 740
+   }
+  ]
+ },
+ "7ARD": {
+  "chains": {
+   "A": "ND3",
+   "B": "PSST",
+   "C": "ND9",
+   "D": "ND7",
+   "E": "24 kDa",
+   "F": "51 kDa",
+   "G": "75 kDa",
+   "H": "ND1",
+   "I": "TYKY",
+   "J": "ND6",
+   "K": "ND4L",
+   "L": "ND5",
+   "M": "ND4",
+   "N": "ND2",
+   "O": "C1-FDX",
+   "P": "39 kDa",
+   "Q": "18 kDa",
+   "R": "13 kDa",
+   "S": "B8",
+   "T": "SDAP1",
+   "U": "SDAP2",
+   "V": "B13",
+   "W": "B14",
+   "X": "PGIV",
+   "Y": "B14.7",
+   "Z": "B16.6",
+   "a": "MWFE",
+   "b": "B9",
+   "c": "KFYI",
+   "d": "B14.5b",
+   "e": "15 kDa",
+   "f": "MNLL",
+   "g": "ESSS",
+   "h": "NUOP4",
+   "i": "NUOP5",
+   "j": "AGGG",
+   "k": "B12",
+   "l": "ASHI",
+   "m": "B15",
+   "n": "Complex I-B22",
+   "o": "B18",
+   "p": "PDSW",
+   "q": "B17.2",
+   "r": "B14.5a",
+   "s": "NUOP7",
+   "t": "NUOP8",
+   "u": "unknown",
+   "w": "unknown",
+   "x": "CAL",
+   "y": "CA2",
+   "z": "CA3"
+  },
+  "residues": {
+   "A": 121,
+   "B": 154,
+   "C": 216,
+   "D": 395,
+   "E": 235,
+   "F": 430,
+   "G": 682,
+   "H": 293,
+   "I": 199,
+   "J": 145,
+   "K": 104,
+   "L": 536,
+   "M": 438,
+   "N": 375,
+   "O": 161,
+   "P": 347,
+   "Q": 162,
+   "R": 108,
+   "S": 95,
+   "T": 83,
+   "U": 84,
+   "V": 134,
+   "W": 127,
+   "X": 99,
+   "Y": 205,
+   "Z": 124,
+   "a": 60,
+   "b": 54,
+   "c": 97,
+   "d": 80,
+   "e": 71,
+   "f": 111,
+   "g": 147,
+   "h": 77,
+   "i": 111,
+   "j": 87,
+   "k": 44,
+   "l": 127,
+   "m": 111,
+   "n": 120,
+   "o": 83,
+   "p": 155,
+   "q": 28,
+   "r": 60,
+   "s": 115,
+   "t": 82,
+   "u": 50,
+   "w": 41,
+   "x": 250,
+   "y": 308,
+   "z": 226
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "H",
+    "protein_a": "ND3",
+    "protein_b": "ND1",
+    "residues_a": 51,
+    "residues_b": 62,
+    "atom_pairs": 1079
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "protein_a": "ND3",
+    "protein_b": "TYKY",
+    "residues_a": 4,
+    "residues_b": 4,
+    "atom_pairs": 90
+   },
+   {
+    "a": "A",
+    "b": "J",
+    "protein_a": "ND3",
+    "protein_b": "ND6",
+    "residues_a": 46,
+    "residues_b": 40,
+    "atom_pairs": 818
+   },
+   {
+    "a": "A",
+    "b": "K",
+    "protein_a": "ND3",
+    "protein_b": "ND4L",
+    "residues_a": 7,
+    "residues_b": 13,
+    "atom_pairs": 96
+   },
+   {
+    "a": "A",
+    "b": "N",
+    "protein_a": "ND3",
+    "protein_b": "ND2",
+    "residues_a": 10,
+    "residues_b": 10,
+    "atom_pairs": 124
+   },
+   {
+    "a": "A",
+    "b": "Z",
+    "protein_a": "ND3",
+    "protein_b": "B16.6",
+    "residues_a": 22,
+    "residues_b": 18,
+    "atom_pairs": 456
+   },
+   {
+    "a": "A",
+    "b": "a",
+    "protein_a": "ND3",
+    "protein_b": "MWFE",
+    "residues_a": 21,
+    "residues_b": 17,
+    "atom_pairs": 454
+   },
+   {
+    "a": "A",
+    "b": "b",
+    "protein_a": "ND3",
+    "protein_b": "B9",
+    "residues_a": 3,
+    "residues_b": 5,
+    "atom_pairs": 26
+   },
+   {
+    "a": "A",
+    "b": "f",
+    "protein_a": "ND3",
+    "protein_b": "MNLL",
+    "residues_a": 4,
+    "residues_b": 7,
+    "atom_pairs": 89
+   },
+   {
+    "a": "A",
+    "b": "y",
+    "protein_a": "ND3",
+    "protein_b": "CA2",
+    "residues_a": 3,
+    "residues_b": 6,
+    "atom_pairs": 38
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "protein_a": "PSST",
+    "protein_b": "ND9",
+    "residues_a": 13,
+    "residues_b": 25,
+    "atom_pairs": 433
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "protein_a": "PSST",
+    "protein_b": "ND7",
+    "residues_a": 31,
+    "residues_b": 32,
+    "atom_pairs": 708
+   },
+   {
+    "a": "B",
+    "b": "H",
+    "protein_a": "PSST",
+    "protein_b": "ND1",
+    "residues_a": 30,
+    "residues_b": 25,
+    "atom_pairs": 446
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "protein_a": "PSST",
+    "protein_b": "TYKY",
+    "residues_a": 35,
+    "residues_b": 29,
+    "atom_pairs": 829
+   },
+   {
+    "a": "B",
+    "b": "P",
+    "protein_a": "PSST",
+    "protein_b": "39 kDa",
+    "residues_a": 21,
+    "residues_b": 17,
+    "atom_pairs": 371
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "protein_a": "ND9",
+    "protein_b": "ND7",
+    "residues_a": 74,
+    "residues_b": 63,
+    "atom_pairs": 1615
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "protein_a": "ND9",
+    "protein_b": "75 kDa",
+    "residues_a": 9,
+    "residues_b": 12,
+    "atom_pairs": 223
+   },
+   {
+    "a": "C",
+    "b": "I",
+    "protein_a": "ND9",
+    "protein_b": "TYKY",
+    "residues_a": 7,
+    "residues_b": 7,
+    "atom_pairs": 114
+   },
+   {
+    "a": "C",
+    "b": "P",
+    "protein_a": "ND9",
+    "protein_b": "39 kDa",
+    "residues_a": 12,
+    "residues_b": 18,
+    "atom_pairs": 278
+   },
+   {
+    "a": "C",
+    "b": "Q",
+    "protein_a": "ND9",
+    "protein_b": "18 kDa",
+    "residues_a": 48,
+    "residues_b": 56,
+    "atom_pairs": 1033
+   },
+   {
+    "a": "C",
+    "b": "V",
+    "protein_a": "ND9",
+    "protein_b": "B13",
+    "residues_a": 41,
+    "residues_b": 49,
+    "atom_pairs": 1024
+   },
+   {
+    "a": "C",
+    "b": "W",
+    "protein_a": "ND9",
+    "protein_b": "B14",
+    "residues_a": 22,
+    "residues_b": 18,
+    "atom_pairs": 378
+   },
+   {
+    "a": "C",
+    "b": "r",
+    "protein_a": "ND9",
+    "protein_b": "B14.5a",
+    "residues_a": 26,
+    "residues_b": 26,
+    "atom_pairs": 438
+   },
+   {
+    "a": "C",
+    "b": "x",
+    "protein_a": "ND9",
+    "protein_b": "CAL",
+    "residues_a": 5,
+    "residues_b": 3,
+    "atom_pairs": 44
+   },
+   {
+    "a": "D",
+    "b": "G",
+    "protein_a": "ND7",
+    "protein_b": "75 kDa",
+    "residues_a": 19,
+    "residues_b": 24,
+    "atom_pairs": 450
+   },
+   {
+    "a": "D",
+    "b": "H",
+    "protein_a": "ND7",
+    "protein_b": "ND1",
+    "residues_a": 29,
+    "residues_b": 22,
+    "atom_pairs": 370
+   },
+   {
+    "a": "D",
+    "b": "I",
+    "protein_a": "ND7",
+    "protein_b": "TYKY",
+    "residues_a": 57,
+    "residues_b": 53,
+    "atom_pairs": 983
+   },
+   {
+    "a": "D",
+    "b": "Q",
+    "protein_a": "ND7",
+    "protein_b": "18 kDa",
+    "residues_a": 7,
+    "residues_b": 8,
+    "atom_pairs": 92
+   },
+   {
+    "a": "D",
+    "b": "R",
+    "protein_a": "ND7",
+    "protein_b": "13 kDa",
+    "residues_a": 5,
+    "residues_b": 8,
+    "atom_pairs": 78
+   },
+   {
+    "a": "D",
+    "b": "V",
+    "protein_a": "ND7",
+    "protein_b": "B13",
+    "residues_a": 18,
+    "residues_b": 12,
+    "atom_pairs": 270
+   },
+   {
+    "a": "D",
+    "b": "Z",
+    "protein_a": "ND7",
+    "protein_b": "B16.6",
+    "residues_a": 30,
+    "residues_b": 16,
+    "atom_pairs": 594
+   },
+   {
+    "a": "D",
+    "b": "r",
+    "protein_a": "ND7",
+    "protein_b": "B14.5a",
+    "residues_a": 22,
+    "residues_b": 14,
+    "atom_pairs": 367
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "protein_a": "24 kDa",
+    "protein_b": "51 kDa",
+    "residues_a": 69,
+    "residues_b": 93,
+    "atom_pairs": 1617
+   },
+   {
+    "a": "E",
+    "b": "G",
+    "protein_a": "24 kDa",
+    "protein_b": "75 kDa",
+    "residues_a": 17,
+    "residues_b": 17,
+    "atom_pairs": 409
+   },
+   {
+    "a": "E",
+    "b": "Q",
+    "protein_a": "24 kDa",
+    "protein_b": "18 kDa",
+    "residues_a": 7,
+    "residues_b": 10,
+    "atom_pairs": 216
+   },
+   {
+    "a": "E",
+    "b": "R",
+    "protein_a": "24 kDa",
+    "protein_b": "13 kDa",
+    "residues_a": 8,
+    "residues_b": 5,
+    "atom_pairs": 96
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "protein_a": "51 kDa",
+    "protein_b": "75 kDa",
+    "residues_a": 35,
+    "residues_b": 35,
+    "atom_pairs": 730
+   },
+   {
+    "a": "F",
+    "b": "Q",
+    "protein_a": "51 kDa",
+    "protein_b": "18 kDa",
+    "residues_a": 26,
+    "residues_b": 16,
+    "atom_pairs": 415
+   },
+   {
+    "a": "F",
+    "b": "r",
+    "protein_a": "51 kDa",
+    "protein_b": "B14.5a",
+    "residues_a": 5,
+    "residues_b": 3,
+    "atom_pairs": 62
+   },
+   {
+    "a": "G",
+    "b": "I",
+    "protein_a": "75 kDa",
+    "protein_b": "TYKY",
+    "residues_a": 13,
+    "residues_b": 16,
+    "atom_pairs": 312
+   },
+   {
+    "a": "G",
+    "b": "P",
+    "protein_a": "75 kDa",
+    "protein_b": "39 kDa",
+    "residues_a": 9,
+    "residues_b": 4,
+    "atom_pairs": 83
+   },
+   {
+    "a": "G",
+    "b": "Q",
+    "protein_a": "75 kDa",
+    "protein_b": "18 kDa",
+    "residues_a": 53,
+    "residues_b": 42,
+    "atom_pairs": 817
+   },
+   {
+    "a": "G",
+    "b": "R",
+    "protein_a": "75 kDa",
+    "protein_b": "13 kDa",
+    "residues_a": 36,
+    "residues_b": 29,
+    "atom_pairs": 514
+   },
+   {
+    "a": "G",
+    "b": "S",
+    "protein_a": "75 kDa",
+    "protein_b": "B8",
+    "residues_a": 40,
+    "residues_b": 32,
+    "atom_pairs": 631
+   },
+   {
+    "a": "G",
+    "b": "W",
+    "protein_a": "75 kDa",
+    "protein_b": "B14",
+    "residues_a": 20,
+    "residues_b": 12,
+    "atom_pairs": 349
+   },
+   {
+    "a": "G",
+    "b": "q",
+    "protein_a": "75 kDa",
+    "protein_b": "B17.2",
+    "residues_a": 24,
+    "residues_b": 9,
+    "atom_pairs": 321
+   },
+   {
+    "a": "G",
+    "b": "r",
+    "protein_a": "75 kDa",
+    "protein_b": "B14.5a",
+    "residues_a": 13,
+    "residues_b": 10,
+    "atom_pairs": 234
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "protein_a": "ND1",
+    "protein_b": "TYKY",
+    "residues_a": 14,
+    "residues_b": 17,
+    "atom_pairs": 249
+   },
+   {
+    "a": "H",
+    "b": "J",
+    "protein_a": "ND1",
+    "protein_b": "ND6",
+    "residues_a": 23,
+    "residues_b": 24,
+    "atom_pairs": 292
+   },
+   {
+    "a": "H",
+    "b": "Z",
+    "protein_a": "ND1",
+    "protein_b": "B16.6",
+    "residues_a": 17,
+    "residues_b": 17,
+    "atom_pairs": 271
+   },
+   {
+    "a": "H",
+    "b": "a",
+    "protein_a": "ND1",
+    "protein_b": "MWFE",
+    "residues_a": 43,
+    "residues_b": 25,
+    "atom_pairs": 623
+   },
+   {
+    "a": "H",
+    "b": "b",
+    "protein_a": "ND1",
+    "protein_b": "B9",
+    "residues_a": 8,
+    "residues_b": 10,
+    "atom_pairs": 173
+   },
+   {
+    "a": "H",
+    "b": "f",
+    "protein_a": "ND1",
+    "protein_b": "MNLL",
+    "residues_a": 6,
+    "residues_b": 3,
+    "atom_pairs": 79
+   },
+   {
+    "a": "I",
+    "b": "P",
+    "protein_a": "TYKY",
+    "protein_b": "39 kDa",
+    "residues_a": 3,
+    "residues_b": 3,
+    "atom_pairs": 54
+   },
+   {
+    "a": "I",
+    "b": "Q",
+    "protein_a": "TYKY",
+    "protein_b": "18 kDa",
+    "residues_a": 7,
+    "residues_b": 4,
+    "atom_pairs": 111
+   },
+   {
+    "a": "I",
+    "b": "R",
+    "protein_a": "TYKY",
+    "protein_b": "13 kDa",
+    "residues_a": 31,
+    "residues_b": 39,
+    "atom_pairs": 762
+   },
+   {
+    "a": "I",
+    "b": "V",
+    "protein_a": "TYKY",
+    "protein_b": "B13",
+    "residues_a": 7,
+    "residues_b": 8,
+    "atom_pairs": 95
+   },
+   {
+    "a": "I",
+    "b": "Z",
+    "protein_a": "TYKY",
+    "protein_b": "B16.6",
+    "residues_a": 8,
+    "residues_b": 11,
+    "atom_pairs": 65
+   },
+   {
+    "a": "I",
+    "b": "q",
+    "protein_a": "TYKY",
+    "protein_b": "B17.2",
+    "residues_a": 9,
+    "residues_b": 7,
+    "atom_pairs": 125
+   },
+   {
+    "a": "I",
+    "b": "y",
+    "protein_a": "TYKY",
+    "protein_b": "CA2",
+    "residues_a": 4,
+    "residues_b": 6,
+    "atom_pairs": 71
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "protein_a": "ND6",
+    "protein_b": "ND4L",
+    "residues_a": 75,
+    "residues_b": 66,
+    "atom_pairs": 1417
+   },
+   {
+    "a": "J",
+    "b": "N",
+    "protein_a": "ND6",
+    "protein_b": "ND2",
+    "residues_a": 16,
+    "residues_b": 20,
+    "atom_pairs": 245
+   },
+   {
+    "a": "J",
+    "b": "Y",
+    "protein_a": "ND6",
+    "protein_b": "B14.7",
+    "residues_a": 6,
+    "residues_b": 6,
+    "atom_pairs": 49
+   },
+   {
+    "a": "J",
+    "b": "Z",
+    "protein_a": "ND6",
+    "protein_b": "B16.6",
+    "residues_a": 11,
+    "residues_b": 5,
+    "atom_pairs": 124
+   },
+   {
+    "a": "J",
+    "b": "e",
+    "protein_a": "ND6",
+    "protein_b": "15 kDa",
+    "residues_a": 10,
+    "residues_b": 7,
+    "atom_pairs": 169
+   },
+   {
+    "a": "J",
+    "b": "f",
+    "protein_a": "ND6",
+    "protein_b": "MNLL",
+    "residues_a": 9,
+    "residues_b": 9,
+    "atom_pairs": 109
+   },
+   {
+    "a": "J",
+    "b": "i",
+    "protein_a": "ND6",
+    "protein_b": "NUOP5",
+    "residues_a": 5,
+    "residues_b": 6,
+    "atom_pairs": 54
+   },
+   {
+    "a": "J",
+    "b": "u",
+    "protein_a": "ND6",
+    "protein_b": "unknown",
+    "residues_a": 6,
+    "residues_b": 10,
+    "atom_pairs": 78
+   },
+   {
+    "a": "K",
+    "b": "N",
+    "protein_a": "ND4L",
+    "protein_b": "ND2",
+    "residues_a": 44,
+    "residues_b": 33,
+    "atom_pairs": 823
+   },
+   {
+    "a": "K",
+    "b": "O",
+    "protein_a": "ND4L",
+    "protein_b": "C1-FDX",
+    "residues_a": 6,
+    "residues_b": 6,
+    "atom_pairs": 53
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "protein_a": "ND4L",
+    "protein_b": "B14.7",
+    "residues_a": 6,
+    "residues_b": 6,
+    "atom_pairs": 102
+   },
+   {
+    "a": "K",
+    "b": "e",
+    "protein_a": "ND4L",
+    "protein_b": "15 kDa",
+    "residues_a": 12,
+    "residues_b": 14,
+    "atom_pairs": 268
+   },
+   {
+    "a": "K",
+    "b": "t",
+    "protein_a": "ND4L",
+    "protein_b": "NUOP8",
+    "residues_a": 12,
+    "residues_b": 8,
+    "atom_pairs": 155
+   },
+   {
+    "a": "K",
+    "b": "u",
+    "protein_a": "ND4L",
+    "protein_b": "unknown",
+    "residues_a": 3,
+    "residues_b": 3,
+    "atom_pairs": 10
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "protein_a": "ND5",
+    "protein_b": "ND4",
+    "residues_a": 49,
+    "residues_b": 49,
+    "atom_pairs": 882
+   },
+   {
+    "a": "L",
+    "b": "T",
+    "protein_a": "ND5",
+    "protein_b": "SDAP1",
+    "residues_a": 3,
+    "residues_b": 8,
+    "atom_pairs": 34
+   },
+   {
+    "a": "L",
+    "b": "c",
+    "protein_a": "ND5",
+    "protein_b": "KFYI",
+    "residues_a": 43,
+    "residues_b": 45,
+    "atom_pairs": 962
+   },
+   {
+    "a": "L",
+    "b": "g",
+    "protein_a": "ND5",
+    "protein_b": "ESSS",
+    "residues_a": 6,
+    "residues_b": 15,
+    "atom_pairs": 196
+   },
+   {
+    "a": "L",
+    "b": "h",
+    "protein_a": "ND5",
+    "protein_b": "NUOP4",
+    "residues_a": 16,
+    "residues_b": 15,
+    "atom_pairs": 206
+   },
+   {
+    "a": "L",
+    "b": "j",
+    "protein_a": "ND5",
+    "protein_b": "AGGG",
+    "residues_a": 20,
+    "residues_b": 30,
+    "atom_pairs": 268
+   },
+   {
+    "a": "L",
+    "b": "k",
+    "protein_a": "ND5",
+    "protein_b": "B12",
+    "residues_a": 17,
+    "residues_b": 13,
+    "atom_pairs": 307
+   },
+   {
+    "a": "L",
+    "b": "l",
+    "protein_a": "ND5",
+    "protein_b": "ASHI",
+    "residues_a": 66,
+    "residues_b": 53,
+    "atom_pairs": 1153
+   },
+   {
+    "a": "L",
+    "b": "m",
+    "protein_a": "ND5",
+    "protein_b": "B15",
+    "residues_a": 16,
+    "residues_b": 13,
+    "atom_pairs": 310
+   },
+   {
+    "a": "L",
+    "b": "n",
+    "protein_a": "ND5",
+    "protein_b": "Complex I-B22",
+    "residues_a": 32,
+    "residues_b": 27,
+    "atom_pairs": 593
+   },
+   {
+    "a": "L",
+    "b": "o",
+    "protein_a": "ND5",
+    "protein_b": "B18",
+    "residues_a": 20,
+    "residues_b": 18,
+    "atom_pairs": 381
+   },
+   {
+    "a": "L",
+    "b": "p",
+    "protein_a": "ND5",
+    "protein_b": "PDSW",
+    "residues_a": 24,
+    "residues_b": 27,
+    "atom_pairs": 576
+   },
+   {
+    "a": "L",
+    "b": "s",
+    "protein_a": "ND5",
+    "protein_b": "NUOP7",
+    "residues_a": 41,
+    "residues_b": 30,
+    "atom_pairs": 630
+   },
+   {
+    "a": "L",
+    "b": "w",
+    "protein_a": "ND5",
+    "protein_b": "unknown",
+    "residues_a": 4,
+    "residues_b": 4,
+    "atom_pairs": 50
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "protein_a": "ND4",
+    "protein_b": "ND2",
+    "residues_a": 27,
+    "residues_b": 31,
+    "atom_pairs": 576
+   },
+   {
+    "a": "M",
+    "b": "Y",
+    "protein_a": "ND4",
+    "protein_b": "B14.7",
+    "residues_a": 29,
+    "residues_b": 22,
+    "atom_pairs": 513
+   },
+   {
+    "a": "M",
+    "b": "c",
+    "protein_a": "ND4",
+    "protein_b": "KFYI",
+    "residues_a": 7,
+    "residues_b": 8,
+    "atom_pairs": 71
+   },
+   {
+    "a": "M",
+    "b": "d",
+    "protein_a": "ND4",
+    "protein_b": "B14.5b",
+    "residues_a": 4,
+    "residues_b": 5,
+    "atom_pairs": 88
+   },
+   {
+    "a": "M",
+    "b": "g",
+    "protein_a": "ND4",
+    "protein_b": "ESSS",
+    "residues_a": 32,
+    "residues_b": 25,
+    "atom_pairs": 742
+   },
+   {
+    "a": "M",
+    "b": "h",
+    "protein_a": "ND4",
+    "protein_b": "NUOP4",
+    "residues_a": 8,
+    "residues_b": 7,
+    "atom_pairs": 137
+   },
+   {
+    "a": "M",
+    "b": "i",
+    "protein_a": "ND4",
+    "protein_b": "NUOP5",
+    "residues_a": 18,
+    "residues_b": 12,
+    "atom_pairs": 245
+   },
+   {
+    "a": "M",
+    "b": "l",
+    "protein_a": "ND4",
+    "protein_b": "ASHI",
+    "residues_a": 10,
+    "residues_b": 15,
+    "atom_pairs": 131
+   },
+   {
+    "a": "M",
+    "b": "m",
+    "protein_a": "ND4",
+    "protein_b": "B15",
+    "residues_a": 41,
+    "residues_b": 35,
+    "atom_pairs": 879
+   },
+   {
+    "a": "M",
+    "b": "n",
+    "protein_a": "ND4",
+    "protein_b": "Complex I-B22",
+    "residues_a": 28,
+    "residues_b": 21,
+    "atom_pairs": 450
+   },
+   {
+    "a": "M",
+    "b": "p",
+    "protein_a": "ND4",
+    "protein_b": "PDSW",
+    "residues_a": 25,
+    "residues_b": 23,
+    "atom_pairs": 428
+   },
+   {
+    "a": "M",
+    "b": "x",
+    "protein_a": "ND4",
+    "protein_b": "CAL",
+    "residues_a": 4,
+    "residues_b": 3,
+    "atom_pairs": 25
+   },
+   {
+    "a": "N",
+    "b": "O",
+    "protein_a": "ND2",
+    "protein_b": "C1-FDX",
+    "residues_a": 34,
+    "residues_b": 26,
+    "atom_pairs": 655
+   },
+   {
+    "a": "N",
+    "b": "Y",
+    "protein_a": "ND2",
+    "protein_b": "B14.7",
+    "residues_a": 24,
+    "residues_b": 14,
+    "atom_pairs": 447
+   },
+   {
+    "a": "N",
+    "b": "d",
+    "protein_a": "ND2",
+    "protein_b": "B14.5b",
+    "residues_a": 13,
+    "residues_b": 13,
+    "atom_pairs": 235
+   },
+   {
+    "a": "N",
+    "b": "e",
+    "protein_a": "ND2",
+    "protein_b": "15 kDa",
+    "residues_a": 6,
+    "residues_b": 4,
+    "atom_pairs": 74
+   },
+   {
+    "a": "N",
+    "b": "f",
+    "protein_a": "ND2",
+    "protein_b": "MNLL",
+    "residues_a": 21,
+    "residues_b": 33,
+    "atom_pairs": 540
+   },
+   {
+    "a": "N",
+    "b": "i",
+    "protein_a": "ND2",
+    "protein_b": "NUOP5",
+    "residues_a": 27,
+    "residues_b": 20,
+    "atom_pairs": 543
+   },
+   {
+    "a": "N",
+    "b": "t",
+    "protein_a": "ND2",
+    "protein_b": "NUOP8",
+    "residues_a": 26,
+    "residues_b": 20,
+    "atom_pairs": 502
+   },
+   {
+    "a": "N",
+    "b": "x",
+    "protein_a": "ND2",
+    "protein_b": "CAL",
+    "residues_a": 6,
+    "residues_b": 6,
+    "atom_pairs": 29
+   },
+   {
+    "a": "N",
+    "b": "y",
+    "protein_a": "ND2",
+    "protein_b": "CA2",
+    "residues_a": 14,
+    "residues_b": 15,
+    "atom_pairs": 146
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "protein_a": "C1-FDX",
+    "protein_b": "SDAP2",
+    "residues_a": 11,
+    "residues_b": 8,
+    "atom_pairs": 81
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "protein_a": "C1-FDX",
+    "protein_b": "B14",
+    "residues_a": 3,
+    "residues_b": 3,
+    "atom_pairs": 52
+   },
+   {
+    "a": "O",
+    "b": "t",
+    "protein_a": "C1-FDX",
+    "protein_b": "NUOP8",
+    "residues_a": 24,
+    "residues_b": 19,
+    "atom_pairs": 594
+   },
+   {
+    "a": "O",
+    "b": "x",
+    "protein_a": "C1-FDX",
+    "protein_b": "CAL",
+    "residues_a": 17,
+    "residues_b": 23,
+    "atom_pairs": 374
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "protein_a": "39 kDa",
+    "protein_b": "18 kDa",
+    "residues_a": 10,
+    "residues_b": 9,
+    "atom_pairs": 121
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "protein_a": "39 kDa",
+    "protein_b": "B14",
+    "residues_a": 21,
+    "residues_b": 21,
+    "atom_pairs": 367
+   },
+   {
+    "a": "P",
+    "b": "q",
+    "protein_a": "39 kDa",
+    "protein_b": "B17.2",
+    "residues_a": 11,
+    "residues_b": 8,
+    "atom_pairs": 161
+   },
+   {
+    "a": "Q",
+    "b": "W",
+    "protein_a": "18 kDa",
+    "protein_b": "B14",
+    "residues_a": 18,
+    "residues_b": 16,
+    "atom_pairs": 251
+   },
+   {
+    "a": "Q",
+    "b": "q",
+    "protein_a": "18 kDa",
+    "protein_b": "B17.2",
+    "residues_a": 7,
+    "residues_b": 8,
+    "atom_pairs": 150
+   },
+   {
+    "a": "Q",
+    "b": "r",
+    "protein_a": "18 kDa",
+    "protein_b": "B14.5a",
+    "residues_a": 4,
+    "residues_b": 4,
+    "atom_pairs": 55
+   },
+   {
+    "a": "R",
+    "b": "q",
+    "protein_a": "13 kDa",
+    "protein_b": "B17.2",
+    "residues_a": 14,
+    "residues_b": 11,
+    "atom_pairs": 247
+   },
+   {
+    "a": "T",
+    "b": "h",
+    "protein_a": "SDAP1",
+    "protein_b": "NUOP4",
+    "residues_a": 9,
+    "residues_b": 7,
+    "atom_pairs": 145
+   },
+   {
+    "a": "T",
+    "b": "k",
+    "protein_a": "SDAP1",
+    "protein_b": "B12",
+    "residues_a": 13,
+    "residues_b": 6,
+    "atom_pairs": 284
+   },
+   {
+    "a": "T",
+    "b": "n",
+    "protein_a": "SDAP1",
+    "protein_b": "Complex I-B22",
+    "residues_a": 19,
+    "residues_b": 22,
+    "atom_pairs": 443
+   },
+   {
+    "a": "U",
+    "b": "W",
+    "protein_a": "SDAP2",
+    "protein_b": "B14",
+    "residues_a": 17,
+    "residues_b": 13,
+    "atom_pairs": 272
+   },
+   {
+    "a": "V",
+    "b": "r",
+    "protein_a": "B13",
+    "protein_b": "B14.5a",
+    "residues_a": 32,
+    "residues_b": 27,
+    "atom_pairs": 786
+   },
+   {
+    "a": "V",
+    "b": "x",
+    "protein_a": "B13",
+    "protein_b": "CAL",
+    "residues_a": 4,
+    "residues_b": 4,
+    "atom_pairs": 32
+   },
+   {
+    "a": "W",
+    "b": "x",
+    "protein_a": "B14",
+    "protein_b": "CAL",
+    "residues_a": 5,
+    "residues_b": 9,
+    "atom_pairs": 97
+   },
+   {
+    "a": "W",
+    "b": "y",
+    "protein_a": "B14",
+    "protein_b": "CA2",
+    "residues_a": 5,
+    "residues_b": 7,
+    "atom_pairs": 98
+   },
+   {
+    "a": "X",
+    "b": "Z",
+    "protein_a": "PGIV",
+    "protein_b": "B16.6",
+    "residues_a": 29,
+    "residues_b": 26,
+    "atom_pairs": 484
+   },
+   {
+    "a": "X",
+    "b": "a",
+    "protein_a": "PGIV",
+    "protein_b": "MWFE",
+    "residues_a": 15,
+    "residues_b": 17,
+    "atom_pairs": 313
+   },
+   {
+    "a": "X",
+    "b": "b",
+    "protein_a": "PGIV",
+    "protein_b": "B9",
+    "residues_a": 4,
+    "residues_b": 4,
+    "atom_pairs": 47
+   },
+   {
+    "a": "X",
+    "b": "i",
+    "protein_a": "PGIV",
+    "protein_b": "NUOP5",
+    "residues_a": 27,
+    "residues_b": 19,
+    "atom_pairs": 664
+   },
+   {
+    "a": "Y",
+    "b": "d",
+    "protein_a": "B14.7",
+    "protein_b": "B14.5b",
+    "residues_a": 8,
+    "residues_b": 6,
+    "atom_pairs": 130
+   },
+   {
+    "a": "Y",
+    "b": "e",
+    "protein_a": "B14.7",
+    "protein_b": "15 kDa",
+    "residues_a": 8,
+    "residues_b": 4,
+    "atom_pairs": 82
+   },
+   {
+    "a": "Y",
+    "b": "i",
+    "protein_a": "B14.7",
+    "protein_b": "NUOP5",
+    "residues_a": 18,
+    "residues_b": 13,
+    "atom_pairs": 396
+   },
+   {
+    "a": "Y",
+    "b": "m",
+    "protein_a": "B14.7",
+    "protein_b": "B15",
+    "residues_a": 9,
+    "residues_b": 14,
+    "atom_pairs": 216
+   },
+   {
+    "a": "Y",
+    "b": "p",
+    "protein_a": "B14.7",
+    "protein_b": "PDSW",
+    "residues_a": 24,
+    "residues_b": 29,
+    "atom_pairs": 574
+   },
+   {
+    "a": "Y",
+    "b": "s",
+    "protein_a": "B14.7",
+    "protein_b": "NUOP7",
+    "residues_a": 13,
+    "residues_b": 9,
+    "atom_pairs": 174
+   },
+   {
+    "a": "Y",
+    "b": "t",
+    "protein_a": "B14.7",
+    "protein_b": "NUOP8",
+    "residues_a": 55,
+    "residues_b": 37,
+    "atom_pairs": 969
+   },
+   {
+    "a": "Z",
+    "b": "a",
+    "protein_a": "B16.6",
+    "protein_b": "MWFE",
+    "residues_a": 9,
+    "residues_b": 11,
+    "atom_pairs": 186
+   },
+   {
+    "a": "Z",
+    "b": "b",
+    "protein_a": "B16.6",
+    "protein_b": "B9",
+    "residues_a": 7,
+    "residues_b": 10,
+    "atom_pairs": 82
+   },
+   {
+    "a": "Z",
+    "b": "e",
+    "protein_a": "B16.6",
+    "protein_b": "15 kDa",
+    "residues_a": 21,
+    "residues_b": 19,
+    "atom_pairs": 472
+   },
+   {
+    "a": "Z",
+    "b": "f",
+    "protein_a": "B16.6",
+    "protein_b": "MNLL",
+    "residues_a": 16,
+    "residues_b": 9,
+    "atom_pairs": 384
+   },
+   {
+    "a": "Z",
+    "b": "i",
+    "protein_a": "B16.6",
+    "protein_b": "NUOP5",
+    "residues_a": 3,
+    "residues_b": 6,
+    "atom_pairs": 28
+   },
+   {
+    "a": "a",
+    "b": "f",
+    "protein_a": "MWFE",
+    "protein_b": "MNLL",
+    "residues_a": 5,
+    "residues_b": 4,
+    "atom_pairs": 67
+   },
+   {
+    "a": "c",
+    "b": "g",
+    "protein_a": "KFYI",
+    "protein_b": "ESSS",
+    "residues_a": 23,
+    "residues_b": 23,
+    "atom_pairs": 695
+   },
+   {
+    "a": "c",
+    "b": "l",
+    "protein_a": "KFYI",
+    "protein_b": "ASHI",
+    "residues_a": 3,
+    "residues_b": 3,
+    "atom_pairs": 41
+   },
+   {
+    "a": "c",
+    "b": "n",
+    "protein_a": "KFYI",
+    "protein_b": "Complex I-B22",
+    "residues_a": 8,
+    "residues_b": 9,
+    "atom_pairs": 125
+   },
+   {
+    "a": "c",
+    "b": "o",
+    "protein_a": "KFYI",
+    "protein_b": "B18",
+    "residues_a": 6,
+    "residues_b": 10,
+    "atom_pairs": 174
+   },
+   {
+    "a": "c",
+    "b": "p",
+    "protein_a": "KFYI",
+    "protein_b": "PDSW",
+    "residues_a": 3,
+    "residues_b": 6,
+    "atom_pairs": 101
+   },
+   {
+    "a": "d",
+    "b": "i",
+    "protein_a": "B14.5b",
+    "protein_b": "NUOP5",
+    "residues_a": 14,
+    "residues_b": 14,
+    "atom_pairs": 342
+   },
+   {
+    "a": "d",
+    "b": "x",
+    "protein_a": "B14.5b",
+    "protein_b": "CAL",
+    "residues_a": 7,
+    "residues_b": 8,
+    "atom_pairs": 78
+   },
+   {
+    "a": "d",
+    "b": "z",
+    "protein_a": "B14.5b",
+    "protein_b": "CA3",
+    "residues_a": 6,
+    "residues_b": 6,
+    "atom_pairs": 136
+   },
+   {
+    "a": "e",
+    "b": "i",
+    "protein_a": "15 kDa",
+    "protein_b": "NUOP5",
+    "residues_a": 18,
+    "residues_b": 19,
+    "atom_pairs": 407
+   },
+   {
+    "a": "e",
+    "b": "u",
+    "protein_a": "15 kDa",
+    "protein_b": "unknown",
+    "residues_a": 3,
+    "residues_b": 4,
+    "atom_pairs": 9
+   },
+   {
+    "a": "f",
+    "b": "i",
+    "protein_a": "MNLL",
+    "protein_b": "NUOP5",
+    "residues_a": 12,
+    "residues_b": 18,
+    "atom_pairs": 339
+   },
+   {
+    "a": "f",
+    "b": "y",
+    "protein_a": "MNLL",
+    "protein_b": "CA2",
+    "residues_a": 4,
+    "residues_b": 6,
+    "atom_pairs": 65
+   },
+   {
+    "a": "g",
+    "b": "m",
+    "protein_a": "ESSS",
+    "protein_b": "B15",
+    "residues_a": 15,
+    "residues_b": 9,
+    "atom_pairs": 234
+   },
+   {
+    "a": "g",
+    "b": "n",
+    "protein_a": "ESSS",
+    "protein_b": "Complex I-B22",
+    "residues_a": 11,
+    "residues_b": 9,
+    "atom_pairs": 198
+   },
+   {
+    "a": "g",
+    "b": "p",
+    "protein_a": "ESSS",
+    "protein_b": "PDSW",
+    "residues_a": 31,
+    "residues_b": 35,
+    "atom_pairs": 779
+   },
+   {
+    "a": "h",
+    "b": "l",
+    "protein_a": "NUOP4",
+    "protein_b": "ASHI",
+    "residues_a": 20,
+    "residues_b": 21,
+    "atom_pairs": 411
+   },
+   {
+    "a": "h",
+    "b": "m",
+    "protein_a": "NUOP4",
+    "protein_b": "B15",
+    "residues_a": 16,
+    "residues_b": 18,
+    "atom_pairs": 293
+   },
+   {
+    "a": "h",
+    "b": "n",
+    "protein_a": "NUOP4",
+    "protein_b": "Complex I-B22",
+    "residues_a": 3,
+    "residues_b": 5,
+    "atom_pairs": 58
+   },
+   {
+    "a": "h",
+    "b": "p",
+    "protein_a": "NUOP4",
+    "protein_b": "PDSW",
+    "residues_a": 10,
+    "residues_b": 11,
+    "atom_pairs": 221
+   },
+   {
+    "a": "h",
+    "b": "s",
+    "protein_a": "NUOP4",
+    "protein_b": "NUOP7",
+    "residues_a": 8,
+    "residues_b": 9,
+    "atom_pairs": 217
+   },
+   {
+    "a": "i",
+    "b": "p",
+    "protein_a": "NUOP5",
+    "protein_b": "PDSW",
+    "residues_a": 8,
+    "residues_b": 10,
+    "atom_pairs": 204
+   },
+   {
+    "a": "j",
+    "b": "k",
+    "protein_a": "AGGG",
+    "protein_b": "B12",
+    "residues_a": 18,
+    "residues_b": 12,
+    "atom_pairs": 227
+   },
+   {
+    "a": "j",
+    "b": "o",
+    "protein_a": "AGGG",
+    "protein_b": "B18",
+    "residues_a": 13,
+    "residues_b": 12,
+    "atom_pairs": 110
+   },
+   {
+    "a": "k",
+    "b": "n",
+    "protein_a": "B12",
+    "protein_b": "Complex I-B22",
+    "residues_a": 7,
+    "residues_b": 8,
+    "atom_pairs": 152
+   },
+   {
+    "a": "l",
+    "b": "m",
+    "protein_a": "ASHI",
+    "protein_b": "B15",
+    "residues_a": 14,
+    "residues_b": 10,
+    "atom_pairs": 315
+   },
+   {
+    "a": "l",
+    "b": "n",
+    "protein_a": "ASHI",
+    "protein_b": "Complex I-B22",
+    "residues_a": 18,
+    "residues_b": 14,
+    "atom_pairs": 244
+   },
+   {
+    "a": "l",
+    "b": "o",
+    "protein_a": "ASHI",
+    "protein_b": "B18",
+    "residues_a": 15,
+    "residues_b": 19,
+    "atom_pairs": 398
+   },
+   {
+    "a": "l",
+    "b": "p",
+    "protein_a": "ASHI",
+    "protein_b": "PDSW",
+    "residues_a": 12,
+    "residues_b": 19,
+    "atom_pairs": 270
+   },
+   {
+    "a": "l",
+    "b": "s",
+    "protein_a": "ASHI",
+    "protein_b": "NUOP7",
+    "residues_a": 28,
+    "residues_b": 22,
+    "atom_pairs": 657
+   },
+   {
+    "a": "m",
+    "b": "n",
+    "protein_a": "B15",
+    "protein_b": "Complex I-B22",
+    "residues_a": 11,
+    "residues_b": 10,
+    "atom_pairs": 286
+   },
+   {
+    "a": "m",
+    "b": "p",
+    "protein_a": "B15",
+    "protein_b": "PDSW",
+    "residues_a": 9,
+    "residues_b": 14,
+    "atom_pairs": 168
+   },
+   {
+    "a": "m",
+    "b": "s",
+    "protein_a": "B15",
+    "protein_b": "NUOP7",
+    "residues_a": 7,
+    "residues_b": 9,
+    "atom_pairs": 162
+   },
+   {
+    "a": "m",
+    "b": "t",
+    "protein_a": "B15",
+    "protein_b": "NUOP8",
+    "residues_a": 5,
+    "residues_b": 3,
+    "atom_pairs": 112
+   },
+   {
+    "a": "m",
+    "b": "x",
+    "protein_a": "B15",
+    "protein_b": "CAL",
+    "residues_a": 15,
+    "residues_b": 18,
+    "atom_pairs": 289
+   },
+   {
+    "a": "m",
+    "b": "z",
+    "protein_a": "B15",
+    "protein_b": "CA3",
+    "residues_a": 7,
+    "residues_b": 5,
+    "atom_pairs": 94
+   },
+   {
+    "a": "n",
+    "b": "s",
+    "protein_a": "Complex I-B22",
+    "protein_b": "NUOP7",
+    "residues_a": 28,
+    "residues_b": 26,
+    "atom_pairs": 574
+   },
+   {
+    "a": "n",
+    "b": "x",
+    "protein_a": "Complex I-B22",
+    "protein_b": "CAL",
+    "residues_a": 6,
+    "residues_b": 5,
+    "atom_pairs": 57
+   },
+   {
+    "a": "o",
+    "b": "p",
+    "protein_a": "B18",
+    "protein_b": "PDSW",
+    "residues_a": 7,
+    "residues_b": 8,
+    "atom_pairs": 139
+   },
+   {
+    "a": "o",
+    "b": "s",
+    "protein_a": "B18",
+    "protein_b": "NUOP7",
+    "residues_a": 14,
+    "residues_b": 11,
+    "atom_pairs": 254
+   },
+   {
+    "a": "s",
+    "b": "t",
+    "protein_a": "NUOP7",
+    "protein_b": "NUOP8",
+    "residues_a": 8,
+    "residues_b": 10,
+    "atom_pairs": 188
+   },
+   {
+    "a": "s",
+    "b": "w",
+    "protein_a": "NUOP7",
+    "protein_b": "unknown",
+    "residues_a": 20,
+    "residues_b": 21,
+    "atom_pairs": 337
+   },
+   {
+    "a": "x",
+    "b": "y",
+    "protein_a": "CAL",
+    "protein_b": "CA2",
+    "residues_a": 77,
+    "residues_b": 80,
+    "atom_pairs": 1793
+   },
+   {
+    "a": "x",
+    "b": "z",
+    "protein_a": "CAL",
+    "protein_b": "CA3",
+    "residues_a": 45,
+    "residues_b": 49,
+    "atom_pairs": 1036
+   },
+   {
+    "a": "y",
+    "b": "z",
+    "protein_a": "CA2",
+    "protein_b": "CA3",
+    "residues_a": 70,
+    "residues_b": 61,
+    "atom_pairs": 1214
+   }
+  ]
+ }
+}

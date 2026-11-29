@@ -1,0 +1,66 @@
+{
+ "7ARC": {
+  "chains": 16,
+  "log10_all_orders_of_n_minus_1_joins": 12.116499611123398,
+  "runs": [
+   {
+    "seed": "22",
+    "samples": 8000,
+    "ess": 0.9194236267123046,
+    "mean_log10_orders": 2.2235541169642175,
+    "log10_orders_10_90": [
+     0.6020599913279624,
+     3.816373888752361
+    ],
+    "share_single_order": 0.06290463895258153,
+    "mean_pairs_of_single_chains": 2.86051468602672,
+    "mean_most_subcomplexes_at_once": 2.287424452047707
+   },
+   {
+    "seed": "23",
+    "samples": 8000,
+    "ess": 0.9052276391044234,
+    "mean_log10_orders": 2.2071954684063138,
+    "log10_orders_10_90": [
+     0.4771212547196614,
+     3.7785853278629618
+    ],
+    "share_single_order": 0.06824984121848598,
+    "mean_pairs_of_single_chains": 2.863603743727123,
+    "mean_most_subcomplexes_at_once": 2.2852287743472335
+   }
+  ]
+ },
+ "7ARD": {
+  "chains": 51,
+  "log10_all_orders_of_n_minus_1_joins": 64.48307487247203,
+  "runs": [
+   {
+    "seed": "22",
+    "samples": 8000,
+    "ess": 0.3480883489519048,
+    "mean_log10_orders": 6.367815364053481,
+    "log10_orders_10_90": [
+     2.487983003211279,
+     9.926820037037219
+    ],
+    "share_single_order": 0.007617373711176933,
+    "mean_pairs_of_single_chains": 5.16525581633649,
+    "mean_most_subcomplexes_at_once": 2.4919025106805313
+   },
+   {
+    "seed": "23",
+    "samples": 8000,
+    "ess": 0.42014970097520893,
+    "mean_log10_orders": 6.2388564029969515,
+    "log10_orders_10_90": [
+     2.5606214953608823,
+     10.315123745904605
+    ],
+    "share_single_order": 0.0058766344260910335,
+    "mean_pairs_of_single_chains": 5.096329082104729,
+    "mean_most_subcomplexes_at_once": 2.4704158274283383
+   }
+  ]
+ }
+}

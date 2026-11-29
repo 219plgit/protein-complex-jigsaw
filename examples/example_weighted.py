@@ -1,6 +1,6 @@
 """Run the weighted merger-tree layer, and verify each tree is counted exactly once."""
 from itertools import combinations
-from sj_prob import (TypedModel, merger_F, merger_Z, merger_branch_probs,
+from pcjigsaw.prob import (TypedModel, merger_F, merger_Z, merger_branch_probs,
                      merger_support, merger_weighted_support)
 
 # ---- 1. encoding (EDIT THIS BLOCK) ------------------------------------------

@@ -1,5 +1,5 @@
 """Counterfactual model comparison. Edit section 1, then: python3 example_counterfactual.py"""
-from sj_prob import TypedModel, drop_relations, counterfactual_compare
+from pcjigsaw.prob import TypedModel, drop_relations, counterfactual_compare
 
 # ---- 1. factual encoding (EDIT THIS BLOCK) ---------------------------------
 V = ("Prt1", "Tif34", "Tif35", "Nip1", "Tif32")

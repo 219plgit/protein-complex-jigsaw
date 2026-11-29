@@ -1,0 +1,87 @@
+{
+ "tag": "pb_parts_noprior_s23",
+ "backward": "parts",
+ "forward_prior": false,
+ "seed": 23,
+ "steps": 6899,
+ "train_minutes": 25.078209014733634,
+ "learned_logZ": 30.90930938720703,
+ "result": {
+  "samples": 20000,
+  "logZ_importance": 30.945119428925402,
+  "logZ_error": -0.0006805710745965143,
+  "ess": 0.9550027195589624,
+  "kl_trajectories": 0.024315021324156305,
+  "support_max_error": 0.004864800731151232,
+  "support_mean_abs_error": 8.872146578084236e-05,
+  "support_correlation": 0.9984015182599048,
+  "top20_overlap": 20
+ },
+ "curve": [
+  {
+   "samples": 4000,
+   "logZ_importance": 30.940775406663892,
+   "logZ_error": -0.0050245933361061645,
+   "ess": 0.8459320225212975,
+   "kl_trajectories": 0.08827752094268604,
+   "support_max_error": 0.018368921175139476,
+   "support_mean_abs_error": 0.00019891293176964222,
+   "support_correlation": 0.9918009319087862,
+   "top20_overlap": 16,
+   "minutes": 5.1,
+   "steps": 1471
+  },
+  {
+   "samples": 4000,
+   "logZ_importance": 30.94106770970409,
+   "logZ_error": -0.004732290295908825,
+   "ess": 0.9199715363704888,
+   "kl_trajectories": 0.04820507650375205,
+   "support_max_error": 0.015041321846829825,
+   "support_mean_abs_error": 0.00019537112678477865,
+   "support_correlation": 0.9918983244871915,
+   "top20_overlap": 17,
+   "minutes": 10.1,
+   "steps": 2898
+  },
+  {
+   "samples": 4000,
+   "logZ_importance": 30.942969184723953,
+   "logZ_error": -0.0028308152760452288,
+   "ess": 0.9336983362929235,
+   "kl_trajectories": 0.03833521108627025,
+   "support_max_error": 0.010618921175139476,
+   "support_mean_abs_error": 0.00019316622830046072,
+   "support_correlation": 0.993044005071938,
+   "top20_overlap": 19,
+   "minutes": 15.1,
+   "steps": 4248
+  },
+  {
+   "samples": 4000,
+   "logZ_importance": 30.942362792803525,
+   "logZ_error": -0.0034372071964732243,
+   "ess": 0.9421217707346119,
+   "kl_trajectories": 0.03231391744613532,
+   "support_max_error": 0.013209321825338793,
+   "support_mean_abs_error": 0.00019139925399472358,
+   "support_correlation": 0.9932822595606233,
+   "top20_overlap": 18,
+   "minutes": 20.1,
+   "steps": 5547
+  },
+  {
+   "samples": 4000,
+   "logZ_importance": 30.938411675215537,
+   "logZ_error": -0.007388324784461275,
+   "ess": 0.9552172201577401,
+   "kl_trajectories": 0.031303644466397884,
+   "support_max_error": 0.011013710141181951,
+   "support_mean_abs_error": 0.000192146377408038,
+   "support_correlation": 0.9928168594714295,
+   "top20_overlap": 18,
+   "minutes": 25.1,
+   "steps": 6899
+  }
+ ]
+}

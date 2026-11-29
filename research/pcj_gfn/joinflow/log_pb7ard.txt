@@ -1,0 +1,192 @@
+7ARD_pb_orders_s23 start, logZ0 124.624
+7ARD_pb_orders_s22 start, logZ0 123.355
+7ARD_pb_orders_s23 step 239 loss 37.156 logZ 133.588
+7ARD_pb_orders_s22 step 235 loss 60.573 logZ 132.967
+7ARD_pb_orders_s22 step 475 loss 14.782 logZ 141.337
+7ARD_pb_orders_s23 step 481 loss 13.55 logZ 141.516
+7ARD_pb_orders_s22 step 722 loss 4.507 logZ 144.192
+7ARD_pb_orders_s23 step 721 loss 5.992 logZ 144.392
+7ARD_pb_orders_s22 step 954 loss 6.816 logZ 144.678
+7ARD_pb_orders_s23 step 956 loss 3.084 logZ 144.72
+7ARD_pb_orders_s22 step 1191 loss 4.297 logZ 144.765
+7ARD_pb_orders_s23 step 1189 loss 3.517 logZ 145.045
+7ARD_pb_orders_s22 step 1438 loss 2.573 logZ 145.104
+7ARD_pb_orders_s23 step 1435 loss 3.773 logZ 145.152
+7ARD_pb_orders_s22 step 1692 loss 2.508 logZ 145.164
+7ARD_pb_orders_s23 step 1687 loss 2.969 logZ 145.308
+7ARD_pb_orders_s22 step 1942 loss 1.828 logZ 145.256
+7ARD_pb_orders_s23 step 1935 loss 3.504 logZ 145.394
+7ARD_pb_orders_s22 step 2186 loss 2.385 logZ 145.45
+7ARD_pb_orders_s23 step 2177 loss 1.983 logZ 145.444
+7ARD_pb_orders_s22 step 2424 loss 2.073 logZ 145.506
+7ARD_pb_orders_s23 step 2417 loss 2.181 logZ 145.571
+7ARD_pb_orders_s22 step 2656 loss 1.385 logZ 145.586
+7ARD_pb_orders_s23 step 2651 loss 2.522 logZ 145.711
+7ARD_pb_orders_s22 step 2896 loss 1.986 logZ 145.608
+7ARD_pb_orders_s23 step 2888 loss 1.061 logZ 145.618
+7ARD_pb_orders_s22 step 3142 loss 2.404 logZ 145.688
+7ARD_pb_orders_s23 step 3136 loss 1.253 logZ 145.611
+7ARD_pb_orders_s22 step 3389 loss 1.179 logZ 145.733
+7ARD_pb_orders_s23 step 3383 loss 1.821 logZ 145.625
+7ARD_pb_orders_s22 step 3510 loss 1.45 logZ 145.684
+7ARD_pb_orders_s23 step 3504 loss 1.624 logZ 145.769
+7ARD_pb_orders_s22 step 3625 loss 2.641 logZ 145.79
+7ARD_pb_orders_s23 step 3618 loss 2.642 logZ 145.841
+7ARD_pb_orders_s22 step 3739 loss 1.939 logZ 145.822
+7ARD_pb_orders_s23 step 3731 loss 1.721 logZ 145.818
+7ARD_pb_orders_s22 step 3852 loss 0.816 logZ 145.858
+7ARD_pb_orders_s23 step 3843 loss 2.23 logZ 145.78
+7ARD_pb_orders_s22 step 4029 loss 1.601 logZ 145.772
+7ARD_pb_orders_s23 step 4018 loss 1.121 logZ 145.874
+7ARD_pb_orders_s22 step 4263 loss 1.953 logZ 145.726
+7ARD_pb_orders_s23 step 4253 loss 1.7 logZ 145.787
+7ARD_pb_orders_s22 step 4500 loss 1.911 logZ 145.692
+7ARD_pb_orders_s23 step 4499 loss 2.254 logZ 145.685
+7ARD_pb_orders_s23 STAGE END at step 4746 minutes 110.0
+7ARD_pb_orders_s22 STAGE END at step 4752 minutes 110.0
+7ARD_pb_orders_s23 resumed at step 4746
+7ARD_pb_orders_s22 resumed at step 4752
+7ARD_pb_orders_s23 step 5017 loss 1.422 logZ 145.819
+7ARD_pb_orders_s22 step 5025 loss 1.701 logZ 145.967
+7ARD_pb_orders_s23 step 5292 loss 1.392 logZ 145.841
+7ARD_pb_orders_s22 step 5299 loss 1.636 logZ 145.884
+7ARD_pb_orders_s227ARD_pb_orders_s23  resumed at stepresumed at step  52995292
+
+7ARD_pb_orders_s22 step 5550 loss 1.195 logZ 145.929
+7ARD_pb_orders_s23 step 5543 loss 1.217 logZ 145.943
+7ARD_pb_orders_s23 step 5793 loss 1.026 logZ 145.842
+7ARD_pb_orders_s22 step 5800 loss 1.417 logZ 145.902
+7ARD_pb_orders_s23 step 6050 loss 1.568 logZ 145.938
+7ARD_pb_orders_s22 step 6060 loss 1.185 logZ 146.031
+7ARD_pb_orders_s23 step 6300 loss 1.497 logZ 145.937
+7ARD_pb_orders_s22 step 6311 loss 1.158 logZ 146.222
+7ARD_pb_orders_s23 step 6555 loss 0.905 logZ 145.991
+7ARD_pb_orders_s22 step 6566 loss 1.517 logZ 146.063
+7ARD_pb_orders_s22 step 6809 loss 1.063 logZ 145.924
+7ARD_pb_orders_s23 step 6796 loss 0.79 logZ 145.997
+7ARD_pb_orders_s22 step 7054 loss 0.975 logZ 146.099
+7ARD_pb_orders_s23 step 7042 loss 1.073 logZ 146.097
+7ARD_pb_orders_s22 step 7303 loss 1.097 logZ 145.956
+7ARD_pb_orders_s23 step 7291 loss 0.894 logZ 146.148
+7ARD_pb_orders_s22 step 7554 loss 1.324 logZ 146.124
+7ARD_pb_orders_s23 step 7543 loss 1.514 logZ 146.148
+7ARD_pb_orders_s22 step 7800 loss 0.721 logZ 146.196
+7ARD_pb_orders_s23 step 7789 loss 0.914 logZ 145.957
+7ARD_pb_orders_s22 step 8054 loss 0.7 logZ 146.271
+7ARD_pb_orders_s23 step 8044 loss 1.32 logZ 145.992
+7ARD_pb_orders_s22 step 8299 loss 0.936 logZ 146.138
+7ARD_pb_orders_s23 step 8289 loss 1.453 logZ 146.176
+7ARD_pb_orders_s22 step 8534 loss 0.746 logZ 146.121
+7ARD_pb_orders_s23 step 8528 loss 0.733 logZ 146.256
+7ARD_pb_orders_s22 step 8782 loss 0.742 logZ 146.061
+7ARD_pb_orders_s23 step 8775 loss 0.947 logZ 146.098
+7ARD_pb_orders_s22 step 9021 loss 0.914 logZ 146.081
+7ARD_pb_orders_s23 step 9015 loss 1.112 logZ 145.971
+7ARD_pb_orders_s22 step 9261 loss 0.759 logZ 146.087
+7ARD_pb_orders_s23 step 9257 loss 0.735 logZ 146.096
+7ARD_pb_orders_s23 step 9490 loss 0.939 logZ 146.055
+7ARD_pb_orders_s22 step 9492 loss 0.922 logZ 146.1
+7ARD_pb_orders_s22 step 9745 loss 0.954 logZ 146.081
+7ARD_pb_orders_s23 step 9740 loss 0.578 logZ 145.987
+7ARD_pb_orders_s22 step 10002 loss 0.738 logZ 146.173
+7ARD_pb_orders_s23 step 9999 loss 0.509 logZ 146.064
+7ARD_pb_orders_s22 step 10261 loss 0.92 logZ 146.133
+7ARD_pb_orders_s23 step 10258 loss 0.531 logZ 146.204
+7ARD_pb_orders_s23 step 10516 loss 1.049 logZ 146.165
+7ARD_pb_orders_s22 step 10518 loss 0.41 logZ 146.104
+7ARD_pb_orders_s22 STAGE END at step 10757 minutes 230.0
+7ARD_pb_orders_s23 STAGE END at step 10755 minutes 230.0
+7ARD_pb_orders_s22 resumed at step 10757
+7ARD_pb_orders_s23 resumed at step 10755
+7ARD_pb_orders_s22 DONE steps 10800 minutes 230.8 {'samples': 4000, 'logZ_importance': 146.504, 'ess': 0.514, 'mean_log_ratio': 146.096}
+7ARD_pb_orders_s23 DONE steps 10800 minutes 230.9 {'samples': 4000, 'logZ_importance': 146.506, 'ess': 0.518, 'mean_log_ratio': 146.16}
+7ARD_pb_learned_s23 start, logZ0 124.624
+7ARD_pb_learned_s22 start, logZ0 123.355
+7ARD_pb_learned_s22 step 236 loss 92.927 logZ 128.072
+7ARD_pb_learned_s23 step 235 loss 93.944 logZ 127.966
+7ARD_pb_learned_s22 step 478 loss 21.856 logZ 137.921
+7ARD_pb_learned_s23 step 474 loss 28.883 logZ 135.269
+7ARD_pb_learned_s22 step 726 loss 8.646 logZ 142.713
+7ARD_pb_learned_s23 step 720 loss 6.685 logZ 144.041
+7ARD_pb_learned_s23 step 971 loss 6.672 logZ 144.511
+7ARD_pb_learned_s22 step 980 loss 7.008 logZ 143.73
+7ARD_pb_learned_s23 step 1219 loss 2.388 logZ 144.772
+7ARD_pb_learned_s22 step 1230 loss 4.677 logZ 144.304
+7ARD_pb_learned_s23 step 1462 loss 5.354 logZ 145.146
+7ARD_pb_learned_s22 step 1475 loss 2.846 logZ 144.786
+7ARD_pb_learned_s22 step 1727 loss 3.101 logZ 145.011
+7ARD_pb_learned_s23 step 1713 loss 2.583 logZ 145.27
+7ARD_pb_learned_s22 step 1979 loss 4.451 logZ 145.119
+7ARD_pb_learned_s23 step 1963 loss 3.797 logZ 145.437
+7ARD_pb_learned_s22 step 2225 loss 4.231 logZ 145.269
+7ARD_pb_learned_s23 step 2208 loss 2.99 logZ 145.51
+7ARD_pb_learned_s22 step 2469 loss 3.125 logZ 145.377
+7ARD_pb_learned_s23 step 2451 loss 2.705 logZ 145.548
+7ARD_pb_learned_s23 step 2697 loss 2.856 logZ 145.762
+7ARD_pb_learned_s22 step 2718 loss 2.265 logZ 145.378
+7ARD_pb_learned_s23 step 2946 loss 2.057 logZ 145.646
+7ARD_pb_learned_s22 step 2970 loss 2.126 logZ 145.396
+7ARD_pb_learned_s23 step 3197 loss 1.005 logZ 145.669
+7ARD_pb_learned_s22 step 3222 loss 2.143 logZ 145.531
+7ARD_pb_learned_s23 step 3450 loss 2.559 logZ 145.626
+7ARD_pb_learned_s22 step 3477 loss 2.941 logZ 145.682
+7ARD_pb_learned_s23 step 3701 loss 0.658 logZ 145.92
+7ARD_pb_learned_s22 step 3729 loss 1.648 logZ 145.701
+7ARD_pb_learned_s23 step 3939 loss 1.35 logZ 145.834
+7ARD_pb_learned_s22 step 3972 loss 1.802 logZ 145.694
+7ARD_pb_learned_s23 step 4175 loss 0.667 logZ 145.956
+7ARD_pb_learned_s22 step 4208 loss 1.495 logZ 145.595
+7ARD_pb_learned_s23 step 4413 loss 1.758 logZ 145.997
+7ARD_pb_learned_s22 step 4449 loss 2.34 logZ 145.801
+7ARD_pb_learned_s23 step 4663 loss 2.655 logZ 145.869
+7ARD_pb_learned_s22 step 4701 loss 2.633 logZ 145.911
+7ARD_pb_learned_s23 step 4915 loss 1.359 logZ 145.943
+7ARD_pb_learned_s22 step 4957 loss 1.119 logZ 145.764
+7ARD_pb_learned_s23 step 5172 loss 1.313 logZ 146.023
+7ARD_pb_learned_s22 step 5217 loss 1.876 logZ 145.794
+7ARD_pb_learned_s22 STAGE END at step 5452 minutes 110.0
+7ARD_pb_learned_s23 STAGE END at step 5408 minutes 110.0
+7ARD_pb_learned_s23 resumed at step 5408
+7ARD_pb_learned_s22 resumed at step 5452
+7ARD_pb_learned_s22 step 5706 loss 1.481 logZ 145.868
+7ARD_pb_learned_s23 step 5664 loss 1.14 logZ 145.975
+7ARD_pb_learned_s22 step 5965 loss 0.958 logZ 145.779
+7ARD_pb_learned_s23 step 5923 loss 1.575 logZ 145.98
+7ARD_pb_learned_s22 step 6221 loss 1.707 logZ 145.934
+7ARD_pb_learned_s23 step 6176 loss 0.94 logZ 145.998
+7ARD_pb_learned_s23 step 6437 loss 1.371 logZ 145.992
+7ARD_pb_learned_s22 step 6483 loss 0.834 logZ 145.899
+7ARD_pb_learned_s22 step 6747 loss 1.396 logZ 146.033
+7ARD_pb_learned_s23 step 6700 loss 1.421 logZ 146.129
+7ARD_pb_learned_s22 step 7012 loss 0.871 logZ 145.994
+7ARD_pb_learned_s23 step 6964 loss 1.155 logZ 146.005
+7ARD_pb_learned_s22 step 7272 loss 0.809 logZ 146.021
+7ARD_pb_learned_s23 step 7226 loss 1.199 logZ 145.889
+7ARD_pb_learned_s22 step 7534 loss 1.44 logZ 145.92
+7ARD_pb_learned_s23 step 7487 loss 1.36 logZ 146.004
+7ARD_pb_learned_s22 step 7795 loss 1.035 logZ 145.97
+7ARD_pb_learned_s23 step 7749 loss 0.979 logZ 146.077
+7ARD_pb_learned_s22 step 8056 loss 0.766 logZ 146.133
+7ARD_pb_learned_s23 step 8011 loss 0.879 logZ 146.174
+7ARD_pb_learned_s22 step 8321 loss 1.187 logZ 146.13
+7ARD_pb_learned_s23 step 8276 loss 0.694 logZ 146.221
+7ARD_pb_learned_s22 step 8583 loss 0.804 logZ 146.021
+7ARD_pb_learned_s23 step 8536 loss 0.814 logZ 146.18
+7ARD_pb_learned_s22 step 8846 loss 0.951 logZ 146.116
+7ARD_pb_learned_s23 step 8796 loss 0.712 logZ 146.08
+7ARD_pb_learned_s22 step 9110 loss 1.527 logZ 146.092
+7ARD_pb_learned_s23 step 9059 loss 0.772 logZ 146.106
+7ARD_pb_learned_s23 step 9320 loss 0.928 logZ 146.269
+7ARD_pb_learned_s22 step 9371 loss 1.3 logZ 146.018
+7ARD_pb_learned_s23 step 9583 loss 0.943 logZ 146.054
+7ARD_pb_learned_s22 step 9634 loss 0.718 logZ 146.07
+7ARD_pb_learned_s22 step 9899 loss 1.153 logZ 146.198
+7ARD_pb_learned_s23 step 9850 loss 0.649 logZ 146.085
+7ARD_pb_learned_s22 step 10164 loss 1.071 logZ 146.081
+7ARD_pb_learned_s23 step 10115 loss 1.095 logZ 146.246
+7ARD_pb_learned_s23 step 10375 loss 0.91 logZ 146.153
+7ARD_pb_learned_s22 step 10423 loss 0.73 logZ 146.155
+7ARD_pb_learned_s22 step 10688 loss 1.417 logZ 146.095
+7ARD_pb_learned_s23 step 10638 loss 0.499 logZ 146.245
+7ARD_pb_learned_s22 DONE steps 10800 minutes 212.3 {'samples': 4000, 'logZ_importance': 146.533, 'ess': 0.496, 'mean_log_ratio': 146.152}
+7ARD_pb_learned_s23 DONE steps 10800 minutes 213.2 {'samples': 4000, 'logZ_importance': 146.517, 'ess': 0.558, 'mean_log_ratio': 146.178}

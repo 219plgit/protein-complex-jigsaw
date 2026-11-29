@@ -1,7 +1,7 @@
 """The v9 case studies as navigator sessions. Encodings for mTOR and the
 proteasome late stage are rebuilt from the manuscript's own description;
 eIF3/SNARE contact graphs are placeholders until the release encodings load."""
-from sj_prob import TypedModel, merger_F, merger_support
+from pcjigsaw.prob import TypedModel, merger_F, merger_support
 from sj_navigate import Navigator, before
 
 print("=" * 70)

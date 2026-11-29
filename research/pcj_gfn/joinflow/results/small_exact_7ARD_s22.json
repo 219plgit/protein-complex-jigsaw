@@ -1,0 +1,114 @@
+{
+ "seed": "22",
+ "samples": 8000,
+ "ess": 0.3480883489519048,
+ "joins_not_allowed_by_the_exact_model": 0,
+ "all_sizes": {
+  "occurrences": 39513,
+  "mean_exact_probability_of_the_observed_join": 0.3346536727259461,
+  "expected_if_exact": 0.33118464186479396,
+  "z_score": 10.788704717724663,
+  "most_probable_join_observed": 0.393212360488953,
+  "expected_most_probable": 0.37864764403179973,
+  "mean_number_of_possible_joins": 4.398299293903272
+ },
+ "all_sizes_importance_weighted": {
+  "occurrences": 39513,
+  "mean_exact_probability_of_the_observed_join": 0.33726403566923413,
+  "expected_if_exact": 0.3377407254574728,
+  "z_score": -0.8529188325245946,
+  "most_probable_join_observed": 0.38930696945068044,
+  "expected_most_probable": 0.38359023339285864,
+  "mean_number_of_possible_joins": 4.398299293903272
+ },
+ "by_size": {
+  "3": {
+   "occurrences": 15376,
+   "mean_exact_probability_of_the_observed_join": 0.45439909325754085,
+   "expected_if_exact": 0.45437614766738765,
+   "z_score": 0.16226674950336759,
+   "most_probable_join_observed": 0.46527055150884494,
+   "expected_most_probable": 0.46292649210468656,
+   "mean_number_of_possible_joins": 2.2793314255983352
+  },
+  "4": {
+   "occurrences": 9606,
+   "mean_exact_probability_of_the_observed_join": 0.3096216694765256,
+   "expected_if_exact": 0.3040240903481481,
+   "z_score": 7.310670658577103,
+   "most_probable_join_observed": 0.3817405788049136,
+   "expected_most_probable": 0.36178802384928843,
+   "mean_number_of_possible_joins": 3.861961274203623
+  },
+  "5": {
+   "occurrences": 7657,
+   "mean_exact_probability_of_the_observed_join": 0.24198177733833262,
+   "expected_if_exact": 0.23647430616921875,
+   "z_score": 5.737939485629707,
+   "most_probable_join_observed": 0.33720778372730836,
+   "expected_most_probable": 0.31498878800024543,
+   "mean_number_of_possible_joins": 5.841321666449001
+  },
+  "6": {
+   "occurrences": 6874,
+   "mean_exact_probability_of_the_observed_join": 0.2050116215334947,
+   "expected_if_exact": 0.19907942002441567,
+   "z_score": 5.850458623205515,
+   "most_probable_join_observed": 0.31044515565900493,
+   "expected_most_probable": 0.284600190458641,
+   "mean_number_of_possible_joins": 8.280186208903114
+  }
+ },
+ "calibration": [
+  {
+   "exact_probability_between": [
+    0,
+    0.05
+   ],
+   "candidate_joins": 25625,
+   "expected_observations": 718.8454574831563,
+   "observed": 642.0,
+   "ratio": 0.8930987784882024
+  },
+  {
+   "exact_probability_between": [
+    0.05,
+    0.15
+   ],
+   "candidate_joins": 41769,
+   "expected_observations": 4112.358538792525,
+   "observed": 3719.0,
+   "ratio": 0.904347217033264
+  },
+  {
+   "exact_probability_between": [
+    0.15,
+    0.3
+   ],
+   "candidate_joins": 47367,
+   "expected_observations": 10577.804139871823,
+   "observed": 10552.0,
+   "ratio": 0.9975605390749713
+  },
+  {
+   "exact_probability_between": [
+    0.3,
+    0.5
+   ],
+   "candidate_joins": 36867,
+   "expected_observations": 13022.991863852294,
+   "observed": 13519.0,
+   "ratio": 1.0380871109598453
+  },
+  {
+   "exact_probability_between": [
+    0.5,
+    0.7
+   ],
+   "candidate_joins": 22162,
+   "expected_observations": 11081.0,
+   "observed": 11081.0,
+   "ratio": 1.0
+  }
+ ]
+}

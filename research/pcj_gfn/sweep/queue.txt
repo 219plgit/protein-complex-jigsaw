@@ -1,0 +1,174 @@
+--kind base --n 8 --dens 0.25 --beta 1 --g 0
+--kind base --n 8 --dens 0.25 --beta 1 --g 1
+--kind base --n 8 --dens 0.25 --beta 3 --g 0
+--kind base --n 8 --dens 0.25 --beta 3 --g 1
+--kind base --n 8 --dens 1 --beta 1 --g 0
+--kind base --n 8 --dens 1 --beta 1 --g 1
+--kind base --n 8 --dens 1 --beta 3 --g 0
+--kind base --n 8 --dens 1 --beta 3 --g 1
+--kind base --n 8 --dens 2 --beta 1 --g 0
+--kind base --n 8 --dens 2 --beta 1 --g 1
+--kind base --n 8 --dens 2 --beta 3 --g 0
+--kind base --n 8 --dens 2 --beta 3 --g 1
+--kind base --n 10 --dens 0.25 --beta 1 --g 0
+--kind base --n 10 --dens 0.25 --beta 1 --g 1
+--kind base --n 10 --dens 0.25 --beta 3 --g 0
+--kind base --n 10 --dens 0.25 --beta 3 --g 1
+--kind base --n 10 --dens 1 --beta 1 --g 0
+--kind base --n 10 --dens 1 --beta 1 --g 1
+--kind base --n 10 --dens 1 --beta 3 --g 0
+--kind base --n 10 --dens 1 --beta 3 --g 1
+--kind base --n 10 --dens 2 --beta 1 --g 0
+--kind base --n 10 --dens 2 --beta 1 --g 1
+--kind base --n 10 --dens 2 --beta 3 --g 0
+--kind base --n 10 --dens 2 --beta 3 --g 1
+--kind base --n 12 --dens 0.25 --beta 1 --g 0
+--kind base --n 12 --dens 0.25 --beta 1 --g 1
+--kind base --n 12 --dens 0.25 --beta 3 --g 0
+--kind base --n 12 --dens 0.25 --beta 3 --g 1
+--kind base --n 12 --dens 1 --beta 1 --g 0
+--kind base --n 12 --dens 1 --beta 1 --g 1
+--kind base --n 12 --dens 1 --beta 3 --g 0
+--kind base --n 12 --dens 1 --beta 3 --g 1
+--kind base --n 12 --dens 2 --beta 1 --g 0
+--kind base --n 12 --dens 2 --beta 1 --g 1
+--kind base --n 12 --dens 2 --beta 3 --g 0
+--kind base --n 12 --dens 2 --beta 3 --g 1
+--kind base --n 14 --dens 0.25 --beta 1 --g 0
+--kind base --n 14 --dens 0.25 --beta 1 --g 1
+--kind base --n 14 --dens 0.25 --beta 3 --g 0
+--kind base --n 14 --dens 0.25 --beta 3 --g 1
+--kind base --n 14 --dens 1 --beta 1 --g 0
+--kind base --n 14 --dens 1 --beta 1 --g 1
+--kind base --n 14 --dens 1 --beta 3 --g 0
+--kind base --n 14 --dens 1 --beta 3 --g 1
+--kind base --n 14 --dens 2 --beta 1 --g 0
+--kind base --n 14 --dens 2 --beta 1 --g 1
+--kind base --n 14 --dens 2 --beta 3 --g 0
+--kind base --n 14 --dens 2 --beta 3 --g 1
+--kind base --n 16 --dens 0.25 --beta 1 --g 0
+--kind base --n 16 --dens 0.25 --beta 1 --g 1
+--kind base --n 16 --dens 0.25 --beta 3 --g 0
+--kind base --n 16 --dens 0.25 --beta 3 --g 1
+--kind base --n 16 --dens 1 --beta 1 --g 0
+--kind base --n 16 --dens 1 --beta 1 --g 1
+--kind base --n 16 --dens 1 --beta 3 --g 0
+--kind base --n 16 --dens 1 --beta 3 --g 1
+--kind base --n 16 --dens 2 --beta 1 --g 0
+--kind base --n 16 --dens 2 --beta 1 --g 1
+--kind base --n 16 --dens 2 --beta 3 --g 0
+--kind base --n 16 --dens 2 --beta 3 --g 1
+--kind distilled --n 8 --dens 0.25 --beta 1 --g 0
+--kind distilled --n 8 --dens 0.25 --beta 1 --g 1
+--kind distilled --n 8 --dens 0.25 --beta 3 --g 0
+--kind distilled --n 8 --dens 0.25 --beta 3 --g 1
+--kind distilled --n 8 --dens 1 --beta 1 --g 0
+--kind distilled --n 8 --dens 1 --beta 1 --g 1
+--kind distilled --n 8 --dens 1 --beta 3 --g 0
+--kind distilled --n 8 --dens 1 --beta 3 --g 1
+--kind distilled --n 8 --dens 2 --beta 1 --g 0
+--kind distilled --n 8 --dens 2 --beta 1 --g 1
+--kind distilled --n 8 --dens 2 --beta 3 --g 0
+--kind distilled --n 8 --dens 2 --beta 3 --g 1
+--kind distilled --n 10 --dens 0.25 --beta 1 --g 0
+--kind distilled --n 10 --dens 0.25 --beta 1 --g 1
+--kind distilled --n 10 --dens 0.25 --beta 3 --g 0
+--kind distilled --n 10 --dens 0.25 --beta 3 --g 1
+--kind distilled --n 10 --dens 1 --beta 1 --g 0
+--kind distilled --n 10 --dens 1 --beta 1 --g 1
+--kind distilled --n 10 --dens 1 --beta 3 --g 0
+--kind distilled --n 10 --dens 1 --beta 3 --g 1
+--kind distilled --n 10 --dens 2 --beta 1 --g 0
+--kind distilled --n 10 --dens 2 --beta 1 --g 1
+--kind distilled --n 10 --dens 2 --beta 3 --g 0
+--kind distilled --n 10 --dens 2 --beta 3 --g 1
+--kind distilled --n 12 --dens 0.25 --beta 1 --g 0
+--kind distilled --n 12 --dens 0.25 --beta 1 --g 1
+--kind distilled --n 12 --dens 0.25 --beta 3 --g 0
+--kind distilled --n 12 --dens 0.25 --beta 3 --g 1
+--kind distilled --n 12 --dens 1 --beta 1 --g 0
+--kind distilled --n 12 --dens 1 --beta 1 --g 1
+--kind distilled --n 12 --dens 1 --beta 3 --g 0
+--kind distilled --n 12 --dens 1 --beta 3 --g 1
+--kind distilled --n 12 --dens 2 --beta 1 --g 0
+--kind distilled --n 12 --dens 2 --beta 1 --g 1
+--kind distilled --n 12 --dens 2 --beta 3 --g 0
+--kind distilled --n 12 --dens 2 --beta 3 --g 1
+--kind distilled --n 14 --dens 0.25 --beta 1 --g 0
+--kind distilled --n 14 --dens 0.25 --beta 1 --g 1
+--kind distilled --n 14 --dens 0.25 --beta 3 --g 0
+--kind distilled --n 14 --dens 0.25 --beta 3 --g 1
+--kind distilled --n 14 --dens 1 --beta 1 --g 0
+--kind distilled --n 14 --dens 1 --beta 1 --g 1
+--kind distilled --n 14 --dens 1 --beta 3 --g 0
+--kind distilled --n 14 --dens 1 --beta 3 --g 1
+--kind distilled --n 14 --dens 2 --beta 1 --g 0
+--kind distilled --n 14 --dens 2 --beta 1 --g 1
+--kind distilled --n 14 --dens 2 --beta 3 --g 0
+--kind distilled --n 14 --dens 2 --beta 3 --g 1
+--kind distilled --n 16 --dens 0.25 --beta 1 --g 0
+--kind distilled --n 16 --dens 0.25 --beta 1 --g 1
+--kind distilled --n 16 --dens 0.25 --beta 3 --g 0
+--kind distilled --n 16 --dens 0.25 --beta 3 --g 1
+--kind distilled --n 16 --dens 1 --beta 1 --g 0
+--kind distilled --n 16 --dens 1 --beta 1 --g 1
+--kind distilled --n 16 --dens 1 --beta 3 --g 0
+--kind distilled --n 16 --dens 1 --beta 3 --g 1
+--kind distilled --n 16 --dens 2 --beta 1 --g 0
+--kind distilled --n 16 --dens 2 --beta 1 --g 1
+--kind distilled --n 16 --dens 2 --beta 3 --g 0
+--kind distilled --n 16 --dens 2 --beta 3 --g 1
+--kind gfn_noenc --n 8 --dens 0.25 --beta 1 --g 0 --minutes 15
+--kind tb --n 8 --dens 0.25 --beta 1 --g 0 --minutes 15
+--kind gfn --n 8 --dens 0.25 --beta 1 --g 0 --minutes 15
+--kind gfn_noenc --n 8 --dens 0.25 --beta 3 --g 0 --minutes 15
+--kind tb --n 8 --dens 0.25 --beta 3 --g 0 --minutes 15
+--kind gfn --n 8 --dens 0.25 --beta 3 --g 0 --minutes 15
+--kind gfn_noenc --n 8 --dens 1 --beta 1 --g 0 --minutes 15
+--kind tb --n 8 --dens 1 --beta 1 --g 0 --minutes 15
+--kind gfn --n 8 --dens 1 --beta 1 --g 0 --minutes 15
+--kind gfn_noenc --n 8 --dens 1 --beta 3 --g 0 --minutes 15
+--kind tb --n 8 --dens 1 --beta 3 --g 0 --minutes 15
+--kind gfn --n 8 --dens 1 --beta 3 --g 0 --minutes 15
+--kind gfn_noenc --n 8 --dens 2 --beta 1 --g 0 --minutes 15
+--kind tb --n 8 --dens 2 --beta 1 --g 0 --minutes 15
+--kind gfn --n 8 --dens 2 --beta 1 --g 0 --minutes 15
+--kind gfn_noenc --n 8 --dens 2 --beta 3 --g 0 --minutes 15
+--kind tb --n 8 --dens 2 --beta 3 --g 0 --minutes 15
+--kind gfn --n 8 --dens 2 --beta 3 --g 0 --minutes 15
+--kind gfn_noenc --n 12 --dens 0.25 --beta 1 --g 0 --minutes 15
+--kind tb --n 12 --dens 0.25 --beta 1 --g 0 --minutes 15
+--kind gfn --n 12 --dens 0.25 --beta 1 --g 0 --minutes 15
+--kind gfn_noenc --n 12 --dens 0.25 --beta 3 --g 0 --minutes 15
+--kind tb --n 12 --dens 0.25 --beta 3 --g 0 --minutes 15
+--kind gfn --n 12 --dens 0.25 --beta 3 --g 0 --minutes 15
+--kind gfn_noenc --n 12 --dens 1 --beta 1 --g 0 --minutes 15
+--kind tb --n 12 --dens 1 --beta 1 --g 0 --minutes 15
+--kind gfn --n 12 --dens 1 --beta 1 --g 0 --minutes 15
+--kind gfn_noenc --n 12 --dens 1 --beta 3 --g 0 --minutes 15
+--kind tb --n 12 --dens 1 --beta 3 --g 0 --minutes 15
+--kind gfn --n 12 --dens 1 --beta 3 --g 0 --minutes 15
+--kind gfn_noenc --n 12 --dens 2 --beta 1 --g 0 --minutes 15
+--kind tb --n 12 --dens 2 --beta 1 --g 0 --minutes 15
+--kind gfn --n 12 --dens 2 --beta 1 --g 0 --minutes 15
+--kind gfn_noenc --n 12 --dens 2 --beta 3 --g 0 --minutes 15
+--kind tb --n 12 --dens 2 --beta 3 --g 0 --minutes 15
+--kind gfn --n 12 --dens 2 --beta 3 --g 0 --minutes 15
+--kind gfn_noenc --n 16 --dens 0.25 --beta 1 --g 0 --minutes 15
+--kind tb --n 16 --dens 0.25 --beta 1 --g 0 --minutes 15
+--kind gfn --n 16 --dens 0.25 --beta 1 --g 0 --minutes 15
+--kind gfn_noenc --n 16 --dens 0.25 --beta 3 --g 0 --minutes 15
+--kind tb --n 16 --dens 0.25 --beta 3 --g 0 --minutes 15
+--kind gfn --n 16 --dens 0.25 --beta 3 --g 0 --minutes 15
+--kind gfn_noenc --n 16 --dens 1 --beta 1 --g 0 --minutes 15
+--kind tb --n 16 --dens 1 --beta 1 --g 0 --minutes 15
+--kind gfn --n 16 --dens 1 --beta 1 --g 0 --minutes 15
+--kind gfn_noenc --n 16 --dens 1 --beta 3 --g 0 --minutes 15
+--kind tb --n 16 --dens 1 --beta 3 --g 0 --minutes 15
+--kind gfn --n 16 --dens 1 --beta 3 --g 0 --minutes 15
+--kind gfn_noenc --n 16 --dens 2 --beta 1 --g 0 --minutes 15
+--kind tb --n 16 --dens 2 --beta 1 --g 0 --minutes 15
+--kind gfn --n 16 --dens 2 --beta 1 --g 0 --minutes 15
+--kind gfn_noenc --n 16 --dens 2 --beta 3 --g 0 --minutes 15
+--kind tb --n 16 --dens 2 --beta 3 --g 0 --minutes 15
+--kind gfn --n 16 --dens 2 --beta 3 --g 0 --minutes 15

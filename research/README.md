@@ -1,3 +1,5 @@
+> **Note (v4.3.0rc1).** The analyses reported in the manuscript are in `pcj_gfn/` (see `../REPRODUCIBILITY.md`). The prototype described below is kept for the record and is superseded by them.
+
 # Experimental PCJ-HGTFlow research preview
 
 This directory is **not part of the stable `pcjigsaw` API**. It contains a constraint-aware graph-attention policy trained on synthetic contact graphs by **exact-flow distillation**. It is **not a fully trained trajectory-balance GFlowNet** and it has **not been calibrated against experimentally measured assembly orders**.

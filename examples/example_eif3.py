@@ -1,5 +1,6 @@
-"""Template: plug your own encoding into sj_prob.py."""
-from sj_prob import (TypedModel, seeded_F, merger_F, merger_support,
+"""Template for the probabilistic layer (pcjigsaw.prob). For counts and supports of your own complex from a table of
+interfaces, see examples/analyse/README.md and the command pcjigsaw-analyse."""
+from pcjigsaw.prob import (TypedModel, seeded_F, merger_F, merger_support,
                      calibrated_tree, prefix_contains, prob_event, n_eff,
                      plackett_luce, support_interval, rank_histories,
                      model_distribution)

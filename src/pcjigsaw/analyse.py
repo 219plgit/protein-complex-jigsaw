@@ -1,0 +1,962 @@
+"""Exact analysis of a user-supplied complex: ``pcjigsaw-analyse``.
+
+The accepted model is a list of interfaces (pairs of subunits), optional binding
+dependencies (``A>B``: A must be bound before B) and optional competitions
+(``A|B``: A and B cannot be in the same complex).  The module counts the allowed
+pathways under the two assembly modes of the manuscript and reports the support
+of named intermediates, the reason when an intermediate is excluded, and the
+effect of removing a subunit or an interface.
+
+* nucleated assembly: one subunit at a time is added to the subcomplex that
+  contains the nucleus; the added subunit must share an interface with it, its
+  dependencies must already be bound and none of its competitors may be present;
+* modular assembly: subcomplexes are built independently and joined in pairs; a
+  subcomplex is allowed when it is connected by interfaces, contains the
+  dependencies of each of its subunits and no pair of competitors.
+
+These are the definitions of ``pcjigsaw.flow.ExactSeedFlow`` and
+``ExactMergerFlow``; the tests check that the two implementations agree.  This
+one works on bit masks and reaches about 20 densely connected subunits.
+
+Counts are exact for the accepted model.  They are not measured frequencies of
+assembly pathways in the cell.
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import math
+import sys
+from dataclasses import dataclass, field
+from math import factorial
+
+__all__ = ["Model", "read_model", "analyse", "main"]
+
+
+# ----------------------------------------------------------------------------- model
+@dataclass
+class Model:
+    names: list                                   # subunits
+    interfaces: list                              # [(a, b)] names
+    dependencies: list = field(default_factory=list)   # [(before, after)]
+    competitions: list = field(default_factory=list)   # [(a, b)]
+    scores: dict = field(default_factory=dict)         # {frozenset((a, b)): raw score > 0}, e.g. atom pairs
+    abundance: dict = field(default_factory=dict)      # {name: abundance > 0}
+
+    def __post_init__(self):
+        seen = set()
+        for a, b in self.interfaces:
+            for x in (a, b):
+                if x not in self.names:
+                    raise ValueError(f"interface names an unknown subunit: {x!r}")
+            if a == b:
+                raise ValueError(f"an interface needs two different subunits: {a!r}")
+            seen.add(frozenset((a, b)))
+        self.interfaces = sorted(tuple(sorted(e)) for e in seen)
+        for kind, pairs in (("dependency", self.dependencies), ("competition", self.competitions)):
+            for a, b in pairs:
+                for x in (a, b):
+                    if x not in self.names:
+                        raise ValueError(f"{kind} names an unknown subunit: {x!r}")
+        if len(set(self.names)) != len(self.names):
+            raise ValueError("subunit names must be unique")
+
+    def without_interface(self, a, b):
+        e = tuple(sorted((a, b)))
+        return Model(list(self.names), [x for x in self.interfaces if x != e], list(self.dependencies),
+                     list(self.competitions), dict(self.scores), dict(self.abundance))
+
+    def without_subunits(self, gone):
+        """Removes subunits and, in turn, every subunit one of whose dependencies has been removed."""
+        gone = set(gone); blocked = set(); changed = True
+        while changed:
+            changed = False
+            for before, after in self.dependencies:
+                if before in gone | blocked and after not in gone | blocked:
+                    blocked.add(after); changed = True
+        out = gone | blocked; keep = [n for n in self.names if n not in out]
+        m = Model(keep, [e for e in self.interfaces if not set(e) & out],
+                  [d for d in self.dependencies if not set(d) & out],
+                  [c for c in self.competitions if not set(c) & out],
+                  {k: v for k, v in self.scores.items() if not set(k) & out},
+                  {k: v for k, v in self.abundance.items() if k not in out})
+        return m, sorted(blocked)
+
+
+def _pairs(items, sep, what):
+    out = []
+    for it in items or ():
+        if sep not in it:
+            raise ValueError(f"{what} must be written A{sep}B, got {it!r}")
+        a, b = (x.strip() for x in it.split(sep, 1)); out.append((a, b))
+    return out
+
+
+def read_model(interactions, proteins=None, columns=("protein_a", "protein_b"), score_column=None,
+               dependencies=(), competitions=(), abundance_column=None):
+    """Reads an interactions table (CSV with two name columns; rows marked ``refused`` by pcjigsaw-extract are skipped)."""
+    names = []; inter = []; scores = {}; abundance = {}
+    if proteins:
+        with open(proteins, newline="") as fh:
+            for r in csv.DictReader(fh):
+                n = (r.get("name") or "").strip()
+                if n and n not in names:
+                    names.append(n)
+                    if abundance_column and r.get(abundance_column, "") not in ("", None):
+                        abundance[n] = float(r[abundance_column])
+    with open(interactions, newline="") as fh:
+        rd = csv.DictReader(fh)
+        for c in columns:
+            if c not in (rd.fieldnames or ()):
+                raise ValueError(f"column {c!r} not found in {interactions}; columns are {rd.fieldnames}")
+        if score_column and score_column not in rd.fieldnames:
+            raise ValueError(f"score column {score_column!r} not found in {interactions}")
+        for r in rd:
+            if str(r.get("refused", "")).strip().lower() == "true":
+                continue
+            a, b = r[columns[0]].strip(), r[columns[1]].strip()
+            if not a or not b:
+                continue
+            for x in (a, b):
+                if x not in names:
+                    if proteins:
+                        raise ValueError(f"{x!r} is in {interactions} but not in {proteins}")
+                    names.append(x)
+            inter.append((a, b))
+            if score_column and r.get(score_column, "") not in ("", None):
+                scores[frozenset((a, b))] = float(r[score_column])
+    return Model(names, inter, list(dependencies), list(competitions), scores, abundance)
+
+
+# ----------------------------------------------------------------------------- engine
+class _Engine:
+    def __init__(self, model: Model, scale: float = 1.0):
+        self.m = model; self.n = n = len(model.names); self.idx = {x: i for i, x in enumerate(model.names)}
+        self.full = (1 << n) - 1
+        self.nb = [0] * n
+        for a, b in model.interfaces:
+            i, j = self.idx[a], self.idx[b]; self.nb[i] |= 1 << j; self.nb[j] |= 1 << i
+        self.req = [0] * n
+        for before, after in model.dependencies:
+            self.req[self.idx[after]] |= 1 << self.idx[before]
+        self.comp = [0] * n
+        for a, b in model.competitions:
+            i, j = self.idx[a], self.idx[b]; self.comp[i] |= 1 << j; self.comp[j] |= 1 << i
+        # standardised interface scores, as in the manuscript: log(1 + score), z-score, limited to +-1.5
+        self.w = {}; self.scale = scale
+        if model.scores:
+            vals = [math.log1p(model.scores[frozenset(e)]) for e in model.interfaces if frozenset(e) in model.scores]
+            if len(vals) != len(model.interfaces):
+                raise ValueError("a score is missing for some interfaces")
+            mean = sum(vals) / len(vals); sd = max((sum((v - mean) ** 2 for v in vals) / len(vals)) ** 0.5, 1.0)
+            for (a, b), v in zip(model.interfaces, vals):
+                self.w[(self.idx[a], self.idx[b])] = max(-1.5, min(1.5, (v - mean) / sd))
+        self.CNT = [[0] * n for _ in range(n)]; self.Wm = [[0.0] * n for _ in range(n)]
+        for a, b in model.interfaces:
+            i, j = self.idx[a], self.idx[b]; self.CNT[i][j] = self.CNT[j][i] = 1
+        for (i, j), v in self.w.items(): self.Wm[i][j] = self.Wm[j][i] = v
+        self.unit_names = list(model.names); self.weighted = bool(self.w)
+        self._mod = None
+
+    def coarse(self, units):
+        """The same model with each group of subunits in ``units`` (bit masks, disjoint, covering all subunits) as one
+        unit.  Interfaces between two units are counted and their scores summed, so that the join weight of the
+        manuscript is unchanged; a unit depends on (competes with) another when one of its subunits does."""
+        c = object.__new__(_Engine); k = len(units); c.m = self.m; c.n = k; c.full = (1 << k) - 1; c.scale = self.scale
+        c.w = self.w; c.weighted = self.weighted; c._mod = None; c.idx = {}
+        c.unit_names = [" + ".join(self.names(u)) for u in units]
+        c.nb = [0] * k; c.req = [0] * k; c.comp = [0] * k; c.CNT = [[0] * k for _ in range(k)]; c.Wm = [[0.0] * k for _ in range(k)]
+        of = {}
+        for a, u in enumerate(units):
+            x = u
+            while x:
+                q = x & -x; x -= q; of[q.bit_length() - 1] = a
+        for i in range(self.n):
+            for j in range(i + 1, self.n):
+                a, b = of[i], of[j]
+                if a == b: continue
+                if self.CNT[i][j]:
+                    c.CNT[a][b] += self.CNT[i][j]; c.CNT[b][a] += self.CNT[i][j]; c.Wm[a][b] += self.Wm[i][j]; c.Wm[b][a] += self.Wm[i][j]
+                    c.nb[a] |= 1 << b; c.nb[b] |= 1 << a
+        for i in range(self.n):
+            x = self.req[i]
+            while x:
+                q = x & -x; x -= q; j = q.bit_length() - 1
+                if of[i] != of[j]: c.req[of[i]] |= 1 << of[j]
+            x = self.comp[i]
+            while x:
+                q = x & -x; x -= q; j = q.bit_length() - 1
+                if of[i] != of[j]: c.comp[of[i]] |= 1 << of[j]
+        return c
+
+    def mask(self, names):
+        return sum(1 << self.idx[x] for x in names)
+
+    def names(self, mask):
+        return [self.m.names[i] for i in range(self.n) if mask >> i & 1]
+
+    def connected(self, m):
+        if not m: return False
+        found = m & -m; todo = found
+        while todo:
+            q = todo & -todo; todo -= q
+            nx = self.nb[q.bit_length() - 1] & m & ~found
+            found |= nx; todo |= nx
+        return found == m
+
+    def components(self, m):
+        out = []
+        while m:
+            found = m & -m; todo = found
+            while todo:
+                q = todo & -todo; todo -= q
+                nx = self.nb[q.bit_length() - 1] & m & ~found
+                found |= nx; todo |= nx
+            out.append(found); m &= ~found
+        return out
+
+    def loops(self):
+        return len(self.m.interfaces) - self.n + len(self.components(self.full))
+
+    # ---- why a set of subunits is not an allowed subcomplex (None when it is)
+    def invalid_reason(self, m):
+        if m & (m - 1) == 0: return None
+        x = m
+        while x:
+            q = x & -x; x -= q; i = q.bit_length() - 1
+            if self.comp[i] & m:
+                j = (self.comp[i] & m).bit_length() - 1
+                return f"{self.m.names[i]} and {self.m.names[j]} compete and cannot be in the same complex"
+        x = m
+        while x:
+            q = x & -x; x -= q; i = q.bit_length() - 1
+            miss = self.req[i] & ~m
+            if miss:
+                return (f"{self.m.names[i]} is present without {' and '.join(self.names(miss))}, "
+                        f"which must be bound before it")
+        if not self.connected(m):
+            parts = [" + ".join(self.names(c)) for c in self.components(m)]
+            return "no interface connects " + " to ".join(f"[{p}]" for p in parts)
+        return None
+
+    # ---- nucleated assembly ----------------------------------------------------------
+    def nucleated(self, nucleus):
+        s0 = 1 << self.idx[nucleus]; n = self.n; full = self.full; nb, req, comp = self.nb, self.req, self.comp
+        # states reachable from the nucleus, by size
+        layers = [{s0}]; nxt = {}
+        while layers[-1]:
+            new = set()
+            for s in layers[-1]:
+                moves = []
+                free = full & ~s
+                while free:
+                    q = free & -free; free -= q; u = q.bit_length() - 1
+                    if nb[u] & s and not req[u] & ~s and not comp[u] & s:
+                        moves.append(s | q)
+                nxt[s] = moves; new.update(moves)
+            layers.append(new)
+        states = [s for layer in layers for s in layer]
+        down = {}                                           # completions of the complex from a state
+        for s in reversed(states):
+            down[s] = 1 if s == full else sum(down[t] for t in nxt[s])
+        up = {s0: 1}                                        # ways of reaching a state from the nucleus
+        for s in states:
+            for t in nxt[s]:
+                up[t] = up.get(t, 0) + up[s]
+        return dict(s0=s0, states=states, nxt=nxt, down=down, up=up, total=down[s0])
+
+    def nucleated_weighted(self, nuc, ab):
+        """Sequential availability: the next subunit is drawn among those that can be added (and lead to the complete
+        complex) in proportion to its abundance.  Returns state probabilities and the effective number of orders."""
+        down, nxt = nuc["down"], nuc["nxt"]; prob = {nuc["s0"]: 1.0}; H = {}
+        if not nuc["total"]: return {}, float("nan")
+        for s in nuc["states"]:
+            if s not in prob or not down[s]: continue
+            good = [t for t in nxt[s] if down[t]]
+            tot = sum(ab[(t ^ s).bit_length() - 1] for t in good)
+            for t in good:
+                prob[t] = prob.get(t, 0.0) + prob[s] * ab[(t ^ s).bit_length() - 1] / tot
+        for s in reversed(nuc["states"]):
+            if not down[s]: continue
+            good = [t for t in nxt[s] if down[t]]; h = 0.0
+            if good:
+                tot = sum(ab[(t ^ s).bit_length() - 1] for t in good)
+                for t in good:
+                    p = ab[(t ^ s).bit_length() - 1] / tot; h += p * (-math.log(p) + H[t])
+            H[s] = h
+        return prob, math.exp(H[nuc["s0"]])
+
+    # ---- modular assembly ------------------------------------------------------------
+    def modular(self):
+        if self._mod is not None: return self._mod
+        n = self.n; N = 1 << n; nb, req, comp = self.nb, self.req, self.comp
+        if n > 22:
+            raise ValueError(f"{n} subunits: the exact modular calculation in this command is limited to 22")
+        valid = bytearray(N); EC = [0] * N; EW = [0.0] * N; weighted = self.weighted; W = self.Wm; C = self.CNT
+        multi = any(v > 1 for row in C for v in row)
+        for m in range(1, N):
+            low = m & -m; i = low.bit_length() - 1; rest = m ^ low
+            x = nb[i] & rest
+            if not multi: EC[m] = EC[rest] + bin(x).count("1")
+            if weighted or multi:
+                w = 0.0; cc = 0
+                while x:
+                    q = x & -x; x -= q; j = q.bit_length() - 1; w += W[i][j]; cc += C[i][j]
+                EW[m] = EW[rest] + w
+                if multi: EC[m] = EC[rest] + cc
+            if rest == 0: valid[m] = 1; continue
+            found = low; todo = low; ok = True
+            while todo:
+                q = todo & -todo; todo -= q
+                nx = nb[q.bit_length() - 1] & m & ~found
+                found |= nx; todo |= nx
+            if found != m: continue
+            x = m
+            while x:
+                q = x & -x; x -= q; u = q.bit_length() - 1
+                if req[u] & ~m or comp[u] & m: ok = False; break
+            valid[m] = ok
+        order = sorted((m for m in range(1, N) if valid[m]), key=lambda m: bin(m).count("1"))
+        F = {}; Z = {}; Hn = {}; scale = self.scale
+        for m in order:
+            if m & (m - 1) == 0:
+                F[m] = 1; Z[m] = 1.0; Hn[m] = 0.0; continue
+            anchor = m & -m; rest = m ^ anchor; sub = rest; tot = 0; terms = []
+            while True:
+                a = sub | anchor; b = m ^ a
+                if b and valid[a] and valid[b]:
+                    c = EC[m] - EC[a] - EC[b]
+                    if c:
+                        fa, fb = F[a], F[b]
+                        if fa and fb:
+                            tot += fa * fb
+                            if weighted:
+                                terms.append((math.exp(scale * (EW[m] - EW[a] - EW[b]) / c * math.log1p(c)) * Z[a] * Z[b], a, b))
+                if sub == 0: break
+                sub = (sub - 1) & rest
+            F[m] = tot
+            if weighted:
+                z = sum(t[0] for t in terms); Z[m] = z; h = 0.0
+                for t, a, b in terms:
+                    p = t / z
+                    if p > 0: h += p * (-math.log(p) + Hn[a] + Hn[b])
+                Hn[m] = h
+        self._mod = dict(valid=valid, EC=EC, EW=EW, F=F, Z=Z, H=Hn, order=order, weighted=weighted)
+        return self._mod
+
+    def modular_support(self, ev):
+        """Number (and, with scores, weighted share) of the trees of the complete complex that contain subcomplex ev."""
+        md = self.modular(); valid, EC, EW, F, Z = md["valid"], md["EC"], md["EW"], md["F"], md["Z"]
+        full = self.full; weighted = md["weighted"]; scale = self.scale
+        if not valid[ev] or not F.get(ev) or not F.get(full): return 0, 0.0
+        G = {ev: F[ev]}; GZ = {ev: Z[ev] if weighted else 0.0}
+        for m in md["order"]:
+            if m == ev or m & ev != ev or bin(m).count("1") <= bin(ev).count("1"): continue
+            anchor = m & -m; rest = m ^ anchor; sub = rest; tot = 0; zt = 0.0
+            while True:
+                a = sub | anchor; b = m ^ a
+                if b and valid[a] and valid[b]:
+                    if a & ev == ev: inner, outer = a, b
+                    elif b & ev == ev: inner, outer = b, a
+                    else: inner = None
+                    if inner is not None and inner in G and G[inner] and F[outer]:
+                        c = EC[m] - EC[a] - EC[b]
+                        if c:
+                            tot += G[inner] * F[outer]
+                            if weighted:
+                                zt += math.exp(scale * (EW[m] - EW[a] - EW[b]) / c * math.log1p(c)) * GZ[inner] * Z[outer]
+                if sub == 0: break
+                sub = (sub - 1) & rest
+            if tot: G[m] = tot; GZ[m] = zt
+        return G.get(full, 0), (GZ.get(full, 0.0) / Z[full] if weighted and Z[full] else float("nan"))
+
+    def bottlenecks(self, top=5):
+        """The support of every allowed subcomplex in one pass, the best-supported subcomplex of each size, and the last join."""
+        md = self.modular(); valid, EC, EW, F, Z = md["valid"], md["EC"], md["EW"], md["F"], md["Z"]
+        full = self.full; weighted = md["weighted"]; scale = self.scale
+        if not F.get(full): return None
+        Oc = {full: 1}; Ow = {full: 1.0}; last = []           # trees (and weight) of everything outside a subcomplex
+        for m in reversed(md["order"]):
+            if m & (m - 1) == 0 or m not in Oc: continue
+            oc = Oc[m]; ow = Ow.get(m, 0.0); anchor = m & -m; rest = m ^ anchor; sub = rest
+            while True:
+                a = sub | anchor; b = m ^ a
+                if b and valid[a] and valid[b] and F[a] and F[b]:
+                    c = EC[m] - EC[a] - EC[b]
+                    if c:
+                        Oc[a] = Oc.get(a, 0) + oc * F[b]; Oc[b] = Oc.get(b, 0) + oc * F[a]; wj = 0.0
+                        if weighted:
+                            wj = math.exp(scale * (EW[m] - EW[a] - EW[b]) / c * math.log1p(c))
+                            Ow[a] = Ow.get(a, 0.0) + ow * wj * Z[b]; Ow[b] = Ow.get(b, 0.0) + ow * wj * Z[a]
+                        if m == full: last.append((a, b, F[a] * F[b], wj * Z[a] * Z[b] if weighted else 0.0))
+                if sub == 0: break
+                sub = (sub - 1) & rest
+        tot = F[full]; zt = Z[full] if weighted else 0.0; best = {}
+        for m, oc in Oc.items():
+            k = bin(m).count("1")
+            if k < 2 or m == full: continue
+            sc = oc * F[m] / tot; sw = Ow[m] * Z[m] / zt if weighted else None; key = sw if weighted else sc
+            if k not in best or key > best[k][0]: best[k] = (key, m, sc, sw)
+        prof = []
+        for k in sorted(best):
+            _, m, sc, sw = best[k]; r = dict(size=k, subunits=self.names(m), support=sc)
+            if weighted: r["support_with_scores"] = sw
+            prof.append(r)
+        key = (lambda r: r[3]) if weighted else (lambda r: r[2]); norm = zt if weighted else tot
+        last.sort(key=key, reverse=True); p = [key(r) / norm for r in last]
+        single = sum(q for q, r in zip(p, last) if r[0] & (r[0] - 1) == 0 or r[1] & (r[1] - 1) == 0)
+        lj = dict(possible_last_joins=len(last), adds_one_subunit=single, effective_number=math.exp(-sum(q * math.log(q) for q in p if q > 0)), most_likely=[])
+        for q, (a, b, cnt, _) in list(zip(p, last))[:top]:
+            r = dict(part_1=self.names(a), part_2=self.names(b), share_of_trees=cnt / tot)
+            if weighted: r["probability_with_scores"] = q
+            lj["most_likely"].append(r)
+        return dict(best_supported_by_size=prof, last_join=lj)
+
+
+# ----------------------------------------------------------------------------- analysis
+def _why_nucleated(eng, nuc, nucleus, ev):
+    names = eng.m.names
+    if not ev >> eng.idx[nucleus] & 1:
+        return f"it does not contain the nucleus {nucleus}; in nucleated assembly every intermediate contains the nucleus"
+    r = eng.invalid_reason(ev)
+    if r: return r
+    if ev not in nuc["up"]:
+        # the largest reachable part of it, and what blocks the next subunit
+        best = max((s for s in nuc["up"] if s & ~ev == 0), key=lambda s: bin(s).count("1"))
+        rest = eng.names(ev & ~best); why = []
+        for u in rest:
+            i = eng.idx[u]
+            if not eng.nb[i] & best: why.append(f"{u} has no interface with it")
+            elif eng.req[i] & ~best: why.append(f"{u} needs {' and '.join(eng.names(eng.req[i] & ~best))} first")
+            elif eng.comp[i] & best: why.append(f"{u} competes with {' and '.join(eng.names(eng.comp[i] & best))}")
+        return f"it cannot be reached one subunit at a time: after [{' + '.join(eng.names(best))}], " + "; ".join(why)
+    if not nuc["down"][ev]:
+        return "it can form, but the complete complex cannot be completed from it"
+    return None
+
+
+def _why_modular(eng, ev):
+    r = eng.invalid_reason(ev)
+    if r: return r
+    md = eng.modular()
+    if not md["F"].get(ev): return "its subunits cannot be joined in any order that respects the accepted model"
+    if not md["F"].get(eng.full): return "the complete complex itself has no assembly tree"
+    return "it can form, but no assembly tree of the complete complex contains it"
+
+
+def _complex_problem(eng):
+    r = eng.invalid_reason(eng.full)
+    return r
+
+
+def analyse(model: Model, nucleus=None, intermediates=(), remove_each_interface=False, unavailable=(), scale=1.0, modules=(), bottlenecks=False):
+    """Returns a dictionary with the counts, supports and explanations; see ``pcjigsaw-analyse --help``."""
+    if unavailable:
+        for u in unavailable:
+            if u not in model.names: raise ValueError(f"unknown subunit: {u!r}")
+        reduced, blocked = model.without_subunits(unavailable)
+        wt = analyse(model, nucleus if nucleus not in unavailable else None, scale=scale)
+        out = dict(perturbation=dict(unavailable=sorted(unavailable), blocked_by_dependencies=blocked,
+                                     complete_complex_can_form=False, before=wt["summary"]))
+        if nucleus in set(unavailable) | set(blocked):
+            out["perturbation"]["note"] = f"the nucleus {nucleus} is not available"; nucleus = None
+        if len(reduced.names) >= 1:
+            eng = _Engine(reduced, scale); comps = sorted(eng.components(eng.full), key=lambda c: -bin(c).count("1"))
+            out["perturbation"]["remaining_subunits"] = list(reduced.names)
+            out["perturbation"]["connected_groups_of_the_rest"] = [eng.names(c) for c in comps]
+            if nucleus:
+                nuc = eng.nucleated(nucleus); best = max(nuc["up"], key=lambda s: bin(s).count("1"))
+                out["perturbation"]["largest_complex_from_nucleus"] = eng.names(best)
+                out["perturbation"]["not_incorporated"] = sorted(set(model.names) - set(eng.names(best)) - set(unavailable))
+                out["perturbation"]["orders_building_the_rest"] = nuc["total"]
+            if eng.n <= 22:
+                out["perturbation"]["trees_building_the_rest"] = eng.modular()["F"].get(eng.full, 0)
+        return out
+
+    if nucleus is not None and nucleus not in model.names: raise ValueError(f"unknown nucleus: {nucleus!r}")
+    eng = _Engine(model, scale); n = eng.n; loops = eng.loops()
+    out = dict(summary=dict(subunits=n, interfaces=len(model.interfaces), independent_loops=loops,
+                            binding_dependencies=len(model.dependencies), competitions=len(model.competitions)))
+    problem = _complex_problem(eng)
+    if problem: out["summary"]["complete_complex"] = "cannot form: " + problem
+    nuc = None
+    if nucleus is not None:
+        nuc = eng.nucleated(nucleus)
+        out["nucleated"] = dict(nucleus=nucleus, allowed_binding_orders=nuc["total"], conceivable_binding_orders=factorial(n - 1))
+        if model.abundance:
+            if set(model.abundance) != set(model.names): raise ValueError("an abundance is needed for every subunit")
+            ab = [model.abundance[x] for x in model.names]
+            if min(ab) <= 0: raise ValueError("abundances must be positive")
+            prob, neff = eng.nucleated_weighted(nuc, ab); nuc["prob"] = prob
+            out["nucleated"]["effective_number_of_orders_with_abundance"] = neff
+    if modules:
+        out["modules"] = _with_modules(eng, modules, intermediates); n_units = out["modules"]["units"]
+        if n > 22:                       # only the two-level calculation is possible
+            out["modular"] = dict(note=f"{n} subunits: the unrestricted modular calculation is beyond the limit of this command (22); "
+                                       f"see 'modules' for the calculation with the accepted modules as units")
+            return out
+        out["modules"]["share_of_all_trees"] = None
+    md = eng.modular() if n <= 22 else None
+    if md:
+        trees = md["F"].get(eng.full, 0)
+        out["modular"] = dict(assembly_trees=trees, allowed_subcomplexes=sum(1 for m in md["order"] if md["F"][m]))
+        if md["weighted"] and trees:
+            out["modular"]["log_Z_with_scores"] = math.log(md["Z"][eng.full])
+            out["modular"]["effective_number_of_trees_with_scores"] = math.exp(md["H"][eng.full])
+        if loops == 0 and trees > 1:
+            out["modular"]["note"] = ("the interface network has no loop: interface scores cannot make one assembly tree "
+                                      "more likely than another (Supplementary Proposition S5)")
+    else:
+        out["modular"] = dict(note=f"{n} subunits: beyond the limit of the exact modular calculation in this command (22)")
+    if modules and md:
+        tot = md["F"].get(eng.full, 0); mo = out["modules"]
+        mo["share_of_all_trees"] = (mo["trees_with_every_module_built_as_a_block"] / tot) if tot else float("nan")
+        if md["weighted"] and tot and mo.get("log_Z_with_scores") is not None:
+            mo["probability_with_scores"] = math.exp(mo["log_Z_with_scores"] - math.log(md["Z"][eng.full]))
+    if modules:
+        if not md: raise ValueError("modules need the exact modular calculation (at most 22 subunits or units)")
+    res = []
+    for names in intermediates:
+        for x in names:
+            if x not in model.names: raise ValueError(f"unknown subunit in intermediate: {x!r}")
+        ev = eng.mask(names); r = dict(subunits=list(names))
+        if nuc is not None:
+            k = nuc["up"].get(ev, 0) * nuc["down"].get(ev, 0) if ev >> eng.idx[nucleus] & 1 else 0
+            r["nucleated"] = dict(orders_through_it=k, of=nuc["total"], support=(k / nuc["total"] if nuc["total"] else float("nan")))
+            if "prob" in nuc: r["nucleated"]["support_with_abundance"] = nuc["prob"].get(ev, 0.0)
+            if k == 0: r["nucleated"]["excluded_because"] = _why_nucleated(eng, nuc, nucleus, ev) or "the complete complex has no allowed binding order"
+        if md:
+            g, gw = eng.modular_support(ev); tot = md["F"].get(eng.full, 0)
+            r["modular"] = dict(trees_containing_it=g, of=tot, support=(g / tot if tot else float("nan")))
+            if md["weighted"] and tot: r["modular"]["support_with_scores"] = gw
+            if g == 0: r["modular"]["excluded_because"] = _why_modular(eng, ev)
+        res.append(r)
+    if res: out["intermediates"] = res
+    if remove_each_interface:
+        rows = []
+        for a, b in model.interfaces:
+            e2 = _Engine(model.without_interface(a, b), scale); row = dict(interface=[a, b])
+            if nucleus is not None: row["allowed_binding_orders"] = e2.nucleated(nucleus)["total"]
+            if n <= 22: row["assembly_trees"] = e2.modular()["F"].get(e2.full, 0)
+            row["complete_complex_still_forms"] = bool(row.get("assembly_trees", row.get("allowed_binding_orders", 0)))
+            rows.append(row)
+        out["each_interface_removed"] = rows
+    if bottlenecks:
+        out["bottlenecks"] = _bottlenecks(model, eng, md, scale); out["bottlenecks"]["all_subunits"] = list(model.names)
+    return out
+
+
+class _FastSupport:
+    """The exact modular recursion with the joins listed once, so that it can be repeated quickly for other interface scores.
+    ``supports(w)`` gives, for standardised interface scores ``w`` (one per interface, in the order of the model), the
+    weighted support of each subcomplex in ``masks``.  A subcomplex is on a tree exactly when no subcomplex of the tree
+    overlaps it partly, so its trees are obtained by leaving out the partly overlapping subcomplexes."""
+
+    def __init__(self, eng, masks, max_joins=30_000_000):
+        import numpy as np
+        self.np = np; md = eng.modular(); valid, EC = md["valid"], md["EC"]; order = md["order"]; self.scale = eng.scale
+        pos = {m: k for k, m in enumerate(order)}; ns = len(order); edges = [(eng.idx[a], eng.idx[b]) for a, b in eng.m.interfaces]
+        P = np.zeros((ns, len(edges)))
+        for e, (a, b) in enumerate(edges):
+            bits = (1 << a) | (1 << b)
+            for k, m in enumerate(order):
+                if m & bits == bits: P[k, e] = 1.0
+        allow = np.ones((ns, 1 + len(masks)))
+        for q, h in enumerate(masks):
+            for k, m in enumerate(order):
+                x = m & h
+                if x and x != h and x != m: allow[k, 1 + q] = 0.0
+        self.P, self.allow, self.full = P, allow, pos[eng.full]; self.levels = []; total = 0
+        size = [bin(m).count("1") for m in order]; start = 0
+        while start < ns:
+            end = start
+            while end < ns and size[end] == size[start]: end += 1
+            if size[start] > 1:
+                im = []; ia = []; ib = []; cc = []; first = []
+                for k in range(start, end):
+                    m = order[k]; first.append(len(im)); anchor = m & -m; rest = m ^ anchor; sub = rest
+                    while True:
+                        a = sub | anchor; b = m ^ a
+                        if b and valid[a] and valid[b]:
+                            c = EC[m] - EC[a] - EC[b]
+                            if c: im.append(k); ia.append(pos[a]); ib.append(pos[b]); cc.append(c)
+                        if sub == 0: break
+                        sub = (sub - 1) & rest
+                total += len(im)
+                if total > max_joins: raise ValueError("too many possible joins for the sensitivity analysis of this complex")
+                c = np.array(cc, float); has = np.array([first[r] < (first[r + 1] if r + 1 < len(first) else len(im)) for r in range(len(first))])
+                self.levels.append((start, end, np.array(im, np.int64), np.array(ia, np.int64), np.array(ib, np.int64), np.log1p(c) / c if len(cc) else c,
+                                    np.array(first, np.int64), has))
+            start = end
+        self.ns = ns; self.single = [k for k in range(ns) if size[k] == 1]; self.joins = total
+
+    def supports(self, w):
+        np = self.np; ew = self.P @ np.asarray(w, float); Z = np.zeros((self.ns, self.allow.shape[1])); Z[self.single] = 1.0
+        for start, end, im, ia, ib, coef, first, has in self.levels:
+            if not len(im): continue
+            term = np.exp(self.scale * (ew[im] - ew[ia] - ew[ib]) * coef)[:, None] * Z[ia] * Z[ib]
+            tot = np.zeros((end - start, Z.shape[1])); tot[has] = np.add.reduceat(term, first[has], axis=0)
+            Z[start:end] = tot * self.allow[start:end]
+        z = Z[self.full]
+        return [float(v / z[0]) if z[0] > 0 else 0.0 for v in z[1:]]
+
+
+def sensitivity(model: Model, computational, intermediates, steps=6, scale=1.0, seed=0, search=None):
+    """How far conclusions hold when the interface scores are uncertain, separately for two sources of evidence.
+
+    Every experimental interface may have any score within a fraction gamma of its declared score, every computational-only
+    interface any score within a fraction rho.  For each (rho, gamma) on a grid from 0 to 1 the lowest and the highest support
+    of each intermediate are searched; with two or more intermediates the same is done for the difference between the supports
+    of the first two.  With at most ten interfaces every corner of the range is tried (``search="corners"``); with more, the
+    search starts from the corner chosen one score at a time and from corners drawn at random (``search="guided"``).  Both are
+    followed by a refinement inside the range, one score at a time."""
+    import itertools, random
+    if not model.scores: raise ValueError("the sensitivity analysis needs interface scores (--score-column)")
+    if len(model.names) > 16: raise ValueError("the sensitivity analysis is for complexes of at most 16 subunits")
+    if not intermediates: raise ValueError("the sensitivity analysis needs at least one --intermediate")
+    edges = list(model.interfaces); ne = len(edges)
+    comp = {tuple(sorted(e)) for e in computational}
+    for e in comp:
+        if e not in edges: raise ValueError(f"computational interface not in the model: {e[0]}+{e[1]}")
+    is_comp = [e in comp for e in edges]; eng = _Engine(model, scale); base = [model.scores[frozenset(e)] for e in edges]
+    for names in intermediates:
+        for x in names:
+            if x not in model.names: raise ValueError(f"unknown subunit in intermediate: {x!r}")
+    if not eng.modular()["F"].get(eng.full): raise ValueError("the complete complex cannot form in this model, so there is no support to vary")
+    masks = [eng.mask(x) for x in intermediates]; nt = len(masks); fast = _FastSupport(eng, masks); cache = {}; calls = [0]
+
+    def supports(x):
+        key = tuple(round(v, 9) for v in x)
+        if key not in cache:
+            vals = [math.log1p(s * v) for s, v in zip(base, x)]; mean = sum(vals) / ne      # standardised as in the engine
+            sd = max((sum((v - mean) ** 2 for v in vals) / ne) ** 0.5, 1.0)
+            cache[key] = fast.supports([max(-1.5, min(1.5, (v - mean) / sd)) for v in vals]); calls[0] += 1
+        return cache[key]
+
+    declared = supports([1.0] * ne)
+    funcs = [(lambda v, k=k: v[k]) for k in range(nt)] + ([lambda v: v[0] - v[1]] if nt > 1 else [])
+    grid = [round(i / (steps - 1), 6) for i in range(steps)]; rng = random.Random(seed)
+    search = search or ("corners" if ne <= 10 else "guided")
+    picks = list(itertools.product((0, 1), repeat=ne)) if search == "corners" else [tuple(rng.randint(0, 1) for _ in edges) for _ in range(32)]
+    lower = [[[0.0] * steps for _ in range(steps)] for _ in funcs]; upper = [[[0.0] * steps for _ in range(steps)] for _ in funcs]
+    at_corners = True; found = {}
+    for gi, gam in enumerate(grid):
+        for ri, rho in enumerate(grid):
+            if rho == 0 and gam == 0:
+                for k, fn in enumerate(funcs):
+                    lower[k][gi][ri] = upper[k][gi][ri] = fn(declared)
+                    found[(k, 1, 0, 0)] = (fn(declared), [1.0] * ne); found[(k, -1, 0, 0)] = (-fn(declared), [1.0] * ne)
+                continue
+            same = (gi, ri - 1) if ri and not any(is_comp) else (gi - 1, ri) if gi and all(is_comp) else None
+            if same:                            # one source only: the other uncertainty changes nothing
+                for k in range(len(funcs)):
+                    lower[k][gi][ri] = lower[k][same[0]][same[1]]; upper[k][gi][ri] = upper[k][same[0]][same[1]]
+                    for sign in (1, -1): found[(k, sign, gi, ri)] = found[(k, sign) + same]
+                continue
+            cache.clear()
+            lo = [1 - (rho if c else gam) for c in is_comp]; hi = [1 + (rho if c else gam) for c in is_comp]
+            free = [i for i in range(ne) if hi[i] > lo[i]]
+            vals = [(supports([h if b else l for b, l, h in zip(p, lo, hi)]), p) for p in picks]
+            if search != "corners":             # each score alone at its lowest and highest value, the others as declared
+                ends = {}
+                for i in free:
+                    y = [1.0] * ne; y[i] = lo[i]; a = supports(y); y[i] = hi[i]; ends[i] = (a, supports(y))
+            for k, fn in enumerate(funcs):
+                for sign, store in ((1, lower), (-1, upper)):
+                    best, p = min(((sign * fn(v), p) for v, p in vals), key=lambda r: r[0])
+                    x = [h if b else l for b, l, h in zip(p, lo, hi)]
+                    if search != "corners":
+                        y = [1.0] * ne
+                        for i in free: y[i] = lo[i] if sign * fn(ends[i][0]) <= sign * fn(ends[i][1]) else hi[i]
+                        val = sign * fn(supports(y))
+                        if val < best: best, x = val, y
+                        for _ in range(3):                          # corners next to it, one score at a time
+                            moved = False
+                            for i in free:
+                                y = list(x); y[i] = hi[i] if x[i] == lo[i] else lo[i]; val = sign * fn(supports(y))
+                                if val < best - 1e-12: best, x, moved = val, y, True
+                            if not moved: break
+                    corner = best
+                    for prev in ((gi - 1, ri), (gi, ri - 1)):       # the extreme of a narrower range lies in this range too
+                        if (k, sign) + prev in found:
+                            val, y = found[(k, sign) + prev]
+                            if val < best - 1e-12: best, x = val, list(y)
+                    starts = [(best, x)]
+                    if search == "corners":                         # also refine from the next two corners
+                        for val, p2 in sorted(((sign * fn(v), p2) for v, p2 in vals), key=lambda r: r[0])[1:3]:
+                            starts.append((val, [h if b else l for b, l, h in zip(p2, lo, hi)]))
+                    for val0, x0 in starts:
+                        for _ in range(3 if search == "corners" else 2):   # refinement inside the range, one score at a time
+                            for i in free:
+                                for q in (range(9) if search == "corners" else range(1, 8)):
+                                    y = list(x0); y[i] = lo[i] + q / 8 * (hi[i] - lo[i]); val = sign * fn(supports(y))
+                                    if val < val0 - 1e-12: val0, x0 = val, y
+                        if val0 < best - 1e-12: best, x = val0, x0
+                    if best < corner - 1e-6: at_corners = False
+                    found[(k, sign, gi, ri)] = (best, x); store[k][gi][ri] = sign * best
+    how = ("every corner of the range, then a refinement inside it from the three best corners" if search == "corners" else
+           "the corner chosen one score at a time and 32 corners drawn at random, then a refinement inside the range")
+    out = dict(grid=grid, subunits_limit=16, experimental_interfaces=[list(e) for e, c in zip(edges, is_comp) if not c],
+               computational_interfaces=[list(e) for e, c in zip(edges, is_comp) if c], search=how, extremes_at_corners=at_corners,
+               possible_joins=fast.joins, exact_calculations=calls[0], intermediates=[])
+    for k, names in enumerate(intermediates):
+        out["intermediates"].append(dict(subunits=list(names), support_with_scores=declared[k], lower=lower[k], upper=upper[k]))
+    if nt > 1:
+        hold = declared[0] >= declared[1]
+        lo_d = lower[nt] if hold else [[-v for v in row] for row in upper[nt]]      # the declared order, whichever it is
+        first, second = (intermediates[0], intermediates[1]) if hold else (intermediates[1], intermediates[0])
+        frontier = []
+        for ri, rho in enumerate(grid):
+            ok = [grid[gi] for gi in range(steps) if all(lo_d[g2][ri] > 0 for g2 in range(gi + 1))]
+            frontier.append(dict(rho=rho, largest_gamma=max(ok) if ok else None))
+        out["comparison"] = dict(better=list(first), than=list(second), difference_at_declared_scores=abs(declared[0] - declared[1]),
+                                 lower_bound_of_difference=lo_d, holds_up_to=frontier)
+    return out
+
+
+def _bottlenecks(model, eng, md, scale):
+    """1 what every pathway needs; 2 the best-supported subcomplex of each size; 3 the last join."""
+    n = eng.n; b = {}
+    def groups(e, skip=None):
+        full = e.full if skip is None else e.full & ~(1 << skip)
+        return len(e.components(full)) if full else 1
+    plain = not model.dependencies and not model.competitions
+    if plain or n > 14:
+        b["indispensable_interfaces"] = [[x, y] for x, y in model.interfaces if groups(_Engine(model.without_interface(x, y), scale)) > 1]
+        if not plain: b["note"] = "interfaces were tested for connecting the network only; binding dependencies and competitions were not considered"
+    else:
+        b["indispensable_interfaces"] = [[x, y] for x, y in model.interfaces if not _Engine(model.without_interface(x, y), scale).modular()["F"].get(eng.full, 0)]
+    b["connecting_subunits"] = [x for i, x in enumerate(model.names) if n > 2 and groups(eng, i) > 1]
+    if md:
+        r = eng.bottlenecks()
+        if r:
+            b.update(r); prof = r["best_supported_by_size"]; key = "support_with_scores" if md["weighted"] else "support"
+            b["obligatory_intermediates"] = [dict(p) for p in prof if p[key] > 0.999]
+            if prof: b["most_shared_intermediate"] = dict(max(prof, key=lambda p: p[key]))
+    else:
+        b["note_exact"] = f"{n} subunits: supports and the last join need the exact calculation (at most 22 subunits)"
+    return b
+
+
+def _with_modules(eng, modules, intermediates=()):
+    """Accepted modules as units: trees of the complete complex in which every module is built as a block.
+    Their number is the product of the trees inside each module and of the trees of the network of units."""
+    masks = []; used = 0
+    for names in modules:
+        for x in names:
+            if x not in eng.idx: raise ValueError(f"unknown subunit in module: {x!r}")
+        m = eng.mask(names)
+        if len(names) < 2: raise ValueError("a module needs at least two subunits")
+        if m & used: raise ValueError("modules must not share a subunit: " + ", ".join(eng.names(m & used)))
+        used |= m; masks.append(m)
+    inside = []; trees = 1; logz = 0.0; weighted = eng.weighted
+    for m in masks:
+        names = eng.names(m); why = eng.invalid_reason(m)
+        sub = Model(names, [e for e in eng.m.interfaces if set(e) <= set(names)], [d for d in eng.m.dependencies if set(d) <= set(names)],
+                    [c for c in eng.m.competitions if set(c) <= set(names)])
+        e2 = _Engine(sub, eng.scale)
+        if weighted:                       # same standardised scores as in the complete model
+            e2.weighted = True
+            for a, b in sub.interfaces:
+                i, j = eng.idx[a], eng.idx[b]; e2.Wm[e2.idx[a]][e2.idx[b]] = e2.Wm[e2.idx[b]][e2.idx[a]] = eng.Wm[i][j]
+        if e2.n > 22: raise ValueError(f"module of {e2.n} subunits: beyond the limit of the exact calculation (22)")
+        md = e2.modular(); f = 0 if why else md["F"].get(e2.full, 0)
+        row = dict(subunits=names, trees_inside=f)
+        if why: row["cannot_form_because"] = why
+        if weighted and f: row["log_Z_inside"] = math.log(md["Z"][e2.full]); logz += row["log_Z_inside"]
+        inside.append(row); trees *= f
+    units = masks + [1 << i for i in range(eng.n) if not used >> i & 1]
+    if len(units) > 22: raise ValueError(f"{len(units)} units after grouping: beyond the limit of the exact calculation (22)")
+    c = eng.coarse(units); cm = c.modular(); ft = cm["F"].get(c.full, 0)
+    out = dict(modules=inside, units=len(units), unit_names=c.unit_names, interfaces_between_units=sum(1 for i in range(c.n) for j in range(i) if c.CNT[i][j]),
+               independent_loops_of_the_unit_network=sum(1 for i in range(c.n) for j in range(i) if c.CNT[i][j]) - c.n + len(c.components(c.full)),
+               trees_of_the_unit_network=ft, trees_with_every_module_built_as_a_block=trees * ft, log_Z_with_scores=None)
+    if weighted and trees * ft:
+        out["log_Z_with_scores"] = logz + math.log(cm["Z"][c.full]); out["effective_number_of_unit_trees_with_scores"] = math.exp(cm["H"][c.full])
+    if ft:
+        # which two groups of units are joined last
+        last = []; full = c.full; anchor = full & -full; rest = full ^ anchor; sub = rest
+        while True:
+            a = sub | anchor; b = full ^ a
+            if b and cm["valid"][a] and cm["valid"][b]:
+                cc = cm["EC"][full] - cm["EC"][a] - cm["EC"][b]
+                if cc and cm["F"][a] and cm["F"][b]:
+                    row = dict(part_1=[c.unit_names[i] for i in range(c.n) if a >> i & 1], part_2=[c.unit_names[i] for i in range(c.n) if b >> i & 1],
+                               share_of_trees=cm["F"][a] * cm["F"][b] / ft)
+                    if weighted:
+                        row["probability_with_scores"] = math.exp(c.scale * (cm["EW"][full] - cm["EW"][a] - cm["EW"][b]) / cc * math.log1p(cc)) * cm["Z"][a] * cm["Z"][b] / cm["Z"][full]
+                    last.append(row)
+            if sub == 0: break
+            sub = (sub - 1) & rest
+        key = "probability_with_scores" if weighted else "share_of_trees"
+        out["last_join"] = sorted(last, key=lambda r: -r[key])[:8]
+    return out
+
+
+# ----------------------------------------------------------------------------- report
+def _fmt(x):
+    return f"{x:,}" if isinstance(x, int) else (f"{x:.4g}" if isinstance(x, float) else str(x))
+
+
+def report(out, source=""):
+    L = ["Protein Complex Jigsaw: exact analysis" + (f" of {source}" if source else "")]
+    if "perturbation" in out:
+        p = out["perturbation"]; b = p["before"]
+        L.append(f"Not available: {', '.join(p['unavailable'])}")
+        L.append("The complete complex cannot form.")
+        if p["blocked_by_dependencies"]:
+            L.append("Cannot be incorporated because a dependency is missing: " + ", ".join(p["blocked_by_dependencies"]))
+        if "note" in p: L.append("Note: " + p["note"])
+        if "largest_complex_from_nucleus" in p:
+            L.append(f"Largest complex that can still be built from the nucleus ({len(p['largest_complex_from_nucleus'])} of "
+                     f"{b['subunits']} subunits): " + ", ".join(p["largest_complex_from_nucleus"]))
+            if p["not_incorporated"]: L.append("Not incorporated: " + ", ".join(p["not_incorporated"]))
+        elif "connected_groups_of_the_rest" in p:
+            L.append("Groups of the remaining subunits connected by interfaces: " +
+                     "; ".join("[" + ", ".join(g) + "]" for g in p["connected_groups_of_the_rest"]))
+        return "\n".join(L)
+    s = out["summary"]
+    L.append(f"Accepted model: {s['subunits']} subunits, {s['interfaces']} interfaces, {s['independent_loops']} independent "
+             f"loops, {s['binding_dependencies']} binding dependencies, {s['competitions']} competitions")
+    if "complete_complex" in s: L.append("The complete complex " + s["complete_complex"])
+    if "nucleated" in out:
+        nu = out["nucleated"]
+        L.append(f"Nucleated assembly from {nu['nucleus']}: {_fmt(nu['allowed_binding_orders'])} of "
+                 f"{_fmt(nu['conceivable_binding_orders'])} conceivable binding orders are allowed")
+        if "effective_number_of_orders_with_abundance" in nu:
+            L.append(f"  with abundances: effective number of orders {_fmt(nu['effective_number_of_orders_with_abundance'])}")
+    mo = out["modular"]
+    if "assembly_trees" in mo:
+        L.append(f"Modular assembly: {_fmt(mo['assembly_trees'])} assembly trees; {_fmt(mo['allowed_subcomplexes'])} allowed subcomplexes")
+        if "log_Z_with_scores" in mo:
+            L.append(f"  with interface scores: log Z = {mo['log_Z_with_scores']:.4f}, effective number of trees "
+                     f"{_fmt(mo['effective_number_of_trees_with_scores'])}")
+    if "note" in mo: L.append("  Note: " + mo["note"])
+    if "modules" in out:
+        mo = out["modules"]
+        L.append(f"Accepted modules as units ({len(mo['modules'])} modules, {mo['units']} units, {mo['interfaces_between_units']} interfaces between units, "
+                 f"{mo['independent_loops_of_the_unit_network']} independent loops):")
+        for r in mo["modules"]:
+            L.append(f"  [{' + '.join(r['subunits'])}]: {_fmt(r['trees_inside'])} trees inside" + (f"  (cannot form: {r['cannot_form_because']})" if "cannot_form_because" in r else ""))
+        L.append(f"  trees of the network of units: {_fmt(mo['trees_of_the_unit_network'])}")
+        line = f"  trees in which every module is built as a block: {_fmt(mo['trees_with_every_module_built_as_a_block'])}"
+        if mo.get("share_of_all_trees") is not None: line += f" ({mo['share_of_all_trees']:.3g} of all trees"; line += (f"; probability with scores {mo['probability_with_scores']:.3g})" if "probability_with_scores" in mo else ")")
+        L.append(line)
+        if mo.get("log_Z_with_scores") is not None: L.append(f"  with interface scores: log Z = {mo['log_Z_with_scores']:.4f}")
+        if mo.get("last_join"):
+            L.append("  last join, given the modules (most likely first):")
+            for r in mo["last_join"][:5]:
+                small, big = sorted((r["part_1"], r["part_2"]), key=len)
+                p = r.get("probability_with_scores", r["share_of_trees"])
+                L.append(f"    {p:.3f}  [{'; '.join(small)}] joins the rest" + (f"  (share of trees {r['share_of_trees']:.3f})" if "probability_with_scores" in r else ""))
+    for r in out.get("intermediates", ()):
+        L.append("Intermediate " + " + ".join(r["subunits"]))
+        for mode in ("nucleated", "modular"):
+            if mode not in r: continue
+            d = r[mode]; k = d.get("orders_through_it", d.get("trees_containing_it"))
+            line = f"  {mode}: on {_fmt(k)} of {_fmt(d['of'])} (support {d['support']:.3f})"
+            for key, lab in (("support_with_abundance", "with abundances"), ("support_with_scores", "with scores")):
+                if key in d: line += f"; {lab} {d[key]:.3f}"
+            L.append(line)
+            if "excluded_because" in d: L.append(f"    excluded because {d['excluded_because']}")
+    if "each_interface_removed" in out:
+        L.append("Each interface removed in turn:")
+        for row in out["each_interface_removed"]:
+            bits = []
+            if "allowed_binding_orders" in row: bits.append(f"{_fmt(row['allowed_binding_orders'])} binding orders")
+            if "assembly_trees" in row: bits.append(f"{_fmt(row['assembly_trees'])} trees")
+            L.append(f"  {row['interface'][0]} - {row['interface'][1]}: " + ", ".join(bits) +
+                     ("" if row["complete_complex_still_forms"] else "  (the complete complex no longer forms)"))
+    if "sensitivity" in out:
+        v = out["sensitivity"]; g = v["grid"]; last = len(g) - 1
+        L.append("Sensitivity to the interface scores. Experimental interfaces may be off by a fraction gamma, computational-only ones by rho:")
+        L.append("  computational-only: " + ("; ".join(f"{x} - {y}" for x, y in v["computational_interfaces"]) or "none"))
+        for r in v["intermediates"]:
+            nm = "[" + " + ".join(r["subunits"]) + "]"
+            L.append(f"  support of {nm}: {r['support_with_scores']:.3f} at the declared scores; {r['lower'][0][last]:.3f} to {r['upper'][0][last]:.3f} "
+                     f"when computational-only scores are off by up to {g[last]:.0%}; {r['lower'][last][0]:.3f} to {r['upper'][last][0]:.3f} when experimental scores are")
+        if "comparison" in v:
+            c = v["comparison"]; a_, b_ = "[" + " + ".join(c["better"]) + "]", "[" + " + ".join(c["than"]) + "]"
+            L.append(f"  {a_} is better supported than {b_} (by {c['difference_at_declared_scores']:.3f}). This holds for every score in the range up to:")
+            L.append("    " + "  ".join(f"rho {h['rho']:.1f}: gamma " + ("-" if h["largest_gamma"] is None else f"{h['largest_gamma']:.1f}") for h in c["holds_up_to"]))
+        L.append(f"  Bounds were searched at {v['search']}.")
+    if "bottlenecks" in out:
+        b = out["bottlenecks"]; s = out["summary"]["subunits"]
+        every = out["bottlenecks"].get("all_subunits")
+        def grp(names):
+            rest = [x for x in (every or []) if x not in set(names)]
+            return "[all but " + " + ".join(rest) + "]" if every and 0 < len(rest) < len(names) else "[" + " + ".join(names) + "]"
+        L.append("Bottlenecks of the accepted model:")
+        L.append("  1 needed by every pathway. Interfaces: " + ("; ".join(f"{x} - {y}" for x, y in b["indispensable_interfaces"]) or "none (every interface can be replaced by others)"))
+        L.append("    subunits that hold the network together: " + (", ".join(b["connecting_subunits"]) or "none"))
+        if "note" in b: L.append("    Note: " + b["note"])
+        if "best_supported_by_size" in b:
+            key = "support_with_scores" if "support_with_scores" in (b["best_supported_by_size"] or [{}])[0] else "support"
+            L.append("  2 intermediates. Obligatory (on every pathway): " + ("; ".join(grp(p["subunits"]) for p in b["obligatory_intermediates"]) or "none"))
+            if "most_shared_intermediate" in b:
+                p = b["most_shared_intermediate"]
+                L.append(f"    most shared intermediate: {grp(p['subunits'])}, {p['size']} of {s} subunits, is on {p[key]:.3f} of the pathways")
+            L.append("    best-supported subcomplex of each size: " + "  ".join(f"{p['size']}:{p[key]:.3f}" for p in b["best_supported_by_size"]))
+            lj = b["last_join"]
+            L.append(f"  3 last join: {lj['possible_last_joins']} possible, effective number {lj['effective_number']:.3g}; "
+                     f"a single subunit is added last on {lj['adds_one_subunit']:.3f} of the pathways. Most likely:")
+            for r in lj["most_likely"]:
+                small = min((r["part_1"], r["part_2"]), key=len)
+                L.append(f"    {r.get('probability_with_scores', r['share_of_trees']):.3f}  {grp(small)} joins the rest")
+        if "note_exact" in b: L.append("  Note: " + b["note_exact"])
+        L.append("  These are bottlenecks of the interface network; the rate-limiting step in the cell also depends on rates and supply.")
+    L.append("Counts are exact for the accepted model; they are not measured frequencies in the cell.")
+    return "\n".join(L)
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog="pcjigsaw-analyse", description=(
+        "Exact analysis of your own complex: allowed binding orders (nucleated assembly) and assembly trees (modular "
+        "assembly), the support of intermediates, why an intermediate is excluded, and the effect of removing a subunit "
+        "or an interface."))
+    ap.add_argument("interactions", help="CSV with one interface per row (output of pcjigsaw-extract, or any table with two name columns)")
+    ap.add_argument("--proteins", help="optional CSV with a 'name' column, to fix the list of subunits")
+    ap.add_argument("--columns", nargs=2, default=("protein_a", "protein_b"), metavar=("A", "B"), help="name columns (default: protein_a protein_b)")
+    ap.add_argument("--nucleus", help="subunit from which nucleated assembly starts")
+    ap.add_argument("--dependency", action="append", default=[], metavar="A>B", help="binding dependency: A must be bound before B (repeat)")
+    ap.add_argument("--competition", action="append", default=[], metavar="A|B", help="A and B cannot be in the same complex (repeat)")
+    ap.add_argument("--intermediate", action="append", default=[], metavar="A+B+C", help="subcomplex whose support is wanted (repeat)")
+    ap.add_argument("--unavailable", action="append", default=[], metavar="A", help="subunit removed (repeat): what can still form")
+    ap.add_argument("--module", action="append", default=[], metavar="A+B+C", help="accepted module, built as a block and then treated as one unit (repeat); "
+                    "with modules, complexes of more than 22 subunits can be analysed when at most 22 units remain")
+    ap.add_argument("--remove-each-interface", action="store_true", help="recompute with each interface removed in turn")
+    ap.add_argument("--sensitivity", action="store_true", help="how far the supports of the --intermediate subcomplexes (and the order of the "
+                    "first two) hold when interface scores are uncertain, separately for experimental and computational-only interfaces")
+    ap.add_argument("--computational", action="append", default=[], metavar="A+B", help="interface supported by computation only (repeat)")
+    ap.add_argument("--evidence-column", help="column of the interactions table; interfaces whose value starts with 'comp' or 'pred' are computational-only")
+    ap.add_argument("--sensitivity-steps", type=int, default=6, help="grid points from 0 to 1 for rho and gamma (default 6)")
+    ap.add_argument("--bottlenecks", action="store_true", help="report (1) interfaces and subunits that every pathway needs, (2) the best-supported "
+                    "subcomplex of each size and any obligatory intermediate, (3) the last join")
+    ap.add_argument("--score-column", help="column with a positive interface score (e.g. atom_pairs, n_interface_res) for the join weighting of the manuscript")
+    ap.add_argument("--score-scale", type=float, default=1.0, help="multiplier of the standardised scores (default 1)")
+    ap.add_argument("--abundance-column", help="column of --proteins with a positive abundance, for nucleated assembly")
+    ap.add_argument("--json", action="store_true", help="print the result as JSON")
+    a = ap.parse_args(argv)
+    try:
+        model = read_model(a.interactions, a.proteins, tuple(a.columns), a.score_column,
+                           _pairs(a.dependency, ">", "a dependency"), _pairs(a.competition, "|", "a competition"), a.abundance_column)
+        inter = [[x.strip() for x in s.split("+")] for s in a.intermediate]
+        mods = [[x.strip() for x in s.split("+")] for s in a.module]
+        out = analyse(model, a.nucleus, inter, a.remove_each_interface, a.unavailable, a.score_scale, mods, a.bottlenecks)
+        if a.sensitivity:
+            comp = [tuple(x.strip() for x in s.split("+")) for s in a.computational]
+            if a.evidence_column:
+                with open(a.interactions, newline="") as fh:
+                    for r in csv.DictReader(fh):
+                        if str(r.get(a.evidence_column, "")).strip().lower().startswith(("comp", "pred")):
+                            comp.append((r[a.columns[0]].strip(), r[a.columns[1]].strip()))
+            out["sensitivity"] = sensitivity(model, comp, inter, a.sensitivity_steps, a.score_scale)
+    except (ValueError, OSError) as e:
+        print(f"pcjigsaw-analyse: {e}", file=sys.stderr); return 2
+    print(json.dumps(out, indent=2) if a.json else report(out, a.interactions))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

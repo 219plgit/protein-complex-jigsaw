@@ -1,0 +1,96 @@
+7ARD_s22 baseline uniform {'samples': 5000, 'logZ_importance': 127.421, 'ess': 0.0, 'mean_log_ratio': 110.216}
+7ARD_s22 baseline weight {'samples': 5000, 'logZ_importance': 125.422, 'ess': 0.001, 'mean_log_ratio': 107.991}
+7ARD_s23 baseline uniform {'samples': 5000, 'logZ_importance': 125.095, 'ess': 0.001, 'mean_log_ratio': 110.109}
+7ARD_s23 baseline weight {'samples': 5000, 'logZ_importance': 128.207, 'ess': 0.0, 'mean_log_ratio': 108.01}
+7ARD_s23 step 249 loss 25.974 logZ 131.012
+7ARD_s22 step 247 loss 92.874 logZ 129.514
+7ARD_s23 step 501 loss 24.916 logZ 138.729
+7ARD_s22 step 500 loss 16.586 logZ 137.823
+7ARD_s23 step 756 loss 9.802 logZ 141.885
+7ARD_s22 step 755 loss 5.622 logZ 141.736
+7ARD_s23 step 1009 loss 8.762 logZ 143.203
+7ARD_s22 step 1007 loss 7.25 logZ 143.323
+7ARD_s23 step 1263 loss 6.849 logZ 144.211
+7ARD_s22 step 1261 loss 4.394 logZ 144.327
+7ARD_s23 step 1517 loss 5.519 logZ 144.691
+7ARD_s22 step 1514 loss 8.185 logZ 144.85
+7ARD_s23 step 1774 loss 6.834 logZ 144.872
+7ARD_s22 step 1772 loss 2.308 logZ 144.844
+7ARD_s23 step 2029 loss 3.169 logZ 145.071
+7ARD_s22 step 2027 loss 2.83 logZ 145.262
+7ARD_s23 step 2279 loss 3.82 logZ 145.135
+7ARD_s22 step 2277 loss 2.654 logZ 145.221
+7ARD_s23 step 2524 loss 2.682 logZ 145.249
+7ARD_s22 step 2521 loss 4.076 logZ 145.222
+7ARD_s23 step 2782 loss 6.641 logZ 145.245
+7ARD_s22 step 2780 loss 3.209 logZ 145.345
+7ARD_s22 step 3036 loss 6.054 logZ 145.381
+7ARD_s23 step 3039 loss 3.545 logZ 145.114
+7ARD_s22 step 3292 loss 2.858 logZ 145.404
+7ARD_s23 step 3296 loss 3.04 logZ 145.376
+7ARD_s22 step 3549 loss 1.974 logZ 145.5
+7ARD_s23 step 3554 loss 1.709 logZ 145.333
+7ARD_s22 step 3803 loss 2.006 logZ 145.592
+7ARD_s23 step 3807 loss 4.286 logZ 145.406
+7ARD_s22 step 4054 loss 2.238 logZ 145.448
+7ARD_s23 step 4057 loss 2.601 logZ 145.208
+7ARD_s22 step 4308 loss 2.849 logZ 145.542
+7ARD_s23 step 4309 loss 4.469 logZ 145.625
+7ARD_s22 step 4563 loss 1.509 logZ 145.648
+7ARD_s23 step 4562 loss 1.749 logZ 145.475
+7ARD_s22 step 4813 loss 3.036 logZ 145.595
+7ARD_s23 step 4811 loss 6.393 logZ 145.591
+7ARD_s22 step 5067 loss 2.265 logZ 145.709
+7ARD_s23 step 5064 loss 2.307 logZ 145.691
+7ARD_s23 DONE steps 5310 learned logZ 145.434 {'samples': 4000, 'logZ_importance': 146.502, 'ess': 0.124, 'mean_log_ratio': 145.552}
+7ARD_s22 DONE steps 5312 learned logZ 145.663 {'samples': 4000, 'logZ_importance': 146.451, 'ess': 0.231, 'mean_log_ratio': 145.727}
+7ARD_s22 baseline uniform {'samples': 5000, 'logZ_importance': 127.421, 'ess': 0.0, 'mean_log_ratio': 110.216}
+7ARD_s22 baseline weight {'samples': 5000, 'logZ_importance': 125.422, 'ess': 0.001, 'mean_log_ratio': 107.991}
+7ARD_s22 resumed at step 5312
+7ARD_s22 step 5561 loss 2.452 logZ 145.687
+7ARD_s22 step 5816 loss 2.153 logZ 145.957
+7ARD_s22 step 6069 loss 1.26 logZ 145.696
+7ARD_s22 step 6323 loss 3.149 logZ 145.711
+7ARD_s22 step 6573 loss 2.104 logZ 145.639
+7ARD_s22 step 6832 loss 1.925 logZ 145.694
+7ARD_s22 step 7087 loss 1.782 logZ 145.803
+7ARD_s22 step 7342 loss 2.179 logZ 145.933
+7ARD_s22 step 7600 loss 1.268 logZ 145.741
+7ARD_s22 step 7857 loss 1.733 logZ 145.865
+7ARD_s22 step 8113 loss 1.92 logZ 145.917
+7ARD_s22 step 8369 loss 1.842 logZ 145.869
+7ARD_s22 step 8624 loss 1.638 logZ 145.955
+7ARD_s22 step 8882 loss 1.258 logZ 145.963
+7ARD_s22 step 9138 loss 1.521 logZ 145.955
+7ARD_s22 step 9397 loss 0.701 logZ 146.0
+7ARD_s22 step 9652 loss 1.445 logZ 145.986
+7ARD_s22 step 9908 loss 0.965 logZ 145.987
+7ARD_s22 step 10165 loss 0.697 logZ 145.96
+7ARD_s22 step 10410 loss 1.237 logZ 146.039
+7ARD_s22 step 10665 loss 1.673 logZ 146.09
+7ARD_s22 DONE steps 10801 learned logZ 146.153 {'samples': 4000, 'logZ_importance': 146.511, 'ess': 0.387, 'mean_log_ratio': 146.045}
+7ARD_s23 baseline uniform {'samples': 5000, 'logZ_importance': 125.095, 'ess': 0.001, 'mean_log_ratio': 110.109}
+7ARD_s23 baseline weight {'samples': 5000, 'logZ_importance': 128.207, 'ess': 0.0, 'mean_log_ratio': 108.01}
+7ARD_s23 resumed at step 5310
+7ARD_s23 step 5562 loss 1.523 logZ 145.696
+7ARD_s23 step 5815 loss 2.61 logZ 145.658
+7ARD_s23 step 6058 loss 1.66 logZ 145.765
+7ARD_s23 step 6305 loss 2.777 logZ 145.865
+7ARD_s23 step 6552 loss 1.431 logZ 145.687
+7ARD_s23 step 6806 loss 2.448 logZ 145.872
+7ARD_s23 step 7059 loss 2.957 logZ 145.858
+7ARD_s23 step 7313 loss 1.989 logZ 145.779
+7ARD_s23 step 7564 loss 1.613 logZ 145.854
+7ARD_s23 step 7815 loss 1.781 logZ 145.984
+7ARD_s23 step 8065 loss 2.523 logZ 145.704
+7ARD_s23 step 8314 loss 1.066 logZ 145.97
+7ARD_s23 step 8566 loss 2.094 logZ 145.924
+7ARD_s23 step 8805 loss 2.544 logZ 145.993
+7ARD_s23 step 9055 loss 0.978 logZ 146.141
+7ARD_s23 step 9303 loss 1.348 logZ 145.863
+7ARD_s23 step 9549 loss 1.246 logZ 145.961
+7ARD_s23 step 9801 loss 2.543 logZ 145.964
+7ARD_s23 step 10048 loss 1.047 logZ 145.958
+7ARD_s23 step 10299 loss 1.36 logZ 146.05
+7ARD_s23 step 10541 loss 1.398 logZ 145.899
+7ARD_s23 DONE steps 10687 learned logZ 146.028 {'samples': 4000, 'logZ_importance': 146.521, 'ess': 0.371, 'mean_log_ratio': 146.086}

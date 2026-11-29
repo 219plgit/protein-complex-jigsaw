@@ -1,29 +1,26 @@
 {
-  "title": "Protein Complex Jigsaw: from typed evidence to inspectable assembly, variant perturbation and misassembly",
-  "description": "<p>Protein Complex Jigsaw (PCJ) is an exact, inspectable framework for reasoning about protein-complex assembly from heterogeneous evidence. It keeps physical contacts, temporal prerequisites, exclusions, observed subcomplexes, alternative structural models and contextual weights distinct, then enumerates admissible seed-anchored histories or general merger trees under explicitly declared constraints.</p><p>Version 4.0.0 introduces the Protein Complex Jigsaw name and preferred <code>pcjigsaw</code> namespace while retaining backward-compatible <code>scijigsaw</code> imports and command-line aliases. It adds variant-to-mechanism perturbation analysis and an evidence-gated failure/misassembly layer. Productive assembly failure is not treated as evidence of aggregation; off-pathway outcomes are reported only from explicit provenance-bearing rules. The release also retains the exact enumeration, support queries, probabilistic extensions, structure extraction, cryo-EM observation-set analysis, hypothesis navigation, educational tools and manuscript-reproduction workflows developed in earlier versions.</p><p>Software accompanying Li&ograve; &amp; Li&ograve;, <em>Protein Complex Jigsaw: from typed evidence to inspectable assembly, variant perturbation and misassembly</em> (2026, manuscript submitted to PLOS Computational Biology).</p>",
+  "title": "Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways",
+  "description": "<p>Protein Complex Jigsaw (PCJ) records the evidence on how a protein complex assembles as interfaces, binding dependencies and binding-site competitions, each with its source, and computes exactly which assembly pathways this evidence allows and how likely each is under a declared weighting. Every result is traced to the evidence behind it and can be recomputed without it.</p><p>Version 4.3.0rc1 adds the command <code>pcjigsaw-analyse</code>, which applies the exact calculation to any table of interfaces and reports modules as units, bottlenecks (interfaces every pathway needs, obligatory intermediates, the last join) and the sensitivity of a conclusion to experimental and computational interface scores; <code>pcjigsaw-contacts</code>, which extracts interfaces from a structure; neural GFlowNets tested against the exact answers on the 16-chain peripheral arm of complex I (PDB 7ARC) and a join-proposing sampler for the 51-chain complex (PDB 7ARD), with their scripts, results and logs; and the teaching activities generated from the same models.</p><p>Software accompanying Li&ograve; &amp; Li&ograve;, <em>Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways</em> (2026).</p>",
   "upload_type": "software",
   "license": "MIT",
   "access_right": "open",
   "creators": [
     {
       "name": "Liò, Pietro",
-      "affiliation": "Department of Computer Science and Technology, University of Cambridge"
+      "affiliation": "Department of Computer Science and Technology, University of Cambridge",
+      "orcid": "0000-0002-0540-5053"
     },
     {
       "name": "Liò, Maria Teresa",
-      "affiliation": "Department of Computer Science and Technology, University of Cambridge"
+      "affiliation": "Department of Medicine and Surgery, University of Florence"
     }
   ],
   "keywords": [
-    "protein complexes",
-    "assembly mechanisms",
-    "evidence-typed reasoning",
-    "variant perturbation",
-    "misassembly",
-    "weighted model counting",
-    "probabilistic assembly tree",
-    "hypothesis navigation",
-    "cryo-EM",
+    "protein-complex assembly",
+    "assembly pathways",
+    "evidence integration",
+    "dynamic programming",
+    "GFlowNets",
     "structural bioinformatics"
   ],
   "related_identifiers": [

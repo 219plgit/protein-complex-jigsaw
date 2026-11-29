@@ -1,0 +1,618 @@
+{
+ "1A0R": {
+  "chains": [
+   "B",
+   "G",
+   "P"
+  ],
+  "interfaces": [
+   {
+    "i": 0,
+    "j": 1,
+    "name": "B-G",
+    "atom_pairs": 1285,
+    "residues": 127,
+    "helix": 0.3543307086614173,
+    "strand": 0.2047244094488189,
+    "regular": 0.5590551181102362
+   },
+   {
+    "i": 0,
+    "j": 2,
+    "name": "B-P",
+    "atom_pairs": 1329,
+    "residues": 105,
+    "helix": 0.2571428571428571,
+    "strand": 0.2,
+    "regular": 0.45714285714285713
+   }
+  ],
+  "trees": 2,
+  "loops": 0,
+  "helix_all": 0.26013513513513514,
+  "strand_all": 0.3141891891891892,
+  "uniform": {
+   "support": 0.5,
+   "neff": 2.0
+  },
+  "size": {
+   "support": 0.5,
+   "neff": 2.0
+  },
+  "helix": {
+   "support": 0.5,
+   "neff": 2.0
+  },
+  "regular": {
+   "support": 0.5,
+   "neff": 2.0
+  }
+ },
+ "1IKN": {
+  "chains": [
+   "A",
+   "C",
+   "D"
+  ],
+  "interfaces": [
+   {
+    "i": 0,
+    "j": 1,
+    "name": "A-C",
+    "atom_pairs": 442,
+    "residues": 31,
+    "helix": 0.06451612903225806,
+    "strand": 0.5806451612903226,
+    "regular": 0.6451612903225807
+   },
+   {
+    "i": 0,
+    "j": 2,
+    "name": "A-D",
+    "atom_pairs": 466,
+    "residues": 58,
+    "helix": 0.25862068965517243,
+    "strand": 0.10344827586206896,
+    "regular": 0.3620689655172414
+   },
+   {
+    "i": 1,
+    "j": 2,
+    "name": "C-D",
+    "atom_pairs": 350,
+    "residues": 35,
+    "helix": 0.0,
+    "strand": 0.22857142857142856,
+    "regular": 0.22857142857142856
+   }
+  ],
+  "trees": 3,
+  "loops": 1,
+  "helix_all": 0.16830065359477125,
+  "strand_all": 0.2173202614379085,
+  "uniform": {
+   "support": 0.3333333333333333,
+   "neff": 3.0
+  },
+  "size": {
+   "support": 0.35379051185618937,
+   "neff": 2.9448141288164575
+  },
+  "helix": {
+   "support": 0.3116975069439181,
+   "neff": 2.9352029002570057
+  },
+  "regular": {
+   "support": 0.40012317541758186,
+   "neff": 2.936225152104281
+  }
+ },
+ "1VCB": {
+  "chains": [
+   "A",
+   "B",
+   "C"
+  ],
+  "interfaces": [
+   {
+    "i": 0,
+    "j": 1,
+    "name": "A-B",
+    "atom_pairs": 640,
+    "residues": 53,
+    "helix": 0.3584905660377358,
+    "strand": 0.2830188679245283,
+    "regular": 0.6415094339622641
+   },
+   {
+    "i": 1,
+    "j": 2,
+    "name": "B-C",
+    "atom_pairs": 409,
+    "residues": 48,
+    "helix": 0.4791666666666667,
+    "strand": 0.0,
+    "regular": 0.4791666666666667
+   }
+  ],
+  "trees": 2,
+  "loops": 0,
+  "helix_all": 0.2865853658536585,
+  "strand_all": 0.22560975609756098,
+  "uniform": {
+   "support": 0.5,
+   "neff": 2.0
+  },
+  "size": {
+   "support": 0.5,
+   "neff": 2.0
+  },
+  "helix": {
+   "support": 0.5,
+   "neff": 2.0
+  },
+  "regular": {
+   "support": 0.5,
+   "neff": 2.0
+  }
+ },
+ "2AZE": {
+  "chains": [
+   "A",
+   "B",
+   "C"
+  ],
+  "interfaces": [
+   {
+    "i": 0,
+    "j": 1,
+    "name": "A-B",
+    "atom_pairs": 1740,
+    "residues": 132,
+    "helix": 0.5151515151515151,
+    "strand": 0.29545454545454547,
+    "regular": 0.8106060606060606
+   },
+   {
+    "i": 0,
+    "j": 2,
+    "name": "A-C",
+    "atom_pairs": 343,
+    "residues": 35,
+    "helix": 0.45714285714285713,
+    "strand": 0.2,
+    "regular": 0.6571428571428571
+   },
+   {
+    "i": 1,
+    "j": 2,
+    "name": "B-C",
+    "atom_pairs": 382,
+    "residues": 33,
+    "helix": 0.15151515151515152,
+    "strand": 0.36363636363636365,
+    "regular": 0.5151515151515151
+   }
+  ],
+  "trees": 3,
+  "loops": 1,
+  "helix_all": 0.5306122448979592,
+  "strand_all": 0.1870748299319728,
+  "uniform": {
+   "support": 0.3333333333333333,
+   "neff": 3.0
+  },
+  "size": {
+   "support": 0.4040533778656888,
+   "neff": 2.933801898070172
+  },
+  "helix": {
+   "support": 0.3746066702416227,
+   "neff": 2.9450274610024683
+  },
+  "regular": {
+   "support": 0.3943366365602052,
+   "neff": 2.9392465761074322
+  }
+ },
+ "2E9X": {
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "interfaces": [
+   {
+    "i": 0,
+    "j": 1,
+    "name": "A-B",
+    "atom_pairs": 25,
+    "residues": 6,
+    "helix": 0.6666666666666666,
+    "strand": 0.0,
+    "regular": 0.6666666666666666
+   },
+   {
+    "i": 0,
+    "j": 2,
+    "name": "A-C",
+    "atom_pairs": 928,
+    "residues": 79,
+    "helix": 0.7088607594936709,
+    "strand": 0.0,
+    "regular": 0.7088607594936709
+   },
+   {
+    "i": 0,
+    "j": 3,
+    "name": "A-D",
+    "atom_pairs": 839,
+    "residues": 80,
+    "helix": 0.7875,
+    "strand": 0.0,
+    "regular": 0.7875
+   },
+   {
+    "i": 1,
+    "j": 2,
+    "name": "B-C",
+    "atom_pairs": 791,
+    "residues": 72,
+    "helix": 0.8611111111111112,
+    "strand": 0.0,
+    "regular": 0.8611111111111112
+   },
+   {
+    "i": 1,
+    "j": 3,
+    "name": "B-D",
+    "atom_pairs": 1009,
+    "residues": 91,
+    "helix": 0.4945054945054945,
+    "strand": 0.2087912087912088,
+    "regular": 0.7032967032967034
+   },
+   {
+    "i": 2,
+    "j": 3,
+    "name": "C-D",
+    "atom_pairs": 92,
+    "residues": 14,
+    "helix": 0.42857142857142855,
+    "strand": 0.0,
+    "regular": 0.42857142857142855
+   }
+  ],
+  "trees": 15,
+  "loops": 3,
+  "helix_all": 0.6538461538461539,
+  "strand_all": 0.08547008547008547,
+  "uniform": {
+   "support": 0.06666666666666667,
+   "neff": 15.0
+  },
+  "size": {
+   "support": 0.07031769358692191,
+   "neff": 14.251567495138358
+  },
+  "helix": {
+   "support": 0.054245577923857785,
+   "neff": 13.815722003437582
+  },
+  "regular": {
+   "support": 0.06711636422388947,
+   "neff": 14.211191173010425
+  }
+ },
+ "1KF6": {
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "interfaces": [
+   {
+    "i": 0,
+    "j": 1,
+    "name": "A-B",
+    "atom_pairs": 1319,
+    "residues": 136,
+    "helix": 0.4264705882352941,
+    "strand": 0.04411764705882353,
+    "regular": 0.47058823529411764
+   },
+   {
+    "i": 0,
+    "j": 2,
+    "name": "A-C",
+    "atom_pairs": 76,
+    "residues": 7,
+    "helix": 0.0,
+    "strand": 0.0,
+    "regular": 0.0
+   },
+   {
+    "i": 1,
+    "j": 2,
+    "name": "B-C",
+    "atom_pairs": 808,
+    "residues": 69,
+    "helix": 0.4927536231884058,
+    "strand": 0.07246376811594203,
+    "regular": 0.5652173913043479
+   },
+   {
+    "i": 1,
+    "j": 3,
+    "name": "B-D",
+    "atom_pairs": 421,
+    "residues": 41,
+    "helix": 0.6829268292682927,
+    "strand": 0.0,
+    "regular": 0.6829268292682927
+   },
+   {
+    "i": 2,
+    "j": 3,
+    "name": "C-D",
+    "atom_pairs": 1022,
+    "residues": 110,
+    "helix": 0.9,
+    "strand": 0.0,
+    "regular": 0.9
+   }
+  ],
+  "trees": 12,
+  "loops": 2,
+  "helix_all": 0.5406922357343311,
+  "strand_all": 0.1244153414405987,
+  "uniform": {
+   "support": 0.08333333333333333,
+   "neff": 11.999999999999998
+  },
+  "size": {
+   "support": 0.0909716455927951,
+   "neff": 11.545713709147105
+  },
+  "helix": {
+   "support": 0.0995115870746604,
+   "neff": 11.794430137078164
+  },
+  "regular": {
+   "support": 0.0989722212925341,
+   "neff": 11.792048893403617
+  }
+ },
+ "2BQ1": {
+  "chains": [
+   "E",
+   "F",
+   "I",
+   "J"
+  ],
+  "interfaces": [
+   {
+    "i": 0,
+    "j": 1,
+    "name": "E-F",
+    "atom_pairs": 539,
+    "residues": 55,
+    "helix": 0.6727272727272727,
+    "strand": 0.0,
+    "regular": 0.6727272727272727
+   },
+   {
+    "i": 0,
+    "j": 2,
+    "name": "E-I",
+    "atom_pairs": 597,
+    "residues": 57,
+    "helix": 0.5789473684210527,
+    "strand": 0.0,
+    "regular": 0.5789473684210527
+   },
+   {
+    "i": 2,
+    "j": 3,
+    "name": "I-J",
+    "atom_pairs": 754,
+    "residues": 82,
+    "helix": 0.7317073170731707,
+    "strand": 0.0,
+    "regular": 0.7317073170731707
+   }
+  ],
+  "trees": 5,
+  "loops": 0,
+  "helix_all": 0.6151859504132231,
+  "strand_all": 0.07076446280991736,
+  "uniform": {
+   "support": 0.2,
+   "neff": 4.999999999999999
+  },
+  "size": {
+   "support": 0.19999999999999998,
+   "neff": 5.000000000000001
+  },
+  "helix": {
+   "support": 0.2,
+   "neff": 4.999999999999999
+  },
+  "regular": {
+   "support": 0.2,
+   "neff": 4.999999999999999
+  }
+ },
+ "2QSP": {
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "interfaces": [
+   {
+    "i": 0,
+    "j": 1,
+    "name": "A-B",
+    "atom_pairs": 486,
+    "residues": 41,
+    "helix": 0.926829268292683,
+    "strand": 0.0,
+    "regular": 0.926829268292683
+   },
+   {
+    "i": 0,
+    "j": 2,
+    "name": "A-C",
+    "atom_pairs": 22,
+    "residues": 6,
+    "helix": 0.16666666666666666,
+    "strand": 0.0,
+    "regular": 0.16666666666666666
+   },
+   {
+    "i": 0,
+    "j": 3,
+    "name": "A-D",
+    "atom_pairs": 306,
+    "residues": 21,
+    "helix": 0.6190476190476191,
+    "strand": 0.0,
+    "regular": 0.6190476190476191
+   },
+   {
+    "i": 1,
+    "j": 2,
+    "name": "B-C",
+    "atom_pairs": 268,
+    "residues": 18,
+    "helix": 0.6666666666666666,
+    "strand": 0.0,
+    "regular": 0.6666666666666666
+   },
+   {
+    "i": 1,
+    "j": 3,
+    "name": "B-D",
+    "atom_pairs": 41,
+    "residues": 7,
+    "helix": 0.8571428571428571,
+    "strand": 0.0,
+    "regular": 0.8571428571428571
+   },
+   {
+    "i": 2,
+    "j": 3,
+    "name": "C-D",
+    "atom_pairs": 474,
+    "residues": 41,
+    "helix": 0.926829268292683,
+    "strand": 0.0,
+    "regular": 0.926829268292683
+   }
+  ],
+  "trees": 15,
+  "loops": 3,
+  "helix_all": 0.8531468531468531,
+  "strand_all": 0.0,
+  "uniform": {
+   "support": 0.06666666666666667,
+   "neff": 15.0
+  },
+  "size": {
+   "support": 0.1070643990628023,
+   "neff": 14.103348723505503
+  },
+  "helix": {
+   "support": 0.10230065081853133,
+   "neff": 14.288516760197915
+  },
+  "regular": {
+   "support": 0.10230065081853133,
+   "neff": 14.288516760197915
+  }
+ },
+ "3FH6": {
+  "chains": [
+   "F",
+   "G",
+   "A",
+   "B"
+  ],
+  "interfaces": [
+   {
+    "i": 0,
+    "j": 1,
+    "name": "F-G",
+    "atom_pairs": 981,
+    "residues": 143,
+    "helix": 0.8601398601398601,
+    "strand": 0.0,
+    "regular": 0.8601398601398601
+   },
+   {
+    "i": 0,
+    "j": 3,
+    "name": "F-B",
+    "atom_pairs": 217,
+    "residues": 33,
+    "helix": 0.5757575757575758,
+    "strand": 0.09090909090909091,
+    "regular": 0.6666666666666667
+   },
+   {
+    "i": 1,
+    "j": 2,
+    "name": "G-A",
+    "atom_pairs": 193,
+    "residues": 28,
+    "helix": 0.4642857142857143,
+    "strand": 0.0,
+    "regular": 0.4642857142857143
+   },
+   {
+    "i": 1,
+    "j": 3,
+    "name": "G-B",
+    "atom_pairs": 80,
+    "residues": 15,
+    "helix": 0.4,
+    "strand": 0.0,
+    "regular": 0.4
+   },
+   {
+    "i": 2,
+    "j": 3,
+    "name": "A-B",
+    "atom_pairs": 237,
+    "residues": 52,
+    "helix": 0.3269230769230769,
+    "strand": 0.038461538461538464,
+    "regular": 0.3653846153846154
+   }
+  ],
+  "trees": 12,
+  "loops": 2,
+  "helix_all": 0.5034272658035034,
+  "strand_all": 0.08377760853008377,
+  "uniform": {
+   "support": 0.25,
+   "neff": 11.999999999999998
+  },
+  "size": {
+   "support": 0.2658456133785185,
+   "neff": 11.573361635354493
+  },
+  "helix": {
+   "support": 0.22856404795048443,
+   "neff": 11.656134541695028
+  },
+  "regular": {
+   "support": 0.2340418747858555,
+   "neff": 11.743682419249607
+  }
+ }
+}

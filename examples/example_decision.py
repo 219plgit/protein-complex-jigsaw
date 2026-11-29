@@ -1,5 +1,5 @@
 """Rank evidence sources by bits of entropy removed. Edit the model, then run."""
-from sj_prob import (TypedModel, entropy_bits, decision_table,
+from pcjigsaw.prob import (TypedModel, entropy_bits, decision_table,
                      decision_value_relation, decision_value_model_choice,
                      decision_value_weights)
 

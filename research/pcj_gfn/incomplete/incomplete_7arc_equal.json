@@ -1,0 +1,364 @@
+{
+ "0": {
+  "interface": "ND9-ND7",
+  "atom_pairs": 1610,
+  "bridge": false,
+  "support_shift": 0.021561331372284127,
+  "max_change": 0.043303453368419356,
+  "top20_kept": 18
+ },
+ "1": {
+  "interface": "24 kDa-51 kDa",
+  "atom_pairs": 1599,
+  "bridge": false,
+  "support_shift": 0.026389317555011428,
+  "max_change": 0.06923249934326973,
+  "top20_kept": 18
+ },
+ "2": {
+  "interface": "ND7-TYKY",
+  "atom_pairs": 1023,
+  "bridge": false,
+  "support_shift": 0.01901213562735378,
+  "max_change": 0.04028671923514382,
+  "top20_kept": 19
+ },
+ "3": {
+  "interface": "ND9-B13",
+  "atom_pairs": 1021,
+  "bridge": false,
+  "support_shift": 0.041015336205866906,
+  "max_change": 0.06394609406217569,
+  "top20_kept": 19
+ },
+ "4": {
+  "interface": "ND9-18 kDa",
+  "atom_pairs": 994,
+  "bridge": false,
+  "support_shift": 0.02637887791556025,
+  "max_change": 0.04667039952301165,
+  "top20_kept": 19
+ },
+ "5": {
+  "interface": "75 kDa-18 kDa",
+  "atom_pairs": 847,
+  "bridge": false,
+  "support_shift": 0.014878236686994993,
+  "max_change": 0.027476833981985943,
+  "top20_kept": 19
+ },
+ "6": {
+  "interface": "PSST-TYKY",
+  "atom_pairs": 836,
+  "bridge": false,
+  "support_shift": 0.03991484849579776,
+  "max_change": 0.06303340256315741,
+  "top20_kept": 18
+ },
+ "7": {
+  "interface": "TYKY-13 kDa",
+  "atom_pairs": 799,
+  "bridge": false,
+  "support_shift": 0.035725326093657556,
+  "max_change": 0.061415166790692075,
+  "top20_kept": 19
+ },
+ "8": {
+  "interface": "B13-B14.5a",
+  "atom_pairs": 740,
+  "bridge": false,
+  "support_shift": 0.037130074815432686,
+  "max_change": 0.06952927944708368,
+  "top20_kept": 18
+ },
+ "9": {
+  "interface": "51 kDa-75 kDa",
+  "atom_pairs": 716,
+  "bridge": false,
+  "support_shift": 0.07916243030706104,
+  "max_change": 0.06923250043880515,
+  "top20_kept": 18
+ },
+ "10": {
+  "interface": "PSST-ND7",
+  "atom_pairs": 714,
+  "bridge": false,
+  "support_shift": 0.04532794722497302,
+  "max_change": 0.0689113353149797,
+  "top20_kept": 17
+ },
+ "11": {
+  "interface": "75 kDa-B8",
+  "atom_pairs": 677,
+  "bridge": true
+ },
+ "12": {
+  "interface": "75 kDa-13 kDa",
+  "atom_pairs": 513,
+  "bridge": false,
+  "support_shift": 0.043004802155971626,
+  "max_change": 0.0527273256893237,
+  "top20_kept": 18
+ },
+ "13": {
+  "interface": "ND7-75 kDa",
+  "atom_pairs": 456,
+  "bridge": false,
+  "support_shift": 0.04343876369005016,
+  "max_change": 0.05435984009953144,
+  "top20_kept": 19
+ },
+ "14": {
+  "interface": "ND9-B14.5a",
+  "atom_pairs": 441,
+  "bridge": false,
+  "support_shift": 0.026412165669295464,
+  "max_change": 0.0526248641189714,
+  "top20_kept": 18
+ },
+ "15": {
+  "interface": "PSST-ND9",
+  "atom_pairs": 429,
+  "bridge": false,
+  "support_shift": 0.04014368700853289,
+  "max_change": 0.06303340250886172,
+  "top20_kept": 18
+ },
+ "16": {
+  "interface": "24 kDa-75 kDa",
+  "atom_pairs": 413,
+  "bridge": false,
+  "support_shift": 0.05813175224315242,
+  "max_change": 0.060108619914912995,
+  "top20_kept": 19
+ },
+ "17": {
+  "interface": "51 kDa-18 kDa",
+  "atom_pairs": 390,
+  "bridge": false,
+  "support_shift": 0.051577172716083794,
+  "max_change": 0.0692324997127248,
+  "top20_kept": 19
+ },
+ "18": {
+  "interface": "PSST-39 kDa",
+  "atom_pairs": 385,
+  "bridge": false,
+  "support_shift": 0.04114929296865842,
+  "max_change": 0.06891133503490528,
+  "top20_kept": 17
+ },
+ "19": {
+  "interface": "ND9-B14",
+  "atom_pairs": 385,
+  "bridge": false,
+  "support_shift": 0.0388993487209407,
+  "max_change": 0.06656579997272465,
+  "top20_kept": 19
+ },
+ "20": {
+  "interface": "39 kDa-B14",
+  "atom_pairs": 356,
+  "bridge": false,
+  "support_shift": 0.03349828463982315,
+  "max_change": 0.06370793211393411,
+  "top20_kept": 20
+ },
+ "21": {
+  "interface": "ND7-B14.5a",
+  "atom_pairs": 351,
+  "bridge": false,
+  "support_shift": 0.02461683413801838,
+  "max_change": 0.052624864120037515,
+  "top20_kept": 19
+ },
+ "22": {
+  "interface": "75 kDa-B14",
+  "atom_pairs": 324,
+  "bridge": false,
+  "support_shift": 0.07563434881723341,
+  "max_change": 0.08514568345192844,
+  "top20_kept": 18
+ },
+ "23": {
+  "interface": "75 kDa-TYKY",
+  "atom_pairs": 317,
+  "bridge": false,
+  "support_shift": 0.037439861357884026,
+  "max_change": 0.05000794940082419,
+  "top20_kept": 18
+ },
+ "24": {
+  "interface": "75 kDa-B17.2",
+  "atom_pairs": 315,
+  "bridge": false,
+  "support_shift": 0.04564592995578675,
+  "max_change": 0.05380064986284327,
+  "top20_kept": 18
+ },
+ "25": {
+  "interface": "SDAP2-B14",
+  "atom_pairs": 289,
+  "bridge": true
+ },
+ "26": {
+  "interface": "13 kDa-B17.2",
+  "atom_pairs": 263,
+  "bridge": false,
+  "support_shift": 0.03239102181399293,
+  "max_change": 0.06559829077185782,
+  "top20_kept": 18
+ },
+ "27": {
+  "interface": "ND9-39 kDa",
+  "atom_pairs": 262,
+  "bridge": false,
+  "support_shift": 0.02339652700207923,
+  "max_change": 0.047948081181637084,
+  "top20_kept": 18
+ },
+ "28": {
+  "interface": "ND7-B13",
+  "atom_pairs": 250,
+  "bridge": false,
+  "support_shift": 0.03939097720017352,
+  "max_change": 0.06394609424383946,
+  "top20_kept": 18
+ },
+ "29": {
+  "interface": "18 kDa-B14",
+  "atom_pairs": 236,
+  "bridge": false,
+  "support_shift": 0.050323666607217425,
+  "max_change": 0.06961352154501989,
+  "top20_kept": 18
+ },
+ "30": {
+  "interface": "75 kDa-B14.5a",
+  "atom_pairs": 233,
+  "bridge": false,
+  "support_shift": 0.05814834747330012,
+  "max_change": 0.06291379465580241,
+  "top20_kept": 19
+ },
+ "31": {
+  "interface": "24 kDa-18 kDa",
+  "atom_pairs": 220,
+  "bridge": false,
+  "support_shift": 0.04802243880917623,
+  "max_change": 0.06644540498265869,
+  "top20_kept": 18
+ },
+ "32": {
+  "interface": "ND9-75 kDa",
+  "atom_pairs": 214,
+  "bridge": false,
+  "support_shift": 0.03528616628566796,
+  "max_change": 0.05052608377514527,
+  "top20_kept": 19
+ },
+ "33": {
+  "interface": "39 kDa-B17.2",
+  "atom_pairs": 165,
+  "bridge": false,
+  "support_shift": 0.030101593261992927,
+  "max_change": 0.0607840708346942,
+  "top20_kept": 19
+ },
+ "34": {
+  "interface": "18 kDa-B17.2",
+  "atom_pairs": 150,
+  "bridge": false,
+  "support_shift": 0.03904088213789591,
+  "max_change": 0.05926638333597863,
+  "top20_kept": 19
+ },
+ "35": {
+  "interface": "TYKY-B17.2",
+  "atom_pairs": 135,
+  "bridge": false,
+  "support_shift": 0.02611784263332936,
+  "max_change": 0.05380064903798189,
+  "top20_kept": 19
+ },
+ "36": {
+  "interface": "39 kDa-18 kDa",
+  "atom_pairs": 126,
+  "bridge": false,
+  "support_shift": 0.02762607881094149,
+  "max_change": 0.04954383355639981,
+  "top20_kept": 18
+ },
+ "37": {
+  "interface": "ND9-TYKY",
+  "atom_pairs": 117,
+  "bridge": false,
+  "support_shift": 0.022720348016919814,
+  "max_change": 0.043427131682080046,
+  "top20_kept": 17
+ },
+ "38": {
+  "interface": "24 kDa-13 kDa",
+  "atom_pairs": 102,
+  "bridge": false,
+  "support_shift": 0.040941001208366204,
+  "max_change": 0.07481205816965508,
+  "top20_kept": 18
+ },
+ "39": {
+  "interface": "TYKY-B13",
+  "atom_pairs": 96,
+  "bridge": false,
+  "support_shift": 0.04754484594341095,
+  "max_change": 0.06952927977787277,
+  "top20_kept": 18
+ },
+ "40": {
+  "interface": "ND7-18 kDa",
+  "atom_pairs": 91,
+  "bridge": false,
+  "support_shift": 0.03779689205459778,
+  "max_change": 0.05621664590040289,
+  "top20_kept": 19
+ },
+ "41": {
+  "interface": "ND7-13 kDa",
+  "atom_pairs": 89,
+  "bridge": false,
+  "support_shift": 0.040663304054245966,
+  "max_change": 0.06730330163027425,
+  "top20_kept": 18
+ },
+ "42": {
+  "interface": "75 kDa-39 kDa",
+  "atom_pairs": 87,
+  "bridge": false,
+  "support_shift": 0.03679376075392569,
+  "max_change": 0.051441749894929625,
+  "top20_kept": 18
+ },
+ "43": {
+  "interface": "TYKY-18 kDa",
+  "atom_pairs": 85,
+  "bridge": false,
+  "support_shift": 0.032967245347601475,
+  "max_change": 0.051584908548164894,
+  "top20_kept": 19
+ },
+ "44": {
+  "interface": "18 kDa-B14.5a",
+  "atom_pairs": 63,
+  "bridge": false,
+  "support_shift": 0.0403754338078924,
+  "max_change": 0.060619251380256436,
+  "top20_kept": 19
+ },
+ "45": {
+  "interface": "TYKY-39 kDa",
+  "atom_pairs": 52,
+  "bridge": false,
+  "support_shift": 0.02508168462451577,
+  "max_change": 0.04913180581568947,
+  "top20_kept": 19
+ }
+}

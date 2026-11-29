@@ -1,0 +1,36 @@
+{
+ "kind": "base",
+ "dens": 2.0,
+ "beta": 3.0,
+ "g": 0,
+ "problem": {
+  "n": 10,
+  "interfaces": 29,
+  "loops": 20,
+  "subcomplexes": 938,
+  "states_with_choice": 899,
+  "splits": 18944,
+  "max_splits": 426,
+  "exact_logZ": 21.15410721855429
+ },
+ "uniform": {
+  "mean_tv": 0.36868137630873343,
+  "visit_weighted_tv": 0.4255489212411519,
+  "tv_full": 0.7759948893634623,
+  "tree_kl": 5.915129956785197,
+  "ess_exact": 1.4716581798873505e-05,
+  "pair_corr": -0.2879616844386627,
+  "pair_max_err": 0.11699729167512563
+ },
+ "count_only": {
+  "mean_tv": 0.17090084818676995,
+  "visit_weighted_tv": 0.19631793488409877,
+  "tv_full": 0.37645445554809015,
+  "tree_kl": 1.6233682928587734,
+  "ess_exact": 0.06764211842790264,
+  "pair_corr": -0.27365402508453657,
+  "pair_max_err": 0.12291872961093922
+ },
+ "log_count": 16.016526605252462,
+ "seconds": 0.1
+}

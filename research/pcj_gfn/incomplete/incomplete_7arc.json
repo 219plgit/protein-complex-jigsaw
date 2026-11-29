@@ -1,0 +1,925 @@
+{
+ "reference": {
+  "logZ": 30.9457861647262,
+  "log_count": 30.1204160440318,
+  "subcomplexes": 30830
+ },
+ "single": {
+  "0": {
+   "interface": "ND9-ND7",
+   "chains": "CD",
+   "atom_pairs": 1610,
+   "degree_min": 8,
+   "bridge": false,
+   "d_log_count": -0.05670533350864204,
+   "d_logZ": -0.5415067582007964,
+   "subcomplexes_lost": 36,
+   "support_shift": 0.05251977270637105,
+   "max_change": 0.06404158784526248,
+   "top20_kept": 20
+  },
+  "1": {
+   "interface": "24 kDa-51 kDa",
+   "chains": "EF",
+   "atom_pairs": 1599,
+   "degree_min": 3,
+   "bridge": false,
+   "d_log_count": -0.08652953410830477,
+   "d_logZ": -0.7449719388295364,
+   "subcomplexes_lost": 485,
+   "support_shift": 0.03883426910699975,
+   "max_change": 0.09138543294012133,
+   "top20_kept": 19
+  },
+  "2": {
+   "interface": "ND7-TYKY",
+   "chains": "DI",
+   "atom_pairs": 1023,
+   "degree_min": 8,
+   "bridge": false,
+   "d_log_count": -0.04907125456059447,
+   "d_logZ": -0.4742745562290409,
+   "subcomplexes_lost": 16,
+   "support_shift": 0.04586410335970175,
+   "max_change": 0.0700268653422493,
+   "top20_kept": 19
+  },
+  "3": {
+   "interface": "ND9-B13",
+   "chains": "CV",
+   "atom_pairs": 1021,
+   "degree_min": 4,
+   "bridge": false,
+   "d_log_count": -0.13034582982633225,
+   "d_logZ": -0.66166182798543,
+   "subcomplexes_lost": 972,
+   "support_shift": 0.07303705201573073,
+   "max_change": 0.09168059799937633,
+   "top20_kept": 15
+  },
+  "4": {
+   "interface": "ND9-18 kDa",
+   "chains": "CQ",
+   "atom_pairs": 994,
+   "degree_min": 9,
+   "bridge": false,
+   "d_log_count": -0.06955602680669415,
+   "d_logZ": -0.4952006717088864,
+   "subcomplexes_lost": 56,
+   "support_shift": 0.058409027343045,
+   "max_change": 0.07686892117513948,
+   "top20_kept": 18
+  },
+  "5": {
+   "interface": "75 kDa-18 kDa",
+   "chains": "GQ",
+   "atom_pairs": 847,
+   "degree_min": 10,
+   "bridge": false,
+   "d_log_count": -0.032444754723474745,
+   "d_logZ": -0.376739723543313,
+   "subcomplexes_lost": 4,
+   "support_shift": 0.03951799396425153,
+   "max_change": 0.0381440092092303,
+   "top20_kept": 19
+  },
+  "6": {
+   "interface": "PSST-TYKY",
+   "chains": "BI",
+   "atom_pairs": 836,
+   "degree_min": 4,
+   "bridge": false,
+   "d_log_count": -0.12672887934386168,
+   "d_logZ": -0.48659960920122103,
+   "subcomplexes_lost": 984,
+   "support_shift": 0.05285518743597803,
+   "max_change": 0.07775501630767788,
+   "top20_kept": 19
+  },
+  "7": {
+   "interface": "TYKY-13 kDa",
+   "chains": "IR",
+   "atom_pairs": 799,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.10948776442292285,
+   "d_logZ": -0.5287314453190675,
+   "subcomplexes_lost": 408,
+   "support_shift": 0.05632591537526943,
+   "max_change": 0.09718197734647353,
+   "top20_kept": 18
+  },
+  "8": {
+   "interface": "B13-B14.5a",
+   "chains": "Vr",
+   "atom_pairs": 740,
+   "degree_min": 4,
+   "bridge": false,
+   "d_log_count": -0.12176597452924653,
+   "d_logZ": -0.49115489268911006,
+   "subcomplexes_lost": 767,
+   "support_shift": 0.0456624486630039,
+   "max_change": 0.08779067817466121,
+   "top20_kept": 17
+  },
+  "9": {
+   "interface": "51 kDa-75 kDa",
+   "chains": "FG",
+   "atom_pairs": 716,
+   "degree_min": 3,
+   "bridge": false,
+   "d_log_count": -0.27838891888302797,
+   "d_logZ": -0.5918057774968624,
+   "subcomplexes_lost": 2904,
+   "support_shift": 0.09513773410757002,
+   "max_change": 0.07495867815317017,
+   "top20_kept": 19
+  },
+  "10": {
+   "interface": "PSST-ND7",
+   "chains": "BD",
+   "atom_pairs": 714,
+   "degree_min": 4,
+   "bridge": false,
+   "d_log_count": -0.14905011886580866,
+   "d_logZ": -0.40087446844671604,
+   "subcomplexes_lost": 1048,
+   "support_shift": 0.048903273087926254,
+   "max_change": 0.07282952251135709,
+   "top20_kept": 17
+  },
+  "11": {
+   "interface": "75 kDa-B8",
+   "chains": "GS",
+   "atom_pairs": 677,
+   "degree_min": 1,
+   "bridge": true
+  },
+  "12": {
+   "interface": "75 kDa-13 kDa",
+   "chains": "GR",
+   "atom_pairs": 513,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.12017376427272453,
+   "d_logZ": -0.36688388277739037,
+   "subcomplexes_lost": 600,
+   "support_shift": 0.05638239870960983,
+   "max_change": 0.059292492060832536,
+   "top20_kept": 19
+  },
+  "13": {
+   "interface": "ND7-75 kDa",
+   "chains": "DG",
+   "atom_pairs": 456,
+   "degree_min": 8,
+   "bridge": false,
+   "d_log_count": -0.11446164155305283,
+   "d_logZ": -0.24664754160680502,
+   "subcomplexes_lost": 288,
+   "support_shift": 0.054582268439853754,
+   "max_change": 0.06001139338103806,
+   "top20_kept": 18
+  },
+  "14": {
+   "interface": "ND9-B14.5a",
+   "chains": "Cr",
+   "atom_pairs": 441,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.07615300091839217,
+   "d_logZ": -0.20700425012209678,
+   "subcomplexes_lost": 132,
+   "support_shift": 0.031453502299002824,
+   "max_change": 0.056555851069596576,
+   "top20_kept": 18
+  },
+  "15": {
+   "interface": "PSST-ND9",
+   "chains": "BC",
+   "atom_pairs": 429,
+   "degree_min": 4,
+   "bridge": false,
+   "d_log_count": -0.1266504182168866,
+   "d_logZ": -0.18984221970401904,
+   "subcomplexes_lost": 948,
+   "support_shift": 0.04596334505582313,
+   "max_change": 0.055557683785259784,
+   "top20_kept": 18
+  },
+  "16": {
+   "interface": "24 kDa-75 kDa",
+   "chains": "EG",
+   "atom_pairs": 413,
+   "degree_min": 4,
+   "bridge": false,
+   "d_log_count": -0.17912585111105273,
+   "d_logZ": -0.31308147645373907,
+   "subcomplexes_lost": 1452,
+   "support_shift": 0.06854967233357342,
+   "max_change": 0.06688700429397362,
+   "top20_kept": 17
+  },
+  "17": {
+   "interface": "51 kDa-18 kDa",
+   "chains": "FQ",
+   "atom_pairs": 390,
+   "degree_min": 3,
+   "bridge": false,
+   "d_log_count": -0.17565222032743577,
+   "d_logZ": -0.1400163516616182,
+   "subcomplexes_lost": 1377,
+   "support_shift": 0.036241525976668604,
+   "max_change": 0.055349469856435886,
+   "top20_kept": 19
+  },
+  "18": {
+   "interface": "PSST-39 kDa",
+   "chains": "BP",
+   "atom_pairs": 385,
+   "degree_min": 4,
+   "bridge": false,
+   "d_log_count": -0.13402371656394862,
+   "d_logZ": -0.20182903021135346,
+   "subcomplexes_lost": 777,
+   "support_shift": 0.03949340596162776,
+   "max_change": 0.0680081267993144,
+   "top20_kept": 18
+  },
+  "19": {
+   "interface": "ND9-B14",
+   "chains": "CW",
+   "atom_pairs": 385,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.11961982964585971,
+   "d_logZ": -0.21558903558197784,
+   "subcomplexes_lost": 384,
+   "support_shift": 0.048524984953032584,
+   "max_change": 0.07409748096708432,
+   "top20_kept": 19
+  },
+  "20": {
+   "interface": "39 kDa-B14",
+   "chains": "PW",
+   "atom_pairs": 356,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.10216890944595036,
+   "d_logZ": -0.22419617826696125,
+   "subcomplexes_lost": 332,
+   "support_shift": 0.037859492285836405,
+   "max_change": 0.06933216647586338,
+   "top20_kept": 19
+  },
+  "21": {
+   "interface": "ND7-B14.5a",
+   "chains": "Dr",
+   "atom_pairs": 351,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.07091770608771952,
+   "d_logZ": -0.12151292097040667,
+   "subcomplexes_lost": 111,
+   "support_shift": 0.02904698372332989,
+   "max_change": 0.05663268853599297,
+   "top20_kept": 18
+  },
+  "22": {
+   "interface": "75 kDa-B14",
+   "chains": "GW",
+   "atom_pairs": 324,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.24818175537349063,
+   "d_logZ": -0.3208911230868914,
+   "subcomplexes_lost": 1728,
+   "support_shift": 0.09007406226314504,
+   "max_change": 0.0909529673667086,
+   "top20_kept": 18
+  },
+  "23": {
+   "interface": "75 kDa-TYKY",
+   "chains": "GI",
+   "atom_pairs": 317,
+   "degree_min": 9,
+   "bridge": false,
+   "d_log_count": -0.09540982179522217,
+   "d_logZ": -0.1341465910760995,
+   "subcomplexes_lost": 144,
+   "support_shift": 0.03919783327972074,
+   "max_change": 0.05126480073115123,
+   "top20_kept": 18
+  },
+  "24": {
+   "interface": "75 kDa-B17.2",
+   "chains": "Gq",
+   "atom_pairs": 315,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.13001731354582802,
+   "d_logZ": -0.23995660718367873,
+   "subcomplexes_lost": 648,
+   "support_shift": 0.05936240049653653,
+   "max_change": 0.06161113821821443,
+   "top20_kept": 17
+  },
+  "25": {
+   "interface": "SDAP2-B14",
+   "chains": "UW",
+   "atom_pairs": 289,
+   "degree_min": 1,
+   "bridge": true
+  },
+  "26": {
+   "interface": "13 kDa-B17.2",
+   "chains": "Rq",
+   "atom_pairs": 263,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.10375146776388888,
+   "d_logZ": -0.0853357766613172,
+   "subcomplexes_lost": 375,
+   "support_shift": 0.030838716756104317,
+   "max_change": 0.06805131771920304,
+   "top20_kept": 18
+  },
+  "27": {
+   "interface": "ND9-39 kDa",
+   "chains": "CP",
+   "atom_pairs": 262,
+   "degree_min": 7,
+   "bridge": false,
+   "d_log_count": -0.06432269092262644,
+   "d_logZ": -0.06886699501682259,
+   "subcomplexes_lost": 40,
+   "support_shift": 0.027194013238235767,
+   "max_change": 0.05402805551214835,
+   "top20_kept": 19
+  },
+  "28": {
+   "interface": "ND7-B13",
+   "chains": "DV",
+   "atom_pairs": 250,
+   "degree_min": 4,
+   "bridge": false,
+   "d_log_count": -0.12571790526730453,
+   "d_logZ": 0.03448423766804609,
+   "subcomplexes_lost": 1007,
+   "support_shift": 0.026923185222409864,
+   "max_change": 0.0495084899367475,
+   "top20_kept": 19
+  },
+  "29": {
+   "interface": "18 kDa-B14",
+   "chains": "QW",
+   "atom_pairs": 236,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.15600515558808326,
+   "d_logZ": -0.02474290904602583,
+   "subcomplexes_lost": 852,
+   "support_shift": 0.029957094745913484,
+   "max_change": 0.055280365667957014,
+   "top20_kept": 20
+  },
+  "30": {
+   "interface": "75 kDa-B14.5a",
+   "chains": "Gr",
+   "atom_pairs": 233,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.17305813184756857,
+   "d_logZ": -0.08549123557774507,
+   "subcomplexes_lost": 960,
+   "support_shift": 0.059580524517980245,
+   "max_change": 0.06265839876434492,
+   "top20_kept": 18
+  },
+  "31": {
+   "interface": "24 kDa-18 kDa",
+   "chains": "EQ",
+   "atom_pairs": 220,
+   "degree_min": 4,
+   "bridge": false,
+   "d_log_count": -0.15418183821148546,
+   "d_logZ": 0.010881834725381623,
+   "subcomplexes_lost": 801,
+   "support_shift": 0.035390786427329284,
+   "max_change": 0.057666709549354156,
+   "top20_kept": 18
+  },
+  "32": {
+   "interface": "ND9-75 kDa",
+   "chains": "CG",
+   "atom_pairs": 214,
+   "degree_min": 9,
+   "bridge": false,
+   "d_log_count": -0.09079162862375512,
+   "d_logZ": 0.05711226369362521,
+   "subcomplexes_lost": 128,
+   "support_shift": 0.02667587505642755,
+   "max_change": 0.04670791630116427,
+   "top20_kept": 17
+  },
+  "33": {
+   "interface": "39 kDa-B17.2",
+   "chains": "Pq",
+   "atom_pairs": 165,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.09193953772042107,
+   "d_logZ": 0.03715567503719441,
+   "subcomplexes_lost": 192,
+   "support_shift": 0.03075413774443277,
+   "max_change": 0.06592066660784475,
+   "top20_kept": 19
+  },
+  "34": {
+   "interface": "18 kDa-B17.2",
+   "chains": "Qq",
+   "atom_pairs": 150,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.1173089936186642,
+   "d_logZ": 0.0810727887809719,
+   "subcomplexes_lost": 390,
+   "support_shift": 0.03081249900508748,
+   "max_change": 0.05642332400151648,
+   "top20_kept": 18
+  },
+  "35": {
+   "interface": "TYKY-B17.2",
+   "chains": "Iq",
+   "atom_pairs": 135,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.07603097721892382,
+   "d_logZ": 0.16546818446357747,
+   "subcomplexes_lost": 62,
+   "support_shift": 0.020657007630636572,
+   "max_change": 0.0475255084749103,
+   "top20_kept": 19
+  },
+  "36": {
+   "interface": "39 kDa-18 kDa",
+   "chains": "PQ",
+   "atom_pairs": 126,
+   "degree_min": 7,
+   "bridge": false,
+   "d_log_count": -0.07572826827908585,
+   "d_logZ": 0.1554642897986156,
+   "subcomplexes_lost": 68,
+   "support_shift": 0.019266988506887555,
+   "max_change": 0.04725652500828547,
+   "top20_kept": 19
+  },
+  "37": {
+   "interface": "ND9-TYKY",
+   "chains": "CI",
+   "atom_pairs": 117,
+   "degree_min": 9,
+   "bridge": false,
+   "d_log_count": -0.05942606740939027,
+   "d_logZ": 0.2447651662183965,
+   "subcomplexes_lost": 48,
+   "support_shift": 0.016399247112787705,
+   "max_change": 0.026472515303909826,
+   "top20_kept": 19
+  },
+  "38": {
+   "interface": "24 kDa-13 kDa",
+   "chains": "ER",
+   "atom_pairs": 102,
+   "degree_min": 4,
+   "bridge": false,
+   "d_log_count": -0.13863477020816717,
+   "d_logZ": 0.3599537525949117,
+   "subcomplexes_lost": 1118,
+   "support_shift": 0.0326745849580648,
+   "max_change": 0.0516207036625574,
+   "top20_kept": 18
+  },
+  "39": {
+   "interface": "TYKY-B13",
+   "chains": "IV",
+   "atom_pairs": 96,
+   "degree_min": 4,
+   "bridge": false,
+   "d_log_count": -0.1571791027174143,
+   "d_logZ": 0.3381024452417982,
+   "subcomplexes_lost": 1088,
+   "support_shift": 0.03453092359781486,
+   "max_change": 0.04075703214642677,
+   "top20_kept": 19
+  },
+  "40": {
+   "interface": "ND7-18 kDa",
+   "chains": "DQ",
+   "atom_pairs": 91,
+   "degree_min": 8,
+   "bridge": false,
+   "d_log_count": -0.10520665116269967,
+   "d_logZ": 0.313510632062016,
+   "subcomplexes_lost": 180,
+   "support_shift": 0.023591910392824374,
+   "max_change": 0.030195264730499154,
+   "top20_kept": 19
+  },
+  "41": {
+   "interface": "ND7-13 kDa",
+   "chains": "DR",
+   "atom_pairs": 89,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.1286157018315528,
+   "d_logZ": 0.3784859731464749,
+   "subcomplexes_lost": 528,
+   "support_shift": 0.025076483800762325,
+   "max_change": 0.04002237559769109,
+   "top20_kept": 18
+  },
+  "42": {
+   "interface": "75 kDa-39 kDa",
+   "chains": "GP",
+   "atom_pairs": 87,
+   "degree_min": 7,
+   "bridge": false,
+   "d_log_count": -0.09808799263267076,
+   "d_logZ": 0.3049329185376308,
+   "subcomplexes_lost": 160,
+   "support_shift": 0.01876450645196839,
+   "max_change": 0.034477342247186404,
+   "top20_kept": 19
+  },
+  "43": {
+   "interface": "TYKY-18 kDa",
+   "chains": "IQ",
+   "atom_pairs": 85,
+   "degree_min": 9,
+   "bridge": false,
+   "d_log_count": -0.088946137884367,
+   "d_logZ": 0.2733449023159231,
+   "subcomplexes_lost": 108,
+   "support_shift": 0.01855752794350805,
+   "max_change": 0.033750433696885004,
+   "top20_kept": 20
+  },
+  "44": {
+   "interface": "18 kDa-B14.5a",
+   "chains": "Qr",
+   "atom_pairs": 63,
+   "degree_min": 5,
+   "bridge": false,
+   "d_log_count": -0.12197954258991928,
+   "d_logZ": 0.4256895529081888,
+   "subcomplexes_lost": 444,
+   "support_shift": 0.031764794954420424,
+   "max_change": 0.035142847245921066,
+   "top20_kept": 19
+  },
+  "45": {
+   "interface": "TYKY-39 kDa",
+   "chains": "IP",
+   "atom_pairs": 52,
+   "degree_min": 7,
+   "bridge": false,
+   "d_log_count": -0.0692948503838835,
+   "d_logZ": 0.3595961370683156,
+   "subcomplexes_lost": 84,
+   "support_shift": 0.017688333292557895,
+   "max_change": 0.03679444701341981,
+   "top20_kept": 19
+  }
+ },
+ "cumulative": {
+  "smallest_first": [
+   {
+    "removed": 1,
+    "assembles": true,
+    "log_count": 30.051121193647916,
+    "subcomplexes": 30746,
+    "support_shift": 0.017688333292557895,
+    "max_change": 0.03679444701341981,
+    "top20_kept": 19
+   },
+   {
+    "removed": 2,
+    "assembles": true,
+    "log_count": 29.928589661211227,
+    "subcomplexes": 30302,
+    "support_shift": 0.0356603467622338,
+    "max_change": 0.03679444701341981,
+    "top20_kept": 19
+   },
+   {
+    "removed": 3,
+    "assembles": true,
+    "log_count": 29.830343996954788,
+    "subcomplexes": 30140,
+    "support_shift": 0.050549707521536834,
+    "max_change": 0.03679444701341981,
+    "top20_kept": 19
+   },
+   {
+    "removed": 5,
+    "assembles": true,
+    "log_count": 29.579253193138797,
+    "subcomplexes": 29324,
+    "support_shift": 0.06874916402296477,
+    "max_change": 0.04002237559769109,
+    "top20_kept": 18
+   },
+   {
+    "removed": 8,
+    "assembles": true,
+    "log_count": 29.137788536160606,
+    "subcomplexes": 26498,
+    "support_shift": 0.11649993786610546,
+    "max_change": 0.0516207036625574,
+    "top20_kept": 16
+   },
+   {
+    "removed": 12,
+    "assembles": true,
+    "log_count": 28.67182624656028,
+    "subcomplexes": 24721,
+    "support_shift": 0.15124633961479572,
+    "max_change": 0.05642332400151648,
+    "top20_kept": 15
+   },
+   {
+    "removed": 16,
+    "assembles": true,
+    "log_count": 27.866863926763475,
+    "subcomplexes": 19786,
+    "support_shift": 0.2575865765424342,
+    "max_change": 0.06592066660784475,
+    "top20_kept": 14
+   },
+   {
+    "removed": 20,
+    "assembles": true,
+    "log_count": 27.323930469519212,
+    "subcomplexes": 17085,
+    "support_shift": 0.3106110776176621,
+    "max_change": 0.06805131771920304,
+    "top20_kept": 13
+   },
+   {
+    "removed": 21,
+    "assembles": false,
+    "last_removed": "SDAP2-B14",
+    "atom_pairs": 289
+   }
+  ],
+  "largest_first": [
+   {
+    "removed": 1,
+    "assembles": true,
+    "log_count": 30.063710710523157,
+    "subcomplexes": 30794,
+    "support_shift": 0.05251977270637105,
+    "max_change": 0.06404158784526248,
+    "top20_kept": 20
+   },
+   {
+    "removed": 2,
+    "assembles": true,
+    "log_count": 29.97790842434468,
+    "subcomplexes": 30318,
+    "support_shift": 0.07121787088976403,
+    "max_change": 0.09138543294012133,
+    "top20_kept": 19
+   },
+   {
+    "removed": 3,
+    "assembles": true,
+    "log_count": 29.923149843605437,
+    "subcomplexes": 30290,
+    "support_shift": 0.08845372592385198,
+    "max_change": 0.09138543294012133,
+    "top20_kept": 18
+   },
+   {
+    "removed": 5,
+    "assembles": true,
+    "log_count": 29.707639721147174,
+    "subcomplexes": 29237,
+    "support_shift": 0.15014763904164868,
+    "max_change": 0.09168059799937633,
+    "top20_kept": 15
+   },
+   {
+    "removed": 8,
+    "assembles": true,
+    "log_count": 29.41715262738642,
+    "subcomplexes": 27905,
+    "support_shift": 0.2034868314785644,
+    "max_change": 0.09718197734647353,
+    "top20_kept": 13
+   },
+   {
+    "removed": 12,
+    "assembles": false,
+    "last_removed": "75 kDa-B8",
+    "atom_pairs": 677
+   }
+  ],
+  "random_0": [
+   {
+    "removed": 1,
+    "assembles": true,
+    "log_count": 30.0152093928691,
+    "subcomplexes": 30650,
+    "support_shift": 0.023591910392824374,
+    "max_change": 0.030195264730499154,
+    "top20_kept": 19
+   },
+   {
+    "removed": 2,
+    "assembles": true,
+    "log_count": 29.849426451513647,
+    "subcomplexes": 29327,
+    "support_shift": 0.04802435455698753,
+    "max_change": 0.055349469856435886,
+    "top20_kept": 18
+   },
+   {
+    "removed": 3,
+    "assembles": true,
+    "log_count": 29.774883615092065,
+    "subcomplexes": 29195,
+    "support_shift": 0.06412124158071064,
+    "max_change": 0.056555851069596576,
+    "top20_kept": 18
+   },
+   {
+    "removed": 5,
+    "assembles": true,
+    "log_count": 29.49909015537762,
+    "subcomplexes": 27755,
+    "support_shift": 0.12081365789771852,
+    "max_change": 0.0680081267993144,
+    "top20_kept": 17
+   },
+   {
+    "removed": 8,
+    "assembles": true,
+    "log_count": 29.01322255183809,
+    "subcomplexes": 24437,
+    "support_shift": 0.195380027905476,
+    "max_change": 0.0680081267993144,
+    "top20_kept": 17
+   },
+   {
+    "removed": 12,
+    "assembles": true,
+    "log_count": 28.55341564044253,
+    "subcomplexes": 21721,
+    "support_shift": 0.24686972959309159,
+    "max_change": 0.09138543294012133,
+    "top20_kept": 14
+   },
+   {
+    "removed": 16,
+    "assembles": true,
+    "log_count": 27.652666649218055,
+    "subcomplexes": 15607,
+    "support_shift": 0.3737754482311751,
+    "max_change": 0.09138543294012133,
+    "top20_kept": 13
+   },
+   {
+    "removed": 20,
+    "assembles": true,
+    "log_count": 26.674759786024516,
+    "subcomplexes": 10891,
+    "support_shift": 0.4959778774033289,
+    "max_change": 0.09138543294012133,
+    "top20_kept": 14
+   },
+   {
+    "removed": 25,
+    "assembles": true,
+    "log_count": 25.520606765565653,
+    "subcomplexes": 7665,
+    "support_shift": 0.5829250693730769,
+    "max_change": 0.11019437215823467,
+    "top20_kept": 10
+   },
+   {
+    "removed": 28,
+    "assembles": false,
+    "last_removed": "PSST-TYKY",
+    "atom_pairs": 836
+   }
+  ],
+  "random_1": [
+   {
+    "removed": 1,
+    "assembles": true,
+    "log_count": 30.028476506311378,
+    "subcomplexes": 30638,
+    "support_shift": 0.03075413774443277,
+    "max_change": 0.06592066660784475,
+    "top20_kept": 19
+   },
+   {
+    "removed": 2,
+    "assembles": false,
+    "last_removed": "SDAP2-B14",
+    "atom_pairs": 289
+   }
+  ],
+  "random_2": [
+   {
+    "removed": 1,
+    "assembles": true,
+    "log_count": 30.063710710523157,
+    "subcomplexes": 30794,
+    "support_shift": 0.05251977270637105,
+    "max_change": 0.06404158784526248,
+    "top20_kept": 20
+   },
+   {
+    "removed": 2,
+    "assembles": true,
+    "log_count": 29.923859515910998,
+    "subcomplexes": 29825,
+    "support_shift": 0.07686136715890801,
+    "max_change": 0.06404158784526248,
+    "top20_kept": 18
+   },
+   {
+    "removed": 3,
+    "assembles": true,
+    "log_count": 29.826903338299008,
+    "subcomplexes": 29681,
+    "support_shift": 0.09394747125593203,
+    "max_change": 0.06404158784526248,
+    "top20_kept": 17
+   },
+   {
+    "removed": 5,
+    "assembles": true,
+    "log_count": 29.588775454039233,
+    "subcomplexes": 28706,
+    "support_shift": 0.126584555572772,
+    "max_change": 0.08779067817466121,
+    "top20_kept": 16
+   },
+   {
+    "removed": 8,
+    "assembles": true,
+    "log_count": 29.084852803327735,
+    "subcomplexes": 26582,
+    "support_shift": 0.21040223873893207,
+    "max_change": 0.08779067817466121,
+    "top20_kept": 15
+   },
+   {
+    "removed": 12,
+    "assembles": true,
+    "log_count": 28.309920205453775,
+    "subcomplexes": 21048,
+    "support_shift": 0.31773775496126705,
+    "max_change": 0.09168059799937633,
+    "top20_kept": 14
+   },
+   {
+    "removed": 16,
+    "assembles": true,
+    "log_count": 27.37144406226764,
+    "subcomplexes": 15056,
+    "support_shift": 0.4078327101268079,
+    "max_change": 0.09168059799937633,
+    "top20_kept": 12
+   },
+   {
+    "removed": 20,
+    "assembles": true,
+    "log_count": 26.69732878388394,
+    "subcomplexes": 12568,
+    "support_shift": 0.4740013793972374,
+    "max_change": 0.09168059799937633,
+    "top20_kept": 12
+   },
+   {
+    "removed": 25,
+    "assembles": true,
+    "log_count": 25.18792189320135,
+    "subcomplexes": 7214,
+    "support_shift": 0.6003943800675462,
+    "max_change": 0.16334401776652285,
+    "top20_kept": 10
+   },
+   {
+    "removed": 26,
+    "assembles": false,
+    "last_removed": "SDAP2-B14",
+    "atom_pairs": 289
+   }
+  ]
+ }
+}

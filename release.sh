@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Protein Complex Jigsaw v4.1.0 — release gate. Run from the repository root.
+# Protein Complex Jigsaw v4.3.0rc1 — release gate. Run from the repository root.
 # Portable across macOS (BSD) and Linux (GNU).
 set -euo pipefail
 
-VERSION="4.1.0"
+VERSION="4.3.0rc1"
 TAG="v${VERSION}"
 
 # 0. sanity: clean tree, tests, version agreement
@@ -37,10 +37,10 @@ fi
 
 # 4. annotated tag + push, GitHub release with the wheel attached
 git tag -a "${TAG}" -m "Protein Complex Jigsaw ${TAG}: PCJ Flow core, Method -> Tool -> Education"
-git push origin main --follow-tags
+git push origin "$(git branch --show-current)" --follow-tags   # the release branch, not main
 gh release create "${TAG}" dist/protein_complex_jigsaw-${VERSION}-py3-none-any.whl \
   --title "Protein Complex Jigsaw ${TAG}" \
-  --notes-file CHANGELOG_PCJ_FLOW_v4.1.0.md
+  --notes-file RELEASE_NOTES_v4.3.0rc1.md
 
 echo "Done. Release: https://github.com/219plgit/protein-complex-jigsaw/releases/tag/${TAG}"
 echo "Zenodo archives the GitHub release automatically once the integration is enabled."

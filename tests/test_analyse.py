@@ -1,0 +1,281 @@
+"""pcjigsaw-analyse: numbers of the manuscript, agreement with the flow classes, perturbations, command line."""
+import math, os, random
+import pytest
+from pcjigsaw import Assembly, ExactSeedFlow, ExactMergerFlow, Perturbation, analyse_perturbation
+from pcjigsaw.analyse import Model, read_model, analyse, main
+
+HERE = os.path.dirname(os.path.abspath(__file__)); EX = os.path.join(HERE, "..", "examples", "analyse")
+SNARE_DEPS = [("VAMP2", "Complexin"), ("Syntaxin-1A", "Complexin"), ("SNAP25", "Syt-1"), ("Syntaxin-1A", "Syt-1"), ("Syntaxin-1A", "Munc18-1")]
+
+
+def test_eif3_numbers_of_the_manuscript():
+    m = read_model(os.path.join(EX, "eif3_interactions.csv"), dependencies=[("Tif34", "Tif35")])
+    r = analyse(m, "Prt1", [["Tif34", "Tif35"], ["Prt1", "Tif34"]])
+    assert r["nucleated"]["allowed_binding_orders"] == 6 and r["nucleated"]["conceivable_binding_orders"] == 24
+    assert r["modular"]["assembly_trees"] == 14 and r["summary"]["independent_loops"] == 0
+    dimer, pt = r["intermediates"]
+    assert dimer["nucleated"]["orders_through_it"] == 0 and "nucleus" in dimer["nucleated"]["excluded_because"]
+    assert dimer["modular"]["trees_containing_it"] == 5 and abs(dimer["modular"]["support"] - 5 / 14) < 1e-12
+    assert pt["nucleated"]["orders_through_it"] == 3
+
+
+def test_snare_numbers_of_the_manuscript():
+    f = os.path.join(EX, "vamp2_interactions.csv")
+    r = analyse(read_model(f, dependencies=SNARE_DEPS), "VAMP2", [["SNAP25", "Syntaxin-1A"]])
+    assert r["nucleated"]["allowed_binding_orders"] == 756 and r["modular"]["assembly_trees"] == 1242
+    assert r["intermediates"][0]["modular"]["trees_containing_it"] == 284 and r["intermediates"][0]["nucleated"]["orders_through_it"] == 0
+    seating = read_model(f, dependencies=SNARE_DEPS + [("SNAP25", "Syntaxin-1A")])
+    r = analyse(seating, "VAMP2", [["VAMP2", "SNAP25", "Syntaxin-1A"]])
+    assert r["nucleated"]["allowed_binding_orders"] == 252 and r["modular"]["assembly_trees"] == 536
+    assert r["intermediates"][0]["nucleated"]["orders_through_it"] == 120
+    p = analyse(seating, "VAMP2", unavailable=["Syntaxin-1A"])["perturbation"]
+    assert p["largest_complex_from_nucleus"] == ["VAMP2", "SNAP25", "Synaptophysin", "SNCA"]
+    assert p["blocked_by_dependencies"] == ["Complexin", "Munc18-1", "Syt-1"]
+
+
+def test_7arc_exact_count_and_log_Z():
+    f = os.path.join(HERE, "..", "research", "results", "7arc_contacts_annotated.csv")
+    r = analyse(read_model(f, columns=("chain_a", "chain_b"), score_column="atom_pairs"))
+    assert r["summary"] == dict(subunits=16, interfaces=46, independent_loops=31, binding_dependencies=0, competitions=0)
+    assert r["modular"]["assembly_trees"] == 12053980388669 and r["modular"]["allowed_subcomplexes"] == 30846
+    assert abs(r["modular"]["log_Z_with_scores"] - 30.9458) < 1e-4
+
+
+def test_agrees_with_the_flow_classes_on_random_models():
+    rng = random.Random(7)
+    for _ in range(60):
+        n = rng.randint(3, 7); names = [f"u{i}" for i in range(n)]
+        edges = {tuple(sorted(rng.sample(names, 2))) for _ in range(rng.randint(n - 1, 2 * n))}
+        order = names[:]; rng.shuffle(order)
+        deps = [(order[i], order[j]) for i in range(n) for j in range(i + 1, n) if rng.random() < 0.15]
+        nucleus = order[0]
+        comp = [tuple(rng.sample([x for x in names if x != nucleus], 2))] if n > 3 and rng.random() < 0.2 else []
+        a = Assembly(contacts=sorted(edges), prerequisites=deps, excludes=[({x}, {y}) for x, y in comp], seed=nucleus, units=names)
+        ev = rng.sample(names, rng.randint(2, n - 1))
+        r = analyse(Model(names, sorted(edges), deps, comp), nucleus, [ev])
+        mf = ExactMergerFlow(a)
+        assert r["nucleated"]["allowed_binding_orders"] == round(ExactSeedFlow(a).flow(frozenset()))
+        assert r["modular"]["assembly_trees"] == round(mf.flow())
+        assert r["intermediates"][0]["modular"]["trees_containing_it"] == round(mf.support(ev)["flow_containing"])
+        k = r["intermediates"][0]
+        if k["modular"]["trees_containing_it"] == 0: assert k["modular"]["excluded_because"]
+
+
+def test_scores_cannot_rank_trees_without_a_loop_and_can_with_one():
+    tree = Model(list("ABCD"), [("A", "B"), ("B", "C"), ("C", "D")], scores={frozenset("AB"): 900, frozenset("BC"): 30, frozenset("CD"): 200})
+    r = analyse(tree); assert abs(r["modular"]["effective_number_of_trees_with_scores"] - r["modular"]["assembly_trees"]) < 1e-9
+    ring = Model(list("ABC"), [("A", "B"), ("B", "C"), ("A", "C")], scores={frozenset("AB"): 900, frozenset("BC"): 30, frozenset("AC"): 200})
+    r = analyse(ring); assert r["modular"]["effective_number_of_trees_with_scores"] < r["modular"]["assembly_trees"] - 1e-6
+
+
+def test_abundance_changes_probabilities_not_the_allowed_orders():
+    m = Model(list("NABC"), [("N", "A"), ("N", "B"), ("N", "C")], abundance=dict(N=1, A=10, B=1, C=1))
+    r = analyse(m, "N", [["N", "A"]])
+    assert r["nucleated"]["allowed_binding_orders"] == 6 and r["nucleated"]["effective_number_of_orders_with_abundance"] < 6
+    assert abs(r["intermediates"][0]["nucleated"]["support_with_abundance"] - 10 / 12) < 1e-12
+
+
+def test_competition_and_disconnected_models_are_explained():
+    r = analyse(Model(list("ABC"), [("A", "B"), ("A", "C")], competitions=[("B", "C")]), "A", [["A", "B"]])
+    assert r["modular"]["assembly_trees"] == 0 and "compete" in r["summary"]["complete_complex"]
+    r = analyse(Model(list("ABCD"), [("A", "B"), ("C", "D")]), "A")
+    assert r["nucleated"]["allowed_binding_orders"] == 0 and "no interface connects" in r["summary"]["complete_complex"]
+
+
+def test_variant_report_blocks_the_dependants_of_an_unavailable_component():
+    from scijigsaw.cases import ALL_CASES
+    r = analyse_perturbation(ALL_CASES["vamp2"], Perturbation("x", unavailable_components=("Syntaxin-1A",)))
+    assert r.full_target_reachable is False and r.perturbed_orders == 0
+    assert set(r.largest_reachable_state) == {"VAMP2", "SNAP25", "Synaptophysin", "SNCA"}
+    assert {u for _, u, _ in r.first_blocked_transitions} == {"Complexin", "Munc18-1", "Syt-1"}
+    r = analyse_perturbation(ALL_CASES["vamp2"], Perturbation("y", lost_contacts=(("VAMP2", "Complexin"),)))
+    assert r.full_target_reachable and r.perturbed_orders == 252
+
+
+def test_command_line(capsys):
+    f = os.path.join(EX, "eif3_interactions.csv")
+    assert main([f, "--nucleus", "Prt1", "--dependency", "Tif34>Tif35", "--intermediate", "Tif34+Tif35", "--remove-each-interface"]) == 0
+    out = capsys.readouterr().out
+    assert "6 of 24" in out and "14 assembly trees" in out and "on 5 of 14" in out and "excluded because" in out
+    assert main([f, "--nucleus", "Nobody"]) == 2
+
+
+def _write_pdb(path, chains):
+    """Toy structure: each chain is a straight line of CA atoms 3.8 A apart, starting at the given point and direction."""
+    k = 1; lines = []
+    for cid, (x0, y0, z0), (dx, dy, dz) in chains:
+        for r in range(1, 26):
+            x, y, z = x0 + dx * 3.8 * r, y0 + dy * 3.8 * r, z0 + dz * 3.8 * r
+            lines.append("ATOM  %5d  CA  ALA %s%4d    %8.3f%8.3f%8.3f  1.00 20.00           C" % (k, cid, r, x, y, z)); k += 1
+    open(path, "w").write("\n".join(lines) + "\nEND\n")
+
+
+def test_contacts_from_a_structure_feed_the_analysis(tmp_path, capsys):
+    from pcjigsaw.contacts import chain_interfaces, main as contacts_main
+    pdb = tmp_path / "toy.pdb"
+    # A and B run side by side 4 A apart; C runs 4 A from B on the other side; D is far away
+    _write_pdb(str(pdb), [("A", (0, 0, 0), (1, 0, 0)), ("B", (0, 4, 0), (1, 0, 0)), ("C", (0, 8, 0), (1, 0, 0)), ("D", (0, 80, 0), (1, 0, 0))])
+    chains, rows = chain_interfaces(str(pdb))
+    assert list(chains) == ["A", "B", "C", "D"] and [(r["chain_a"], r["chain_b"]) for r in rows] == [("A", "B"), ("B", "C")]
+    assert all(r["residues_a"] == 25 and r["residues_b"] == 25 and r["atom_pairs"] == 25 for r in rows)
+    out = tmp_path / "i.csv"
+    assert contacts_main([str(pdb), "--out", str(out)]) == 0 and "chains without an interface: D" in capsys.readouterr().out
+    r = analyse(read_model(str(out), score_column="atom_pairs"), "B")
+    assert r["nucleated"]["allowed_binding_orders"] == 2 and r["modular"]["assembly_trees"] == 2
+
+
+def _all_trees(model):
+    """Every assembly tree of a small model with the set of subcomplexes it passes through and its weight (brute force)."""
+    from pcjigsaw.analyse import _Engine
+    eng = _Engine(model); md = eng.modular(); valid, EC, EW = md["valid"], md["EC"], md["EW"]
+    def trees(m):
+        if m & (m - 1) == 0: return [(frozenset(), 1.0)]
+        out = []; anchor = m & -m; rest = m ^ anchor; sub = rest
+        while True:
+            a = sub | anchor; b = m ^ a
+            if b and valid[a] and valid[b] and EC[m] - EC[a] - EC[b]:
+                c = EC[m] - EC[a] - EC[b]; w = math.exp((EW[m] - EW[a] - EW[b]) / c * math.log1p(c)) if md["weighted"] else 1.0
+                for ca, wa in trees(a):
+                    for cb, wb in trees(b): out.append((ca | cb | {m}, w * wa * wb))
+            if sub == 0: break
+            sub = (sub - 1) & rest
+        return out
+    return eng, (trees(eng.full) if valid[eng.full] else [])
+
+
+def test_modules_as_units_agree_with_brute_force():
+    rng = random.Random(11); checked = 0
+    for _ in range(160):
+        n = rng.randint(5, 7); names = [f"u{i}" for i in range(n)]
+        edges = sorted({tuple(sorted(rng.sample(names, 2))) for _ in range(rng.randint(n, 2 * n))})
+        scores = {frozenset(e): rng.choice([10, 50, 200, 900]) for e in edges}
+        order = names[:]; rng.shuffle(order); deps = [(order[i], order[j]) for i in range(n) for j in range(i + 1, n) if rng.random() < 0.08]
+        model = Model(names, edges, deps, scores=scores)
+        pool = names[:]; rng.shuffle(pool); m1 = pool[:rng.randint(2, 3)]; m2 = pool[3:3 + rng.randint(2, 3)] if rng.random() < 0.6 else None
+        mods = [m1] + ([m2] if m2 and len(m2) >= 2 else [])
+        eng, trees = _all_trees(model); masks = [eng.mask(x) for x in mods]
+        good = [(c, w) for c, w in trees if all(k in c for k in masks)]
+        r = analyse(model, modules=mods)["modules"]
+        assert r["trees_with_every_module_built_as_a_block"] == len(good)
+        if good:
+            checked += 1
+            assert abs(r["log_Z_with_scores"] - math.log(sum(w for _, w in good))) < 1e-9
+            assert abs(sum(x["share_of_trees"] for x in analyse(model, modules=mods)["modules"]["last_join"]) - 1) < 1e-9 or len(r["last_join"]) == 8
+    assert checked > 20
+
+
+def test_modules_on_7arc_equal_the_exact_support_and_allow_larger_complexes():
+    f = os.path.join(HERE, "..", "research", "results", "7arc_contacts_annotated.csv")
+    m = read_model(f, columns=("chain_a", "chain_b"), score_column="atom_pairs"); core = ["E", "F", "G", "S"]      # 24 kDa, 51 kDa, 75 kDa, B8
+    r = analyse(m, intermediates=[core], modules=[core])
+    assert r["modules"]["trees_with_every_module_built_as_a_block"] == r["intermediates"][0]["modular"]["trees_containing_it"] == 63985656864
+    assert abs(r["modules"]["probability_with_scores"] - r["intermediates"][0]["modular"]["support_with_scores"]) < 1e-9
+    # 30 subunits in a ring are beyond the limit; as ten modules of three they are not
+    names = [f"p{i}" for i in range(30)]; ring = Model(names, [(names[i], names[(i + 1) % 30]) for i in range(30)])
+    r = analyse(ring, modules=[names[i:i + 3] for i in range(0, 30, 3)])
+    assert "beyond the limit" in r["modular"]["note"] and r["modules"]["units"] == 10 and r["modules"]["trees_with_every_module_built_as_a_block"] > 0
+
+
+def test_bottlenecks_agree_with_brute_force():
+    rng = random.Random(5); checked = 0
+    for _ in range(120):
+        n = rng.randint(4, 7); names = [f"u{i}" for i in range(n)]
+        edges = sorted({tuple(sorted(rng.sample(names, 2))) for _ in range(rng.randint(n - 1, 2 * n))})
+        scores = {frozenset(e): rng.choice([10, 50, 200, 900]) for e in edges} if rng.random() < 0.7 else {}
+        order = names[:]; rng.shuffle(order); deps = [(order[i], order[j]) for i in range(n) for j in range(i + 1, n) if rng.random() < 0.06]
+        model = Model(names, edges, deps, scores=scores); eng, trees = _all_trees(model)
+        b = analyse(model, bottlenecks=True)["bottlenecks"]
+        if not trees:
+            assert "best_supported_by_size" not in b; continue
+        checked += 1; tot = len(trees); z = sum(w for _, w in trees); cnt = {}; wt = {}; last = {}
+        for c, w in trees:
+            for m in c:
+                if m & (m - 1) and m != eng.full: cnt[m] = cnt.get(m, 0) + 1; wt[m] = wt.get(m, 0.0) + w
+        for row in b["best_supported_by_size"]:
+            m = eng.mask(row["subunits"]); k = row["size"]; same = [x for x in cnt if bin(x).count("1") == k]
+            assert abs(row["support"] - cnt[m] / tot) < 1e-9
+            if scores:
+                assert abs(row["support_with_scores"] - wt[m] / z) < 1e-9 and abs(wt[m] - max(wt[x] for x in same)) < 1e-9 * z
+            else:
+                assert cnt[m] == max(cnt[x] for x in same)
+        assert {r["size"] for r in b["best_supported_by_size"]} == {bin(x).count("1") for x in cnt}
+        lj = b["last_join"]; single = sum((w if scores else 1) for c, w in trees if any(m & (m - 1) and bin(m).count("1") == n - 1 for m in c))
+        assert abs(lj["adds_one_subunit"] - single / (z if scores else tot)) < 1e-9
+        # an interface is indispensable exactly when no tree is left without it
+        need = {tuple(e) for e in b["indispensable_interfaces"]}
+        for e in edges:
+            left = _all_trees(Model(names, [x for x in edges if x != e], deps, scores={k: v for k, v in scores.items() if k != frozenset(e)}))[1]
+            assert (not left) == (e in need)
+    assert checked > 60
+
+
+def test_bottlenecks_on_7arc_and_command_line(capsys):
+    f = os.path.join(HERE, "..", "research", "results", "7arc_contacts_annotated.csv")
+    r = analyse(read_model(f, columns=("chain_a", "chain_b"), score_column="atom_pairs"), bottlenecks=True)["bottlenecks"]
+    assert len(r["indispensable_interfaces"]) == 2 and len(r["connecting_subunits"]) == 2 and r["obligatory_intermediates"] == []
+    assert abs(r["last_join"]["adds_one_subunit"] - 0.8298) < 5e-4 and abs(r["most_shared_intermediate"]["support_with_scores"] - 0.1371) < 5e-4
+    assert main([os.path.join(EX, "eif3_interactions.csv"), "--bottlenecks"]) == 0
+    out = capsys.readouterr().out
+    assert "Bottlenecks of the accepted model" in out and "Tif34 - Tif35" in out and "3 last join" in out
+
+
+def test_sensitivity_bounds_contain_every_score_in_the_range():
+    from pcjigsaw.analyse import sensitivity, _Engine
+    f = os.path.join(EX, "eif3_af3_interactions.csv")
+    model = read_model(f, score_column="interface_residues", dependencies=[("Tif34", "Tif35")])
+    comp = [("Prt1", "Tif35"), ("Prt1", "Nip1"), ("Tif32", "Tif35")]; inter = [["Tif34", "Tif35"], ["Prt1", "Tif34"]]
+    v = sensitivity(model, comp, inter, steps=3); g = v["grid"]; assert g == [0.0, 0.5, 1.0] and len(v["computational_interfaces"]) == 3
+    a, b = v["intermediates"]; assert abs(a["support_with_scores"] - 0.432) < 1e-3 and abs(b["support_with_scores"] - 0.298) < 1e-3
+    assert a["lower"][0][0] == a["upper"][0][0] == a["support_with_scores"]
+    for r in (a, b):                       # a wider range can only widen the bounds
+        for i in range(3):
+            for j in range(3):
+                assert r["lower"][i][j] <= r["support_with_scores"] <= r["upper"][i][j]
+                if i: assert r["lower"][i][j] <= r["lower"][i - 1][j] + 1e-12 and r["upper"][i][j] >= r["upper"][i - 1][j] - 1e-12
+                if j: assert r["lower"][i][j] <= r["lower"][i][j - 1] + 1e-12 and r["upper"][i][j] >= r["upper"][i][j - 1] - 1e-12
+    rng = random.Random(3); cs = {frozenset(e) for e in comp}
+    for _ in range(300):                   # no score inside the range leaves the bounds
+        i, j = rng.randrange(3), rng.randrange(3)
+        sc = {e: s * (1 + (g[j] if e in cs else g[i]) * rng.uniform(-1, 1)) for e, s in model.scores.items()}
+        eng = _Engine(Model(model.names, model.interfaces, model.dependencies, scores=sc))
+        s1, s2 = (eng.modular_support(eng.mask(x))[1] for x in inter)
+        assert a["lower"][i][j] - 1e-9 <= s1 <= a["upper"][i][j] + 1e-9 and b["lower"][i][j] - 1e-9 <= s2 <= b["upper"][i][j] + 1e-9
+        assert s1 - s2 >= v["comparison"]["lower_bound_of_difference"][i][j] - 1e-9
+    assert v["comparison"]["better"] == ["Tif34", "Tif35"] and [h["largest_gamma"] for h in v["comparison"]["holds_up_to"]] == [0.5, 0.5, 0.5]
+
+
+def test_sensitivity_command_line(capsys):
+    args = [os.path.join(EX, "eif3_af3_interactions.csv"), "--score-column", "interface_residues", "--dependency", "Tif34>Tif35",
+            "--intermediate", "Tif34+Tif35", "--intermediate", "Prt1+Tif34", "--sensitivity", "--evidence-column", "evidence", "--sensitivity-steps", "2"]
+    assert main(args) == 0
+    out = capsys.readouterr().out
+    assert "Sensitivity to the interface scores" in out and "computational-only: Nip1 - Prt1; Prt1 - Tif35; Tif32 - Tif35" in out
+    assert "[Tif34 + Tif35] is better supported than [Prt1 + Tif34]" in out
+
+
+def test_fast_supports_equal_the_engine_and_guided_search_agrees_with_all_corners():
+    from pcjigsaw.analyse import sensitivity, _Engine, _FastSupport
+    rng = random.Random(11); seen = 0; equal = 0; total = 0
+    for trial in range(160):
+        n = rng.randint(4, 7); names = [f"u{i}" for i in range(n)]
+        edges = sorted({tuple(sorted(rng.sample(names, 2))) for _ in range(rng.randint(n - 1, 2 * n))})
+        scores = {frozenset(e): rng.choice([10, 50, 200, 900]) for e in edges}
+        order = names[:]; rng.shuffle(order); deps = [(order[i], order[j]) for i in range(n) for j in range(i + 1, n) if rng.random() < 0.05]
+        comps = [tuple(rng.sample(names, 2))] if rng.random() < 0.2 else []
+        model = Model(names, edges, deps, comps, scores); eng = _Engine(model); md = eng.modular()
+        if not md["F"].get(eng.full): continue
+        subs = [m for m in md["order"] if m & (m - 1) and m != eng.full and md["F"].get(m)]
+        if len(subs) < 2: continue
+        hs = rng.sample(subs, 2); fast = _FastSupport(eng, hs); w = [eng.w[(eng.idx[a], eng.idx[b])] for a, b in model.interfaces]
+        for h, s in zip(hs, fast.supports(w)): assert abs(s - eng.modular_support(h)[1]) < 1e-9
+        seen += 1
+        if trial % 4 or len(edges) > 9: continue
+        inter = [eng.names(h) for h in hs]; comp = [e for e in edges if rng.random() < 0.4]
+        a = sensitivity(model, comp, inter, steps=2, search="corners"); b = sensitivity(model, comp, inter, steps=2, search="guided")
+        for ra, rb in zip(a["intermediates"], b["intermediates"]):
+            for key, sgn in (("lower", 1), ("upper", -1)):
+                for i in range(2):
+                    for j in range(2):
+                        assert abs(rb[key][i][j] - ra[key][i][j]) < 0.02                  # the two searches find nearly the same extremes
+                        total += 1; equal += abs(rb[key][i][j] - ra[key][i][j]) < 1e-3
+    assert seen > 50 and total > 40 and equal >= 0.95 * total

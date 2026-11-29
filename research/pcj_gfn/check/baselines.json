@@ -1,0 +1,93 @@
+{
+ "uniform choice": {
+  "mean_tv": 0.5530440976280793,
+  "visit_weighted_tv": 0.540146129207871,
+  "tv_full": 0.9203766003222112,
+  "tree_kl": 21.096764428407475,
+  "ess_exact": 6.927125452027292e-17,
+  "single_chain_mass": 0.0029160591543428453,
+  "intermediate_max_err": 0.36291130934330207,
+  "intermediate_mean_err": 0.0004880054301097959,
+  "pair_max_err": 0.36291130934330207,
+  "pair_corr": 0.6546218525499599,
+  "top20_overlap": 11
+ },
+ "weight of the join only": {
+  "mean_tv": 0.5605078866640579,
+  "visit_weighted_tv": 0.5782358829808262,
+  "tv_full": 0.9286920579031976,
+  "tree_kl": 22.52807749451449,
+  "ess_exact": 1.2760950129147965e-18,
+  "single_chain_mass": 0.003582253470162427,
+  "intermediate_max_err": 0.37773291581299706,
+  "intermediate_mean_err": 0.0005362045616736426,
+  "pair_max_err": 0.37773291581299706,
+  "pair_corr": 0.21974196204408955,
+  "top20_overlap": 4
+ },
+ "weight x (2k-3)!! count of each part (formula, no fitting)": {
+  "mean_tv": 0.2857385904621697,
+  "visit_weighted_tv": 0.2762474659508228,
+  "tv_full": 0.346302260962171,
+  "tree_kl": 3.305071894310502,
+  "ess_exact": 0.0019387672309095817,
+  "single_chain_mass": 0.875865177663377,
+  "intermediate_max_err": 0.0935528397765468,
+  "intermediate_mean_err": 0.0004579622884210933,
+  "pair_max_err": 0.09137125473043434,
+  "pair_corr": -0.22136448948188422,
+  "top20_overlap": 4
+ },
+ "weight x mean exact log Z for that size (best function of size alone; uses exact answers)": {
+  "mean_tv": 0.2851022938249781,
+  "visit_weighted_tv": 0.2780800740263841,
+  "tv_full": 0.35137059621143485,
+  "tree_kl": 3.253118554807273,
+  "ess_exact": 0.0016357250261855654,
+  "single_chain_mass": 0.8294997773511995,
+  "intermediate_max_err": 0.10326028380656468,
+  "intermediate_mean_err": 0.00044450514561127086,
+  "pair_max_err": 0.10326028380656468,
+  "pair_corr": -0.12293899832432516,
+  "top20_overlap": 5
+ },
+ "exact tree counts of the parts, weights ignored": {
+  "mean_tv": 0.05324370469722602,
+  "visit_weighted_tv": 0.05466413183198515,
+  "tv_full": 0.08158192327574733,
+  "tree_kl": 0.3120653515817417,
+  "ess_exact": 0.5510845580898291,
+  "single_chain_mass": 0.8410158612243593,
+  "intermediate_max_err": 0.03576681135517203,
+  "intermediate_mean_err": 0.00012981860827515957,
+  "pair_max_err": 0.03576681135517203,
+  "pair_corr": 0.692745824871466,
+  "top20_overlap": 13
+ },
+ "weight x exact tree counts of the parts (weights not propagated)": {
+  "mean_tv": 0.2540007362297129,
+  "visit_weighted_tv": 0.24775048745870257,
+  "tv_full": 0.31156674565541953,
+  "tree_kl": 2.742547088785309,
+  "ess_exact": 0.00802948720465782,
+  "single_chain_mass": 0.8761817720672269,
+  "intermediate_max_err": 0.10620050826343208,
+  "intermediate_mean_err": 0.0004354412457785053,
+  "pair_max_err": 0.10263415313169647,
+  "pair_corr": -0.3066771560761481,
+  "top20_overlap": 5
+ },
+ "exact": {
+  "mean_tv": 1.1911044855094395e-08,
+  "visit_weighted_tv": 1.1223378557754578e-08,
+  "tv_full": 1.2353687840957996e-08,
+  "tree_kl": 6.822487630266105e-09,
+  "ess_exact": 0.9999999863550255,
+  "single_chain_mass": 0.8297776466812478,
+  "intermediate_max_err": 4.095392247549512e-09,
+  "intermediate_mean_err": 5.837865403751445e-12,
+  "pair_max_err": 1.8808878898823878e-09,
+  "pair_corr": 0.9999999999999999,
+  "top20_overlap": 20
+ }
+}

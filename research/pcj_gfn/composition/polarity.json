@@ -1,0 +1,392 @@
+{
+ "rows": [
+  {
+   "pdb": "1A0R",
+   "name": "B-G",
+   "atom_pairs": 1285,
+   "residues": 127,
+   "polar": 0.5196850393700787,
+   "helix": 0.3543307086614173,
+   "strand": 0.2047244094488189,
+   "polar_all": 0.5271453590192644
+  },
+  {
+   "pdb": "1A0R",
+   "name": "B-P",
+   "atom_pairs": 1329,
+   "residues": 105,
+   "polar": 0.5523809523809524,
+   "helix": 0.2571428571428571,
+   "strand": 0.2,
+   "polar_all": 0.5271453590192644
+  },
+  {
+   "pdb": "1IKN",
+   "name": "A-C",
+   "atom_pairs": 442,
+   "residues": 31,
+   "polar": 0.5161290322580645,
+   "helix": 0.06451612903225806,
+   "strand": 0.5806451612903226,
+   "polar_all": 0.5268456375838926
+  },
+  {
+   "pdb": "1IKN",
+   "name": "A-D",
+   "atom_pairs": 466,
+   "residues": 58,
+   "polar": 0.6724137931034483,
+   "helix": 0.25862068965517243,
+   "strand": 0.10344827586206896,
+   "polar_all": 0.5268456375838926
+  },
+  {
+   "pdb": "1IKN",
+   "name": "C-D",
+   "atom_pairs": 350,
+   "residues": 35,
+   "polar": 0.6571428571428571,
+   "helix": 0.0,
+   "strand": 0.22857142857142856,
+   "polar_all": 0.5268456375838926
+  },
+  {
+   "pdb": "1VCB",
+   "name": "A-B",
+   "atom_pairs": 640,
+   "residues": 53,
+   "polar": 0.5283018867924528,
+   "helix": 0.3584905660377358,
+   "strand": 0.2830188679245283,
+   "polar_all": 0.512987012987013
+  },
+  {
+   "pdb": "1VCB",
+   "name": "B-C",
+   "atom_pairs": 409,
+   "residues": 48,
+   "polar": 0.4583333333333333,
+   "helix": 0.4791666666666667,
+   "strand": 0.0,
+   "polar_all": 0.512987012987013
+  },
+  {
+   "pdb": "2AZE",
+   "name": "A-B",
+   "atom_pairs": 1740,
+   "residues": 132,
+   "polar": 0.4696969696969697,
+   "helix": 0.5151515151515151,
+   "strand": 0.29545454545454547,
+   "polar_all": 0.5403508771929825
+  },
+  {
+   "pdb": "2AZE",
+   "name": "A-C",
+   "atom_pairs": 343,
+   "residues": 35,
+   "polar": 0.6,
+   "helix": 0.45714285714285713,
+   "strand": 0.2,
+   "polar_all": 0.5403508771929825
+  },
+  {
+   "pdb": "2AZE",
+   "name": "B-C",
+   "atom_pairs": 382,
+   "residues": 33,
+   "polar": 0.45454545454545453,
+   "helix": 0.15151515151515152,
+   "strand": 0.36363636363636365,
+   "polar_all": 0.5403508771929825
+  },
+  {
+   "pdb": "2E9X",
+   "name": "A-B",
+   "atom_pairs": 25,
+   "residues": 6,
+   "polar": 0.3333333333333333,
+   "helix": 0.6666666666666666,
+   "strand": 0.0,
+   "polar_all": 0.5099236641221374
+  },
+  {
+   "pdb": "2E9X",
+   "name": "A-C",
+   "atom_pairs": 928,
+   "residues": 79,
+   "polar": 0.4810126582278481,
+   "helix": 0.7088607594936709,
+   "strand": 0.0,
+   "polar_all": 0.5099236641221374
+  },
+  {
+   "pdb": "2E9X",
+   "name": "A-D",
+   "atom_pairs": 839,
+   "residues": 80,
+   "polar": 0.5125,
+   "helix": 0.7875,
+   "strand": 0.0,
+   "polar_all": 0.5099236641221374
+  },
+  {
+   "pdb": "2E9X",
+   "name": "B-C",
+   "atom_pairs": 791,
+   "residues": 72,
+   "polar": 0.4444444444444444,
+   "helix": 0.8611111111111112,
+   "strand": 0.0,
+   "polar_all": 0.5099236641221374
+  },
+  {
+   "pdb": "2E9X",
+   "name": "B-D",
+   "atom_pairs": 1009,
+   "residues": 91,
+   "polar": 0.5164835164835165,
+   "helix": 0.4945054945054945,
+   "strand": 0.2087912087912088,
+   "polar_all": 0.5099236641221374
+  },
+  {
+   "pdb": "2E9X",
+   "name": "C-D",
+   "atom_pairs": 92,
+   "residues": 14,
+   "polar": 0.35714285714285715,
+   "helix": 0.42857142857142855,
+   "strand": 0.0,
+   "polar_all": 0.5099236641221374
+  },
+  {
+   "pdb": "1KF6",
+   "name": "A-B",
+   "atom_pairs": 1319,
+   "residues": 136,
+   "polar": 0.5661764705882353,
+   "helix": 0.4264705882352941,
+   "strand": 0.04411764705882353,
+   "polar_all": 0.439453125
+  },
+  {
+   "pdb": "1KF6",
+   "name": "A-C",
+   "atom_pairs": 76,
+   "residues": 7,
+   "polar": 0.7142857142857143,
+   "helix": 0.0,
+   "strand": 0.0,
+   "polar_all": 0.439453125
+  },
+  {
+   "pdb": "1KF6",
+   "name": "B-C",
+   "atom_pairs": 808,
+   "residues": 69,
+   "polar": 0.4782608695652174,
+   "helix": 0.4927536231884058,
+   "strand": 0.07246376811594203,
+   "polar_all": 0.439453125
+  },
+  {
+   "pdb": "1KF6",
+   "name": "B-D",
+   "atom_pairs": 421,
+   "residues": 41,
+   "polar": 0.6341463414634146,
+   "helix": 0.6829268292682927,
+   "strand": 0.0,
+   "polar_all": 0.439453125
+  },
+  {
+   "pdb": "1KF6",
+   "name": "C-D",
+   "atom_pairs": 1022,
+   "residues": 110,
+   "polar": 0.23636363636363636,
+   "helix": 0.9,
+   "strand": 0.0,
+   "polar_all": 0.439453125
+  },
+  {
+   "pdb": "2BQ1",
+   "name": "E-F",
+   "atom_pairs": 539,
+   "residues": 55,
+   "polar": 0.5818181818181818,
+   "helix": 0.6727272727272727,
+   "strand": 0.0,
+   "polar_all": 0.5041753653444676
+  },
+  {
+   "pdb": "2BQ1",
+   "name": "E-I",
+   "atom_pairs": 597,
+   "residues": 57,
+   "polar": 0.6140350877192983,
+   "helix": 0.5789473684210527,
+   "strand": 0.0,
+   "polar_all": 0.5041753653444676
+  },
+  {
+   "pdb": "2BQ1",
+   "name": "I-J",
+   "atom_pairs": 754,
+   "residues": 82,
+   "polar": 0.5487804878048781,
+   "helix": 0.7317073170731707,
+   "strand": 0.0,
+   "polar_all": 0.5041753653444676
+  },
+  {
+   "pdb": "2QSP",
+   "name": "A-B",
+   "atom_pairs": 486,
+   "residues": 41,
+   "polar": 0.43902439024390244,
+   "helix": 0.926829268292683,
+   "strand": 0.0,
+   "polar_all": 0.4684014869888476
+  },
+  {
+   "pdb": "2QSP",
+   "name": "A-C",
+   "atom_pairs": 22,
+   "residues": 6,
+   "polar": 0.6666666666666666,
+   "helix": 0.16666666666666666,
+   "strand": 0.0,
+   "polar_all": 0.4684014869888476
+  },
+  {
+   "pdb": "2QSP",
+   "name": "A-D",
+   "atom_pairs": 306,
+   "residues": 21,
+   "polar": 0.6190476190476191,
+   "helix": 0.6190476190476191,
+   "strand": 0.0,
+   "polar_all": 0.4684014869888476
+  },
+  {
+   "pdb": "2QSP",
+   "name": "B-C",
+   "atom_pairs": 268,
+   "residues": 18,
+   "polar": 0.6666666666666666,
+   "helix": 0.6666666666666666,
+   "strand": 0.0,
+   "polar_all": 0.4684014869888476
+  },
+  {
+   "pdb": "2QSP",
+   "name": "B-D",
+   "atom_pairs": 41,
+   "residues": 7,
+   "polar": 0.8571428571428571,
+   "helix": 0.8571428571428571,
+   "strand": 0.0,
+   "polar_all": 0.4684014869888476
+  },
+  {
+   "pdb": "2QSP",
+   "name": "C-D",
+   "atom_pairs": 474,
+   "residues": 41,
+   "polar": 0.43902439024390244,
+   "helix": 0.926829268292683,
+   "strand": 0.0,
+   "polar_all": 0.4684014869888476
+  },
+  {
+   "pdb": "3FH6",
+   "name": "F-G",
+   "atom_pairs": 981,
+   "residues": 143,
+   "polar": 0.23776223776223776,
+   "helix": 0.8601398601398601,
+   "strand": 0.0,
+   "polar_all": 0.3795379537953795
+  },
+  {
+   "pdb": "3FH6",
+   "name": "F-B",
+   "atom_pairs": 217,
+   "residues": 33,
+   "polar": 0.2727272727272727,
+   "helix": 0.5757575757575758,
+   "strand": 0.09090909090909091,
+   "polar_all": 0.3795379537953795
+  },
+  {
+   "pdb": "3FH6",
+   "name": "G-A",
+   "atom_pairs": 193,
+   "residues": 28,
+   "polar": 0.35714285714285715,
+   "helix": 0.4642857142857143,
+   "strand": 0.0,
+   "polar_all": 0.3795379537953795
+  },
+  {
+   "pdb": "3FH6",
+   "name": "G-B",
+   "atom_pairs": 80,
+   "residues": 15,
+   "polar": 0.5333333333333333,
+   "helix": 0.4,
+   "strand": 0.0,
+   "polar_all": 0.3795379537953795
+  },
+  {
+   "pdb": "3FH6",
+   "name": "A-B",
+   "atom_pairs": 237,
+   "residues": 52,
+   "polar": 0.5576923076923077,
+   "helix": 0.3269230769230769,
+   "strand": 0.038461538461538464,
+   "polar_all": 0.3795379537953795
+  },
+  {
+   "pdb": "1AJ8",
+   "name": "A-B",
+   "atom_pairs": 3428,
+   "residues": 217,
+   "polar": 0.5207373271889401,
+   "helix": null,
+   "strand": null,
+   "polar_all": 0.4797843665768194
+  }
+ ],
+ "size_vs_polar": [
+  -0.23,
+  0.18,
+  36
+ ],
+ "residues_vs_polar": [
+  -0.21,
+  0.209,
+  36
+ ],
+ "polar_vs_helix": [
+  -0.37,
+  0.027,
+  35
+ ],
+ "polar_vs_strand": [
+  0.05,
+  0.782,
+  35
+ ],
+ "size_vs_helix": [
+  0.24,
+  0.162,
+  35
+ ],
+ "small": 0.5671957671957671,
+ "large": 0.5003562569985499,
+ "n_small": 9
+}
