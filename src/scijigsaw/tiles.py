@@ -337,7 +337,7 @@ class TileKit:
             "3.  On this teacher set each connector is labelled with the partner it mates with,\n"
      "     and the badge number confirms it: tab \u25b6 n meets socket \u25c0 n.",
             "4.  Build the backbone first: " + " - ".join(self.b.backbone) + ".",
-            "5.  Seat a bridge \u2229 only after BOTH partners beneath it are placed (precedence).",
+            "5.  Seat a bridge \u2229 only after BOTH partners beneath it are placed (binding dependency).",
             "6.  A dashed tile \u2205 shares its rival's socket: place it OR its rival, never both.",
         ]
         y = A4_H - MARGIN - 12
@@ -360,8 +360,8 @@ class TileKit:
                 break
         ax.text(MARGIN, MARGIN + 16,
                 "Counts of the assembly orders permitted by this board are printed by "
-                "`scijigsaw-count`. The kit encodes the same precedence (bridges) and exclusion "
-                "(dashed tiles) that the enumerator counts; it does not assert a biological pathway.",
+                "`pcjigsaw-count`. The kit shows the same binding dependencies (bridges) and competitions "
+                "(dashed tiles) that the calculation uses; it is a model of what is allowed, and the order in the cell is an experimental question.",
                 color=MUTED, fontsize=6.2, va="top")
         ax.text(MARGIN, MARGIN + 4,
                 "scijigsaw \u00b7 interface geometry as a constraint on protein-assembly order",
@@ -608,11 +608,11 @@ def render_legend(ax, top=A4_H - MARGIN - 4):
     row(lambda cy: ax.add_patch(RegularPolygon((x + 4, cy), 6, radius=BADGE_R + 0.6,
         orientation=0.52, facecolor="white", edgecolor=INK, lw=1.0)),
         "Bridge (∩): two-socket piece; seat only after BOTH partners are "
-        "down (precedence).", h=11)
+        "down (binding dependency).", h=11)
     row(lambda cy: _mini(ax, x, cy - 5.5, SOCKET, "round", 0.16, s=10,
         fc=PALETTE["retrieval"][0], dashed=True),
         "Dashed outline (∅): alternative occupancy — place this OR its rival, "
-        "never both (exclusion).", h=16)
+        "never both (competition).", h=16)
 
     section("Optional overlay — declared modifications")
     def _ptmtok(cy):

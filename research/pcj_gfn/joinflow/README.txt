@@ -14,7 +14,7 @@ A GFlowNet that proposes joins, with a fixed backward policy (Supplementary Sect
   joinflow_pb7ard.py   python joinflow_pb7ard.py --pb parts|orders|learned --seed S [--steps 10800 --stage-minutes 110]: the backward policies on the complete complex 7ARD,
                     trained for the same number of steps as the runs above, in stages that resume from a checkpoint -> results_pb7ard/7ARD_pb_<pb>_s<seed>.json
                     (log Z by importance sampling and effective sample size, 4000 samples); run_pb7ard.sh runs one stage for both seeds; log_pb7ard.txt is the training log
-  join_orders.py    python join_orders.py: the number of orders of joins that build each sampled assembly tree of 7ARC and 7ARD -> results/join_orders.json
-  bottlenecks.py    python bottlenecks.py: from the weighted samples of 7ARC and 7ARD, the interfaces and chains every pathway needs, the best-supported subcomplex of each size and the last join -> results/bottlenecks.json
+  join_orders.py    python join_orders.py (about four minutes; samples 8000 assemblies per run and stores them in results/samples_*.pkl): the number of orders of joins that build each sampled assembly tree of 7ARC and 7ARD -> results/join_orders.json
+  bottlenecks.py    python bottlenecks.py (after join_orders.py, which stores the samples): from the weighted samples of 7ARC and 7ARD, the interfaces and chains every pathway needs, the best-supported subcomplex of each size and the last join -> results/bottlenecks.json
 The 7ARC models were trained with an earlier version of the code that processed all pairs of parts; the present version processes only pairs that share an interface and gives the same results on them.
 Requirements: Python 3 with numpy and PyTorch. About 1.3 GB of memory per run on 7ARD with --batch 32.

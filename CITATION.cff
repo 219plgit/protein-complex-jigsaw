@@ -10,8 +10,8 @@ authors:
   - family-names: "Liò"
     given-names: "Maria Teresa"
     email: "maria.lio@edu.unifi.it"
-version: "4.3.0rc1"
-date-released: "2026-11-29"
+version: "5.0"
+date-released: "2026-11-30"
 url: "https://github.com/219plgit/protein-complex-jigsaw"
 repository-code: "https://github.com/219plgit/protein-complex-jigsaw"
 license: MIT

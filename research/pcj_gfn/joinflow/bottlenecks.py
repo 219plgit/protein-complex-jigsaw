@@ -24,7 +24,9 @@ for prob in ("7ARC", "7ARD"):
     cuts = [names[v] for v in range(n) if comps(skip_node=v) > 1]
     res = dict(chains=n, interfaces=len(edges), bridge_interfaces=bridges, cut_chains=cuts, runs=[])
     for seed in ("22", "23"):
-        la, rec = pickle.load(open(f"{J.HERE}/results/samples_{prob}_s{seed}.pkl", "rb")); la = np.array(la); w = np.exp(la - la.max()); w /= w.sum()
+        cache = f"{J.HERE}/results/samples_{prob}_s{seed}.pkl"
+        if not os.path.exists(cache): sys.exit("The sampled assemblies are not there yet: run  python join_orders.py  first (about four minutes); it samples them and stores them in results/.")
+        la, rec = pickle.load(open(cache, "rb")); la = np.array(la); w = np.exp(la - la.max()); w /= w.sum()
         sup = collections.defaultdict(float); last = collections.defaultdict(float)
         for f, x in zip(rec, w):
             for m in f[:-1]: sup[m] += x

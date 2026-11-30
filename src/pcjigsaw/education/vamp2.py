@@ -108,7 +108,7 @@ def buildable(state, inter):
     ex = exclusions(inter)
     for e in ex:
         if e <= state:
-            return False, "two components compete for the same site: " + " / ".join(sorted(e))
+            return False, "two subunits compete for the same site: " + " / ".join(sorted(e))
     if SEED not in state:
         return False, f"every state on this board grows from {SEED}"
     S = {SEED}
@@ -250,13 +250,13 @@ def compute_gflownet():
     def rng(xs, f="{:.2g}"):
         return f.format(min(xs)) + "–" + f.format(max(xs))
     rows = [
-        ["SNARE (1,242)", "uniform", "TV " + rng([r["TV"] for r in S["uniform"]]), "trust"],
-        ["SNARE (1,242)", "rugged", "TV " + rng([r["TV"] for r in S[rug]], "{:.3f}"), "trust"],
-        ["synthetic (3.6e8)", "uniform", "KL " + rng([r["KL_q_p"] for r in L["uniform"]["runs"]], "{:.3f}"), "trust"],
-        ["synthetic (3.6e8)", "rugged", "log Z short by " + rng([L[rug]["log_trees_or_Z"] - r["logZ_learned"] for r in L[rug]["runs"]], "{:.1f}")
-         + " nats; max error " + rng([r["support_maxAE"] for r in L[rug]["runs"]]), "do not trust"],
-        ["synthetic (3.6e8)", "rugged, 10k steps", "log Z short by " + rng([r["logZ_exact"] - r["logZ_learned"] for r in LL], "{:.2f}")
-         + " nats; max error " + rng([r["support_maxAE"] for r in LL]), "do not trust"],
+        ["SNARE (1,242)", "equal", "TV " + rng([r["TV"] for r in S["uniform"]]), "trust"],
+        ["SNARE (1,242)", "uneven", "TV " + rng([r["TV"] for r in S[rug]], "{:.3f}"), "trust"],
+        ["synthetic (3.6e8)", "equal", "KL " + rng([r["KL_q_p"] for r in L["uniform"]["runs"]], "{:.3f}"), "trust"],
+        ["synthetic (3.6e8)", "uneven", "log Z lower by " + rng([L[rug]["log_trees_or_Z"] - r["logZ_learned"] for r in L[rug]["runs"]], "{:.1f}")
+         + " nats; max error " + rng([r["support_maxAE"] for r in L[rug]["runs"]]), "check further"],
+        ["synthetic (3.6e8)", "uneven, 10k steps", "log Z lower by " + rng([r["logZ_exact"] - r["logZ_learned"] for r in LL], "{:.2f}")
+         + " nats; max error " + rng([r["support_maxAE"] for r in LL]), "check further"],
     ]
     return {"rows": rows}
 
@@ -312,19 +312,19 @@ def draw_steps(R, out_pdf, out_png):
 
     br = R["bridges"]
     # Step 1
-    head(12.3, "Step 1 · discover contacts and close the core")
+    head(12.3, "Step 1 · discover interfaces and close the core")
     core(11.0)
-    note(10.75, f"SNAP25, Syntaxin-1A and VAMP2 form the core; all three pairs are declared contacts "
+    note(10.75, f"SNAP25, Syntaxin-1A and VAMP2 form the core; all three pairs are declared interfaces "
          f"({', '.join(R['core_contacts'])}).\nConnectors show which pieces may join, not molecular shape or affinity.")
     # Step 2
-    head(9.75, "Step 2 · discover precedence: seat the bridges")
+    head(9.75, "Step 2 · discover binding dependencies: seat the bridges")
     core(8.0); bridges(8.0)
     note(7.75, f"Syt-1 needs {' + '.join(br['Syt-1'])}; Complexin needs {' + '.join(br['Complexin'])}. A bridge cannot be seated "
          "before both supports are present.\n"
-         + ("No direct Syt-1–Complexin contact is declared: the two bridges do not join each other."
-            if not R["syt1_complexin_contact"] else "Syt-1 and Complexin are in contact."))
+         + ("No direct Syt-1–Complexin interface is declared: the two bridges do not join each other."
+            if not R["syt1_complexin_contact"] else "Syt-1 and Complexin share an interface."))
     # Step 3
-    head(6.75, "Step 3 · discover exclusion: alternative occupancy")
+    head(6.75, "Step 3 · discover competition: alternative occupancy")
     core(4.7); bridges(4.7); accessories(4.7)
     alts = sorted(list(R["alternatives"].values())[0], key=lambda p: (p != "SNAP25", p))
     bx, by = 6.75, 3.95
@@ -343,8 +343,8 @@ def draw_steps(R, out_pdf, out_png):
     ax.add_patch(FancyBboxPatch((0.4, 0.25), 9.3, 2.25, boxstyle="round,pad=0,rounding_size=0.1",
                                 fc="#f9fafb", ec="#d1d5db", lw=0.8))
     ax.text(0.7, 2.2, f"{R['orders_admissible']}", fontsize=20, fontweight="bold", color=ACC, va="top")
-    ax.text(2.0, 2.15, f"admissible seed-anchored orders of the eight-component fusion state,\n"
-            f"out of {R['orders_total']:,} unconstrained orders after {SEED}.", fontsize=7.2, va="top")
+    ax.text(2.0, 2.15, f"allowed binding orders of the eight-subunit fusion state (nucleus {SEED}),\n"
+            f"out of {R['orders_total']:,} conceivable orders.", fontsize=7.2, va="top")
     ax.text(0.7, 1.15, f"{rv['before']} → {rv['after']}", fontsize=13, fontweight="bold", color="#b91c1c", va="top")
     ax.text(3.0, 1.15, f"Revision: re-extracting PDB 1KIL moves Complexin's support\n"
             f"from {' + '.join(rv['complexin_before'])} to {' + '.join(rv['complexin_after'])}. Pieces, cues and\n"
@@ -364,39 +364,39 @@ def activity_sheets(R, out_ws, out_ans):
             p.para("You will build the fusion-compatible VAMP2 complex from printed tiles. The connectors are keys: they show "
                    "which proteins may join according to the declared evidence, not the shape of the molecules. "
                    "Work in pairs and write down your reasons.", size=9.2)
-            p.heading("Step 1 · Contacts and the core")
+            p.heading("Step 1 · Interfaces and the core")
             p.para("Build SNAP25 + Syntaxin-1A + VAMP2, starting from VAMP2. In how many orders can the core be built? "
-                   "Which pairs of the core are in contact?")
+                   "Which pairs of the core share an interface?")
             if ans:
                 n_core = len(R["core_orders"])
                 p.para(f"Answer: {n_core} order{'s' if n_core != 1 else ''} ("
                        + "; ".join(" → ".join([SEED] + o) for o in R["core_orders"])
-                       + f"), because Syntaxin-1A needs {' and '.join(R['syntaxin_requires'])}. Declared core contacts: "
+                       + f"), because Syntaxin-1A needs {' and '.join(R['syntaxin_requires'])}. Declared core interfaces: "
                        f"{', '.join(R['core_contacts'])}.", col=ACC)
             else:
                 p.lines(2)
-            p.heading("Step 2 · Precedence")
+            p.heading("Step 2 · Binding dependencies")
             p.para("Try to seat Syt-1 and Complexin. When is the earliest moment each can be placed? Do they touch each other?")
             if ans:
                 b = R["bridges"]
                 p.para(f"Answer: Syt-1 needs {' + '.join(b['Syt-1'])}; Complexin needs {' + '.join(b['Complexin'])}; "
                        "both can be seated only after Syntaxin-1A. "
-                       + ("No Syt-1–Complexin contact is declared." if not R["syt1_complexin_contact"] else ""), col=ACC)
+                       + ("No Syt-1–Complexin interface is declared." if not R["syt1_complexin_contact"] else ""), col=ACC)
             else:
                 p.lines(2)
-            p.heading("Step 3 · Exclusion and alternative occupancy")
+            p.heading("Step 3 · Competition and alternative occupancy")
             p.para("Which tiles compete for the same VAMP2 socket? Can each of these states be built?")
             for q in R["queries"]:
                 line = "   {" + ", ".join(q["state"]) + "}"
                 if ans:
                     line += ("   yes" if q["buildable"] else "   no — " + q["why"])
                     if q["histories_through_state"] is not None:
-                        line += f"  ({q['histories_through_state']} of {R['orders_admissible']} histories pass through it)"
+                        line += f"  ({q['histories_through_state']} of {R['orders_admissible']} binding orders pass through it)"
                 p.para(line, size=8.6, col=ACC if ans else "#1f2328", gap=0.002)
             if not ans:
                 p.lines(1)
             p.heading("Step 4 · The exact count and a revision")
-            p.para(f"Rebuild the full eight-component state in a different valid order. The software finds every valid order: "
+            p.para(f"Rebuild the full eight-subunit state in a different valid order. The software finds every valid order: "
                    f"how many are there out of {R['orders_total']:,}? Now move Complexin's support from Syntaxin-1A to SNAP25, as in "
                    "the evidence before PDB 1KIL was re-extracted. Does the count go up or down, and why?")
             if ans:
@@ -404,7 +404,7 @@ def activity_sheets(R, out_ws, out_ans):
                 p.para(f"Answer: {R['orders_admissible']} of {R['orders_total']:,}. With Complexin on {' + '.join(rv['complexin_before'])} "
                        f"there are {rv['before']}: Complexin can then be seated as soon as SNAP25 is present, before Syntaxin-1A, "
                        "so more orders are allowed. The structure removed that freedom.", col=ACC)
-                p.para("Possible ≠ frequent: these counts say what the declared model permits, not what happens most often in a "
+                p.para("Possible ≠ frequent: these counts say what the accepted model allows, not what happens most often in a "
                        "synapse.", size=8.6, col=MUTED)
             else:
                 p.lines(2)
@@ -414,45 +414,45 @@ def activity_sheets(R, out_ws, out_ans):
 def advanced_sheets(R, Re, G, out_ws, out_ans):
     for out, ans in ((out_ws, False), (out_ans, True)):
         with PdfPages(out) as pdf:
-            p = Page(pdf, "From pieces to flow" + (": answer key" if ans else ""),
-                     "Advanced tasks for PCJ Flow (final-year undergraduate)", FOOT)
-            p.heading("A · Representation (yeast eIF3)")
-            p.para("Native mass spectrometry detects a Tif34–Tif35 dimer. With Prt1 as the seed and one component added at a "
+            p = Page(pdf, "From pieces to probabilities" + (": answer key" if ans else ""),
+                     "Advanced tasks (final-year undergraduate)", FOOT)
+            p.heading("A · Assembly mode (yeast eIF3)")
+            p.para("Native mass spectrometry detects a Tif34–Tif35 dimer. With Prt1 as the nucleus and one subunit added at a "
                    "time, can this dimer ever be an intermediate? What changes if separately built subcomplexes may join?")
             if ans:
                 sq, nq = Re["merger"]["query_support"]
-                p.para(f"Answer: seed-anchored — {Re['seeded']['query_support'][0]} of {Re['seeded']['count']} histories, because every "
-                       f"intermediate contains Prt1. Merger trees — {sq} of {nq}. The evidence is unchanged; the representation "
+                p.para(f"Answer: nucleated assembly — {Re['seeded']['query_support'][0]} of {Re['seeded']['count']} binding orders, because every "
+                       f"intermediate contains Prt1. Modular assembly — {sq} of {nq} assembly trees. The evidence is unchanged; the assembly mode "
                        "(the rule for what counts as a step) decides whether the dimer is possible.", col=ACC)
             else:
                 p.lines(3)
             g = R["reward"]["reported_gtex"]
-            p.heading("B · Reward: redistribute, never remove")
-            p.para("An encounter-order prior weights each step by the abundance of the added protein divided by the total abundance "
+            p.heading("B · Weights: redistribute, never remove")
+            p.para("An abundance weighting weights each step by the abundance of the added protein divided by the total abundance "
                    "of the proteins that could be added at that moment (Plackett–Luce). Using GTEx brain-tissue expression as a proxy "
-                   f"for abundance, the paper reports that the effective number of VAMP2 histories, N_eff = 2^H, falls from "
+                   f"for abundance, the paper reports that the effective number of VAMP2 binding orders, N_eff = 2^H, falls from "
                    f"{R['orders_admissible']} to {g['N_eff_v10']} (GTEx v10, mean ± SD across tissues). How many of the "
-                   f"{R['orders_admissible']} histories are still possible? Why does N_eff fall? What would happen if every abundance "
+                   f"{R['orders_admissible']} binding orders are still possible? Why does N_eff fall? What would happen if every abundance "
                    "in a tissue were multiplied by ten?")
             if ans:
                 ok_a, ok_s = R["reward"]["admissible_under_all_checked_priors"], R["reward"]["rescaling_invariant"]
                 assert ok_a and ok_s
-                p.para(f"Answer: all {R['orders_admissible']} remain possible, because every weight is positive and a reward can "
-                       "only redistribute probability among admissible histories (admissibility is reward-invariant). N_eff falls "
-                       "because the prior concentrates probability on some histories. Multiplying every abundance by the same factor "
+                p.para(f"Answer: all {R['orders_admissible']} remain possible, because every weight is positive and a weighting can "
+                       "only redistribute probability among the allowed binding orders (what is allowed does not depend on the weights). N_eff falls "
+                       "because the weighting concentrates probability on some binding orders. Multiplying every abundance by the same factor "
                        "changes nothing: the factor cancels in each step's ratio (scale invariance), so only relative abundances "
                        "carry information about order. Both properties are verified on the research model by the code that "
                        "generates this sheet.", col=ACC)
             else:
                 p.lines(4)
             p.heading("C · When can a learned sampler be trusted?")
-            p.para("A GFlowNet learns to sample assembly trees instead of counting them. The exact flow is the reference. "
+            p.para("A GFlowNet learns to sample assembly trees instead of counting them. The exact calculation is the reference. "
                    "For each benchmark below, decide whether the learned sampler can be trusted, and say what you would check.")
-            p.table(["space", "reward", "learned vs exact" if ans else "learned vs exact", "verdict" if ans else ""],
+            p.table(["space", "weights", "learned vs exact" if ans else "learned vs exact", "verdict" if ans else ""],
                     [r[:3] + ([r[3]] if ans else [""]) for r in G["rows"]], [0.16, 0.14, 0.43, 0.09], size=7.6)
             if ans:
-                p.para("Answer: on the small SNARE space and with unit reward the sampler matches the exact flow. On the large "
-                       "rugged space it under-estimates the partition function and misses supports by up to about half; longer "
+                p.para("Answer: on the small SNARE space and with equal weights the sampler matches the exact calculation. On the large "
+                       "space with uneven weights it under-estimates the total pathway weight and misses supports by up to about half; longer "
                        "training reduces but does not remove the gap. A learned sampler is trustworthy only where it has been "
                        "checked against an exact reference or an independent diagnostic.", col=ACC)
             else:

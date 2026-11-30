@@ -399,7 +399,7 @@ class Page:
                          color=SEEDC if seed else INK, fontweight="bold" if seed else "normal",
                          bbox=dict(boxstyle="round,pad=0.3", fc="#dbeafe" if seed else "white",
                                    ec=SEEDC if seed else INK, lw=0.9))
-        self.ax.text(cx, self.y - height + 0.002, "contact map (lines = declared contacts; not an assembly order)",
+        self.ax.text(cx, self.y - height + 0.002, "interface network (lines = declared interfaces; not an assembly order)",
                      ha="center", fontsize=7.5, color=MUTED)
         self.y -= height + 0.02
 
@@ -463,7 +463,7 @@ def outreach(model, R, out):
         f.heading("Round 3 · the answer")
         f.para(f"With the group rule there are {n_merge} different ways to build it, and the {q} pair is built "
                f"as a separate group in {s_q} of them. In Round 1 it can never form on its own, because every step "
-               f"must include {seed}. Changing the RULE (the 'representation'), not the pieces, changes what is possible "
+               f"must include {seed}. Changing the RULE (the 'assembly mode'), not the pieces, changes what is possible "
                "– this is the main idea of the research paper.")
         f.heading("Round 4 · the answer")
         rows = [(_pair(d["removed"]), d["seeded"], d["merger"]) for d in R["perturbations"]]
@@ -483,80 +483,80 @@ def undergraduate(model, R, ring=None, Rring=None, chain=None, Rchain=None, out_
     n = len(model.components)
 
     def exercises(p, answers):
-        p.para("Learning goals: (i) define an assembly space from declared contacts; (ii) see how the choice of "
-               "representation changes which intermediates are possible; (iii) compute supports and perturbation "
-               "effects exactly; (iv) recognise when a scoring rule cannot distinguish assembly histories.", size=9, col=MUTED)
+        p.para("Learning goals: (i) define the allowed pathways from declared interfaces; (ii) see how the assembly "
+               "mode changes which intermediates are possible; (iii) compute supports and the effects of removed interfaces "
+               "exactly; (iv) recognise when a score cannot rank assembly pathways.", size=9, col=MUTED)
         p.graph(model, highlight=[model.query])
-        p.heading("1 · Seed-anchored histories")
-        p.para(f"Start from {seed}. At each step add one component that contacts the current complex. "
+        p.heading("1 · Nucleated assembly: binding orders")
+        p.para(f"Start from the nucleus {seed}. At each step add one subunit that has an interface with the current complex. "
                f"List every possible order. How many are there, and what fraction of the {R['all_orders_from_seed']} "
-               f"orderings of the other {n - 1} components is this?")
+               f"orderings of the other {n - 1} subunits is this?")
         if answers:
-            p.para(f"Answer: {R['seeded']['count']} histories, {R['seeded']['count']}/{R['all_orders_from_seed']} of all orderings.",
+            p.para(f"Answer: {R['seeded']['count']} binding orders, {R['seeded']['count']}/{R['all_orders_from_seed']} of all orderings.",
                    col=ACC)
             for h in R["seeded"]["histories"][:8]:
                 p.para("    " + _fmt(h), size=8.5, col=ACC, gap=0)
             p.y -= 0.01
         else:
             p.lines(3)
-        p.heading("2 · Merger trees and an off-seed intermediate")
-        p.para(f"Now allow two connected blocks to merge whenever they share a contact. Count the binary merger trees "
+        p.heading("2 · Modular assembly: assembly trees and an intermediate without the nucleus")
+        p.para(f"Now allow two subcomplexes to join whenever they share an interface. Count the assembly trees "
                f"(count each tree once). In how many does {q} form as an intermediate? Why can {q} never form in exercise 1?")
         if answers:
             sq, nq = R["merger"]["query_support"]
-            p.para(f"Answer: {R['merger']['count']} merger trees; {q} occurs in {sq}/{nq}. In exercise 1 every "
+            p.para(f"Answer: {R['merger']['count']} assembly trees; {q} occurs in {sq}/{nq}. In exercise 1 every "
                    f"intermediate contains {seed}, so its support is {R['seeded']['query_support'][0]}/{R['seeded']['count']}. "
-                   f"The {R['merger']['seed_caterpillars']} merger trees that add one component at a time to the {seed} "
-                   "branch are exactly the seed-anchored histories (Proposition 1).", col=ACC)
+                   f"The {R['merger']['seed_caterpillars']} assembly trees that add one subunit at a time to the part containing {seed} "
+                   "are exactly the binding orders of exercise 1 (Supplementary Proposition S1).", col=ACC)
             deg = {c: sum(c in e for e in model.contacts) for c in model.components}
             if R["independent_cycles"] == 0 and max(deg.values()) <= 2:
-                p.para(f"Hint for checking: the contact graph is a tree; for a chain of {n} components the count is the "
+                p.para(f"Hint for checking: the interface network has no loop; for a chain of {n} subunits the count is the "
                        f"Catalan number C({n - 1}) = {math.comb(2 * (n - 1), n - 1) // n}.", size=8.5, col=ACC)
         else:
             p.lines(3)
-        p.heading("3 · Perturbation")
-        p.para("Remove each contact in turn and recount both spaces. Which contacts are essential? "
-               "What does your answer say about complexes whose contact map has no cycles?")
+        p.heading("3 · Removing an interface")
+        p.para("Remove each interface in turn and recount both. Which interfaces does every pathway need? "
+               "What does your answer say about complexes whose interface network has no loop?")
         if answers:
             rows = [(_pair(d["removed"]), d["seeded"], d["merger"]) for d in R["perturbations"]]
-            p.table(["contact removed", "seed-anchored", "merger"], rows, [0.3, 0.18, 0.18])
+            p.table(["interface removed", "binding orders", "assembly trees"], rows, [0.3, 0.18, 0.18])
             if R["independent_cycles"] == 0:
-                p.para("Every contact is essential: in an acyclic map, removing any contact disconnects the complex.",
+                p.para("Every interface is needed: in a network without a loop, removing any interface disconnects the complex.",
                        col=ACC)
         else:
             p.lines(3)
 
     def exercises2(p, answers):
         p.heading("4 · Building at random is not sampling at random")
-        p.para(f"A student builds seed-anchored histories by choosing uniformly among the legal next components at "
-               f"every step. What is the probability of each history? Is it 1/{R['seeded']['count']}? "
-               "How must the choice be weighted so that every history is equally likely?")
+        p.para(f"A student builds binding orders by choosing uniformly among the subunits that can bind next at "
+               f"every step. What is the probability of each binding order? Is it 1/{R['seeded']['count']}? "
+               "How must the choice be weighted so that every binding order is equally likely?")
         if answers:
             rows = [(_fmt(d["history"][1:]), d["naive"], d["flow"]) for d in R["seeded"]["naive_vs_flow"][:10]]
-            p.table(["history (after the seed)", "uniform step", "exact flow"], rows, [0.48, 0.14, 0.14], size=8.2)
-            p.para("Weighting each step by the number of completions below it (the exact flow F(child)/F(state)) "
-                   "makes every history equally likely (Proposition 2).", col=ACC)
+            p.table(["binding order (after the nucleus)", "uniform step", "exact weighting"], rows, [0.48, 0.14, 0.14], size=8.2)
+            p.para("Weighting each step by the number of ways the complex can still be completed after it "
+                   "makes every binding order equally likely (Supplementary Proposition S2).", col=ACC)
         else:
             p.lines(4)
         if ring is not None:
-            p.heading("5 · When can a score tell trees apart?")
+            p.heading("5 · When can a score rank assembly trees?")
             p.para(f"Compare the chain {'–'.join(chain.components)} with the ring {'–'.join(ring.components)}–{ring.components[0]}. "
-                   "For every merger tree, write down how many contacts each merge closes. Could a score that adds a fixed "
-                   "amount per contact ever prefer one tree? Could a score that depends on WHICH contacts are closed together?")
+                   "For every assembly tree, write down how many interfaces each join forms. Could a score that adds a fixed "
+                   "amount per interface ever prefer one tree? Could a score that depends on WHICH interfaces are formed together?")
             if answers:
-                p.para(f"Answer: chain — {Rchain['merger']['count']} trees, crossing pattern(s) "
-                       f"{', '.join(Rchain['merger']['crossing_count_patterns'])} (every merge closes one contact). "
-                       f"Ring — {Rring['merger']['count']} trees, pattern(s) {', '.join(Rring['merger']['crossing_count_patterns'])}: "
-                       "each tree has one merge closing two contacts, so a count-only score is still constant, but the pair "
-                       f"closed differs ({len(Rring['merger']['multi_contact_sets'])} different pairs). A fixed per-contact score "
-                       "is constant on any graph (Proposition 4); contact-specific interface scores need cycles, and cycles "
-                       "are not sufficient (Proposition 5).", col=ACC)
+                p.para(f"Answer: chain — {Rchain['merger']['count']} trees, interfaces formed per join "
+                       f"{', '.join(Rchain['merger']['crossing_count_patterns'])} (every join forms one interface). "
+                       f"Ring — {Rring['merger']['count']} trees, {', '.join(Rring['merger']['crossing_count_patterns'])}: "
+                       "each tree has one join forming two interfaces, so a score that only counts them is still constant, but the pair "
+                       f"formed differs ({len(Rring['merger']['multi_contact_sets'])} different pairs). A fixed score per interface "
+                       "is the same for every tree (Supplementary Proposition S4); scores of the interfaces formed together need a loop "
+                       "to rank trees (Supplementary Proposition S5).", col=ACC)
             else:
                 p.lines(4)
 
     for out, answers in ((out_ws, False), (out_ans, True)):
         with PdfPages(out) as pdf:
-            t = "Assembly spaces: worksheet" if not answers else "Assembly spaces: answer key"
+            t = "Assembly pathways: worksheet" if not answers else "Assembly pathways: answer key"
             p = Page(pdf, t, f"Undergraduate exercises · model: {model.name}", FOOT)
             exercises(p, answers)
             exercises2(p, answers)

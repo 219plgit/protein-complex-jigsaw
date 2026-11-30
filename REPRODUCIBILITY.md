@@ -1,7 +1,7 @@
 # Reproducing the results of the manuscript
 
 *Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways* (Liò and Liò).
-`RESULTS_INDEX.csv` lists, for each reported result, the script, the command and the output.
+`RESULTS_INDEX.csv` lists, for each reported result, the script, the command and the output. Outputs given as `(printed)` are printed by the command; the logs of the runs behind the manuscript are in the folder `verification_logs/` of the reproducibility package that accompanies the submission.
 
 ## Where things are
 
@@ -29,6 +29,20 @@ To analyse a complex of your own, see `README.md` (`pcjigsaw-analyse`).
     python exact_7arc.py ../results/7arc_contacts_annotated.csv        # 30,846 subcomplexes, 1.2e13 trees, log Z = 30.9458
     cd modules && python c1_contacts.py ../../../structures            # 7ARC: 46 interfaces; 7ARD: 51 chains, 189 interfaces
 
+## Bottlenecks, sensitivity and the samples of the complete complex
+
+    pcjigsaw-analyse research/results/7arc_contacts_annotated.csv --columns chain_a chain_b --score-column atom_pairs --bottlenecks   # 9 s
+    pcjigsaw-analyse examples/analyse/eif3_af3_interactions.csv --score-column interface_residues --dependency "Tif34>Tif35" \
+        --intermediate Tif34+Tif35 --intermediate Prt1+Tif34 --sensitivity --evidence-column evidence                                # 3 s
+    python research/pcj_gfn/composition/pilot_sensitivity.py                                                                       # 3 s
+    cd research/pcj_gfn/joinflow
+    python join_orders.py                                   # samples 8000 assemblies per run of 7ARC and 7ARD (four minutes), counts orders of joins
+    python bottlenecks.py                                   # uses the same samples
+    python joinflow_pb7ard.py --pb orders --seed 22         # stored model of a backward policy: repeats its evaluation with new samples (one minute)
+
+The sampling in `join_orders.py` is seeded and returns the stored numbers exactly. The evaluation in `joinflow_pb7ard.py` draws new
+samples, so log Z and the effective sample size agree with the stored ones within sampling error (146.51 and 53% against 146.50 and 51%).
+
 ## Things to know
 
 - Neural training is seeded, but the reported runs were stopped by time and several were resumed from checkpoints, so a
@@ -36,7 +50,8 @@ To analyse a complex of your own, see `README.md` (`pcjigsaw-analyse`).
   evaluations can be repeated exactly. All runs were made on two CPU cores.
 - The 7ARC models of the join-proposing GFlowNet were trained with an earlier version of the code that processed all
   pairs of parts; the present version processes only pairs sharing an interface and gives the same results on them.
-- Results for the complete complex I (51 chains) are approximate: no exact answer exists, and the checks are the
-  agreement of two runs on log Z and the effective sample size.
+- Results for the complete complex I (51 chains) are estimates, since the exact calculation ends at about 20 subunits. They are checked
+  by the agreement of six runs with three backward policies on log Z, by the effective sample size, and by comparing every sampled
+  subcomplex of three to six chains with the exact calculation (`joinflow/check_small_exact.py`).
 - Section numbers quoted inside older scripts refer to earlier drafts of the manuscript; `RESULTS_INDEX.csv` gives the current ones.
 - Versions used for the last check: Python 3.13, NumPy 2.5, SciPy 1.18, PyTorch 2.15 (CPU), pandas 3.0, matplotlib 3.11, networkx 3.7, Biopython 1.88.
