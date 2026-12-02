@@ -1,5 +1,5 @@
 """pcjigsaw-analyse: numbers of the manuscript, agreement with the flow classes, perturbations, command line."""
-import math, os, random
+import json, math, os, random
 import pytest
 from pcjigsaw import Assembly, ExactSeedFlow, ExactMergerFlow, Perturbation, analyse_perturbation
 from pcjigsaw.analyse import Model, read_model, analyse, main
@@ -279,3 +279,107 @@ def test_fast_supports_equal_the_engine_and_guided_search_agrees_with_all_corner
                         assert abs(rb[key][i][j] - ra[key][i][j]) < 0.02                  # the two searches find nearly the same extremes
                         total += 1; equal += abs(rb[key][i][j] - ra[key][i][j]) < 1e-3
     assert seen > 50 and total > 40 and equal >= 0.95 * total
+
+
+# ----------------------------------------------------------------------------- assembly score (version 5.1)
+def _percentile_score_by_listing(model, observed):
+    """The assembly score from an explicit list of every assembly tree (small models only)."""
+    from pcjigsaw.analyse import _Engine
+    eng = _Engine(model); md = eng.modular(); valid = md["valid"]; EC = md["EC"]
+
+    def trees(m):
+        if m & (m - 1) == 0: return [frozenset()]
+        out = []; anchor = m & -m; rest = m ^ anchor; sub = rest
+        while True:
+            a = sub | anchor; b = m ^ a
+            if b and valid[a] and valid[b] and EC[m] - EC[a] - EC[b]:
+                for ta in trees(a):
+                    for tb in trees(b): out.append(ta | tb | {m})
+            if sub == 0: break
+            sub = (sub - 1) & rest
+        return out
+    T = trees(eng.full)
+    if not T: return 0.0
+    cnt = {}
+    for t in T:
+        for m in t:
+            if m != eng.full: cnt[m] = cnt.get(m, 0) + 1
+    tot = 0.0
+    for o in observed:
+        ev = eng.mask(o); c = cnt.get(ev, 0)
+        if c: same = [v for m, v in cnt.items() if bin(m).count("1") == len(o)]; tot += sum(1 for v in same if v <= c) / len(same)
+    return tot / len(observed)
+
+
+def test_assembly_score_equals_explicit_listing_on_random_models():
+    from pcjigsaw.analyse import assembly_score
+    rng = random.Random(5); seen = 0; zero = 0
+    for trial in range(150):
+        n = rng.randint(4, 6); names = [f"u{i}" for i in range(n)]
+        edges = sorted({tuple(sorted(rng.sample(names, 2))) for _ in range(rng.randint(n - 1, 2 * n))})
+        order = names[:]; rng.shuffle(order); deps = [(order[i], order[j]) for i in range(n) for j in range(i + 1, n) if rng.random() < 0.06]
+        model = Model(names, edges, deps, [], {}, {})
+        obs = [rng.sample(names, rng.randint(2, n - 1)) for _ in range(3)]
+        s = assembly_score(model, obs); ref = _percentile_score_by_listing(model, obs)
+        assert abs(s["score"] - ref) < 1e-12 and 0.0 <= s["score"] <= 1.0
+        assert s["allowed"] == sum(1 for r in s["observed"] if r["support"] > 0)
+        for r in s["observed"]:
+            assert (r["support"] == 0) == ("excluded_because" in r)
+        seen += 1; zero += s["allowed"] == 0
+    assert seen == 150 and 0 < zero < 150
+
+
+def test_assembly_score_eif3_and_ranking_of_candidates(tmp_path, capsys):
+    from pcjigsaw.analyse import assembly_score, rank_candidates
+    obs = [["Tif34", "Tif35"], ["Prt1", "Tif34"], ["Prt1", "Tif34", "Tif35"]]; dep = [("Tif34", "Tif35")]
+    af3 = read_model(os.path.join(EX, "eif3_af3_interactions.csv"), dependencies=dep)
+    lit = read_model(os.path.join(EX, "eif3_interactions.csv"), dependencies=dep)
+    bad = read_model(os.path.join(EX, "eif3_candidate_misplaced.csv"), dependencies=dep)
+    s = assembly_score(af3, obs)
+    assert s["assembly_trees"] == 27 and s["allowed"] == 3 and abs(s["score"] - 14 / 15) < 1e-12        # 0.93 in the article
+    assert abs(s["observed"][0]["support"] - 12 / 27) < 1e-12 and s["observed"][0]["percentile"] == 1.0
+    assert assembly_score(lit, obs)["score"] == 1.0
+    b = assembly_score(bad, obs); assert b["allowed"] == 2 and "no interface connects" in b["observed"][0]["excluded_because"]
+    rk = rank_candidates({"af3": af3, "literature": lit, "misplaced": bad}, obs)
+    assert [r["candidate"] for r in rk] == ["literature", "af3", "misplaced"] and [r["rank"] for r in rk] == [1, 2, 3]
+    assert rk[2]["not_allowed"] == ["Tif34 + Tif35"]
+    # a model that cannot form scores 0, and a subunit that a candidate lacks counts as not allowed
+    apart = Model(["a", "b", "c", "d"], [("a", "b"), ("c", "d")], [], [], {}, {})
+    z = assembly_score(apart, [["a", "b"], ["a", "x"]]); assert z["score"] == 0.0 and z["allowed"] == 0
+    assert "cannot form" in z["observed"][0]["excluded_because"] and "not in this model" in z["observed"][1]["excluded_because"]
+    with pytest.raises(ValueError): assembly_score(af3, [])
+    with pytest.raises(ValueError): assembly_score(af3, [["Prt1"]])
+    with pytest.raises(ValueError): assembly_score(af3, [list(af3.names)])
+    # command line
+    args = [os.path.join(EX, "eif3_af3_interactions.csv"), "--dependency", "Tif34>Tif35", "--observed", "Tif34+Tif35", "--observed", "Prt1+Tif34",
+            "--observed", "Prt1+Tif34+Tif35", "--candidate", os.path.join(EX, "eif3_interactions.csv"), "--candidate", os.path.join(EX, "eif3_candidate_misplaced.csv")]
+    assert main(args) == 0; out = capsys.readouterr().out
+    assert "Assembly score against 3 observed subcomplexes: 0.933  (3 of 3 allowed by the model)" in out
+    assert "Candidate models ranked by assembly score:" in out and "not allowed: [Tif34 + Tif35]" in out
+    assert main(args + ["--json"]) == 0; js = json.loads(capsys.readouterr().out); assert len(js["candidates"]) == 3 and js["assembly_score"]["of"] == 3
+    assert main([args[0], "--candidate", args[-1]]) == 2; assert "--candidate needs at least one --observed" in capsys.readouterr().err
+
+
+def test_assembly_score_with_interface_scores_uses_the_weighted_supports():
+    from pcjigsaw.analyse import assembly_score, _Engine
+    m = read_model(os.path.join(EX, "eif3_af3_interactions.csv"), score_column="interface_residues", dependencies=[("Tif34", "Tif35")])
+    s = assembly_score(m, [["Tif34", "Tif35"], ["Prt1", "Tif34"]]); eng = _Engine(m)
+    for r in s["observed"]:
+        g, gw = eng.modular_support(eng.mask(r["subunits"])); assert abs(r["support_with_scores"] - gw) < 1e-12 and abs(r["support"] - g / 27) < 1e-12
+    allsup = eng.all_supports()
+    for mk, (sc, sw) in allsup.items():
+        g, gw = eng.modular_support(mk); assert abs(sc - g / 27) < 1e-12 and abs(sw - gw) < 1e-9
+
+
+def test_assembly_score_of_7arc_and_the_stored_test_of_the_article():
+    from pcjigsaw.analyse import assembly_score
+    here = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); d = os.path.join(here, "research", "pcj_gfn", "assembly_score")
+    mods = [["ND7", "ND9", "PSST", "TYKY", "B13"], ["ND7", "ND9", "PSST", "TYKY"], ["ND7", "ND9"], ["ND7", "ND9", "B13"], ["PSST", "TYKY"],
+            ["51 kDa", "24 kDa", "75 kDa", "B8"], ["51 kDa", "24 kDa"], ["51 kDa", "24 kDa", "75 kDa"], ["75 kDa", "B8"], ["B14", "SDAP2"]]
+    m = read_model(os.path.join(d, "7arc_contacts_annotated.csv"), columns=("protein_a", "protein_b"))
+    s = assembly_score(m, mods); assert s["assembly_trees"] == 12053980388669 and s["allowed"] == 10
+    res = [r for p in (0, 1) for r in json.load(open(os.path.join(d, f"decoys_7arc_{p}.json")))]
+    nat = next(r for r in res if r["kind"] == "native")
+    assert abs(s["score"] - nat["rank_score"]) < 1e-9 and round(s["score"], 2) == 0.80          # the tool and the independent script agree
+    for r, v in zip(s["observed"], nat["supports"]): assert abs(r["support"] - v) < 1e-9
+    assert len(res) == 354

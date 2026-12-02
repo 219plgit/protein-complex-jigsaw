@@ -371,6 +371,30 @@ class _Engine:
             if tot: G[m] = tot; GZ[m] = zt
         return G.get(full, 0), (GZ.get(full, 0.0) / Z[full] if weighted and Z[full] else float("nan"))
 
+    def all_supports(self):
+        """Exact support of every subcomplex that is on at least one assembly tree of the complete complex, in one pass from
+        the complete complex downwards: {mask: (share of trees, share with scores or None)}."""
+        md = self.modular(); valid, EC, EW, F, Z = md["valid"], md["EC"], md["EW"], md["F"], md["Z"]
+        full = self.full; weighted = md["weighted"]; scale = self.scale
+        if not F.get(full): return {}
+        Oc = {full: 1}; Ow = {full: 1.0}
+        for m in reversed(md["order"]):
+            if m & (m - 1) == 0 or m not in Oc: continue
+            oc = Oc[m]; ow = Ow.get(m, 0.0); anchor = m & -m; rest = m ^ anchor; sub = rest
+            while True:
+                a = sub | anchor; b = m ^ a
+                if b and valid[a] and valid[b] and F[a] and F[b]:
+                    c = EC[m] - EC[a] - EC[b]
+                    if c:
+                        Oc[a] = Oc.get(a, 0) + oc * F[b]; Oc[b] = Oc.get(b, 0) + oc * F[a]
+                        if weighted:
+                            wj = math.exp(scale * (EW[m] - EW[a] - EW[b]) / c * math.log1p(c))
+                            Ow[a] = Ow.get(a, 0.0) + ow * wj * Z[b]; Ow[b] = Ow.get(b, 0.0) + ow * wj * Z[a]
+                if sub == 0: break
+                sub = (sub - 1) & rest
+        tot = F[full]; zt = Z[full] if weighted else 0.0
+        return {m: (oc * F[m] / tot, (Ow[m] * Z[m] / zt if weighted else None)) for m, oc in Oc.items() if m & (m - 1) and m != full}
+
     def bottlenecks(self, top=5):
         """The support of every allowed subcomplex in one pass, the best-supported subcomplex of each size, and the last join."""
         md = self.modular(); valid, EC, EW, F, Z = md["valid"], md["EC"], md["EW"], md["F"], md["Z"]
@@ -545,6 +569,52 @@ def analyse(model: Model, nucleus=None, intermediates=(), remove_each_interface=
     if bottlenecks:
         out["bottlenecks"] = _bottlenecks(model, eng, md, scale); out["bottlenecks"]["all_subunits"] = list(model.names)
     return out
+
+
+def assembly_score(model: Model, observed, scale=1.0):
+    """Score of an interface network against subcomplexes observed in experiments; no reference structure is needed.
+
+    Each observed subcomplex receives the share of the subcomplexes of the same size (among those on at least one assembly
+    tree of the model) whose exact support is not higher than its own, and 0 when the model does not allow it.  The assembly
+    score is the mean over the observed subcomplexes: 1 when every observed subcomplex is the best supported of its size, 0
+    when none can form.  With interface scores the supports are the weighted ones.  Modular assembly, at most 22 subunits."""
+    observed = [list(o) for o in observed]
+    if not observed: raise ValueError("the assembly score needs at least one observed subcomplex (--observed A+B)")
+    eng = _Engine(model, scale); n = eng.n
+    if n > 22: raise ValueError(f"{n} subunits: the assembly score uses the exact modular calculation, limited to 22")
+    for o in observed:
+        if len(set(o)) < 2: raise ValueError("an observed subcomplex needs at least two different subunits: " + " + ".join(o))
+        if len(set(o)) >= len(model.names) and set(o) >= set(model.names): raise ValueError("an observed subcomplex must be smaller than the complete complex")
+    md = eng.modular(); trees = md["F"].get(eng.full, 0); weighted = md["weighted"] and bool(trees)
+    sup = eng.all_supports() if trees else {}; col = 1 if weighted else 0; by = {}
+    for m, v in sup.items(): by.setdefault(bin(m).count("1"), []).append(v[col])
+    rows = []
+    for o in observed:
+        r = dict(subunits=o); missing = [x for x in o if x not in model.names]
+        if missing:
+            r.update(support=0.0, percentile=0.0, excluded_because="not in this model: " + ", ".join(missing)); rows.append(r); continue
+        ev = eng.mask(set(o)); v = sup.get(ev)
+        if v is None or v[0] == 0:
+            why = ("the complete complex cannot form: " + (_complex_problem(eng) or "it has no assembly tree")) if not trees else _why_modular(eng, ev)
+            r.update(support=0.0, percentile=0.0, excluded_because=why); rows.append(r); continue
+        same = by[len(set(o))]; x = v[col]
+        r.update(support=v[0], percentile=sum(1 for y in same if y <= x * (1 + 1e-12)) / len(same), subcomplexes_of_this_size=len(same))
+        if weighted: r["support_with_scores"] = v[1]
+        rows.append(r)
+    return dict(score=sum(r["percentile"] for r in rows) / len(rows), allowed=sum(1 for r in rows if r["support"] > 0), of=len(rows),
+                interfaces=len(model.interfaces), assembly_trees=trees, observed=rows)
+
+
+def rank_candidates(models, observed, scale=1.0):
+    """Assembly score of several candidate interface networks of one complex ({name: Model}), best first."""
+    rows = []
+    for name, model in models.items():
+        s = assembly_score(model, observed, scale)
+        rows.append(dict(candidate=name, score=s["score"], allowed=s["allowed"], of=s["of"], interfaces=s["interfaces"], assembly_trees=s["assembly_trees"],
+                         not_allowed=[" + ".join(r["subunits"]) for r in s["observed"] if r["support"] == 0]))
+    rows.sort(key=lambda r: (-r["score"], -r["allowed"], r["candidate"]))
+    for i, r in enumerate(rows): r["rank"] = 1 + sum(1 for q in rows if q["score"] > r["score"] + 1e-12)
+    return rows
 
 
 class _FastSupport:
@@ -881,6 +951,22 @@ def report(out, source=""):
             L.append(f"  {a_} is better supported than {b_} (by {c['difference_at_declared_scores']:.3f}). This holds for every score in the range up to:")
             L.append("    " + "  ".join(f"rho {h['rho']:.1f}: gamma " + ("-" if h["largest_gamma"] is None else f"{h['largest_gamma']:.1f}") for h in c["holds_up_to"]))
         L.append(f"  Bounds were searched at {v['search']}.")
+    if "assembly_score" in out:
+        v = out["assembly_score"]
+        L.append(f"Assembly score against {v['of']} observed subcomplex{'es' if v['of'] != 1 else ''}: {v['score']:.3f}  ({v['allowed']} of {v['of']} allowed by the model)")
+        for r in v["observed"]:
+            nm = "[" + " + ".join(r["subunits"]) + "]"
+            if r["support"] == 0: L.append(f"  {nm}: not allowed, because {r['excluded_because']}")
+            else:
+                sv = r.get("support_with_scores", r["support"])
+                L.append(f"  {nm}: support {sv:.3f}, at least as high as {r['percentile']:.0%} of the {r['subcomplexes_of_this_size']} subcomplexes of {len(r['subunits'])} subunits")
+        L.append("  1 = every observed subcomplex is the best supported of its size; 0 = none can form. No reference structure is used.")
+        L.append("  The score responds to interfaces that are misplaced or missing; interface scores complement it for surplus interfaces.")
+    if "candidates" in out:
+        L.append("Candidate models ranked by assembly score:")
+        for r in out["candidates"]:
+            L.append(f"  {r['rank']:>2}  {r['score']:.3f}  {r['allowed']}/{r['of']} allowed  {r['candidate']}  ({r['interfaces']} interfaces, {_fmt(r['assembly_trees'])} trees)"
+                     + ("  not allowed: " + "; ".join(f"[{x}]" for x in r["not_allowed"]) if r["not_allowed"] else ""))
     if "bottlenecks" in out:
         b = out["bottlenecks"]; s = out["summary"]["subunits"]
         every = out["bottlenecks"].get("all_subunits")
@@ -933,6 +1019,10 @@ def main(argv=None):
     ap.add_argument("--sensitivity-steps", type=int, default=6, help="grid points from 0 to 1 for rho and gamma (default 6)")
     ap.add_argument("--bottlenecks", action="store_true", help="report (1) interfaces and subunits that every pathway needs, (2) the best-supported "
                     "subcomplex of each size and any obligatory intermediate, (3) the last join")
+    ap.add_argument("--observed", action="append", default=[], metavar="A+B+C", help="subcomplex observed in experiments (repeat): gives the assembly score "
+                    "of the model, a score for a predicted complex that needs no reference structure")
+    ap.add_argument("--candidate", action="append", default=[], metavar="CSV", help="another interface table of the same complex (repeat): the candidates "
+                    "are ranked by assembly score against the --observed subcomplexes")
     ap.add_argument("--score-column", help="column with a positive interface score (e.g. atom_pairs, n_interface_res) for the join weighting of the manuscript")
     ap.add_argument("--score-scale", type=float, default=1.0, help="multiplier of the standardised scores (default 1)")
     ap.add_argument("--abundance-column", help="column of --proteins with a positive abundance, for nucleated assembly")
@@ -952,6 +1042,17 @@ def main(argv=None):
                         if str(r.get(a.evidence_column, "")).strip().lower().startswith(("comp", "pred")):
                             comp.append((r[a.columns[0]].strip(), r[a.columns[1]].strip()))
             out["sensitivity"] = sensitivity(model, comp, inter, a.sensitivity_steps, a.score_scale)
+        if a.candidate and not a.observed: raise ValueError("--candidate needs at least one --observed subcomplex")
+        if a.observed:
+            obs = [[x.strip() for x in s.split("+")] for s in a.observed]
+            out["assembly_score"] = assembly_score(model, obs, a.score_scale)
+            if a.candidate:
+                models = {a.interactions: model}
+                for f in a.candidate:
+                    if f in models: raise ValueError(f"the candidate {f} is given twice")
+                    models[f] = read_model(f, a.proteins, tuple(a.columns), a.score_column, _pairs(a.dependency, ">", "a dependency"),
+                                           _pairs(a.competition, "|", "a competition"), a.abundance_column)
+                out["candidates"] = rank_candidates(models, obs, a.score_scale)
     except (ValueError, OSError) as e:
         print(f"pcjigsaw-analyse: {e}", file=sys.stderr); return 2
     print(json.dumps(out, indent=2) if a.json else report(out, a.interactions))

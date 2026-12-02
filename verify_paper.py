@@ -254,7 +254,7 @@ def sec_cryoem() -> None:
 
 
 def sec_tool() -> None:
-    """Bottlenecks, sensitivity to two sources of evidence, backward policies and orders of joins (Sections 3.3, 3.7, S7, S10.13, S12)."""
+    """Bottlenecks, sensitivity to two sources of evidence, assembly score, backward policies and orders of joins (Sections 3.3, 3.7, S7, S10.13, S12, S14)."""
     import json, os
     here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(here, "src"))
     from pcjigsaw.analyse import read_model, analyse, sensitivity
@@ -295,6 +295,45 @@ def sec_tool() -> None:
     bn = json.load(open(os.path.join(res, "joinflow", "results", "bottlenecks.json")))["7ARD"]
     check(s, "7ARD: interfaces needed by every pathway", 1, len(bn["bridge_interfaces"]))
     check(s, "7ARD: a single chain is added last", 0.93, round(sum(r["last_join_smaller_part"]["1"] for r in bn["runs"]) / 2, 2))
+    # assembly support as a score for candidate models (Supplementary Section S14); the option --observed of pcjigsaw-analyse
+    from pcjigsaw.analyse import assembly_score
+    obs = [["Tif34", "Tif35"], ["Prt1", "Tif34"], ["Prt1", "Tif34", "Tif35"]]; dep = [("Tif34", "Tif35")]
+    check(s, "assembly score of the eIF3 AlphaFold network", 0.93, round(assembly_score(read_model(os.path.join(ex, "eif3_af3_interactions.csv"), dependencies=dep), obs)["score"], 2))
+    check(s, "assembly score of the eIF3 literature network", 1.0, assembly_score(read_model(os.path.join(ex, "eif3_interactions.csv"), dependencies=dep), obs)["score"])
+    ad = os.path.join(res, "assembly_score"); net = json.load(open(os.path.join(ad, "eif3_networks.json")))
+    check(s, "eIF3: connected interface networks of five subunits", 728, len(net))
+    check(s, "eIF3: networks that allow the three observed subcomplexes", 224, sum(r["allowed"] == 3 for r in net))
+    me = next(r for r in net if r["is_af3"]); same = [r for r in net if r["n_interfaces"] == 7]
+    check(s, "eIF3: rank of the AlphaFold network among networks with seven interfaces", [18, 120], [1 + sum(r["rank_score"] > me["rank_score"] + 1e-12 for r in same), len(same)])
+    mods = [["ND7", "ND9", "PSST", "TYKY", "B13"], ["ND7", "ND9", "PSST", "TYKY"], ["ND7", "ND9"], ["ND7", "ND9", "B13"], ["PSST", "TYKY"],
+            ["51 kDa", "24 kDa", "75 kDa", "B8"], ["51 kDa", "24 kDa"], ["51 kDa", "24 kDa", "75 kDa"], ["75 kDa", "B8"], ["B14", "SDAP2"]]
+    a7 = assembly_score(read_model(os.path.join(ad, "7arc_contacts_annotated.csv"), columns=("protein_a", "protein_b")), mods)
+    check(s, "7ARC: assembly score of the native network", 0.80, round(a7["score"], 2))
+    check(s, "7ARC: observed subcomplexes allowed by the native network", 10, a7["allowed"])
+    dec = [r for q in (0, 1) for r in json.load(open(os.path.join(ad, f"decoys_7arc_{q}.json")))]; nat = next(r for r in dec if r["kind"] == "native")
+    check(s, "7ARC: the tool reproduces the stored native score", True, abs(a7["score"] - nat["rank_score"]) < 1e-9)
+    dec = [r for r in dec if r["kind"] != "native"]; check(s, "7ARC: candidate networks", 353, len(dec))
+
+    def spearman(x, y):
+        def ranks(v):
+            o = sorted(range(len(v)), key=lambda i: v[i]); r = [0.0] * len(v); i = 0
+            while i < len(o):
+                j = i
+                while j + 1 < len(o) and v[o[j + 1]] == v[o[i]]: j += 1
+                for k in range(i, j + 1): r[o[k]] = (i + j) / 2 + 1
+                i = j + 1
+            return r
+        a, b = ranks(x), ranks(y); ma, mb = sum(a) / len(a), sum(b) / len(b)
+        return sum((p - ma) * (q - mb) for p, q in zip(a, b)) / (sum((p - ma) ** 2 for p in a) * sum((q - mb) ** 2 for q in b)) ** 0.5
+    for kind, want in (("replaced", 0.91), ("removed", 0.70)):
+        R = [r for r in dec if r["kind"] == kind]
+        check(s, f"7ARC: Spearman of the score with the share of native interfaces, interfaces {kind}", want, round(spearman([r["native_kept"] / 46 for r in R], [r["rank_score"] for r in R]), 2))
+    f1 = [2 * r["precision"] * r["recall"] / (r["precision"] + r["recall"]) if r["native_kept"] else 0.0 for r in dec]
+    check(s, "7ARC: Spearman of the score with the agreement of the interfaces (F1), all candidates", 0.87, round(spearman(f1, [r["rank_score"] for r in dec]), 2))
+    far = [r for r in dec if r["kind"] == "replaced" and r["k"] >= 9]
+    check(s, "7ARC: candidates with at most 80% native interfaces that score as high as the native network", [2, 161], [sum(r["rank_score"] >= nat["rank_score"] for r in far), len(far)])
+    half = sorted(r["rank_score"] for r in dec if r["kind"] == "replaced" and r["k"] == 23)
+    check(s, "7ARC: median score with half of the interfaces displaced", 0.23, round((half[11] + half[12]) / 2, 2))
     ps = json.load(open(os.path.join(res, "composition", "pilot_sensitivity.json")))
     hold = {(p, r["intermediate"]): r["same_side_up_to_gamma"] for p, c in ps.items() for r in c["intermediates"]}
     check(s, "pilot: firm cases hold up to gamma 0.5-0.6", [0.6, 0.6, 0.6, 0.5], [hold[k] for k in (("2AZE", "AB"), ("2QSP", "AB"), ("2QSP", "CD"), ("2E9X", "BD"))])

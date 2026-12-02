@@ -1,0 +1,8 @@
+protein_a,protein_b,interface_residues,evidence,source
+Tif32,Prt1,195,experimental,"native mass spectrometry, Politis et al. 2015; in 10 of 10 AlphaFold 3 predictions"
+Tif32,Nip1,206,experimental,"native mass spectrometry, Politis et al. 2015; in 10 of 10 AlphaFold 3 predictions"
+Nip1,Tif35,84,computational (misplaced on purpose for this example),"native mass spectrometry, Politis et al. 2015; in 10 of 10 AlphaFold 3 predictions"
+Prt1,Tif34,73,experimental,"native mass spectrometry, Politis et al. 2015; in 10 of 10 AlphaFold 3 predictions"
+Prt1,Tif35,70,computational,in 10 of 10 AlphaFold 3 predictions
+Prt1,Nip1,60,computational,in 10 of 10 AlphaFold 3 predictions
+Tif32,Tif35,40,computational,in 10 of 10 AlphaFold 3 predictions

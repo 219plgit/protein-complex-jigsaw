@@ -57,6 +57,7 @@ Intermediate Tif34 + Tif35
 | `--module "A+B+C"` | (modular assembly, repeatable) a module known to assemble first: each module is built on its own and then joins as one unit; the report gives the share of all assembly trees that respect the modules, the last join and the first pairs of units |
 | `--bottlenecks` | (modular assembly) three kinds of bottleneck: interfaces and subunits that every pathway needs; the best-supported subcomplex of each size and any obligatory intermediate; the last join |
 | `--sensitivity` with `--intermediate`, and `--computational "A+B"` or `--evidence-column COL` | (modular assembly, at most 16 subunits) how far the supports, and the order of the first two intermediates, hold when interface scores are uncertain: experimental interfaces within a fraction gamma of their score, computational-only interfaces within a fraction rho |
+| `--observed "A+B"` (repeat), with `--candidate other.csv` (repeat) | (modular assembly) the **assembly score** of the model against subcomplexes observed in experiments: for each one its support, how it compares with the other subcomplexes of its size, and the reason when the model does not allow it. No reference structure is needed. With `--candidate`, several interface tables of the same complex are ranked |
 | `--unavailable A` | subunit removed: what can still form, and which subunits can no longer be incorporated |
 | `--remove-each-interface` | recompute with each interface removed in turn |
 | `--score-column COL` | interface score (for example `atom_pairs` or `n_interface_res`) for the join weighting of the manuscript |
@@ -108,7 +109,7 @@ when a documented rule for it is accepted (`pcjigsaw.misassembly`).
 
 ```bash
 python reproduce_all.py     # counts and supports for eIF3, VAMP2/SNARE and the proteasome
-python verify_paper.py      # 79 numerical checks
+python verify_paper.py      # 93 numerical checks
 python -m pytest -q
 ```
 

@@ -1,0 +1,268 @@
+{
+ "native": {
+  "trees": "12053980388669",
+  "supports": [
+   0.0014827441918522587,
+   0.002329116205995423,
+   0.04330345262347286,
+   0.009718058814341143,
+   0.06303340200339393,
+   0.0053082595790638525,
+   0.06923249888040896,
+   0.014829718083748967,
+   0.11061946576024212,
+   0.1384004785192132
+  ],
+  "allowed": 10,
+  "score": 0.04582571946617327,
+  "rank_score": 0.7977403620686718,
+  "kind": "native",
+  "k": 0,
+  "rep": 0,
+  "n_interfaces": 46,
+  "native_kept": 46,
+  "precision": 1.0,
+  "recall": 1.0
+ },
+ "n": 354,
+ "replaced": {
+  "2": {
+   "n": 24,
+   "score_median": 0.04411429297795591,
+   "score_min": 0.03418080097661026,
+   "score_max": 0.047585473763525024,
+   "rank_score_median": 0.7822159346240583,
+   "allowed_mean": 9.875,
+   "all_allowed": 21,
+   "beats_native": 7,
+   "beats_native_rank": 9
+  },
+  "5": {
+   "n": 24,
+   "score_median": 0.041476037353688905,
+   "score_min": 0.02900899326830138,
+   "score_max": 0.050701257686973866,
+   "rank_score_median": 0.7479869975250377,
+   "allowed_mean": 9.583333333333334,
+   "all_allowed": 15,
+   "beats_native": 2,
+   "beats_native_rank": 5
+  },
+  "9": {
+   "n": 24,
+   "score_median": 0.03653608324084878,
+   "score_min": 0.020329816107320195,
+   "score_max": 0.042914583426982865,
+   "rank_score_median": 0.6515550267657817,
+   "allowed_mean": 8.958333333333334,
+   "all_allowed": 8,
+   "beats_native": 0,
+   "beats_native_rank": 1
+  },
+  "14": {
+   "n": 24,
+   "score_median": 0.025129305512733905,
+   "score_min": 0.012943357215270864,
+   "score_max": 0.04954325901096656,
+   "rank_score_median": 0.533559060674216,
+   "allowed_mean": 7.375,
+   "all_allowed": 2,
+   "beats_native": 1,
+   "beats_native_rank": 1
+  },
+  "18": {
+   "n": 24,
+   "score_median": 0.023607709821990133,
+   "score_min": 0.008223147708520439,
+   "score_max": 0.040613664755486584,
+   "rank_score_median": 0.3679910329728765,
+   "allowed_mean": 6.708333333333333,
+   "all_allowed": 1,
+   "beats_native": 0,
+   "beats_native_rank": 0
+  },
+  "23": {
+   "n": 24,
+   "score_median": 0.017043363050040748,
+   "score_min": 0.006039068943896432,
+   "score_max": 0.03274065722525893,
+   "rank_score_median": 0.23125570830757836,
+   "allowed_mean": 4.833333333333333,
+   "all_allowed": 0,
+   "beats_native": 0,
+   "beats_native_rank": 0
+  },
+  "28": {
+   "n": 24,
+   "score_median": 0.013152583160369966,
+   "score_min": 0.0009430519565386361,
+   "score_max": 0.032075579681931934,
+   "rank_score_median": 0.1558201307571725,
+   "allowed_mean": 3.6666666666666665,
+   "all_allowed": 0,
+   "beats_native": 0,
+   "beats_native_rank": 0
+  },
+  "32": {
+   "n": 17,
+   "score_median": 0.012627694702877137,
+   "score_min": 0.005925380635142124,
+   "score_max": 0.022170268783248757,
+   "rank_score_median": 0.156642698743364,
+   "allowed_mean": 3.176470588235294,
+   "all_allowed": 0,
+   "beats_native": 0,
+   "beats_native_rank": 0
+  },
+  "37": {
+   "n": 12,
+   "score_median": 0.0056747014067682865,
+   "score_min": 0.0,
+   "score_max": 0.015055090925959854,
+   "rank_score_median": 0.02717391304347826,
+   "allowed_mean": 1.4166666666666667,
+   "all_allowed": 0,
+   "beats_native": 0,
+   "beats_native_rank": 0
+  },
+  "46": {
+   "n": 12,
+   "score_median": 0.0,
+   "score_min": 0.0,
+   "score_max": 0.0,
+   "rank_score_median": 0.0,
+   "allowed_mean": 0.0,
+   "all_allowed": 0,
+   "beats_native": 0,
+   "beats_native_rank": 0
+  },
+  "spearman_score": [
+   0.8841725775268273,
+   2.3756610340807397e-70
+  ],
+  "spearman_rank_score": [
+   0.9144619021448616,
+   2.8327781306527634e-83
+  ],
+  "spearman_allowed": [
+   0.9086568332941588,
+   1.8616499653707034e-80
+  ]
+ },
+ "removed": {
+  "2": {
+   "n": 24,
+   "score_median": 0.045987446761446574,
+   "score_min": 0.03835541669187151,
+   "score_max": 0.04868508371639519,
+   "rank_score_median": 0.7883334339203705,
+   "allowed_mean": 9.791666666666666,
+   "all_allowed": 19,
+   "beats_native": 13,
+   "beats_native_rank": 8
+  },
+  "5": {
+   "n": 24,
+   "score_median": 0.0458018589804411,
+   "score_min": 0.0341513088986933,
+   "score_max": 0.04975916912035304,
+   "rank_score_median": 0.7373993964132604,
+   "allowed_mean": 9.458333333333334,
+   "all_allowed": 13,
+   "beats_native": 12,
+   "beats_native_rank": 3
+  },
+  "9": {
+   "n": 24,
+   "score_median": 0.04561895225580888,
+   "score_min": 0.030974958876479414,
+   "score_max": 0.050915182056082295,
+   "rank_score_median": 0.7074001003866941,
+   "allowed_mean": 9.125,
+   "all_allowed": 12,
+   "beats_native": 12,
+   "beats_native_rank": 3
+  },
+  "14": {
+   "n": 24,
+   "score_median": 0.04050976894416022,
+   "score_min": 0.023334671716275672,
+   "score_max": 0.051955820530928024,
+   "rank_score_median": 0.5486723672552289,
+   "allowed_mean": 7.875,
+   "all_allowed": 6,
+   "beats_native": 8,
+   "beats_native_rank": 0
+  },
+  "spearman_score": [
+   0.12507187298874886,
+   0.22468262108900985
+  ],
+  "spearman_rank_score": [
+   0.7033611782055447,
+   1.3448346526766521e-15
+  ],
+  "spearman_allowed": [
+   0.4827824515277844,
+   6.308787768571448e-07
+  ]
+ },
+ "added": {
+  "2": {
+   "n": 12,
+   "score_median": 0.04316258333965861,
+   "score_min": 0.03920578981389526,
+   "score_max": 0.046186453996227214,
+   "rank_score_median": 0.8127197259805354,
+   "allowed_mean": 10.0,
+   "all_allowed": 12,
+   "beats_native": 3,
+   "beats_native_rank": 10
+  },
+  "5": {
+   "n": 12,
+   "score_median": 0.039771831228431254,
+   "score_min": 0.03677961725564903,
+   "score_max": 0.046581322623890795,
+   "rank_score_median": 0.8156880866172397,
+   "allowed_mean": 10.0,
+   "all_allowed": 12,
+   "beats_native": 1,
+   "beats_native_rank": 10
+  },
+  "9": {
+   "n": 12,
+   "score_median": 0.038074494785661134,
+   "score_min": 0.036746090109832034,
+   "score_max": 0.04497233462892597,
+   "rank_score_median": 0.7891391554530975,
+   "allowed_mean": 10.0,
+   "all_allowed": 12,
+   "beats_native": 0,
+   "beats_native_rank": 6
+  },
+  "14": {
+   "n": 12,
+   "score_median": 0.0343724092062056,
+   "score_min": 0.031856633630135814,
+   "score_max": 0.04097091736972243,
+   "rank_score_median": 0.7814738007762562,
+   "allowed_mean": 10.0,
+   "all_allowed": 12,
+   "beats_native": 0,
+   "beats_native_rank": 4
+  },
+  "spearman_score": [
+   0.7424829546239278,
+   1.534053795178503e-09
+  ],
+  "spearman_rank_score": [
+   0.4949886364159519,
+   0.0003480869951866329
+  ],
+  "spearman_allowed": [
+   NaN,
+   NaN
+  ]
+ }
+}

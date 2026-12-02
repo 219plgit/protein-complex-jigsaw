@@ -24,7 +24,7 @@ dependencies and competitions. It returns the allowed binding orders (nucleated 
     pcjigsaw-analyse research/results/7arc_contacts_annotated.csv --columns chain_a chain_b --score-column atom_pairs
 
 Options: `--dependency "A>B"` (A must be bound before B), `--competition "A|B"` (A and B cannot be in the same
-complex), `--intermediate "A+B+C"`, `--module "A+B+C"` (modules that assemble first and then join as units; modular assembly only), `--unavailable A`, `--remove-each-interface`, `--bottlenecks` (what every pathway needs, the best-supported subcomplex of each size, the last join), `--score-column`, `--proteins`
+complex), `--intermediate "A+B+C"`, `--module "A+B+C"` (modules that assemble first and then join as units; modular assembly only), `--unavailable A`, `--remove-each-interface`, `--bottlenecks` (what every pathway needs, the best-supported subcomplex of each size, the last join), `--observed "A+B"` with `--candidate other.csv` (assembly score, below), `--score-column`, `--proteins`
 with `--abundance-column`, `--json`. In Python: `from pcjigsaw.analyse import read_model, analyse`.
 
 The modular calculation is exact and is limited here to 22 subunits; densely connected complexes of more than
@@ -52,3 +52,39 @@ from the combination chosen one score at a time and from 32 combinations drawn a
 inside the range; the bounds are obtained by search. Guide to the time needed with two intermediates: seconds for 5
 subunits, about a minute for 10 and ten minutes for 12 on the default grid, and about 40 minutes for the 16 chains of 7ARC
 with a single source of evidence. `--sensitivity-steps 3` gives a coarser and faster grid.
+
+## Scoring a predicted complex against observed subcomplexes: `--observed`
+
+A predicted complex should be able to build the subcomplexes that experiments have seen. The assembly score measures this
+from the interfaces of the model alone; no reference structure is needed.
+
+```
+pcjigsaw-analyse examples/analyse/eif3_af3_interactions.csv --dependency "Tif34>Tif35" \
+    --observed Tif34+Tif35 --observed Prt1+Tif34 --observed Prt1+Tif34+Tif35 \
+    --candidate examples/analyse/eif3_interactions.csv --candidate examples/analyse/eif3_candidate_misplaced.csv
+```
+
+```
+Assembly score against 3 observed subcomplexes: 0.933  (3 of 3 allowed by the model)
+  [Tif34 + Tif35]: support 0.444, at least as high as 100% of the 5 subcomplexes of 2 subunits
+  [Prt1 + Tif34]: support 0.296, at least as high as 80% of the 5 subcomplexes of 2 subunits
+  [Prt1 + Tif34 + Tif35]: support 0.222, at least as high as 100% of the 5 subcomplexes of 3 subunits
+Candidate models ranked by assembly score:
+   1  1.000  3/3 allowed  examples/analyse/eif3_interactions.csv  (4 interfaces, 14 trees)
+   2  0.933  3/3 allowed  examples/analyse/eif3_af3_interactions.csv  (7 interfaces, 27 trees)
+   3  0.500  2/3 allowed  examples/analyse/eif3_candidate_misplaced.csv  (7 interfaces, 15 trees)  not allowed: [Tif34 + Tif35]
+```
+
+Each observed subcomplex receives the share of the subcomplexes of the same size whose exact support is not higher than its
+own, and 0 when the model does not allow it; the score is the mean. It is 1 when every observed subcomplex is the best
+supported of its size and 0 when none can form. For a subcomplex that is not allowed, the report gives the reason (here: no
+interface connects Tif34 to Tif35 in the third table, where that interface was moved on purpose).
+
+`--candidate` (repeat) ranks further interface tables of the same complex with the same options; `--proteins` fixes the list
+of subunits when the tables differ. With `--score-column` the supports are the weighted ones. The calculation is the exact
+modular one (at most 22 subunits; seconds for the 16 chains of 7ARC). In Python:
+`from pcjigsaw.analyse import assembly_score, rank_candidates`.
+
+The score responds to interfaces that are misplaced or missing. On 353 candidate networks of the peripheral arm of complex I
+it followed the share of native interfaces (Spearman 0.87; `research/pcj_gfn/assembly_score/`). Surplus interfaces leave the
+observed subcomplexes allowed, so interface scores such as DockQ complement it.
