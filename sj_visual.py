@@ -1,19 +1,20 @@
 """
 sj_visual.py -- generate a standalone, interactive HTML view of an assembly model.
 
-Enumeration happens once in Python; the resulting mechanism space (and one
-variant per removable relation) is embedded in a single HTML file. The browser
-then does conditioning, hypothesis testing and counterfactual comparison
-instantly, with no server and no dependencies.
+The pathways are listed once in Python; the allowed binding orders and assembly
+trees (and one variant per interaction that can be removed) are embedded in a
+single HTML file. The browser then answers the questions below instantly, with
+no server and no dependencies.
 
     python3 sj_visual.py                # writes jigsaw_eif3.html
     python3 sj_visual.py proteasome     # any board defined in sj_session.py
     open jigsaw_eif3.html               # macOS; or double-click the file
 
 In the page:
-  * click a node to condition on reaching that state; click the root to reset
-  * tick components to ask whether that exact subcomplex can form
-  * choose a relation to remove and see which mechanisms die or revive
+  * choose the view: nucleated assembly (binding orders) or modular assembly (assembly trees)
+  * click a node to suppose the assembly reached that state; click the root to reset
+  * tick subunits to ask whether that exact subcomplex can form, and why not when it cannot
+  * choose an interface or a binding dependency to remove and see which binding orders are lost or gained
 """
 
 from __future__ import annotations
@@ -96,6 +97,9 @@ def build(board_name: str) -> Tuple[str, Dict]:
                               X=b.get("X", frozenset()))
     data: Dict = {
         "merger": merger_trees(merger_model),
+        # which model the modular view shows: with the binding dependencies declared for assembly trees, or interfaces only
+        "merger_note": ("" if b.get("P") or not b.get("P_seeded") else
+                        "interfaces only: the binding dependencies of the nucleated view are not applied in this view"),
         "board": board_name,
         "desc": b["desc"],
         "seed": seed,
@@ -149,7 +153,7 @@ def build(board_name: str) -> Tuple[str, Dict]:
 
 HTML = r"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Scientific Jigsaw &mdash; __BOARD__</title>
+<title>Protein Complex Jigsaw &mdash; __BOARD__</title>
 <style>
  body{font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
       margin:0;color:#111;background:#fff}
@@ -214,31 +218,31 @@ HTML = r"""<!DOCTYPE html>
  .tcard .cap{font-size:10.5px;color:#888;text-align:center;margin-top:1px}
 </style></head><body>
 <header>
- <h1>Scientific Jigsaw &mdash; __DESC__</h1>
- <div class="sub">Click a node to suppose the assembly reached it. Tick components to test whether that exact subcomplex can form.</div>
+ <h1>Protein Complex Jigsaw &mdash; __DESC__</h1>
+ <div class="sub">Click a node to suppose the assembly reached it. Tick subunits to test whether that exact subcomplex can form.</div>
 </header>
 <div class="modes">
- <button id="m-seeded" class="mode on">seed-anchored</button
- ><button id="m-merger" class="mode">merger trees</button>
+ <button id="m-seeded" class="mode on">nucleated</button
+ ><button id="m-merger" class="mode">modular</button>
  <span id="modenote"></span>
 </div>
 <main>
  <div id="treewrap"><svg id="tree"></svg><div id="grid"></div></div>
  <aside>
-  <div class="panel"><h2>Current space</h2>
-    <div class="stat"><span>mechanisms</span><span id="s-n"></span></div>
+  <div class="panel"><h2>Allowed pathways</h2>
+    <div class="stat"><span id="s-nl">binding orders</span><span id="s-n"></span></div>
     <div class="stat"><span>entropy (bits)</span><span id="s-h"></span></div>
     <div class="stat"><span>N<sub>eff</sub></span><span id="s-e"></span></div>
     <div class="trail" id="s-trail"></div>
-    <button id="reset">reset conditioning</button>
+    <button id="reset">reset selection</button>
   </div>
   <div class="panel"><h2>Can this subcomplex form?</h2>
     <div class="chips" id="chips"></div>
-    <div class="verdict" id="verdict">tick one or more components</div>
+    <div class="verdict" id="verdict">tick one or more subunits</div>
   </div>
-  <div class="panel"><h2>Counterfactual: remove a relation</h2>
+  <div class="panel"><h2>Remove an interaction</h2>
     <select id="variant"></select>
-    <div class="verdict" id="cf">factual model</div>
+    <div class="verdict" id="cf">accepted model</div>
   </div>
   <div class="panel" id="modpanel" style="display:none">
     <h2>Model level: declared alternative</h2>
@@ -250,20 +254,20 @@ HTML = r"""<!DOCTYPE html>
     </div>
     <div class="mgrid">
       <div class="mcell"><div class="k">Pr(exists)</div><div class="v" id="m-comp"></div></div>
-      <div class="mcell"><div class="k">E[mech]</div><div class="v" id="m-e"></div></div>
+      <div class="mcell"><div class="k">E[orders]</div><div class="v" id="m-e"></div></div>
       <div class="mcell"><div class="k">SD</div><div class="v" id="m-sd"></div></div>
-      <div class="mcell pinned"><div class="k">E[mech | exists]</div
+      <div class="mcell pinned"><div class="k">E[orders | exists]</div
         ><div class="v" id="m-cond"></div></div>
     </div>
     <div class="takeaway" id="m-take"></div>
     <details class="why"><summary>why</summary>
       <div class="provnote" id="m-cause"></div></details>
   </div>
-  <div class="panel"><h2>Mechanisms</h2><div id="mechs"></div></div>
+  <div class="panel"><h2 id="mechs-h">Binding orders</h2><div id="mechs"></div></div>
  </aside>
 </main>
 <div class="legend">Node = assembled state. Edge label = probability of that next
- addition under the current space. Yellow = state matching the ticked subcomplex.</div>
+ addition among the allowed binding orders. Yellow = state matching the ticked subcomplex.</div>
 <script>
 const DATA = __DATA__;
 let cur = DATA.factual, cond = [], picked = new Set(), variantName = "", mode = "seeded";
@@ -328,7 +332,7 @@ function draw(){
   document.getElementById('s-h').textContent = H2(hs.length).toFixed(3);
   document.getElementById('s-e').textContent = hs.length.toFixed(2);
   document.getElementById('s-trail').textContent =
-     cond.length ? 'given: ' + DATA.seed + '\u2192' + cond.join('\u2192') : 'no conditioning';
+     cond.length ? 'given: ' + DATA.seed + '\u2192' + cond.join('\u2192') : 'no state selected';
   document.getElementById('mechs').innerHTML =
      hs.slice(0,40).map(h=>`<div class="mech">${DATA.seed}\u2192${h.join('\u2192')}</div>`).join('')
      + (hs.length>40 ? `<div class="mech">\u2026 ${hs.length-40} more</div>` : '');
@@ -386,18 +390,18 @@ function drawMerger(){
   document.getElementById('s-h').textContent = H2(DATA.merger.length).toFixed(3);
   document.getElementById('s-e').textContent = DATA.merger.length.toFixed(2);
   document.getElementById('s-trail').textContent =
-     'merger-tree representation (independent subcomplexes may form and join)';
+     'modular assembly (independent subcomplexes may form and join)' + (DATA.merger_note ? '; ' + DATA.merger_note : '');
   document.getElementById('mechs').innerHTML =
      DATA.merger.slice(0,14).map((t,i)=>`<div class="mech">${i+1}: ${fmt(t)}</div>`).join('');
   const el = document.getElementById('verdict');
-  if(!want){ el.className='verdict'; el.textContent='tick components to test a subcomplex'; }
+  if(!want){ el.className='verdict'; el.textContent='tick subunits to test a subcomplex'; }
   else {
     const name = [...picked].sort().join(' + ');
     if(hits===0){ el.className='verdict imp';
-      el.innerHTML = `<b>impossible</b>${name}<div class="cause">no admissible merger tree `
+      el.innerHTML = `<b>impossible</b>${name}<div class="cause">no assembly tree `
         + `contains this subcomplex</div>`; }
     else if(hits===DATA.merger.length){ el.className='verdict nec';
-      el.innerHTML = `<b>necessary</b>${name}<div>all ${hits} trees contain it</div>`; }
+      el.innerHTML = `<b>obligatory</b>${name}<div>all ${hits} trees contain it</div>`; }
     else { el.className='verdict';
       el.innerHTML = `<b>possible &mdash; ${(hits/DATA.merger.length).toFixed(3)}</b>${name}`
         + `<div>${hits} of ${DATA.merger.length} trees</div>`; }
@@ -405,7 +409,7 @@ function drawMerger(){
 }
 function verdict(){
   const el = document.getElementById('verdict');
-  if(!picked.size){ el.className='verdict'; el.textContent='tick one or more components'; return; }
+  if(!picked.size){ el.className='verdict'; el.textContent='tick one or more subunits'; return; }
   const want = new Set([...picked, DATA.seed]);
   const hs = filtered();
   let n = 0;
@@ -418,17 +422,17 @@ function verdict(){
   const p = hs.length ? n/hs.length : 0;
   const name = [...want].sort().join(' + ')
      + (mode==="seeded" && !picked.has(DATA.seed)
-        ? ` <span style="color:#888">(seed ${DATA.seed} included automatically)</span>` : '');
+        ? ` <span style="color:#888">(nucleus ${DATA.seed} included automatically)</span>` : '');
   if(n===0){
     el.className='verdict imp';
     el.innerHTML = `<b>impossible</b>${name}<div class="cause">${causeFor(want)}</div>`;
   } else if(n===hs.length){
     el.className='verdict nec';
-    el.innerHTML = `<b>necessary</b>${name}<div>every one of the ${hs.length} mechanisms forms it</div>`;
+    el.innerHTML = `<b>obligatory</b>${name}<div>every one of the ${hs.length} binding orders forms it</div>`;
   } else {
     el.className='verdict';
     el.innerHTML = `<b>possible &mdash; ${p.toFixed(3)}</b>${name}`
-      + `<div>${n} of ${hs.length} mechanisms</div>`;
+      + `<div>${n} of ${hs.length} binding orders</div>`;
   }
 }
 function causeFor(want){
@@ -436,32 +440,34 @@ function causeFor(want){
   const blocking = (DATA.prereqs||[]).filter(([p,q]) => want.has(q) && !want.has(p));
   if(blocking.length){
     const list = blocking.map(([p,q])=>`${p}\u2192${q}`).join(", ");
-    return `blocked by declared prerequisite ${list}: the target cannot be present `
-         + `before its prerequisite, so this exact state never occurs.`;
+    return `blocked by the binding dependency ${list}: a subunit cannot be present `
+         + `before the one it depends on, so this exact state never occurs.`;
   }
   if(cond.length){
-    return `excluded by the current conditioning (${DATA.seed}\u2192${cond.join("\u2192")}); `
-         + `reset conditioning to test it against the full space.`;
+    return `excluded by the selected state (${DATA.seed}\u2192${cond.join("\u2192")}); `
+         + `reset the selection to test it against all binding orders.`;
   }
-  return `not expressible in the seed-anchored representation: every intermediate `
-       + `contains ${DATA.seed}, so an off-scaffold species cannot appear. `
-       + `Switch to merger trees to express it.`;
+  return `not possible in nucleated assembly: every intermediate `
+       + `contains ${DATA.seed}, so a subcomplex without the nucleus cannot appear. `
+       + `Switch to modular assembly to ask for it.`;
 }
+/* the words of the article for the stored names of the removals */
+function label(k){ return k.replace(/^prereq /,'binding dependency ').replace(/^contact /,'interface ').replace('->','\u2192').replace('--','\u2013'); }
 function setVariant(name){
   variantName = name;
   cur = name ? DATA.variants[name] : DATA.factual;
   cond = [];
   const el = document.getElementById('cf');
-  if(!name){ el.className='verdict'; el.textContent='factual model'; }
+  if(!name){ el.className='verdict'; el.textContent='accepted model'; }
   else {
     const f = new Set(DATA.factual.histories.map(h=>h.join('>')));
     const a = new Set(cur.histories.map(h=>h.join('>')));
     const killed = [...f].filter(x=>!a.has(x)).length;
     const res = [...a].filter(x=>!f.has(x)).length;
     el.className='verdict';
-    el.innerHTML = `<b>removed: ${name}</b>`
-      + `<div>mechanisms ${DATA.factual.n} \u2192 ${cur.n}</div>`
-      + `<div>killed ${killed}, resurrected ${res}</div>`
+    el.innerHTML = `<b>removed: ${label(name)}</b>`
+      + `<div>binding orders ${DATA.factual.n} \u2192 ${cur.n}</div>`
+      + `<div>lost ${killed}, gained ${res}</div>`
       + `<div>\u0394 entropy ${(H2(cur.n)-H2(DATA.factual.n)>=0?'+':'')}`
       + `${(H2(cur.n)-H2(DATA.factual.n)).toFixed(3)} bits</div>`;
   }
@@ -493,7 +499,7 @@ function paintModel(){
   document.getElementById('m-take').textContent = m.sd > 0
     ? 'Each instance has ' + DATA.L_factual + ' or ' + a.L
       + ' \u2014 never ' + m.eL.toFixed(1) + '. The conditional count does not move.'
-    : (p === 0 ? 'Factual model only.' : 'Alternative model only.');
+    : (p === 0 ? 'Accepted model only.' : 'Alternative model only.');
   let msg = a.note ? a.note.charAt(0).toUpperCase() + a.note.slice(1) + '. ' : '';
   if(a.L === 0 && a.cause) msg += 'Cause: ' + a.cause + '. ';
   msg += 'The occupancy weights two declared models; each is enumerated exactly, '
@@ -510,8 +516,8 @@ DATA.all_components.forEach(c=>{
   chips.appendChild(d);
 });
 const sel = document.getElementById('variant');
-sel.innerHTML = '<option value="">(factual model)</option>' +
-  Object.keys(DATA.variants).map(k=>`<option>${k}</option>`).join('');
+sel.innerHTML = '<option value="">(accepted model)</option>' +
+  Object.keys(DATA.variants).map(k=>`<option value="${k}">${label(k)}</option>`).join('');
 sel.onchange = e => setVariant(e.target.value);
 document.getElementById('reset').onclick = () => { cond=[]; draw(); };
 const altKeys = Object.keys(DATA.alternatives||{});
@@ -535,6 +541,8 @@ function setMode(m){
     ? "every intermediate contains " + DATA.seed
     : "independent subcomplexes may form and then join";
   document.getElementById('variant').disabled = (m==="merger");
+  document.getElementById('s-nl').textContent = m==="seeded" ? "binding orders" : "assembly trees";
+  document.getElementById('mechs-h').textContent = m==="seeded" ? "Binding orders" : "Assembly trees";
   cond = []; draw();
 }
 document.getElementById('m-seeded').onclick = ()=>setMode('seeded');
@@ -556,9 +564,9 @@ def main() -> None:
     out = f"jigsaw_{board}.html"
     with open(out, "w") as fh:
         fh.write(html)
-    print(f"wrote {out}  ({data['factual']['n']} seeded, "
-          f"{len(data['merger'])} merger trees, "
-          f"{len(data['variants'])} counterfactual variants precomputed)")
+    print(f"wrote {out}  ({data['factual']['n']} binding orders, "
+          f"{len(data['merger'])} assembly trees, "
+          f"{len(data['variants'])} removals of one interaction precomputed)")
     print(f"open it with:  open {out}")
 
 

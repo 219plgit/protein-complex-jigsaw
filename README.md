@@ -121,6 +121,19 @@ recovers the exact log Z of 7ARC and was run on the complete 51-chain complex I 
 only and are research code for the two networks analysed, not a general command. `research/hgtflow/` is the earlier
 prototype, kept for the record.
 
+## The browser view
+
+A model can also be explored in a web page that needs no server and no installation:
+
+    python sj_visual.py eif3        # writes jigsaw_eif3.html; also: vamp2, proteasome
+    open jigsaw_eif3.html           # or double-click the file
+
+The page shows the allowed binding orders (nucleated assembly) or assembly trees (modular assembly), answers "can this
+subcomplex form?" with the support and the reason when it cannot, and shows what removing one interface or binding
+dependency changes. `jigsaw_eif3.html` and `jigsaw_vamp2.html` are included ready to open. The page uses the same words as
+the article and as `pcjigsaw-analyse`. For VAMP2 the modular view shows the interface-only model (5,412 assembly trees,
+Supplementary Table S2) and says so; `pcjigsaw-analyse` gives the models with binding dependencies.
+
 ## Words used in earlier versions
 
 Earlier releases and some older scripts use other words for the same things: *seed* or *seed-anchored* for
