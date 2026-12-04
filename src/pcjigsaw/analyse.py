@@ -345,6 +345,27 @@ class _Engine:
         self._mod = dict(valid=valid, EC=EC, EW=EW, F=F, Z=Z, H=Hn, order=order, weighted=weighted)
         return self._mod
 
+    def count_avoiding(self, banned):
+        """Number of assembly trees of the complete complex, and their total weight, in which none of the subcomplexes in
+        ``banned`` (bit masks) appears."""
+        md = self.modular(); valid, EC, EW = md["valid"], md["EC"], md["EW"]; weighted = md["weighted"]; scale = self.scale
+        F = {}; Z = {}
+        for m in md["order"]:
+            if m & (m - 1) == 0: F[m] = 1; Z[m] = 1.0; continue
+            if m in banned: F[m] = 0; Z[m] = 0.0; continue
+            anchor = m & -m; rest = m ^ anchor; sub = rest; tot = 0; zt = 0.0
+            while True:
+                a = sub | anchor; b = m ^ a
+                if b and valid[a] and valid[b] and F[a] and F[b]:
+                    c = EC[m] - EC[a] - EC[b]
+                    if c:
+                        tot += F[a] * F[b]
+                        if weighted: zt += math.exp(scale * (EW[m] - EW[a] - EW[b]) / c * math.log1p(c)) * Z[a] * Z[b]
+                if sub == 0: break
+                sub = (sub - 1) & rest
+            F[m] = tot; Z[m] = zt
+        return F.get(self.full, 0), Z.get(self.full, 0.0)
+
     def modular_support(self, ev):
         """Number (and, with scores, weighted share) of the trees of the complete complex that contain subcomplex ev."""
         md = self.modular(); valid, EC, EW, F, Z = md["valid"], md["EC"], md["EW"], md["F"], md["Z"]
@@ -615,6 +636,145 @@ def rank_candidates(models, observed, scale=1.0):
     rows.sort(key=lambda r: (-r["score"], -r["allowed"], r["candidate"]))
     for i, r in enumerate(rows): r["rank"] = 1 + sum(1 for q in rows if q["score"] > r["score"] + 1e-12)
     return rows
+
+
+# ----------------------------------------------------------------------------- symmetry
+def _interface_classes(model, types, classes=None, tolerance=0.15):
+    """A label for every interface.  Two interfaces can be exchanged by a symmetry only if they have the same label: the label
+    given by the user, or the pair of subunit types together with, when scores are present, a group of similar scores (sorted
+    scores are split wherever two neighbours differ by more than ``tolerance`` of the larger)."""
+    out = {}
+    if classes:
+        for a, b in model.interfaces:
+            e = frozenset((a, b))
+            if e not in classes: raise ValueError(f"no interface class for {a} - {b}")
+            out[e] = (tuple(sorted((types[a], types[b]))), str(classes[e]))
+        return out
+    groups = {}
+    for a, b in model.interfaces: groups.setdefault(tuple(sorted((types[a], types[b]))), []).append(frozenset((a, b)))
+    for key, es in groups.items():
+        if not model.scores or any(e not in model.scores for e in es):
+            for e in es: out[e] = (key, 0)
+            continue
+        es.sort(key=lambda e: (model.scores[e], sorted(e))); k = 0; prev = None
+        for e in es:
+            s = model.scores[e]
+            if prev is not None and s - prev > tolerance * s: k += 1
+            out[e] = (key, k); prev = s
+    return out
+
+
+def _symmetries(model, types, ecl):
+    """Colour refinement (Weisfeiler-Lehman) proposes which subunits can be equivalent; a search keeps the permutations that
+    preserve subunit types, interface classes, binding dependencies and competitions.  Returns (permutations, orbits of subunits)."""
+    names = model.names; n = len(names); ix = {x: i for i, x in enumerate(names)}
+    E = {frozenset((ix[a], ix[b])): ecl[frozenset((a, b))] for a, b in model.interfaces}
+    dep = {(ix[a], ix[b]) for a, b in model.dependencies}; com = {frozenset((ix[a], ix[b])) for a, b in model.competitions}
+    ids = {s: k for k, s in enumerate(sorted({types[x] for x in names}, key=str))}; col = [ids[types[x]] for x in names]
+    while True:
+        sig = [(col[i], tuple(sorted((str(E[frozenset((i, j))]), col[j]) for j in range(n) if frozenset((i, j)) in E)),
+                tuple(sorted(col[j] for j in range(n) if (i, j) in dep)), tuple(sorted(col[j] for j in range(n) if (j, i) in dep)),
+                tuple(sorted(col[j] for j in range(n) if frozenset((i, j)) in com))) for i in range(n)]
+        ids = {s: k for k, s in enumerate(sorted(set(sig)))}; new = [ids[s] for s in sig]
+        if len(set(new)) == len(set(col)): break
+        col = new
+    out = []
+
+    def ext(perm, used):
+        i = len(perm)
+        if i == n: out.append(tuple(perm)); return
+        for t in range(n):
+            if t in used or col[t] != col[i]: continue
+            ok = True
+            for j in range(i):
+                tj = perm[j]
+                if E.get(frozenset((i, j))) != E.get(frozenset((t, tj))) or ((i, j) in dep) != ((t, tj) in dep) or ((j, i) in dep) != ((tj, t) in dep) \
+                        or (frozenset((i, j)) in com) != (frozenset((t, tj)) in com): ok = False; break
+            if ok:
+                ext(perm + [t], used | {t})
+                if len(out) > 5000: return
+    ext([], frozenset())
+    if len(out) > 5000: raise ValueError("more than 5,000 symmetries: declare interface classes to restrict them")
+    seen = set(); orbits = []
+    for i in range(n):
+        if i in seen: continue
+        o = sorted({g[i] for g in out}); seen |= set(o); orbits.append([names[j] for j in o])
+    return out, orbits
+
+
+def symmetry(model: Model, same=(), interface_classes=None, tolerance=0.15, subcomplexes=(), scale=1.0):
+    """Assembly pathways of a complex with repeated subunits, counted up to symmetry (modular assembly, at most 22 subunits).
+
+    ``same``: groups of identical subunits, e.g. [["A", "C"], ["B", "D"]].  Returns the symmetries of the model, the number of
+    assembly trees up to symmetry (trees that a symmetry maps onto each other are one), and for every pair of subunits in
+    contact and every subcomplex asked for, its class of equivalent copies with the support of one copy and of any copy (the
+    share of trees that contain at least one copy; the value to compare with an experiment that cannot tell the copies apart)."""
+    names = model.names; types = {x: ("u", x) for x in names}
+    for k, g in enumerate(same):
+        g = list(g)
+        if len(set(g)) < 2: raise ValueError("a group of identical subunits needs at least two: " + "+".join(g))
+        for x in g:
+            if x not in names: raise ValueError(f"unknown subunit in --same: {x!r}")
+            if types[x][0] == "g": raise ValueError(f"{x!r} is in two groups of identical subunits")
+            types[x] = ("g", k)
+    eng = _Engine(model, scale); n = eng.n
+    if n > 22: raise ValueError(f"{n} subunits: the symmetry analysis uses the exact modular calculation, limited to 22")
+    ecl = _interface_classes(model, types, interface_classes, tolerance); auts, orbits = _symmetries(model, types, ecl)
+    md = eng.modular(); valid, EC, F = md["valid"], md["EC"], md["F"]; full = eng.full; trees = F.get(full, 0); weighted = md["weighted"] and bool(trees)
+
+    def img(g, m):
+        r = 0; i = 0
+        while m:
+            if m & 1: r |= 1 << g[i]
+            m >>= 1; i += 1
+        return r
+    memo = {}
+
+    def fixed(g, m):                       # trees of the subcomplex m (g maps m onto itself) that g leaves unchanged
+        key = (g, m)
+        if key in memo: return memo[key]
+        if m & (m - 1) == 0: memo[key] = 1; return 1
+        g2 = None; tot = 0; anchor = m & -m; rest = m ^ anchor; sub = rest
+        while True:
+            a = sub | anchor; b = m ^ a
+            if b and valid[a] and valid[b] and F[a] and F[b] and EC[m] - EC[a] - EC[b]:
+                ia = img(g, a)
+                if ia == a: tot += fixed(g, a) * fixed(g, b)
+                elif ia == b:
+                    if g2 is None: g2 = tuple(g[g[i]] for i in range(n))
+                    tot += fixed(g2, a)
+            if sub == 0: break
+            sub = (sub - 1) & rest
+        memo[key] = tot; return tot
+    import sys as _sys
+    old = _sys.getrecursionlimit(); _sys.setrecursionlimit(max(old, 10000))
+    try: classes_of_trees = sum(fixed(g, full) for g in auts) // len(auts) if trees else 0
+    finally: _sys.setrecursionlimit(old)
+    out = dict(identical_subunits=[sorted(g) for g in same], equivalent_subunits=[o for o in orbits if len(o) > 1], symmetries=len(auts),
+               assembly_trees=trees, trees_up_to_symmetry=classes_of_trees, reduction=(trees / classes_of_trees if classes_of_trees else None),
+               interface_classes=len(set(ecl.values())))
+    if len(auts) <= 12:
+        out["symmetry_list"] = [", ".join(f"{names[i]}\u2192{names[g[i]]}" for i in range(n) if g[i] != i) or "identity" for g in auts]
+    zt = md["Z"].get(full, 0.0) if weighted else 0.0
+
+    def row(sub, kind):
+        ev = eng.mask(set(sub)); orb = sorted({img(g, ev) for g in auts}); r = dict(subunits=list(sub), kind=kind, copies=[[names[i] for i in range(n) if o >> i & 1] for o in orb])
+        if not trees: r.update(support_one_copy=0.0, support_any_copy=0.0); return r
+        c1, z1 = eng.count_avoiding({ev}); ca, za = eng.count_avoiding(set(orb))
+        r.update(support_one_copy=1 - c1 / trees, support_any_copy=1 - ca / trees)
+        if weighted: r.update(support_one_copy_with_scores=1 - z1 / zt, support_any_copy_with_scores=1 - za / zt)
+        return r
+    rows = []; seen = set()
+    for sub in subcomplexes:
+        sub = list(sub)
+        for x in sub:
+            if x not in names: raise ValueError(f"unknown subunit: {x!r}")
+        r = row(sub, "asked"); rows.append(r); seen |= {frozenset(c) for c in r["copies"]}
+    for a, b in model.interfaces:
+        if frozenset((a, b)) in seen: continue
+        r = row([a, b], "pair in contact"); rows.append(r); seen |= {frozenset(c) for c in r["copies"]}
+    out["classes"] = rows
+    return out
 
 
 class _FastSupport:
@@ -951,6 +1111,20 @@ def report(out, source=""):
             L.append(f"  {a_} is better supported than {b_} (by {c['difference_at_declared_scores']:.3f}). This holds for every score in the range up to:")
             L.append("    " + "  ".join(f"rho {h['rho']:.1f}: gamma " + ("-" if h["largest_gamma"] is None else f"{h['largest_gamma']:.1f}") for h in c["holds_up_to"]))
         L.append(f"  Bounds were searched at {v['search']}.")
+    if "symmetry" in out:
+        v = out["symmetry"]
+        L.append(f"Symmetry: {v['symmetries']} symmetr{'ies' if v['symmetries'] != 1 else 'y'} of the model (the identity included)"
+                 + (", equivalent subunits: " + "; ".join(" = ".join(o) for o in v["equivalent_subunits"]) if v["equivalent_subunits"] else ""))
+        for s_ in v.get("symmetry_list", [])[1:]: L.append(f"    {s_}")
+        if v["assembly_trees"]:
+            L.append(f"  assembly trees: {_fmt(v['assembly_trees'])}; up to symmetry: {_fmt(v['trees_up_to_symmetry'])}  (reduction {v['reduction']:.2f}-fold)")
+        L.append("  classes of equivalent subcomplexes (any copy = share of trees with at least one copy, the value an experiment sees):")
+        for r in v["classes"]:
+            nm = "[" + " + ".join(r["subunits"]) + "]"; k = len(r["copies"])
+            cp = "" if k == 1 else "  (" + ", ".join("+".join(c) for c in r["copies"]) + ")"
+            ws = f"; with scores {r['support_one_copy_with_scores']:.3f} and {r['support_any_copy_with_scores']:.3f}" if "support_any_copy_with_scores" in r else ""
+            L.append(f"    {nm}: {k} cop{'ies' if k != 1 else 'y'}{cp}: one copy {r['support_one_copy']:.3f}, any copy {r['support_any_copy']:.3f}{ws}")
+        L.append("  These are the symmetries of the declared model; declare interface classes if they exceed those of the structure.")
     if "assembly_score" in out:
         v = out["assembly_score"]
         L.append(f"Assembly score against {v['of']} observed subcomplex{'es' if v['of'] != 1 else ''}: {v['score']:.3f}  ({v['allowed']} of {v['of']} allowed by the model)")
@@ -1019,6 +1193,12 @@ def main(argv=None):
     ap.add_argument("--sensitivity-steps", type=int, default=6, help="grid points from 0 to 1 for rho and gamma (default 6)")
     ap.add_argument("--bottlenecks", action="store_true", help="report (1) interfaces and subunits that every pathway needs, (2) the best-supported "
                     "subcomplex of each size and any obligatory intermediate, (3) the last join")
+    ap.add_argument("--same", action="append", default=[], metavar="A+C", help="identical subunits (repeat for each kind): gives the symmetries of the "
+                    "model, the number of assembly trees up to symmetry, and the support of classes of equivalent subcomplexes")
+    ap.add_argument("--interface-class-column", metavar="COL", help="with --same: column of the interactions table that names the kind of each "
+                    "interface; only interfaces of the same kind are exchanged by a symmetry (default: same subunit types and similar scores)")
+    ap.add_argument("--symmetry-tolerance", type=float, default=0.15, metavar="T", help="with --same and --score-column: interfaces between the same "
+                    "types of subunit are of one kind when their scores differ by at most this fraction (default 0.15)")
     ap.add_argument("--observed", action="append", default=[], metavar="A+B+C", help="subcomplex observed in experiments (repeat): gives the assembly score "
                     "of the model, a score for a predicted complex that needs no reference structure")
     ap.add_argument("--candidate", action="append", default=[], metavar="CSV", help="another interface table of the same complex (repeat): the candidates "
@@ -1042,6 +1222,19 @@ def main(argv=None):
                         if str(r.get(a.evidence_column, "")).strip().lower().startswith(("comp", "pred")):
                             comp.append((r[a.columns[0]].strip(), r[a.columns[1]].strip()))
             out["sensitivity"] = sensitivity(model, comp, inter, a.sensitivity_steps, a.score_scale)
+        if a.interface_class_column and not a.same: raise ValueError("--interface-class-column needs --same")
+        if a.same:
+            cls = None
+            if a.interface_class_column:
+                cls = {}
+                with open(a.interactions, newline="") as fh:
+                    rd = csv.DictReader(fh)
+                    if a.interface_class_column not in (rd.fieldnames or ()): raise ValueError(f"column {a.interface_class_column!r} not found in {a.interactions}")
+                    for r in rd:
+                        x, y = r[a.columns[0]].strip(), r[a.columns[1]].strip()
+                        if x and y: cls[frozenset((x, y))] = r[a.interface_class_column].strip()
+            subs = [[x.strip() for x in s.split("+")] for s in list(a.intermediate) + list(a.observed)]
+            out["symmetry"] = symmetry(model, [[x.strip() for x in s.split("+")] for s in a.same], cls, a.symmetry_tolerance, subs, a.score_scale)
         if a.candidate and not a.observed: raise ValueError("--candidate needs at least one --observed subcomplex")
         if a.observed:
             obs = [[x.strip() for x in s.split("+")] for s in a.observed]

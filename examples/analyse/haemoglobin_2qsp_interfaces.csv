@@ -1,0 +1,7 @@
+protein_a,protein_b,atom_pairs,interface_kind,source
+A,B,486,alpha1-beta1,"PDB 2QSP, heavy-atom pairs within 5 A"
+A,C,22,alpha-alpha,"PDB 2QSP, heavy-atom pairs within 5 A"
+A,D,306,alpha1-beta2,"PDB 2QSP, heavy-atom pairs within 5 A"
+B,C,268,alpha1-beta2,"PDB 2QSP, heavy-atom pairs within 5 A"
+B,D,41,beta-beta,"PDB 2QSP, heavy-atom pairs within 5 A"
+C,D,474,alpha1-beta1,"PDB 2QSP, heavy-atom pairs within 5 A"

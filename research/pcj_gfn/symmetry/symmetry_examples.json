@@ -1,0 +1,205 @@
+{
+ "haemoglobin 2QSP": {
+  "identical_subunits": [
+   [
+    "A",
+    "C"
+   ],
+   [
+    "B",
+    "D"
+   ]
+  ],
+  "equivalent_subunits": [
+   [
+    "A",
+    "C"
+   ],
+   [
+    "B",
+    "D"
+   ]
+  ],
+  "symmetries": 2,
+  "assembly_trees": 15,
+  "trees_up_to_symmetry": 9,
+  "reduction": 1.6666666666666667,
+  "interface_classes": 4,
+  "symmetry_list": [
+   "identity",
+   "A\u2192C, B\u2192D, C\u2192A, D\u2192B"
+  ],
+  "classes": [
+   {
+    "subunits": [
+     "A",
+     "B"
+    ],
+    "kind": "pair in contact",
+    "copies": [
+     [
+      "A",
+      "B"
+     ],
+     [
+      "C",
+      "D"
+     ]
+    ],
+    "support_one_copy": 0.19999999999999996,
+    "support_any_copy": 0.33333333333333337,
+    "support_one_copy_with_scores": 0.25359939786935004,
+    "support_any_copy_with_scores": 0.39941047697534793
+   },
+   {
+    "subunits": [
+     "A",
+     "C"
+    ],
+    "kind": "pair in contact",
+    "copies": [
+     [
+      "A",
+      "C"
+     ]
+    ],
+    "support_one_copy": 0.19999999999999996,
+    "support_any_copy": 0.19999999999999996,
+    "support_one_copy_with_scores": 0.13129080474932808,
+    "support_any_copy_with_scores": 0.13129080474932808
+   },
+   {
+    "subunits": [
+     "A",
+     "D"
+    ],
+    "kind": "pair in contact",
+    "copies": [
+     [
+      "B",
+      "C"
+     ],
+     [
+      "A",
+      "D"
+     ]
+    ],
+    "support_one_copy": 0.19999999999999996,
+    "support_any_copy": 0.33333333333333337,
+    "support_one_copy_with_scores": 0.22264070804471736,
+    "support_any_copy_with_scores": 0.3583379336390331
+   },
+   {
+    "subunits": [
+     "B",
+     "D"
+    ],
+    "kind": "pair in contact",
+    "copies": [
+     [
+      "B",
+      "D"
+     ]
+    ],
+    "support_one_copy": 0.19999999999999996,
+    "support_any_copy": 0.19999999999999996,
+    "support_one_copy_with_scores": 0.14047666330909414,
+    "support_any_copy_with_scores": 0.14047666330909414
+   }
+  ]
+ },
+ "idealised networks": [
+  {
+   "label": "homotetramer with three kinds of interface",
+   "subunits": 4,
+   "symmetries": 4,
+   "assembly_trees": 15,
+   "up_to_symmetry": 6,
+   "reduction": 2.5
+  },
+  {
+   "label": "ring of 6 identical subunits",
+   "subunits": 6,
+   "symmetries": 12,
+   "assembly_trees": 126,
+   "up_to_symmetry": 12,
+   "reduction": 10.5,
+   "subcomplex": "s1+s2",
+   "copies": 6,
+   "one_copy": 0.2777777777777778,
+   "any_copy": 1.0
+  },
+  {
+   "label": "ring of 7 identical subunits",
+   "subunits": 7,
+   "symmetries": 14,
+   "assembly_trees": 462,
+   "up_to_symmetry": 34,
+   "reduction": 13.588235294117647,
+   "subcomplex": "s1+s2",
+   "copies": 7,
+   "one_copy": 0.2727272727272727,
+   "any_copy": 1.0
+  },
+  {
+   "label": "ring of 12 identical subunits",
+   "subunits": 12,
+   "symmetries": 24,
+   "assembly_trees": 352716,
+   "up_to_symmetry": 14728,
+   "reduction": 23.94866920152091,
+   "subcomplex": "s1+s2",
+   "copies": 12,
+   "one_copy": 0.26190476190476186,
+   "any_copy": 1.0
+  },
+  {
+   "label": "two stacked rings of 3 identical subunits",
+   "subunits": 6,
+   "symmetries": 12,
+   "assembly_trees": 393,
+   "up_to_symmetry": 39,
+   "reduction": 10.076923076923077,
+   "subcomplex": "a1+a2",
+   "copies": 6,
+   "one_copy": 0.1628498727735369,
+   "any_copy": 0.7175572519083969
+  },
+  {
+   "label": "two stacked rings of 5 identical subunits",
+   "subunits": 10,
+   "symmetries": 20,
+   "assembly_trees": 770840,
+   "up_to_symmetry": 38629,
+   "reduction": 19.95495612104895,
+   "subcomplex": "a1+a2",
+   "copies": 10,
+   "one_copy": 0.15637745835711692,
+   "any_copy": 0.8879079964713819
+  },
+  {
+   "label": "two stacked rings of 7 identical subunits",
+   "subunits": 14,
+   "symmetries": 28,
+   "assembly_trees": 2220473864,
+   "up_to_symmetry": 79304900,
+   "reduction": 27.999201360823857,
+   "subcomplex": "a1+a2",
+   "copies": 14,
+   "one_copy": 0.14811432430352622,
+   "any_copy": 0.9500791512131034
+  },
+  {
+   "label": "ring of seven alpha on a ring of seven beta",
+   "subunits": 14,
+   "symmetries": 7,
+   "assembly_trees": 7718355393,
+   "up_to_symmetry": 1102622199,
+   "reduction": 7.0,
+   "subcomplex": "a1+a2",
+   "copies": 7,
+   "one_copy": 0.12430182145669433,
+   "any_copy": 0.6685690617045159
+  }
+ ]
+}

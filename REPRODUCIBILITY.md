@@ -23,7 +23,7 @@ To analyse a complex of your own, see `README.md` (`pcjigsaw-analyse`).
 ## Quick check (about two minutes)
 
     python reproduce_all.py
-    python verify_paper.py                                 # 93 numerical checks
+    python verify_paper.py                                 # 102 numerical checks
     python -m pytest -q                                    # includes the trained join-proposing GFlowNet against the exact log Z of 7ARC
     cd research/pcj_gfn
     python exact_7arc.py ../results/7arc_contacts_annotated.csv        # 30,846 subcomplexes, 1.2e13 trees, log Z = 30.9458
@@ -38,6 +38,8 @@ To analyse a complex of your own, see `README.md` (`pcjigsaw-analyse`).
     pcjigsaw-analyse examples/analyse/eif3_af3_interactions.csv --dependency "Tif34>Tif35" --observed Tif34+Tif35 --observed Prt1+Tif34 \
         --observed Prt1+Tif34+Tif35 --candidate examples/analyse/eif3_interactions.csv                                               # assembly score, 1 s
     (cd research/pcj_gfn/assembly_score && ./run_both.sh && python summarise.py && python eif3_networks.py)                        # the test of Section S14, 15 min
+    pcjigsaw-analyse examples/analyse/haemoglobin_2qsp_interfaces.csv --same A+C --same B+D --score-column atom_pairs           # pathways up to symmetry, 1 s
+    python research/pcj_gfn/symmetry/symmetry_examples.py                                                                        # the tables of Section S7, 5 s
     cd research/pcj_gfn/joinflow
     python join_orders.py                                   # samples 8000 assemblies per run of 7ARC and 7ARD (four minutes), counts orders of joins
     python bottlenecks.py                                   # uses the same samples

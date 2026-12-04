@@ -254,7 +254,7 @@ def sec_cryoem() -> None:
 
 
 def sec_tool() -> None:
-    """Bottlenecks, sensitivity to two sources of evidence, assembly score, backward policies and orders of joins (Sections 3.3, 3.7, S7, S10.13, S12, S14)."""
+    """Bottlenecks, sensitivity to two sources of evidence, assembly score, symmetry, backward policies and orders of joins (Sections 3.3, 3.7, S7, S10.13, S12, S14)."""
     import json, os
     here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(here, "src"))
     from pcjigsaw.analyse import read_model, analyse, sensitivity
@@ -334,6 +334,22 @@ def sec_tool() -> None:
     check(s, "7ARC: candidates with at most 80% native interfaces that score as high as the native network", [2, 161], [sum(r["rank_score"] >= nat["rank_score"] for r in far), len(far)])
     half = sorted(r["rank_score"] for r in dec if r["kind"] == "replaced" and r["k"] == 23)
     check(s, "7ARC: median score with half of the interfaces displaced", 0.23, round((half[11] + half[12]) / 2, 2))
+    # pathways up to symmetry (Supplementary Section S7); the option --same of pcjigsaw-analyse
+    from pcjigsaw.analyse import symmetry, Model
+    hb = symmetry(read_model(os.path.join(ex, "haemoglobin_2qsp_interfaces.csv"), score_column="atom_pairs"), [["A", "C"], ["B", "D"]])
+    check(s, "haemoglobin: symmetries, assembly trees, trees up to symmetry", [2, 15, 9], [hb["symmetries"], hb["assembly_trees"], hb["trees_up_to_symmetry"]])
+    by = {"+".join(r["subunits"]): r for r in hb["classes"]}
+    check(s, "haemoglobin: any copy, equal weights (a1b1, a1b2, aa, bb)", [0.33, 0.33, 0.20, 0.20], [round(by[k]["support_any_copy"], 2) for k in ("A+B", "A+D", "A+C", "B+D")])
+    check(s, "haemoglobin: any copy, with scores (a1b1, a1b2, aa, bb)", [0.40, 0.36, 0.13, 0.14], [round(by[k]["support_any_copy_with_scores"], 2) for k in ("A+B", "A+D", "A+C", "B+D")])
+    check(s, "haemoglobin: one copy, with scores (a1b1, bb)", [0.25, 0.14], [round(by[k]["support_one_copy_with_scores"], 2) for k in ("A+B", "B+D")])
+    sy = {r["label"]: r for r in json.load(open(os.path.join(res, "symmetry", "symmetry_examples.json")))["idealised networks"]}
+    r7 = sy["ring of 7 identical subunits"]; check(s, "ring of seven: symmetries, trees, up to symmetry", [14, 462, 34], [r7["symmetries"], r7["assembly_trees"], r7["up_to_symmetry"]])
+    d7 = sy["two stacked rings of 7 identical subunits"]; check(s, "two stacked rings of seven: trees, up to symmetry, reduction", [2220473864, 79304900, 28.0], [d7["assembly_trees"], d7["up_to_symmetry"], round(d7["reduction"], 2)])
+    ab = sy["ring of seven alpha on a ring of seven beta"]
+    check(s, "alpha7 beta7: symmetries, trees, up to symmetry", [7, 7718355393, 1102622199], [ab["symmetries"], ab["assembly_trees"], ab["up_to_symmetry"]])
+    check(s, "alpha7 beta7: alpha-alpha dimer, one copy and any copy", [0.12, 0.67], [round(ab["one_copy"], 2), round(ab["any_copy"], 2)])
+    names7 = [f"s{i + 1}" for i in range(7)]; v7 = symmetry(Model(names7, [(names7[i], names7[(i + 1) % 7]) for i in range(7)]), [names7])
+    check(s, "ring of seven recomputed by the tool", [14, 462, 34], [v7["symmetries"], v7["assembly_trees"], v7["trees_up_to_symmetry"]])
     ps = json.load(open(os.path.join(res, "composition", "pilot_sensitivity.json")))
     hold = {(p, r["intermediate"]): r["same_side_up_to_gamma"] for p, c in ps.items() for r in c["intermediates"]}
     check(s, "pilot: firm cases hold up to gamma 0.5-0.6", [0.6, 0.6, 0.6, 0.5], [hold[k] for k in (("2AZE", "AB"), ("2QSP", "AB"), ("2QSP", "CD"), ("2E9X", "BD"))])

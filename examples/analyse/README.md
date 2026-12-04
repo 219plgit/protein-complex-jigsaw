@@ -24,7 +24,7 @@ dependencies and competitions. It returns the allowed binding orders (nucleated 
     pcjigsaw-analyse research/results/7arc_contacts_annotated.csv --columns chain_a chain_b --score-column atom_pairs
 
 Options: `--dependency "A>B"` (A must be bound before B), `--competition "A|B"` (A and B cannot be in the same
-complex), `--intermediate "A+B+C"`, `--module "A+B+C"` (modules that assemble first and then join as units; modular assembly only), `--unavailable A`, `--remove-each-interface`, `--bottlenecks` (what every pathway needs, the best-supported subcomplex of each size, the last join), `--observed "A+B"` with `--candidate other.csv` (assembly score, below), `--score-column`, `--proteins`
+complex), `--intermediate "A+B+C"`, `--module "A+B+C"` (modules that assemble first and then join as units; modular assembly only), `--unavailable A`, `--remove-each-interface`, `--bottlenecks` (what every pathway needs, the best-supported subcomplex of each size, the last join), `--observed "A+B"` with `--candidate other.csv` (assembly score, below), `--same "A+C"` (repeated subunits and symmetry, below), `--score-column`, `--proteins`
 with `--abundance-column`, `--json`. In Python: `from pcjigsaw.analyse import read_model, analyse`.
 
 The modular calculation is exact and is limited here to 22 subunits; densely connected complexes of more than
@@ -88,3 +88,41 @@ modular one (at most 22 subunits; seconds for the 16 chains of 7ARC). In Python:
 The score responds to interfaces that are misplaced or missing. On 353 candidate networks of the peripheral arm of complex I
 it followed the share of native interfaces (Spearman 0.87; `research/pcj_gfn/assembly_score/`). Surplus interfaces leave the
 observed subcomplexes allowed, so interface scores such as DockQ complement it.
+
+## Complexes with repeated subunits: `--same`
+
+Many complexes contain several copies of the same subunit. Their assembly pathways then come in groups that differ only in
+which copy is used, and an experiment usually cannot tell the copies apart. `--same` names the identical subunits; the command
+finds the symmetries of the model and reports the pathways up to symmetry and the support of classes of equivalent subcomplexes.
+
+```
+pcjigsaw-analyse examples/analyse/haemoglobin_2qsp_interfaces.csv --same A+C --same B+D --score-column atom_pairs
+```
+
+```
+Symmetry: 2 symmetries of the model (the identity included), equivalent subunits: A = C; B = D
+    A→C, B→D, C→A, D→B
+  assembly trees: 15; up to symmetry: 9  (reduction 1.67-fold)
+  classes of equivalent subcomplexes (any copy = share of trees with at least one copy, the value an experiment sees):
+    [A + B]: 2 copies  (A+B, C+D): one copy 0.200, any copy 0.333; with scores 0.254 and 0.399
+    [A + C]: 1 copy: one copy 0.200, any copy 0.200; with scores 0.131 and 0.131
+    [A + D]: 2 copies  (B+C, A+D): one copy 0.200, any copy 0.333; with scores 0.223 and 0.358
+    [B + D]: 1 copy: one copy 0.200, any copy 0.200; with scores 0.140 and 0.140
+```
+
+Haemoglobin (PDB 2QSP) has two alpha chains (A, C) and two beta chains (B, D). One copy at a time and with equal weights, the
+six pairs are equally supported (0.20). By class, an alpha-beta dimer is already favoured over alpha-alpha or beta-beta
+(0.33 against 0.20), and with the interface scores the alpha1-beta1 dimer comes first (0.40), the known first step of
+haemoglobin assembly.
+
+How the symmetries are found: colour refinement (Weisfeiler-Lehman) proposes which subunits can be equivalent, and a search keeps
+the permutations that preserve the identical subunits, the kinds of interface, the binding dependencies and the competitions.
+Two interfaces are of the same kind when they join the same types of subunit and, with `--score-column`, have scores within
+`--symmetry-tolerance` (default 0.15); `--interface-class-column interface_kind` names the kinds explicitly. Without scores or
+kinds, every alpha-beta interface of haemoglobin counts as the same, and the model has four symmetries where the structure has
+two: the symmetries are those of the declared model, so declare the kinds of interface when they matter.
+
+The number of pathways falls by at most the number of symmetries (a ring of seven identical subunits: 462 assembly trees, 34 up
+to symmetry). The larger change is in the supports: in a ring of seven alpha subunits on a ring of seven beta, a named
+alpha-alpha dimer has support 0.12 and some alpha-alpha dimer 0.67 (`research/pcj_gfn/symmetry/`). `--intermediate` and
+`--observed` subcomplexes are reported with their classes. In Python: `from pcjigsaw.analyse import symmetry`.

@@ -1,0 +1,13 @@
+haemoglobin (PDB 2QSP): 2 symmetries, 15 assembly trees, 9 up to symmetry
+   A+B   copies 2  equal weights: one copy 0.200, any copy 0.333   with scores: one copy 0.254, any copy 0.399
+   A+C   copies 1  equal weights: one copy 0.200, any copy 0.200   with scores: one copy 0.131, any copy 0.131
+   A+D   copies 2  equal weights: one copy 0.200, any copy 0.333   with scores: one copy 0.223, any copy 0.358
+   B+D   copies 1  equal weights: one copy 0.200, any copy 0.200   with scores: one copy 0.140, any copy 0.140
+homotetramer with three kinds of interface           subunits  4  symmetries   4  trees               15  up to symmetry              6  reduction   2.50   (0.0 s)
+ring of 6 identical subunits                         subunits  6  symmetries  12  trees              126  up to symmetry             12  reduction  10.50   s1+s2: one copy 0.278, any copy 1.000   (0.0 s)
+ring of 7 identical subunits                         subunits  7  symmetries  14  trees              462  up to symmetry             34  reduction  13.59   s1+s2: one copy 0.273, any copy 1.000   (0.0 s)
+ring of 12 identical subunits                        subunits 12  symmetries  24  trees          352,716  up to symmetry         14,728  reduction  23.95   s1+s2: one copy 0.262, any copy 1.000   (0.0 s)
+two stacked rings of 3 identical subunits            subunits  6  symmetries  12  trees              393  up to symmetry             39  reduction  10.08   a1+a2: one copy 0.163, any copy 0.718   (0.0 s)
+two stacked rings of 5 identical subunits            subunits 10  symmetries  20  trees          770,840  up to symmetry         38,629  reduction  19.95   a1+a2: one copy 0.156, any copy 0.888   (0.0 s)
+two stacked rings of 7 identical subunits            subunits 14  symmetries  28  trees    2,220,473,864  up to symmetry     79,304,900  reduction  28.00   a1+a2: one copy 0.148, any copy 0.950   (0.8 s)
+ring of seven alpha on a ring of seven beta          subunits 14  symmetries   7  trees    7,718,355,393  up to symmetry  1,102,622,199  reduction   7.00   a1+a2: one copy 0.124, any copy 0.669   (2.0 s)

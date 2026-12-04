@@ -383,3 +383,95 @@ def test_assembly_score_of_7arc_and_the_stored_test_of_the_article():
     assert abs(s["score"] - nat["rank_score"]) < 1e-9 and round(s["score"], 2) == 0.80          # the tool and the independent script agree
     for r, v in zip(s["observed"], nat["supports"]): assert abs(r["support"] - v) < 1e-9
     assert len(res) == 354
+
+
+# ----------------------------------------------------------------------------- symmetry (version 5.3)
+def _trees_by_listing(eng):
+    md = eng.modular(); valid = md["valid"]; EC = md["EC"]
+
+    def trees(m):
+        if m & (m - 1) == 0: return [frozenset()]
+        out = []; anchor = m & -m; rest = m ^ anchor; sub = rest
+        while True:
+            a = sub | anchor; b = m ^ a
+            if b and valid[a] and valid[b] and EC[m] - EC[a] - EC[b]:
+                for ta in trees(a):
+                    for tb in trees(b): out.append(ta | tb | {m})
+            if sub == 0: break
+            sub = (sub - 1) & rest
+        return out
+    return trees(eng.full)
+
+
+def test_symmetry_equals_explicit_listing_on_random_models():
+    import itertools
+    from pcjigsaw.analyse import symmetry, _Engine, _symmetries, _interface_classes
+    rng = random.Random(11); checked = 0; with_sym = 0; with_dep = 0
+    for trial in range(260):
+        n = rng.randint(3, 6); names = [f"u{i}" for i in range(n)]; kind = rng.choice(["ring", "complete", "random", "path", "star", "two rings"])
+        if kind == "ring": edges = [(names[i], names[(i + 1) % n]) for i in range(n)]
+        elif kind == "complete": edges = list(itertools.combinations(names, 2))
+        elif kind == "path": edges = [(names[i], names[i + 1]) for i in range(n - 1)]
+        elif kind == "star": edges = [(names[0], names[i]) for i in range(1, n)]
+        elif kind == "two rings":
+            n = 6; names = [f"u{i}" for i in range(6)]; edges = [(names[i], names[(i + 1) % 3]) for i in range(3)] + [(names[3 + i], names[3 + (i + 1) % 3]) for i in range(3)] + [(names[i], names[3 + i]) for i in range(3)]
+        else: edges = sorted({tuple(sorted(rng.sample(names, 2))) for _ in range(rng.randint(n - 1, 2 * n))})
+        if kind == "two rings": same = [names[:3], names[3:]] if rng.random() < 0.5 else [names]
+        elif rng.random() < 0.6: same = [names]
+        else:
+            k = rng.randint(2, n - 1) if n > 2 else 2; same = [names[:k]] + ([names[k:]] if n - k >= 2 else [])
+        deps = [("u0", "u1")] if rng.random() < 0.2 else []
+        model = Model(names, edges, deps, [], {}, {}); eng = _Engine(model)
+        if not eng.modular()["F"].get(eng.full): continue
+        subs = [rng.sample(names, rng.randint(2, n - 1)) for _ in range(2)]
+        v = symmetry(model, same, subcomplexes=subs); T = _trees_by_listing(eng); assert len(T) == v["assembly_trees"]
+        types = {x: ("u", x) for x in names}
+        for k, g in enumerate(same):
+            for x in g: types[x] = ("g", k)
+        auts, _ = _symmetries(model, types, _interface_classes(model, types)); assert len(auts) == v["symmetries"]
+        img = lambda g, m: sum(1 << g[i] for i in range(n) if m >> i & 1)
+        for g in auts:                                        # every permutation found is a symmetry of the set of assembly trees
+            assert {frozenset(img(g, m) for m in t) for t in T} == set(T)
+        seen = set(); orbits = 0
+        for t in T:
+            if t in seen: continue
+            orbits += 1
+            for g in auts: seen.add(frozenset(img(g, m) for m in t))
+        assert orbits == v["trees_up_to_symmetry"], (kind, n, same, orbits, v["trees_up_to_symmetry"])
+        for r in v["classes"]:
+            orb = {eng.mask(c) for c in r["copies"]}; ev = eng.mask(r["subunits"])
+            assert abs(r["support_any_copy"] - sum(1 for t in T if orb & t) / len(T)) < 1e-12
+            assert abs(r["support_one_copy"] - sum(1 for t in T if ev in t) / len(T)) < 1e-12
+        checked += 1; with_sym += v["symmetries"] > 1; with_dep += bool(deps)
+    assert checked > 200 and with_sym > 120 and with_dep > 20
+
+
+def test_symmetry_of_haemoglobin_and_of_rings(capsys):
+    from pcjigsaw.analyse import symmetry
+    f = os.path.join(EX, "haemoglobin_2qsp_interfaces.csv"); same = [["A", "C"], ["B", "D"]]
+    m = read_model(f, score_column="atom_pairs"); v = symmetry(m, same)
+    assert v["symmetries"] == 2 and v["assembly_trees"] == 15 and v["trees_up_to_symmetry"] == 9 and v["equivalent_subunits"] == [["A", "C"], ["B", "D"]]
+    by = {"+".join(r["subunits"]): r for r in v["classes"]}
+    assert len(by["A+B"]["copies"]) == 2 and abs(by["A+B"]["support_one_copy"] - 0.2) < 1e-12 and abs(by["A+B"]["support_any_copy"] - 1 / 3) < 1e-12
+    assert len(by["A+C"]["copies"]) == 1 and abs(by["A+C"]["support_any_copy"] - 0.2) < 1e-12
+    got = {k: round(by[k]["support_any_copy_with_scores"], 2) for k in ("A+B", "A+D", "A+C", "B+D")}
+    assert got == {"A+B": 0.40, "A+D": 0.36, "A+C": 0.13, "B+D": 0.14}                                   # the values of the article
+    # without scores every alpha-beta interface is of one kind: four symmetries; the declared kinds give two again
+    assert symmetry(read_model(f), same)["symmetries"] == 4
+    kinds = {frozenset("AB"): "a1b1", frozenset("CD"): "a1b1", frozenset("AD"): "a1b2", frozenset("BC"): "a1b2", frozenset("AC"): "aa", frozenset("BD"): "bb"}
+    assert symmetry(read_model(f), same, interface_classes=kinds)["symmetries"] == 2
+    # rings of identical subunits: the network of a ring of n has 2n symmetries
+    for n, trees, classes in ((3, 3, 1), (4, 10, 2), (6, 126, 12), (7, 462, 34), (8, 1716, 111), (12, 352716, 14728)):
+        names = [f"s{i}" for i in range(n)]; v = symmetry(Model(names, [(names[i], names[(i + 1) % n]) for i in range(n)]), [names])
+        assert (v["symmetries"], v["assembly_trees"], v["trees_up_to_symmetry"]) == (2 * n, trees, classes)
+    # no identical subunits: one symmetry, nothing changes
+    v = symmetry(read_model(os.path.join(EX, "eif3_af3_interactions.csv")), []); assert v["symmetries"] == 1 and v["assembly_trees"] == v["trees_up_to_symmetry"]
+    with pytest.raises(ValueError): symmetry(m, [["A"]])
+    with pytest.raises(ValueError): symmetry(m, [["A", "Z"]])
+    with pytest.raises(ValueError): symmetry(m, [["A", "C"], ["C", "B"]])
+    args = [f, "--same", "A+C", "--same", "B+D", "--score-column", "atom_pairs", "--intermediate", "A+B+C"]
+    assert main(args) == 0; out = capsys.readouterr().out
+    assert "Symmetry: 2 symmetries of the model" in out and "assembly trees: 15; up to symmetry: 9  (reduction 1.67-fold)" in out
+    assert "[A + B]: 2 copies  (A+B, C+D): one copy 0.200, any copy 0.333; with scores 0.254 and 0.399" in out
+    assert main(args[:5] + ["--interface-class-column", "interface_kind", "--json"]) == 0; js = json.loads(capsys.readouterr().out); assert js["symmetry"]["symmetries"] == 2
+    assert main([f, "--interface-class-column", "interface_kind"]) == 2; capsys.readouterr()
