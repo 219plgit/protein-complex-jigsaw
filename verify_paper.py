@@ -350,6 +350,39 @@ def sec_tool() -> None:
     check(s, "alpha7 beta7: alpha-alpha dimer, one copy and any copy", [0.12, 0.67], [round(ab["one_copy"], 2), round(ab["any_copy"], 2)])
     names7 = [f"s{i + 1}" for i in range(7)]; v7 = symmetry(Model(names7, [(names7[i], names7[(i + 1) % 7]) for i in range(7)]), [names7])
     check(s, "ring of seven recomputed by the tool", [14, 462, 34], [v7["symmetries"], v7["assembly_trees"], v7["trees_up_to_symmetry"]])
+    # fixed Weisfeiler-Lehman features in place of the learned encoder of PCJ-GFN (Section 3.7; Supplementary Section S10.7): stored runs
+    wd = os.path.join(res, "neural", "results_wl"); wl = [json.load(open(os.path.join(wd, f"recursive_flow_wl_{k}.json"))) for k in (22, 23, 24)]
+    check(s, "WL features on 7ARC: mean total variation, three seeds", [0.034, 0.034, 0.033], [round(r["arc"]["mean_tv"], 3) for r in wl])
+    check(s, "WL features on 7ARC: divergence between tree distributions (nats)", [0.04, 0.04, 0.03], [round(r["arc"]["kl_trees_nats"], 2) for r in wl])
+    check(s, "WL features on 7ARC: effective sample size (%)", [92, 93, 93], [round(100 * r["importance"]["ESS"] / r["importance"]["samples"]) for r in wl])
+    check(s, "WL features on 7ARC: minutes of training", [18, 18, 18], [round(r["train_seconds"] / 60) for r in wl])
+    check(s, "WL features: parameters used", 12289, wl[0]["parameters_used"])
+    sc = [json.load(open(os.path.join(res, "neural", "results_rerun", "recursive_flow_scalars_22.json")))] + [json.load(open(os.path.join(wd, f"recursive_flow_scalars_{k}.json"))) for k in (23, 24)]
+    check(s, "four numbers on 7ARC: mean total variation, three seeds", [0.051, 0.050, 0.052], [round(r["arc"]["mean_tv"], 3) for r in sc])
+    b3 = json.load(open(os.path.join(wd, "recursive_flow_wl_beta3_22.json")))
+    check(s, "WL features, scores tripled: mean total variation, divergence, effective sample size", [0.102, 0.30, 54], [round(b3["arc"]["mean_tv"], 3), round(b3["arc"]["kl_trees_nats"], 2), round(100 * b3["importance"]["ESS"] / b3["importance"]["samples"])])
+    sw = os.path.join(res, "sweep"); got = []
+    for key in ("n12_d0.25", "n12_d1", "n12_d2", "n16_d0.25", "n16_d1", "n16_d2"):
+        got.append([round(json.load(open(os.path.join(sw, dr, f"{kind}_{key}_b1_g0.json")))["flow"]["mean_tv"], 3) for kind, dr in (("gfn", "results"), ("gfn_wl", "results_wl"), ("gfn_noenc", "results"))])
+    check(s, "synthetic networks, 15 minutes: encoder, WL features, four numbers", [[0.006, 0.012, 0.051], [0.028, 0.021, 0.044], [0.020, 0.016, 0.033], [0.013, 0.012, 0.064], [0.071, 0.037, 0.068], [0.111, 0.073, 0.060]], got)
+    # Weisfeiler-Lehman labels for the output of the sampler (Supplementary Section S10.7): stored runs of symmetry_gfn/wl_grouping.py
+    gd = os.path.join(res, "symmetry_gfn", "results"); G = {k: json.load(open(os.path.join(gd, f"{k}_22.json"))) for k in ("hb_gfn_wl", "ring7_gfn_wl", "stack3_gfn_wl", "stack5_gfn_wl", "stack7_gfn_wl", "a7b7_gfn_wl", "a7b7_gfn", "a7b7_gfn_noenc")}
+    check(s, "WL pathway labels equal the classes under the symmetries (haemoglobin, ring of 7, stacked rings of 3 and 5)", [[9, 9], [34, 34], [39, 39], [38629, 38629]],
+          [[G[k]["tree_classes"]["classes_under_the_symmetries"], G[k]["tree_classes"]["weisfeiler_lehman_tree_labels"]] for k in ("hb_gfn_wl", "ring7_gfn_wl", "stack3_gfn_wl", "stack5_gfn_wl")])
+    check(s, "no WL label joins two classes (subcomplexes and pathways, all six complexes)", 0, sum(G[k]["subcomplex_labels"]["labels_joining_several_symmetry_classes"] + G[k]["tree_classes"]["labels_joining_several_classes"] for k in G))
+    check(s, "two stacked rings of 7: trees, subcomplexes, WL classes", [2220473864, 3993, 178], [G["stack7_gfn_wl"]["assembly_trees"], G["stack7_gfn_wl"]["subcomplex_labels"]["subcomplexes"], G["stack7_gfn_wl"]["subcomplex_labels"]["weisfeiler_lehman_labels"]])
+    check(s, "alpha7 beta7 with scores: subcomplexes, WL classes, classes under the symmetries", [6093, 873, 873], [G["a7b7_gfn_wl"]["subcomplex_labels"][k] for k in ("subcomplexes", "weisfeiler_lehman_labels", "classes_under_the_symmetries")])
+    check(s, "alpha7 beta7, 15 minutes: mean total variation of WL features, encoder, four numbers", [0.028, 0.037, 0.036], [round(G[k]["flow"]["mean_tv"], 3) for k in ("a7b7_gfn_wl", "a7b7_gfn", "a7b7_gfn_noenc")])
+    check(s, "alpha7 beta7, classes of intermediates: number, largest error, correlation", [872, 0.010, 0.9998], [G["a7b7_gfn_wl"]["intermediate_classes"]["classes"], round(G["a7b7_gfn_wl"]["intermediate_classes"]["max_abs_error"], 3), round(G["a7b7_gfn_wl"]["intermediate_classes"]["correlation"], 4)])
+    check(s, "two stacked rings of 7: mean total variation, largest error over classes of intermediates", [0.028, 0.022], [round(G["stack7_gfn_wl"]["flow"]["mean_tv"], 3), round(G["stack7_gfn_wl"]["intermediate_classes"]["max_abs_error"], 3)])
+    hbr = {r["example"]: r for r in G["hb_gfn_wl"]["intermediate_classes"]["rows"]}
+    check(s, "haemoglobin dimers in any copy, sampler against exact", [[0.399, 0.399], [0.358, 0.358], [0.140, 0.140], [0.131, 0.131]], [[round(hbr[k]["exact_any_copy"], 3), round(hbr[k]["gfn_any_copy"], 3)] for k in ("A+B", "B+C", "B+D", "A+C")])
+    check(s, "learned log F of symmetric subcomplexes differs by less than 1e-5 (idealised complexes)", True, all(G[k]["policy_symmetry"]["max_difference_of_log_flow_between_symmetric_subcomplexes"] < 1e-5 for k in G if not k.startswith("hb")))
+    lim = json.load(open(os.path.join(gd, "wl_limits.json")))
+    check(s, "prism and K3,3: assembly trees, same WL label, same description", [393, 450, True, 0.0], [lim["prism_and_K33"]["assembly_trees_prism"], lim["prism_and_K33"]["assembly_trees_K33"], lim["prism_and_K33"]["same_weisfeiler_lehman_label"], lim["prism_and_K33"]["largest_difference_of_description"]])
+    check(s, "prism and K3,3: gap of exact log Z and the bound on the error", [0.135, 0.068], [round(lim["prism_and_K33"]["gap_of_exact_logZ"], 3), round(lim["prism_and_K33"]["lower_bound_on_error_of_log_F_on_one_of_them"], 3)])
+    check(s, "one WL description never covers two exact values on the complexes of the article (7ARC and six with repeated subunits)", True, all(lim[k]["largest_gap_of_exact_logZ_within_a_description"] < 1e-9 for k in ("7ARC", "hb", "ring7", "stack3", "stack5", "stack7", "a7b7")))
+    check(s, "7ARC: subcomplexes of more than one subunit and distinct WL descriptions", [30830, 30827], [lim["7ARC"]["subcomplexes"], lim["7ARC"]["distinct_descriptions"]])
     ps = json.load(open(os.path.join(res, "composition", "pilot_sensitivity.json")))
     hold = {(p, r["intermediate"]): r["same_side_up_to_gamma"] for p, c in ps.items() for r in c["intermediates"]}
     check(s, "pilot: firm cases hold up to gamma 0.5-0.6", [0.6, 0.6, 0.6, 0.5], [hold[k] for k in (("2AZE", "AB"), ("2QSP", "AB"), ("2QSP", "CD"), ("2E9X", "BD"))])

@@ -110,7 +110,7 @@ when a documented rule for it is accepted (`pcjigsaw.misassembly`).
 
 ```bash
 python reproduce_all.py     # counts and supports for eIF3, VAMP2/SNARE and the proteasome
-python verify_paper.py      # 102 numerical checks
+python verify_paper.py      # 123 numerical checks
 python -m pytest -q
 ```
 

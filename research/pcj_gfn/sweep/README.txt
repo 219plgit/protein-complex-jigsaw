@@ -9,3 +9,6 @@ Which model works where: synthetic networks of different size and density (Suppl
 
 Requirements: Python 3 with numpy and PyTorch. Keep this folder next to neural/ and check/, as in the archive.
 Training is time-budgeted, so a repeat on another machine makes a different number of steps and gives slightly different numbers.
+
+results_wl/   --kind gfn_wl: PCJ-GFN with fixed Weisfeiler-Lehman features in place of the learned encoder, 15 minutes each, on the six
+              networks of 12 and 16 subunits with beta 1 (compare with gfn_* and gfn_noenc_* in results/). Run with --outdir results_wl.

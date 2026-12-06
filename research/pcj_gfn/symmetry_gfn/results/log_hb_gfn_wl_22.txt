@@ -1,0 +1,69 @@
+{
+ "net": "hb",
+ "kind": "gfn_wl",
+ "subunits": 4,
+ "interfaces": 6,
+ "subcomplexes": 15,
+ "exact_logZ": 2.8103297795090585,
+ "expected_from_pcjigsaw_analyse": {
+  "symmetries": 2,
+  "trees": 15,
+  "up_to_symmetry": 9
+ },
+ "symmetries": 2,
+ "subcomplex_labels": {
+  "subcomplexes": 11,
+  "classes_under_the_symmetries": 7,
+  "classes_up_to_relabelling": 7,
+  "weisfeiler_lehman_labels": 7,
+  "labels_joining_several_symmetry_classes": 0,
+  "max_spread_of_exact_logZ_within_a_label": 0.07843749810102252
+ },
+ "steps": 11691,
+ "train_seconds": 120.0,
+ "minutes": 2.0,
+ "seed": 22,
+ "parameters": 12289,
+ "flow": {
+  "mean_tv": 6.62252847714321e-05,
+  "visit_weighted_tv": 9.005168109503247e-05,
+  "tv_full": 0.00011911264244865612,
+  "tree_kl": 4.456836136269282e-08,
+  "ess_exact": 0.9999999108648225,
+  "pair_corr": 0.9999999079626252,
+  "pair_max_err": 5.747655261945095e-05
+ },
+ "learned_logZ": 2.8091466426849365,
+ "logZ_error": -0.0011831368241219664,
+ "policy_symmetry": {
+  "max_difference_of_log_flow_between_symmetric_subcomplexes": 0.07862555980682373,
+  "max_difference_within_a_label": 0.07862555980682373
+ },
+ "tree_classes": {
+  "listed": true,
+  "assembly_trees": 15,
+  "classes_under_the_symmetries": 9,
+  "weisfeiler_lehman_tree_labels": 9,
+  "labels_joining_several_classes": 0,
+  "total_variation_between_class_distributions": 0.00010574182110758591,
+  "total_variation_between_tree_distributions": null,
+  "largest_class": {
+   "trees": 2,
+   "exact": 0.1485580633205843,
+   "gfn": 0.14855887169379
+  }
+ },
+ "seconds": 120.1,
+ "intermediate_classes": {
+  "classes": 6,
+  "max_abs_error": 0.00010574088978509977,
+  "mean_abs_error": 3.143230951494861e-05,
+  "correlation": 0.999999930959236
+ }
+}
+   {'example': 'A+B', 'size': 2, 'copies': 2, 'exact_any_copy': 0.399410473956602, 'gfn_any_copy': 0.39942247030341327, 'exact_one_copy': 0.2535993985175171}
+   {'example': 'B+C', 'size': 2, 'copies': 2, 'exact_any_copy': 0.35833793462842234, 'gfn_any_copy': 0.3583502889112474, 'exact_one_copy': 0.2191455466570389}
+   {'example': 'B+D', 'size': 2, 'copies': 1, 'exact_any_copy': 0.14047665815985644, 'gfn_any_copy': 0.1404931418093549, 'exact_one_copy': 0.1404766600225016}
+   {'example': 'A+C', 'size': 2, 'copies': 1, 'exact_any_copy': 0.1312908068958949, 'gfn_any_copy': 0.1312596672585069, 'exact_one_copy': 0.13129080875854005}
+   {'example': 'A+B+D', 'size': 3, 'copies': 2, 'exact_any_copy': 0.39920626394450665, 'gfn_any_copy': 0.39921714299528843, 'exact_one_copy': 0.20140373706817627}
+   {'example': 'A+B+C', 'size': 3, 'copies': 2, 'exact_any_copy': 0.38076513819396496, 'gfn_any_copy': 0.38065939730417986, 'exact_one_copy': 0.18921509385108948}

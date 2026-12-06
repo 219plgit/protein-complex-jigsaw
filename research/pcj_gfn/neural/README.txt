@@ -10,6 +10,8 @@ Python 3, NumPy, PyTorch (CPU is enough; all runs were made on two CPU cores).
   train_flow_v2.py --arch hier|flat --objective tb|db ...               same as train_flow.py, also for the flat network; checkpoints and resumes
   train_recursive.py --mode flow|distill --seed N                      PCJ-GFN, the network that mirrors the exact recursion (flow: 84-102 min; distill: <1 min)
                   --ablate scalars|size   without the graph encoder (four numbers per subcomplex) | size of the subcomplex only
+                  --ablate wl             without the learned encoder: the four numbers and 90 fixed Weisfeiler-Lehman features of the subcomplex
+                                          (18 min; results_wl/: seeds 22-24, weights tripled, and two further seeds of --ablate scalars)
                   --beta 3                multiplies the 7ARC weights
                   flow runs checkpoint every 50 steps and resume; several of the reported runs were resumed after interruptions
   aggregate.py    ranges over seeds -> results/summary_neural.json

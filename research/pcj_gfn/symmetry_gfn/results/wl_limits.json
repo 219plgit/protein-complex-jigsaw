@@ -1,0 +1,63 @@
+{
+ "prism_and_K33": {
+  "assembly_trees_prism": 393,
+  "assembly_trees_K33": 450,
+  "same_weisfeiler_lehman_label": true,
+  "largest_difference_of_description": 0.0,
+  "gap_of_exact_logZ": 0.13543797089510434,
+  "lower_bound_on_error_of_log_F_on_one_of_them": 0.06771898544755217
+ },
+ "joined_in_one_complex_of_13": {
+  "exact_logZ": [
+   5.973809611869261,
+   6.1092475827643655
+  ],
+  "largest_difference_of_description": 0.0,
+  "subcomplexes": 933,
+  "distinct_descriptions": 150,
+  "distinct_exact_values": 150,
+  "largest_gap_of_exact_logZ_within_a_description": 0.13543797089510434
+ },
+ "7ARC": {
+  "subcomplexes": 30830,
+  "distinct_descriptions": 30827,
+  "distinct_exact_values": 30807,
+  "largest_gap_of_exact_logZ_within_a_description": 0.0
+ },
+ "hb": {
+  "subcomplexes": 11,
+  "distinct_descriptions": 11,
+  "distinct_exact_values": 11,
+  "largest_gap_of_exact_logZ_within_a_description": 0.0
+ },
+ "ring7": {
+  "subcomplexes": 36,
+  "distinct_descriptions": 6,
+  "distinct_exact_values": 6,
+  "largest_gap_of_exact_logZ_within_a_description": 0.0
+ },
+ "stack3": {
+  "subcomplexes": 45,
+  "distinct_descriptions": 8,
+  "distinct_exact_values": 8,
+  "largest_gap_of_exact_logZ_within_a_description": 0.0
+ },
+ "stack5": {
+  "subcomplexes": 493,
+  "distinct_descriptions": 30,
+  "distinct_exact_values": 30,
+  "largest_gap_of_exact_logZ_within_a_description": 1.7763568394002505e-15
+ },
+ "stack7": {
+  "subcomplexes": 3993,
+  "distinct_descriptions": 118,
+  "distinct_exact_values": 118,
+  "largest_gap_of_exact_logZ_within_a_description": 1.7763568394002505e-15
+ },
+ "a7b7": {
+  "subcomplexes": 6093,
+  "distinct_descriptions": 873,
+  "distinct_exact_values": 812,
+  "largest_gap_of_exact_logZ_within_a_description": 1.7763568394002505e-15
+ }
+}

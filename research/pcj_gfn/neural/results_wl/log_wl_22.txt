@@ -1,0 +1,8 @@
+recursive flow 22 step 0 loss 5.4566 logZ -2.11 encodings 9630 s 2
+recursive flow 22 step 250 loss 0.008 logZ 30.21 encodings 16712 s 172
+recursive flow 22 step 500 loss 0.006 logZ 31.4 encodings 15225 s 364
+recursive flow 22 step 750 loss 0.0043 logZ 30.84 encodings 11021 s 564
+recursive flow 22 step 1000 loss 0.0029 logZ 30.5 encodings 16387 s 759
+recursive flow 22 step 1250 loss 0.0029 logZ 30.54 encodings 21310 s 937
+recursive flow 22 step 1499 loss 0.0014 logZ 31.13 encodings 13219 s 1108
+recursive_flow_wl_22 params 29954 logZ err 0.55 | mean TV 0.034 full 0.029 KL 0.04 single-chain 0.843 ESS 1848.6 bench None | eval s 1.1 | s 1111.7

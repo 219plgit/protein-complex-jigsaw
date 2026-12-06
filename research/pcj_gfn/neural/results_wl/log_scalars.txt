@@ -1,0 +1,2 @@
+recursive_flow_scalars_23 params 29954 logZ err -0.4 | mean TV 0.05 full 0.071 KL 0.11 single-chain 0.816 ESS 1607.9 bench None | eval s 0.9 | s 232.2
+recursive_flow_scalars_24 params 29954 logZ err -0.69 | mean TV 0.052 full 0.077 KL 0.12 single-chain 0.809 ESS 1578.1 bench None | eval s 0.9 | s 251.7

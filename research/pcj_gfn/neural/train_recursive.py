@@ -10,7 +10,7 @@ from torch import nn
 from common_v2 import *
 ap = argparse.ArgumentParser(); ap.add_argument("--mode", required=True); ap.add_argument("--seed", type=int, required=True)
 ap.add_argument("--steps", type=int, default=600); ap.add_argument("--batch", type=int, default=4); ap.add_argument("--graphs", type=int, default=96)
-ap.add_argument("--minutes", type=float, default=0); ap.add_argument("--beta", type=float, default=1.0, help="multiplies the 7ARC interface scores (stronger weights)"); ap.add_argument("--ablate", default="none", help="none | scalars (no graph encoder: four numbers describing S) | size (log F depends on the size of S only)"); ap.add_argument("--smoke", action="store_true")
+ap.add_argument("--minutes", type=float, default=0); ap.add_argument("--beta", type=float, default=1.0, help="multiplies the 7ARC interface scores (stronger weights)"); ap.add_argument("--ablate", default="none", help="none | scalars (no graph encoder: four numbers describing S) | wl (no learned encoder: the four numbers and fixed Weisfeiler-Lehman features of S) | size (log F depends on the size of S only)"); ap.add_argument("--smoke", action="store_true")
 a = ap.parse_args(); random.seed(a.seed); np.random.seed(a.seed); torch.manual_seed(a.seed); t0 = time.time()
 
 def arc(beta):
@@ -21,7 +21,22 @@ def arc(beta):
 class Recursive(Encoder):
     def __init__(self, d=32, hidden=128):
         super().__init__(3, d); self.heads = 4; self.flow = nn.Sequential(nn.Linear(2 * d + 4, hidden), nn.ReLU(), nn.Linear(hidden, 1))
+        if Recursive.ablate == "wl":                  # fixed Weisfeiler-Lehman features in place of the learned encoder (12,289 parameters are used)
+            self.flow_wl = nn.Sequential(nn.Linear(4 + 3 * 30, hidden), nn.ReLU(), nn.Linear(hidden, 1))
     ablate = "none"
+    @staticmethod
+    def wl_features(A, AW, M, deg, strength, k, rounds=3):
+        """Weisfeiler-Lehman refinement with fixed aggregation (nothing is learned here). Each subunit starts from its number of interfaces
+        and their summed score inside the subcomplex; every round appends what its neighbours carry (their mean, and their score-weighted
+        mean). The subcomplex is described by the mean, maximum and spread of each channel over its subunits: 3 x (2+4+8+16) = 90 numbers,
+        which do not depend on the order or the names of the subunits."""
+        h = torch.stack([deg / 4.0, strength / 4.0], -1) * M[..., None]; d = deg.clamp(min=1.0)[..., None]; out = []
+        for r in range(rounds + 1):
+            mean = h.sum(1) / k[:, None]; mx = (h + (M[..., None] - 1) * 1e4).max(1).values
+            sd = ((((h - mean[:, None, :]) ** 2) * M[..., None]).sum(1) / k[:, None]).sqrt()
+            out += [mean, mx, sd]
+            if r < rounds: h = torch.cat([0.5 * (h + torch.bmm(A, h) / d), torch.bmm(AW, h) / d], -1) * M[..., None]
+        return torch.cat(out, 1)
     def log_flow(self, P, idx, chunk=4096):
         """log F for a tensor of subcomplex bitmasks; exactly 0 for a single subunit."""
         outs = []
@@ -29,6 +44,8 @@ class Recursive(Encoder):
             M = P.bits[idx[i:i + chunk]]; k = M.sum(1); pair = M[:, :, None] * M[:, None, :]; A = P.tadj[None] * pair
             deg = A.sum(-1); e = deg.sum(1) / 2; strength = (A * P.tW[None]).sum(-1)
             sc = torch.stack([torch.log(k), e / k, (e - k + 1) / k, (A * P.tW[None]).sum((1, 2)) / (2 * e.clamp(min=1))], 1)
+            if self.ablate == "wl":                   # four numbers and fixed Weisfeiler-Lehman features; no learned encoder
+                outs.append(self.flow_wl(torch.cat([sc, self.wl_features(A, A * P.tW[None], M, deg, strength, k)], 1)).squeeze(-1) * (k - 1.0)); continue
             if self.ablate != "none":                 # ablations: the graph encoder is not used
                 if self.ablate == "size": sc = sc * torch.tensor([1.0, 0.0, 0.0, 0.0])
                 outs.append(self.flow(torch.cat([torch.zeros(len(M), 2 * self.proj.out_features), sc], 1)).squeeze(-1) * (k - 1.0)); continue
@@ -51,7 +68,7 @@ class Table(nn.Module):
         with torch.no_grad(): self.t[ms] = model.log_flow(P, ms)
     def forward(self, P, m, a_idx, b_idx): return torch.from_numpy(P.states[m][2]) + self.t[a_idx] + self.t[b_idx]
 
-model = Recursive(); Recursive.ablate = a.ablate; abl = ("" if a.ablate == "none" else a.ablate + "_") + ("" if a.beta == 1.0 else f"beta{a.beta:g}_"); opt = torch.optim.Adam(model.parameters(), lr=1e-3); hist = []; desc = {}
+Recursive.ablate = a.ablate; model = Recursive(); abl = ("" if a.ablate == "none" else a.ablate + "_") + ("" if a.beta == 1.0 else f"beta{a.beta:g}_"); opt = torch.optim.Adam(model.parameters(), lr=1e-3); hist = []; desc = {}
 if a.mode == "flow":
     P = arc(a.beta); steps = 5 if a.smoke else a.steps; done = 0; start = 0; ck = f"results/recursive_flow_{abl}{a.seed}.ckpt"; import os
     if os.path.exists(ck):                              # resume an interrupted run (the random stream restarts at the checkpoint)
@@ -97,6 +114,7 @@ else:
         if step % 500 == 0: print("recursive distill", a.seed, "step", step, "loss", round(float(loss), 4), flush=True)
     desc = dict(train_networks=len(G), sizes=[6, 14], steps=steps, subcomplexes_per_step=64)
 train_s = time.time() - t0; model.eval(); out = dict(arch="recursive", beta=a.beta, ablate=a.ablate, mode=a.mode, seed=a.seed, parameters=nparams(model), train_seconds=round(train_s, 1), **desc)
+if a.ablate == "wl": out["parameters_used"] = nparams(model.flow_wl)
 if a.mode == "distill": out["benchmark_tv"] = eval_benchmark(model, benchmark_graphs())
 P = arc(a.beta); te = time.time(); T = Table(model, P); r = evaluate(T, P, P.reach, states=(P.choice[:200] if a.smoke else None)); out["arc"] = r; out["eval_seconds"] = round(time.time() - te, 1)
 z = float(T.t[P.full]); out.update(exact_logZ=P.logZ[P.full], learned_logZ=z, logZ_error=z - P.logZ[P.full])

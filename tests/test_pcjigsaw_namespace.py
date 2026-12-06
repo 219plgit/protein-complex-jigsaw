@@ -1,6 +1,6 @@
 def test_pcjigsaw_namespace_imports():
     import pcjigsaw
-    assert pcjigsaw.__version__ == "5.3"
+    assert pcjigsaw.__version__ == "5.5"
     assert hasattr(pcjigsaw, "Assembly")
     assert hasattr(pcjigsaw, "analyse_perturbation")
 

@@ -1,0 +1,73 @@
+{
+ "net": "stack7",
+ "kind": "gfn_wl",
+ "subunits": 14,
+ "interfaces": 21,
+ "subcomplexes": 4007,
+ "exact_logZ": 21.52098646230516,
+ "expected_from_pcjigsaw_analyse": {
+  "symmetries": 28,
+  "trees": 2220473864,
+  "up_to_symmetry": 79304900
+ },
+ "assembly_trees": 2220473864,
+ "symmetries": 28,
+ "subcomplex_labels": {
+  "subcomplexes": 3993,
+  "classes_under_the_symmetries": 178,
+  "classes_up_to_relabelling": 178,
+  "weisfeiler_lehman_labels": 178,
+  "labels_joining_several_symmetry_classes": 0,
+  "max_spread_of_exact_logZ_within_a_label": 1.7763568394002505e-15
+ },
+ "steps": 7826,
+ "train_seconds": 900.0,
+ "minutes": 15.0,
+ "seed": 22,
+ "parameters": 12289,
+ "flow": {
+  "mean_tv": 0.027575228086897927,
+  "visit_weighted_tv": 0.020101141952684514,
+  "tv_full": 0.012676245880990337,
+  "tree_kl": 0.02911982700444526,
+  "ess_exact": 0.9407504583310579,
+  "pair_corr": 0.9999999999996761,
+  "pair_max_err": 0.005333575730367551
+ },
+ "learned_logZ": 21.4395694732666,
+ "logZ_error": -0.08141698903855854,
+ "policy_symmetry": {
+  "max_difference_of_log_flow_between_symmetric_subcomplexes": 3.814697265625e-06,
+  "max_difference_within_a_label": 3.814697265625e-06
+ },
+ "tree_classes": {
+  "listed": false,
+  "sampled_pathways": 20000,
+  "distinct_pathways": 19999,
+  "distinct_classes_under_the_symmetries": 19995,
+  "distinct_weisfeiler_lehman_tree_labels": 19995,
+  "labels_joining_several_classes": 0,
+  "most_frequent_class_count": 2,
+  "classes_seen_more_than_once": 5,
+  "effective_sample_size_fraction": 0.9405094064017477
+ },
+ "seconds": 912.7,
+ "intermediate_classes": {
+  "classes": 177,
+  "max_abs_error": 0.022230594966290984,
+  "mean_abs_error": 0.0041187932591618326,
+  "correlation": 0.9988376380974746
+ }
+}
+   {'example': 'a1+a2', 'size': 2, 'copies': 14, 'exact_any_copy': 0.9500791474459458, 'gfn_any_copy': 0.9467764180599954, 'exact_one_copy': 0.14811433120944092}
+   {'example': 'a1+b1', 'size': 2, 'copies': 7, 'exact_any_copy': 0.5880495269528934, 'gfn_any_copy': 0.6059557140353252, 'exact_one_copy': 0.11772009684270318}
+   {'example': 'a1+a2+b1', 'size': 3, 'copies': 28, 'exact_any_copy': 0.6443087258216943, 'gfn_any_copy': 0.6592377544142082, 'exact_one_copy': 0.030985194815147665}
+   {'example': 'a1+a2+a3', 'size': 3, 'copies': 14, 'exact_any_copy': 0.5295709227659534, 'gfn_any_copy': 0.516238338246213, 'exact_one_copy': 0.04548773823397309}
+   {'example': 'a1+a2', 'size': 2, 'copies': 14, 'exact_any_copy': 0.9500791474459458, 'gfn_any_copy': 0.9467764180599954, 'exact_one_copy': 0.14811433120944092}
+   {'example': 'a1+a2+a3+a4+a5+a6+a7+b1+b2+b3+b4+b5+b6', 'size': 13, 'copies': 14, 'exact_any_copy': 0.7783994850295659, 'gfn_any_copy': 0.7734159011015282, 'exact_one_copy': 0.055599965155124664}
+   {'example': 'a1+a2+b1', 'size': 3, 'copies': 28, 'exact_any_copy': 0.6443087258216943, 'gfn_any_copy': 0.6592377544142082, 'exact_one_copy': 0.030985194815147665}
+   {'example': 'a1+b1', 'size': 2, 'copies': 7, 'exact_any_copy': 0.5880495269528934, 'gfn_any_copy': 0.6059557140353252, 'exact_one_copy': 0.11772009684270318}
+   {'example': 'a1+a2+a3', 'size': 3, 'copies': 14, 'exact_any_copy': 0.5295709227659534, 'gfn_any_copy': 0.516238338246213, 'exact_one_copy': 0.04548773823397309}
+   {'example': 'a1+a2+a3+b1', 'size': 4, 'copies': 28, 'exact_any_copy': 0.32270497597029757, 'gfn_any_copy': 0.32147955164782926, 'exact_one_copy': 0.012282000611608519}
+   {'example': 'a1+a2+a3+b1+b2', 'size': 5, 'copies': 28, 'exact_any_copy': 0.2541453309883208, 'gfn_any_copy': 0.26827379551497077, 'exact_one_copy': 0.009795343732442506}
+   {'example': 'a1+a2+a3+a4+a5+a6+a7+b1+b2+b3+b4+b5', 'size': 12, 'copies': 14, 'exact_any_copy': 0.23907723529467773, 'gfn_any_copy': 0.22606176824165658, 'exact_one_copy': 0.017076949814556208}

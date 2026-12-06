@@ -1,0 +1,106 @@
+{
+ "net": "ring7",
+ "kind": "gfn_wl",
+ "subunits": 7,
+ "interfaces": 7,
+ "subcomplexes": 43,
+ "exact_logZ": 6.135564891081739,
+ "expected_from_pcjigsaw_analyse": {
+  "symmetries": 14,
+  "trees": 462,
+  "up_to_symmetry": 34
+ },
+ "assembly_trees": 462,
+ "symmetries": 14,
+ "subcomplex_labels": {
+  "subcomplexes": 36,
+  "classes_under_the_symmetries": 6,
+  "classes_up_to_relabelling": 6,
+  "weisfeiler_lehman_labels": 6,
+  "labels_joining_several_symmetry_classes": 0,
+  "max_spread_of_exact_logZ_within_a_label": 0.0
+ },
+ "steps": 6198,
+ "train_seconds": 120.0,
+ "minutes": 2.0,
+ "seed": 22,
+ "parameters": 12289,
+ "flow": {
+  "mean_tv": 1.5236247920173743e-07,
+  "visit_weighted_tv": 1.3266438311934606e-07,
+  "tv_full": 1.2772128905880198e-07,
+  "tree_kl": 7.614304035794222e-08,
+  "ess_exact": 0.9999998477139224,
+  "pair_corr": 7.534206692481329e-10,
+  "pair_max_err": 5.2716275178443794e-08
+ },
+ "learned_logZ": 6.13555383682251,
+ "logZ_error": -1.1054259228870933e-05,
+ "policy_symmetry": {
+  "max_difference_of_log_flow_between_symmetric_subcomplexes": 4.76837158203125e-07,
+  "max_difference_within_a_label": 4.76837158203125e-07
+ },
+ "intermediate_classes": {
+  "classes": 5,
+  "max_abs_error": 2.3118146630363157e-07,
+  "mean_abs_error": 1.2208838646721175e-07,
+  "correlation": 0.9999999999996269,
+  "rows": [
+   {
+    "example": "s1+s2",
+    "size": 2,
+    "copies": 7,
+    "exact_any_copy": 1.0,
+    "gfn_any_copy": 1.0,
+    "exact_one_copy": 0.2727272906006032
+   },
+   {
+    "example": "s1+s2+s3",
+    "size": 3,
+    "copies": 7,
+    "exact_any_copy": 0.8787878693053214,
+    "gfn_any_copy": 0.8787877477349266,
+    "exact_one_copy": 0.1515151621217467
+   },
+   {
+    "example": "s1+s2+s3+s4",
+    "size": 4,
+    "copies": 7,
+    "exact_any_copy": 0.7575757374817669,
+    "gfn_any_copy": 0.7575758941202415,
+    "exact_one_copy": 0.10822511461938367
+   },
+   {
+    "example": "s1+s2+s3+s4+s5",
+    "size": 5,
+    "copies": 7,
+    "exact_any_copy": 0.6363636175678533,
+    "gfn_any_copy": 0.636363386386387,
+    "exact_one_copy": 0.09090909542459435
+   },
+   {
+    "example": "s1+s2+s3+s4+s5+s6",
+    "size": 6,
+    "copies": 7,
+    "exact_any_copy": 0.6363636128265745,
+    "gfn_any_copy": 0.6363635117749779,
+    "exact_one_copy": 0.09090909361839294
+   }
+  ]
+ },
+ "tree_classes": {
+  "listed": true,
+  "assembly_trees": 462,
+  "classes_under_the_symmetries": 34,
+  "weisfeiler_lehman_tree_labels": 34,
+  "labels_joining_several_classes": 0,
+  "total_variation_between_class_distributions": 3.511077715165345e-07,
+  "total_variation_between_tree_distributions": null,
+  "largest_class": {
+   "trees": 14,
+   "exact": 0.030303033463882776,
+   "gfn": 0.030303002977422847
+  }
+ },
+ "seconds": 120.2
+}

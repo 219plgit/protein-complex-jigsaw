@@ -1,12 +1,13 @@
 """Which neural sampler works at which complexity? Synthetic interface networks of 8-16 subunits, three densities and two weight
 spreads; every model is scored against the exact calculation at every state.
 
-  python3 sweep.py --kind base|distilled|gfn|gfn_noenc|tb --n 8..16 --dens 0.25|1|2 --beta 1|3 --g 0|1 [--minutes 15] [--seed 22]
+  python3 sweep.py --kind base|distilled|gfn|gfn_noenc|gfn_wl|tb --n 8..16 --dens 0.25|1|2 --beta 1|3 --g 0|1 [--minutes 15] [--seed 22]
 
 base       uniform choice, and exact tree counts with the weights ignored (no network)
 distilled  the saved distilled networks of ../neural/results_rerun (seeds 22-24), applied without retraining
 gfn        PCJ-GFN trained as a GFlowNet on this network (flow matching), for --minutes
 gfn_noenc  the same without the graph encoder
+gfn_wl     the same with fixed Weisfeiler-Lehman features in place of the learned encoder
 tb         pooled scorer trained by trajectory balance, for --minutes
 """
 import sys, os, json, math, random, time, pickle, argparse
@@ -16,7 +17,7 @@ from torch import nn
 import common_v2; from common_v2 import Problem, Hierarchical, Flat, Encoder, nparams
 from metrics import full_metrics
 src = open(os.path.join(RR, "train_recursive.py")).read(); ns = dict(vars(common_v2)); ns.update(nn=nn, torch=torch)
-exec(src[src.index("class Recursive(Encoder)"):src.index("model = Recursive()")], ns); Recursive, Table = ns["Recursive"], ns["Table"]
+exec(src[src.index("class Recursive(Encoder)"):src.index("Recursive.ablate = a.ablate")], ns); Recursive, Table = ns["Recursive"], ns["Table"]
 
 def make_graph(n, dens, g):
     """Random connected interface network: a random spanning tree plus round(dens*n) further interfaces; scores N(0,1) clipped at 1.5."""
@@ -66,8 +67,8 @@ if __name__ == "__main__":
         Recursive.ablate = "none"; out["distilled"] = res
     else:
         steps = 0; hist = []
-        if a.kind in ("gfn", "gfn_noenc"):
-            model = Recursive(); Recursive.ablate = "scalars" if a.kind == "gfn_noenc" else "none"; opt = torch.optim.Adam(model.parameters(), lr=1e-3)
+        if a.kind in ("gfn", "gfn_noenc", "gfn_wl"):
+            Recursive.ablate = {"gfn_noenc": "scalars", "gfn_wl": "wl"}.get(a.kind, "none"); model = Recursive(); opt = torch.optim.Adam(model.parameters(), lr=1e-3)
             while time.time() - t0 < budget:
                 eps = max(0.0, 0.1 * (1 - (time.time() - t0) / (0.7 * budget))); visited = set()
                 with torch.no_grad():
@@ -104,7 +105,7 @@ if __name__ == "__main__":
                 if steps % 100 == 0: hist.append((steps, float(loss.detach()), round(time.time() - t0)))
             model.eval(); pol = model; out.update(trees=8 * steps, learned_logZ=float(logZ))
         else: raise SystemExit("unknown kind")
-        Recursive.ablate = "scalars" if a.kind == "gfn_noenc" else "none"
+        Recursive.ablate = {"gfn_noenc": "scalars", "gfn_wl": "wl"}.get(a.kind, "none")
         out.update(steps=steps, train_seconds=round(time.time() - t0, 1), minutes=a.minutes, seed=a.seed, parameters=nparams(model), history=hist[-5:], logZ_error=out["learned_logZ"] - P.logZ[P.full]); out["flow"] = score(pol, P)
     out["seconds"] = round(time.time() - t0, 1); json.dump(out, open(out_f, "w"), indent=1)
     show = out.get("flow") or out.get("count_only") or {k: round(float(np.mean([x["mean_tv"] for x in v])), 3) for k, v in out["distilled"].items()}
