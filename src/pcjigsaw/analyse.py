@@ -638,6 +638,251 @@ def rank_candidates(models, observed, scale=1.0):
     return rows
 
 
+# ----------------------------------------------------------------------------- Weisfeiler-Lehman description and distance
+def _wl_description(model, rounds=3):
+    """A list of numbers for every subunit, computed from the accepted model alone (names are not used).
+
+    A subunit starts from five numbers: how many interfaces it has, their summed score (each score divided by the mean score of
+    the model; 1 without scores), how many subunits must bind before it, how many must bind after it, and how many it competes
+    with.  In each round it takes the average of its own numbers and those of its neighbours, weighted by the interface scores
+    (the continuous form of Weisfeiler-Lehman refinement).  The description is the starting numbers followed by those of every
+    round, so two subunits have the same description when the refinement cannot tell their surroundings apart."""
+    names = model.names; ix = {x: i for i, x in enumerate(names)}; n = len(names)
+    vals = [model.scores[frozenset(e)] for e in model.interfaces if frozenset(e) in model.scores]
+    mean = sum(vals) / len(vals) if vals else 1.0
+    w = [dict() for _ in range(n)]
+    for a, b in model.interfaces:
+        s = model.scores.get(frozenset((a, b)), mean) / mean if vals else 1.0
+        w[ix[a]][ix[b]] = s; w[ix[b]][ix[a]] = s
+    h = [[float(len(w[i])), sum(w[i].values()), 0.0, 0.0, 0.0] for i in range(n)]
+    for a, b in model.dependencies: h[ix[a]][3] += 1; h[ix[b]][2] += 1
+    for a, b in model.competitions: h[ix[a]][4] += 1; h[ix[b]][4] += 1
+    desc = [list(v) for v in h]
+    for _ in range(rounds):
+        nxt = []
+        for i in range(n):
+            tot = sum(w[i].values())
+            if not tot: nxt.append(list(h[i])); continue
+            nxt.append([0.5 * (h[i][k] + sum(s * h[j][k] for j, s in w[i].items()) / tot) for k in range(5)])
+        h = nxt
+        for i in range(n): desc[i] += h[i]
+    return {names[i]: desc[i] for i in range(n)}
+
+
+def _dist(u, v): return math.sqrt(sum((x - y) ** 2 for x, y in zip(u, v)))
+
+
+def _assignment(cost):
+    """Minimum-cost one-to-one assignment of the rows of a square matrix to its columns (Hungarian method)."""
+    n = len(cost); INF = float("inf"); u = [0.0] * (n + 1); v = [0.0] * (n + 1); p = [0] * (n + 1); way = [0] * (n + 1)
+    for i in range(1, n + 1):
+        p[0] = i; j0 = 0; minv = [INF] * (n + 1); used = [False] * (n + 1)
+        while True:
+            used[j0] = True; i0 = p[j0]; delta = INF; j1 = 0
+            for j in range(1, n + 1):
+                if used[j]: continue
+                cur = cost[i0 - 1][j - 1] - u[i0] - v[j]
+                if cur < minv[j]: minv[j] = cur; way[j] = j0
+                if minv[j] < delta: delta = minv[j]; j1 = j
+            for j in range(n + 1):
+                if used[j]: u[p[j]] += delta; v[j] -= delta
+                else: minv[j] -= delta
+            j0 = j1
+            if p[j0] == 0: break
+        while True:
+            j1 = way[j0]; p[j0] = p[j1]; j0 = j1
+            if j0 == 0: break
+    out = [0] * n
+    for j in range(1, n + 1): out[p[j] - 1] = j - 1
+    return out
+
+
+def suggest_same(model: Model, tolerance=0.05, rounds=3, kinds=None):
+    """Groups of subunits in equivalent positions of the interface network: their Weisfeiler-Lehman descriptions differ by at
+    most ``tolerance`` (relative to their size).  For every group, the largest difference between two of its members, and the
+    smallest difference to a subunit outside it.
+
+    The interface pattern cannot tell whether two subunits are the same protein.  With ``kinds`` ({subunit: name of its
+    protein}, e.g. the ``description`` column that pcjigsaw-extract writes), only subunits of one protein are grouped, and the
+    groups can be passed to ``--same``; copies of one protein that sit in different surroundings are listed separately.
+    Without it, the groups are positions that look alike, to be confirmed from the sequences."""
+    d = _wl_description(model, rounds); names = model.names; n = len(names)
+
+    def rel(a, b):
+        s = 0.5 * (_dist(d[a], [0.0] * len(d[a])) + _dist(d[b], [0.0] * len(d[b])))
+        return _dist(d[a], d[b]) / s if s else 0.0
+    parent = {x: x for x in names}
+
+    def find(x):
+        while parent[x] != x: parent[x] = parent[parent[x]]; x = parent[x]
+        return x
+    for i in range(n):
+        for j in range(i + 1, n):
+            a, b = names[i], names[j]
+            if kinds is not None and (kinds.get(a) is None or kinds.get(a) != kinds.get(b)): continue
+            if rel(a, b) <= tolerance: parent[find(a)] = find(b)
+    groups = {}
+    for x in names: groups.setdefault(find(x), []).append(x)
+    out = []
+    for g in groups.values():
+        if len(g) < 2: continue
+        inside = max(rel(a, b) for i, a in enumerate(g) for b in g[i + 1:]); others = [x for x in names if x not in g]
+        r = dict(subunits=g, largest_difference_within=inside, smallest_difference_to_another_subunit=(min(rel(a, x) for a in g for x in others) if others else None))
+        if kinds is not None: r["protein"] = kinds[g[0]]
+        out.append(r)
+    out.sort(key=lambda r: (-len(r["subunits"]), r["subunits"]))
+    res = dict(tolerance=tolerance, proteins_known=kinds is not None, groups=out, same_argument=["+".join(r["subunits"]) for r in out])
+    if kinds is not None:
+        apart = []; by = {}
+        for x in names:
+            if kinds.get(x) is not None: by.setdefault(kinds[x], []).append(x)
+        for k, xs in by.items():
+            cl = {}
+            for x in xs: cl.setdefault(find(x), []).append(x)
+            if len(cl) > 1: apart.append(dict(protein=k, groups=sorted(cl.values()), smallest_difference_between_groups=min(rel(a, b) for p in cl for q in cl if p < q for a in cl[p] for b in cl[q])))
+        res["copies_in_different_surroundings"] = apart
+        res["note"] = "Copies of one protein whose interface patterns agree within the tolerance; pass them to --same."
+    else:
+        res["note"] = ("These subunits sit in positions that look alike; the interface pattern cannot tell whether they are the same protein. "
+                       "Give --proteins with a 'description' column (pcjigsaw-extract --proteins-out) to group copies of one protein only.")
+    return res
+
+
+def _transport(a, b, cost):
+    """Optimal transport between two discrete distributions a and b (lists that sum to the same total) for a cost matrix:
+    returns (smallest total cost, plan as {(i, j): mass}).  Exact (successive shortest paths), for the small problems here."""
+    n, m = len(a), len(b); ra = list(a); rb = list(b); flow = {}; pa = [0.0] * n; pb = [0.0] * m; eps = 1e-13; total = 0.0
+    while True:
+        src = [i for i in range(n) if ra[i] > eps]
+        if not src: break
+        INF = float("inf"); da = [INF] * n; db = [INF] * m; prev_a = [None] * n; prev_b = [None] * m; done_a = [False] * n; done_b = [False] * m
+        for i in src: da[i] = 0.0
+        target = None
+        while True:                          # Dijkstra on the residual network with reduced costs
+            best = INF; node = None
+            for i in range(n):
+                if not done_a[i] and da[i] < best: best = da[i]; node = ("a", i)
+            for k in range(m):
+                if not done_b[k] and db[k] < best: best = db[k]; node = ("b", k)
+            if node is None: break
+            if node[0] == "a":
+                i = node[1]; done_a[i] = True
+                for k in range(m):
+                    if done_b[k]: continue
+                    d = da[i] + cost[i][k] + pa[i] - pb[k]
+                    if d < db[k] - 1e-15: db[k] = d; prev_b[k] = i
+            else:
+                k = node[1]; done_b[k] = True
+                if rb[k] > eps: target = k; break
+                for i in range(n):
+                    if done_a[i] or flow.get((i, k), 0.0) <= eps: continue
+                    d = db[k] - cost[i][k] - pa[i] + pb[k]
+                    if d < da[i] - 1e-15: da[i] = d; prev_a[i] = k
+        if target is None: break
+        dt = db[target]
+        for i in range(n): pa[i] += min(da[i], dt)   # also for the nodes not reached: their reduced costs must stay non-negative
+        for k in range(m): pb[k] += min(db[k], dt)
+        path = []; k = target                # walk back to a source
+        while True:
+            i = prev_b[k]; path.append((i, k, 1))
+            if prev_a[i] is None: break
+            k2 = prev_a[i]; path.append((i, k2, -1)); k = k2
+        amount = min(ra[path[-1][0]], rb[target], *[flow[(i, k)] for i, k, s in path if s < 0] or [float("inf")])
+        for i, k, s in path:
+            flow[(i, k)] = flow.get((i, k), 0.0) + s * amount; total += s * amount * cost[i][k]
+        ra[path[-1][0]] -= amount; rb[target] -= amount
+    return total, {e: v for e, v in flow.items() if v > eps}
+
+
+def _markov_chain(model, lazy=0.6):
+    """The complex as a labelled Markov chain (Chen et al. 2022): from a subunit the walk stays with probability ``lazy`` and
+    otherwise moves to a neighbour, in proportion to the interface scores (equally without scores); a subunit without
+    interfaces stays.  Returns (labels, kernels, stationary distribution).  The label of a subunit: number of interfaces,
+    their summed score (score divided by the mean score of the model), number of subunits that must bind before it and
+    after it, number it competes with, and the number of subunits of the complex."""
+    names = model.names; ix = {x: i for i, x in enumerate(names)}; n = len(names)
+    vals = [model.scores[frozenset(e)] for e in model.interfaces if frozenset(e) in model.scores]; mean = sum(vals) / len(vals) if vals else 1.0
+    w = [dict() for _ in range(n)]
+    for a, b in model.interfaces:
+        s = model.scores.get(frozenset((a, b)), mean) / mean if vals else 1.0
+        w[ix[a]][ix[b]] = s; w[ix[b]][ix[a]] = s
+    lab = [[float(len(w[i])), sum(w[i].values()), 0.0, 0.0, 0.0, float(n)] for i in range(n)]
+    for a, b in model.dependencies: lab[ix[a]][3] += 1; lab[ix[b]][2] += 1
+    for a, b in model.competitions: lab[ix[a]][4] += 1; lab[ix[b]][4] += 1
+    kern = []
+    for i in range(n):
+        tot = sum(w[i].values())
+        kern.append({i: 1.0} if not tot else {i: lazy, **{j: (1 - lazy) * s / tot for j, s in w[i].items()}})
+    deg = [sum(w[i].values()) or 1.0 for i in range(n)]; z = sum(deg)
+    return lab, kern, [d / z for d in deg]
+
+
+def wl_distance(model: Model, other: Model, depth=None, lazy=0.6):
+    """The Weisfeiler-Lehman distance of Chen, Lim, Memoli, Wan and Wang (ICML 2022) between two complexes, each taken as a
+    labelled Markov chain (`_markov_chain`).  The cost between a subunit x of one complex and y of the other starts as the
+    distance between their labels; at each level it becomes the smallest cost of transporting the walk from x onto the walk
+    from y, at the costs of the level before.  The distance of a level is the smallest cost of transporting one stationary
+    distribution onto the other.  It does not decrease with the level; the levels are run until it grows by less than one
+    part in a million or until ``depth`` (default: the two numbers of subunits together, the depth that suffices to decide
+    whether the distance is 0, and at most 40).  Returns the distance, the levels used, the cost matrix and the transport
+    plan of the last level."""
+    l1, k1, m1 = _markov_chain(model, lazy); l2, k2, m2 = _markov_chain(other, lazy); n1, n2 = len(l1), len(l2)
+    full = n1 + n2; depth = min(full, 40) if depth is None else depth
+    C = [[_dist(u, v) for v in l2] for u in l1]; d, plan = _transport(m1, m2, C); level = 0; per_level = [d]
+    s1 = [sorted(k.items()) for k in k1]; s2 = [sorted(k.items()) for k in k2]
+    while level < depth:
+        new = [[0.0] * n2 for _ in range(n1)]
+        for x in range(n1):
+            ax = [p for _, p in s1[x]]; rows = [C[i] for i, _ in s1[x]]
+            for y in range(n2):
+                new[x][y] = _transport(ax, [p for _, p in s2[y]], [[r[j] for j, _ in s2[y]] for r in rows])[0]
+        C = new; d2, plan = _transport(m1, m2, C); level += 1; per_level.append(d2)
+        if d2 - d <= 1e-6 * max(1.0, d2) and level >= 2 and (d2 > 1e-9 or max(max(row) for row in C) <= 1e-12): d = max(d, d2); break   # a zero is followed to the full depth
+        d = max(d, d2)
+    return dict(distance=d, levels=level, enough_levels_to_decide_zero=level >= full or per_level[-1] > 1e-9 or max(max(row) for row in C) <= 1e-12, per_level=per_level, cost=C, plan=plan, stationary=(m1, m2), labels=(l1, l2))
+
+
+def compare_complexes(model: Model, other: Model, depth=None, scale=1.0):
+    """Compares two complexes.
+
+    Always: the Weisfeiler-Lehman distance between them (`wl_distance`), also as a relative distance between 0 and 1 (divided
+    by its largest possible value), and for every subunit the subunit of the other complex with the most alike surroundings.
+    The two complexes need not have the same subunits (two species, two paralogous complexes), and names are not used.
+
+    When the two tables name the same subunits (two models of one complex, for example two sources of evidence), in addition
+    a comparison by name: the interfaces present in only one of them, the subunits whose surroundings change most, how much
+    of the best matching puts a subunit on itself, and, up to 22 subunits, the intermediates whose exact support changes most."""
+    w = wl_distance(model, other, depth); a = list(model.names); b = list(other.names); C = w["cost"]; m1, m2 = w["stationary"]; l1, l2 = w["labels"]
+    zero = [0.0] * 6; largest = sum(p * _dist(u, zero) for p, u in zip(m1, l1)) + sum(p * _dist(u, zero) for p, u in zip(m2, l2))
+    matched = []
+    for i, x in enumerate(a):
+        row = {j: v for (p, j), v in w["plan"].items() if p == i}
+        j = max(row, key=row.get) if row else min(range(len(b)), key=lambda q: C[i][q])
+        matched.append(dict(subunit=x, partner=b[j], difference=C[i][j], share=(row[j] / m1[i] if row else 0.0)))
+    matched.sort(key=lambda r: (r["difference"], r["subunit"]))
+    out = dict(subunits=[len(a), len(b)], interfaces=[len(model.interfaces), len(other.interfaces)], distance=w["distance"], relative_distance=(w["distance"] / largest if largest else 0.0),
+               levels=w["levels"], enough_levels_to_decide_zero=w["enough_levels_to_decide_zero"], matched=matched)
+    common = [x for x in a if x in set(b)]
+    if common:
+        jb = {x: j for j, x in enumerate(b)}; ia = {x: i for i, x in enumerate(a)}
+        e1 = {frozenset(e) for e in model.interfaces}; e2 = {frozenset(e) for e in other.interfaces}
+        byname = dict(shared_subunits=len(common), only_in_this=[x for x in a if x not in jb], only_in_the_other=[x for x in b if x not in ia],
+                      interfaces_in_both=len(e1 & e2), interfaces_only_in_this=sorted(" - ".join(sorted(e)) for e in e1 - e2), interfaces_only_in_the_other=sorted(" - ".join(sorted(e)) for e in e2 - e1),
+                      matched_to_themselves=sum(1 for r in matched if r["subunit"] == r["partner"]),
+                      share_of_the_matching_on_the_same_name=sum(v for (i, j), v in w["plan"].items() if a[i] == b[j]),
+                      change_of_surroundings=sorted((dict(subunit=x, difference=C[ia[x]][jb[x]]) for x in common), key=lambda r: (-r["difference"], r["subunit"])))
+        if set(a) == set(b) and len(a) <= 22:
+            g1 = _Engine(model, scale); g2 = _Engine(other, scale); s1 = g1.all_supports(); s2 = g2.all_supports()
+            def table(g, s): return {frozenset(g.names(m)): (v[1] if v[1] is not None else v[0]) for m, v in s.items()}
+            t1, t2 = table(g1, s1), table(g2, s2); keys = set(t1) | set(t2)
+            rows = sorted((dict(subunits=sorted(k), support_here=t1.get(k, 0.0), support_in_the_other=t2.get(k, 0.0)) for k in keys),
+                          key=lambda r: (-abs(r["support_here"] - r["support_in_the_other"]), len(r["subunits"]), r["subunits"]))
+            byname["intermediates"] = dict(possible_in_both=len(set(t1) & set(t2)), possible_only_here=len(set(t1) - set(t2)), possible_only_in_the_other=len(set(t2) - set(t1)),
+                                           largest_changes_of_support=rows[:6])
+        out["by_name"] = byname
+    return out
+
+
 # ----------------------------------------------------------------------------- symmetry
 def _interface_classes(model, types, classes=None, tolerance=0.15):
     """A label for every interface.  Two interfaces can be exchanged by a symmetry only if they have the same label: the label
@@ -753,6 +998,16 @@ def symmetry(model: Model, same=(), interface_classes=None, tolerance=0.15, subc
     out = dict(identical_subunits=[sorted(g) for g in same], equivalent_subunits=[o for o in orbits if len(o) > 1], symmetries=len(auts),
                assembly_trees=trees, trees_up_to_symmetry=classes_of_trees, reduction=(trees / classes_of_trees if classes_of_trees else None),
                interface_classes=len(set(ecl.values())))
+    spread = {}
+    for (x, y) in model.interfaces:
+        e = frozenset((x, y))
+        if e in model.scores: spread.setdefault(ecl[e], []).append((model.scores[e], f"{x} - {y}"))
+    worst = max(((max(v)[0] - min(v)[0]) / max(v)[0], min(v), max(v)) for v in spread.values() if len(v) > 1) if any(len(v) > 1 for v in spread.values()) else None
+    if worst:                                # how far the copies are from exact symmetry: scores of interfaces that are treated as the same
+        out["departure_from_symmetry"] = dict(largest_relative_difference_of_scores=worst[0], interfaces=[worst[1][1], worst[2][1]], scores=[worst[1][0], worst[2][0]])
+        wd = _wl_description(model)
+        out["departure_from_symmetry"]["largest_difference_of_descriptions"] = max(
+            (_dist(wd[p], wd[q]) / (0.5 * (_dist(wd[p], [0.0] * len(wd[p])) + _dist(wd[q], [0.0] * len(wd[q]))) or 1.0) for o in orbits for i, p in enumerate(o) for q in o[i + 1:]), default=0.0)
     if len(auts) <= 12:
         out["symmetry_list"] = [", ".join(f"{names[i]}\u2192{names[g[i]]}" for i in range(n) if g[i] != i) or "identity" for g in auts]
     zt = md["Z"].get(full, 0.0) if weighted else 0.0
@@ -1124,7 +1379,44 @@ def report(out, source=""):
             cp = "" if k == 1 else "  (" + ", ".join("+".join(c) for c in r["copies"]) + ")"
             ws = f"; with scores {r['support_one_copy_with_scores']:.3f} and {r['support_any_copy_with_scores']:.3f}" if "support_any_copy_with_scores" in r else ""
             L.append(f"    {nm}: {k} cop{'ies' if k != 1 else 'y'}{cp}: one copy {r['support_one_copy']:.3f}, any copy {r['support_any_copy']:.3f}{ws}")
+        if "departure_from_symmetry" in v:
+            dv = v["departure_from_symmetry"]
+            L.append(f"  the copies are not exactly alike: scores of interfaces treated as the same differ by up to {dv['largest_relative_difference_of_scores']:.1%} "
+                     f"({dv['interfaces'][0]}: {_fmt(dv['scores'][0])}; {dv['interfaces'][1]}: {_fmt(dv['scores'][1])}); descriptions of equivalent subunits by up to {dv['largest_difference_of_descriptions']:.1%}")
         L.append("  These are the symmetries of the declared model; declare interface classes if they exceed those of the structure.")
+    if "suggested_same" in out:
+        v = out["suggested_same"]; known = v["proteins_known"]
+        L.append((f"Copies of one protein with the same interface pattern" if known else "Subunits in positions that look alike") + f" (descriptions within {v['tolerance']:.0%}):")
+        if not v["groups"]: L.append("  none at this tolerance")
+        for r in v["groups"]:
+            nx = r["smallest_difference_to_another_subunit"]
+            L.append(f"  {' + '.join(r['subunits'])}" + (f"  ({r['protein']})" if known else "") + f": differ by at most {r['largest_difference_within']:.1%}"
+                     + (f"; nearest other subunit at {nx:.1%}" if nx is not None else ""))
+        for r in v.get("copies_in_different_surroundings", []):
+            L.append(f"  copies of {r['protein']} in different surroundings: " + " / ".join("+".join(g) for g in r["groups"]) + f"  (they differ by at least {r['smallest_difference_between_groups']:.1%})")
+        if known and v["groups"]: L.append("  to analyse them as copies:  " + " ".join(f'--same "{g}"' for g in v["same_argument"]))
+        L.append("  " + v["note"])
+    if "comparison" in out:
+        v = out["comparison"]
+        L.append(f"Comparison with {v['other']}  ({v['subunits'][0]} and {v['subunits'][1]} subunits, {v['interfaces'][0]} and {v['interfaces'][1]} interfaces):")
+        L.append(f"  Weisfeiler-Lehman distance: {v['distance']:.3f}; relative: {v['relative_distance']:.3f}  (0 = the refinement cannot tell the two interface patterns apart; {v['levels']} levels)")
+        show = v["matched"] if len(v["matched"]) <= 12 else v["matched"][:6] + v["matched"][-6:]
+        L.append("  for each subunit, the subunit of the other complex with the most alike surroundings" + (" (six most and six least alike)" if len(v["matched"]) > 12 else "") + ":")
+        for r in show: L.append(f"    {r['subunit']}  ~  {r['partner']}   difference {r['difference']:.3f}")
+        if "by_name" in v:
+            n = v["by_name"]
+            L.append(f"  The two tables share {n['shared_subunits']} subunit names; compared by name:")
+            L.append(f"    interfaces in both: {n['interfaces_in_both']}; only here: " + ("; ".join(n["interfaces_only_in_this"]) or "none") + "; only in the other: " + ("; ".join(n["interfaces_only_in_the_other"]) or "none"))
+            if n["only_in_this"] or n["only_in_the_other"]:
+                L.append("    subunits only here: " + (", ".join(n["only_in_this"]) or "none") + "; only in the other: " + (", ".join(n["only_in_the_other"]) or "none"))
+            L.append("    surroundings change most for: " + "; ".join(f"{r['subunit']} ({r['difference']:.2f})" for r in n["change_of_surroundings"][:5]))
+            L.append(f"    {n['matched_to_themselves']} of {n['shared_subunits']} subunits have their most alike partner in themselves ({n['share_of_the_matching_on_the_same_name']:.0%} of the matching)")
+            if "intermediates" in n:
+                q = n["intermediates"]
+                L.append(f"    intermediates possible in both: {q['possible_in_both']}; only here: {q['possible_only_here']}; only in the other: {q['possible_only_in_the_other']}. Largest changes of exact support:")
+                for r in q["largest_changes_of_support"]:
+                    L.append(f"      [{' + '.join(r['subunits'])}]: {r['support_here']:.3f} here, {r['support_in_the_other']:.3f} in the other")
+        L.append("  The distance is that of Chen et al. (2022). A distance of 0 means that the refinement cannot tell the two apart, which does not prove them the same.")
     if "assembly_score" in out:
         v = out["assembly_score"]
         L.append(f"Assembly score against {v['of']} observed subcomplex{'es' if v['of'] != 1 else ''}: {v['score']:.3f}  ({v['allowed']} of {v['of']} allowed by the model)")
@@ -1199,6 +1491,17 @@ def main(argv=None):
                     "interface; only interfaces of the same kind are exchanged by a symmetry (default: same subunit types and similar scores)")
     ap.add_argument("--symmetry-tolerance", type=float, default=0.15, metavar="T", help="with --same and --score-column: interfaces between the same "
                     "types of subunit are of one kind when their scores differ by at most this fraction (default 0.15)")
+    ap.add_argument("--suggest-same", action="store_true", help="propose the groups for --same: subunits with the same interface pattern "
+                    "(Weisfeiler-Lehman refinement), with how far each group is from exact equivalence; with --proteins, copies of one protein only")
+    ap.add_argument("--same-tolerance", type=float, default=0.05, metavar="T", help="with --suggest-same: largest relative difference between the "
+                    "descriptions of two subunits of one group (default 0.05)")
+    ap.add_argument("--kind-column", default="description", metavar="COL", help="with --suggest-same: column of --proteins that names the protein of "
+                    "each subunit, so that only copies of one protein are grouped (default: description, as written by pcjigsaw-extract)")
+    ap.add_argument("--compare", metavar="CSV", help="interface table to compare with: the Weisfeiler-Lehman distance between the two interface "
+                    "patterns (the complexes may have other subunits: another species, a paralogous complex), and, when the two tables name "
+                    "the same subunits (two models of one complex), the comparison subunit by subunit and of the exact supports")
+    ap.add_argument("--compare-depth", type=int, default=None, metavar="K", help="with --compare: levels of the Weisfeiler-Lehman distance "
+                    "(default: until it stops growing, at most the two numbers of subunits together and at most 40)")
     ap.add_argument("--observed", action="append", default=[], metavar="A+B+C", help="subcomplex observed in experiments (repeat): gives the assembly score "
                     "of the model, a score for a predicted complex that needs no reference structure")
     ap.add_argument("--candidate", action="append", default=[], metavar="CSV", help="another interface table of the same complex (repeat): the candidates "
@@ -1235,6 +1538,17 @@ def main(argv=None):
                         if x and y: cls[frozenset((x, y))] = r[a.interface_class_column].strip()
             subs = [[x.strip() for x in s.split("+")] for s in list(a.intermediate) + list(a.observed)]
             out["symmetry"] = symmetry(model, [[x.strip() for x in s.split("+")] for s in a.same], cls, a.symmetry_tolerance, subs, a.score_scale)
+        if a.suggest_same:
+            kinds = None
+            if a.proteins:
+                with open(a.proteins, newline="") as fh:
+                    rd = csv.DictReader(fh)
+                    if a.kind_column in (rd.fieldnames or ()): kinds = {(r.get("name") or "").strip(): (r.get(a.kind_column) or "").strip() or None for r in rd}
+                    elif a.kind_column != "description": raise ValueError(f"column {a.kind_column!r} not found in {a.proteins}")
+            out["suggested_same"] = suggest_same(model, a.same_tolerance, kinds=kinds)
+        if a.compare:
+            other = read_model(a.compare, None, tuple(a.columns), a.score_column)
+            out["comparison"] = dict(other=a.compare, **compare_complexes(model, other, a.compare_depth, a.score_scale))
         if a.candidate and not a.observed: raise ValueError("--candidate needs at least one --observed subcomplex")
         if a.observed:
             obs = [[x.strip() for x in s.split("+")] for s in a.observed]

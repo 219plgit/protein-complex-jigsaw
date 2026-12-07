@@ -383,6 +383,22 @@ def sec_tool() -> None:
     check(s, "prism and K3,3: gap of exact log Z and the bound on the error", [0.135, 0.068], [round(lim["prism_and_K33"]["gap_of_exact_logZ"], 3), round(lim["prism_and_K33"]["lower_bound_on_error_of_log_F_on_one_of_them"], 3)])
     check(s, "one WL description never covers two exact values on the complexes of the article (7ARC and six with repeated subunits)", True, all(lim[k]["largest_gap_of_exact_logZ_within_a_description"] < 1e-9 for k in ("7ARC", "hb", "ring7", "stack3", "stack5", "stack7", "a7b7")))
     check(s, "7ARC: subcomplexes of more than one subunit and distinct WL descriptions", [30830, 30827], [lim["7ARC"]["subcomplexes"], lim["7ARC"]["distinct_descriptions"]])
+    # proposing the copies and the distance between two complexes (Supplementary Section S12)
+    from pcjigsaw.analyse import suggest_same, compare_complexes, symmetry as _sym
+    hbm = read_model(os.path.join(ex, "haemoglobin_2qsp_interfaces.csv"), score_column="atom_pairs")
+    sg = suggest_same(hbm, kinds={"A": "alpha", "C": "alpha", "B": "beta", "D": "beta"}); dp = _sym(hbm, [["A", "C"], ["B", "D"]])["departure_from_symmetry"]
+    check(s, "haemoglobin: proposed copies; largest difference within the groups", [["A+C", "B+D"], 0.025, 0.012], [sg["same_argument"]] + [round(r["largest_difference_within"], 3) for r in sg["groups"]])
+    check(s, "haemoglobin: departure from exact symmetry (scores, descriptions)", [0.124, 0.025], [round(dp["largest_relative_difference_of_scores"], 3), round(dp["largest_difference_of_descriptions"], 3)])
+    wd = json.load(open(os.path.join(res, "wl_distance", "wl_distance_checks.json")))
+    check(s, "WL distance: 0 for renamed copies and for the prism against K3,3", 0.0, max(list(wd["renamed_copy"].values()) + [wd["prism_against_K33"]]))
+    r7 = {r["interfaces_removed"]: r for r in wd["7ARC_with_interfaces_removed"]}
+    check(s, "WL distance (relative) on 7ARC with 1, 8, 32 of 46 interfaces removed", [0.012, 0.063, 0.19], [round(r7[1]["mean"], 3), round(r7[8]["mean"], 3), round(r7[32]["mean"], 2)])
+    check(s, "7ARC, subunits nearest to themselves with 1, 2, 4 interfaces removed", [0.98, 0.94, 0.77], [round(r7[k]["subunits_nearest_to_themselves"], 2) for k in (1, 2, 4)])
+    e3 = wd["eIF3_literature_against_AlphaFold3"]
+    pt = [r for r in e3["intermediates"]["largest_changes_of_support"] if r["subunits"] == ["Prt1", "Tif32"]][0]
+    check(s, "eIF3: support of the Prt1-Tif32 dimer, literature network and AlphaFold 3 network", [0.36, 0.17], [round(pt["support_here"], 2), round(pt["support_in_the_other"], 2)])
+    check(s, "eIF3 literature against AlphaFold 3: relative distance; interfaces in both, only in AlphaFold 3; intermediates in both, only AlphaFold 3", [0.164, 4, 3, 9, 11],
+          [round(e3["relative_distance"], 3), e3["interfaces_in_both"], len(e3["interfaces_only_in_AlphaFold3"]), e3["intermediates"]["possible_in_both"], e3["intermediates"]["possible_only_in_the_other"]])
     ps = json.load(open(os.path.join(res, "composition", "pilot_sensitivity.json")))
     hold = {(p, r["intermediate"]): r["same_side_up_to_gamma"] for p, c in ps.items() for r in c["intermediates"]}
     check(s, "pilot: firm cases hold up to gamma 0.5-0.6", [0.6, 0.6, 0.6, 0.5], [hold[k] for k in (("2AZE", "AB"), ("2QSP", "AB"), ("2QSP", "CD"), ("2E9X", "BD"))])

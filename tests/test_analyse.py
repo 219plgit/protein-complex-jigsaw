@@ -475,3 +475,55 @@ def test_symmetry_of_haemoglobin_and_of_rings(capsys):
     assert "[A + B]: 2 copies  (A+B, C+D): one copy 0.200, any copy 0.333; with scores 0.254 and 0.399" in out
     assert main(args[:5] + ["--interface-class-column", "interface_kind", "--json"]) == 0; js = json.loads(capsys.readouterr().out); assert js["symmetry"]["symmetries"] == 2
     assert main([f, "--interface-class-column", "interface_kind"]) == 2; capsys.readouterr()
+
+
+def test_suggest_same_groups_copies_of_one_protein_and_reports_the_departure_from_symmetry(capsys):
+    from pcjigsaw.analyse import suggest_same, symmetry
+    hb = read_model(os.path.join(EX, "haemoglobin_2qsp_interfaces.csv"), score_column="atom_pairs")
+    kinds = {"A": "alpha", "C": "alpha", "B": "beta", "D": "beta"}
+    v = suggest_same(hb, kinds=kinds)
+    assert v["same_argument"] == ["A+C", "B+D"] and all(0 < r["largest_difference_within"] < 0.05 for r in v["groups"])
+    # the pattern alone cannot tell alpha from beta: without the proteins all four are one group
+    assert suggest_same(hb)["same_argument"] == ["A+B+C+D"] and not suggest_same(hb)["proteins_known"]
+    # copies of one protein in different surroundings are not grouped: a chain a-b-c-d where a and c are the same protein
+    ch = Model(list("abcd"), [("a", "b"), ("b", "c"), ("c", "d")]); w = suggest_same(ch, kinds={"a": "p", "c": "p", "b": "q", "d": "r"})
+    assert w["groups"] == [] and w["copies_in_different_surroundings"][0]["groups"] == [["a"], ["c"]]
+    assert suggest_same(ch)["same_argument"] == ["a+d", "b+c"]                       # the two ends and the two middle positions look alike
+    s = symmetry(hb, [["A", "C"], ["B", "D"]])["departure_from_symmetry"]
+    assert abs(s["largest_relative_difference_of_scores"] - (306 - 268) / 306) < 1e-12 and 0 < s["largest_difference_of_descriptions"] < 0.05
+    assert "departure_from_symmetry" not in symmetry(Model(list("abc"), [("a", "b"), ("b", "c"), ("c", "a")]), [["a", "b", "c"]])
+    assert main([os.path.join(EX, "haemoglobin_2qsp_interfaces.csv"), "--proteins", os.path.join(EX, "haemoglobin_2qsp_proteins.csv"), "--score-column", "atom_pairs", "--suggest-same"]) == 0
+    out = capsys.readouterr().out; assert '--same "A+C" --same "B+D"' in out and "haemoglobin alpha" in out
+
+
+def test_transport_is_exact_and_the_wl_distance_behaves_as_a_distance(capsys):
+    from pcjigsaw.analyse import compare_complexes, wl_distance, _transport
+    import itertools
+    rng = random.Random(3)
+    for _ in range(30):                                # equal masses: the optimum is a permutation, found by listing them all
+        n = rng.randint(1, 6); c = [[rng.random() for _ in range(n)] for _ in range(n)]; v, plan = _transport([1 / n] * n, [1 / n] * n, c)
+        assert abs(v - min(sum(c[i][p[i]] for i in range(n)) for p in itertools.permutations(range(n))) / n) < 1e-12 and abs(sum(plan.values()) - 1) < 1e-12
+    v, plan = _transport([0.5, 0.5], [0.25, 0.75], [[0.0, 1.0], [1.0, 0.0]]); assert abs(v - 0.25) < 1e-12 and abs(plan[(0, 1)] - 0.25) < 1e-12
+    af = read_model(os.path.join(EX, "eif3_af3_interactions.csv"), score_column="interface_residues")
+    new = {x: f"s{k}" for k, x in enumerate(reversed(af.names))}
+    copy = Model(list(new.values()), [(new[a], new[b]) for a, b in af.interfaces], scores={frozenset((new[a], new[b])): af.scores[frozenset((a, b))] for a, b in af.interfaces})
+    w = wl_distance(af, copy); assert w["distance"] < 1e-12 and w["enough_levels_to_decide_zero"]          # a renamed copy
+    d = []
+    for k in (1, 2, 3):                                # fewer interfaces: further away
+        keep = af.interfaces[:-k]; d.append(wl_distance(af, Model(list(af.names), keep, scores={frozenset(e): af.scores[frozenset(e)] for e in keep}))["distance"])
+    assert 0 < d[0] < d[1] < d[2]
+    hb = read_model(os.path.join(EX, "haemoglobin_2qsp_interfaces.csv")); lit = read_model(os.path.join(EX, "eif3_interactions.csv"))
+    x, y, z = wl_distance(lit, hb)["distance"], wl_distance(hb, lit)["distance"], wl_distance(hb, af)["distance"]
+    assert abs(x - y) < 1e-9 and wl_distance(lit, af)["distance"] <= x + z + 1e-9                      # symmetric; triangle inequality
+    w = wl_distance(lit, af, depth=8); assert all(q >= p - 1e-12 for p, q in zip(w["per_level"], w["per_level"][1:]))   # does not decrease with the level
+    prism = Model(list("abcdef"), [("a", "b"), ("b", "c"), ("c", "a"), ("d", "e"), ("e", "f"), ("f", "d"), ("a", "d"), ("b", "e"), ("c", "f")])
+    k33 = Model(list("abcdef"), [(p, q) for p in "abc" for q in "def"])
+    assert wl_distance(prism, k33)["distance"] == 0                                                    # the limit of the refinement (Proposition S8)
+    # two models of one complex: compared by name as well
+    r = compare_complexes(lit, read_model(os.path.join(EX, "eif3_af3_interactions.csv"))); b = r["by_name"]
+    assert b["interfaces_in_both"] == 4 and b["interfaces_only_in_this"] == [] and b["interfaces_only_in_the_other"] == ["Nip1 - Prt1", "Prt1 - Tif35", "Tif32 - Tif35"]
+    q = b["intermediates"]; assert (q["possible_in_both"], q["possible_only_here"], q["possible_only_in_the_other"]) == (9, 0, 11)
+    top = q["largest_changes_of_support"][0]; assert top["subunits"] == ["Prt1", "Tif32"] and abs(top["support_here"] - 5 / 14) < 1e-9
+    assert "by_name" not in compare_complexes(lit, hb) and 0 < compare_complexes(lit, hb)["relative_distance"] < 1
+    assert main([os.path.join(EX, "eif3_interactions.csv"), "--compare", os.path.join(EX, "eif3_af3_interactions.csv")]) == 0
+    out = capsys.readouterr().out; assert "Weisfeiler-Lehman distance: 1.768; relative: 0.145" in out and "only in the other: Nip1 - Prt1; Prt1 - Tif35; Tif32 - Tif35" in out

@@ -1,0 +1,195 @@
+{
+ "renamed_copy": {
+  "haemoglobin (2QSP)": 0.0,
+  "eIF3 core, literature": 0.0,
+  "eIF3 core, AlphaFold 3": 0.0,
+  "VAMP2 seating model": 0.0,
+  "7ARC": 0.0
+ },
+ "prism_against_K33": 0.0,
+ "7ARC_with_interfaces_removed": [
+  {
+   "interfaces_removed": 1,
+   "of": 46,
+   "draws": 40,
+   "mean": 0.011500343588369393,
+   "smallest": 0.00605331863937571,
+   "largest": 0.036332425445941646,
+   "subunits_nearest_to_themselves": 0.9765625
+  },
+  {
+   "interfaces_removed": 2,
+   "of": 46,
+   "draws": 40,
+   "mean": 0.020973290045917255,
+   "smallest": 0.013467298429151758,
+   "largest": 0.04005700185935608,
+   "subunits_nearest_to_themselves": 0.940625
+  },
+  {
+   "interfaces_removed": 4,
+   "of": 46,
+   "draws": 40,
+   "mean": 0.036382139045186605,
+   "smallest": 0.026214182255551697,
+   "largest": 0.04910973511396546,
+   "subunits_nearest_to_themselves": 0.7671875
+  },
+  {
+   "interfaces_removed": 8,
+   "of": 46,
+   "draws": 40,
+   "mean": 0.06275765351804277,
+   "smallest": 0.04932092080230401,
+   "largest": 0.08010628897332883,
+   "subunits_nearest_to_themselves": 0.2578125
+  },
+  {
+   "interfaces_removed": 16,
+   "of": 46,
+   "draws": 40,
+   "mean": 0.10059950857881335,
+   "smallest": 0.07699157814901732,
+   "largest": 0.1291345380009298,
+   "subunits_nearest_to_themselves": 0.0828125
+  },
+  {
+   "interfaces_removed": 32,
+   "of": 46,
+   "draws": 40,
+   "mean": 0.19241158256706067,
+   "smallest": 0.1562882359842077,
+   "largest": 0.2114680292464904,
+   "subunits_nearest_to_themselves": 0.0625
+  }
+ ],
+ "between_examples": {
+  "haemoglobin (2QSP)": {
+   "haemoglobin (2QSP)": 0.0,
+   "eIF3 core, literature": 0.179,
+   "eIF3 core, AlphaFold 3": 0.126,
+   "VAMP2 seating model": 0.298,
+   "7ARC": 0.558
+  },
+  "eIF3 core, literature": {
+   "haemoglobin (2QSP)": 0.179,
+   "eIF3 core, literature": 0.0,
+   "eIF3 core, AlphaFold 3": 0.164,
+   "VAMP2 seating model": 0.275,
+   "7ARC": 0.561
+  },
+  "eIF3 core, AlphaFold 3": {
+   "haemoglobin (2QSP)": 0.126,
+   "eIF3 core, literature": 0.164,
+   "eIF3 core, AlphaFold 3": 0.0,
+   "VAMP2 seating model": 0.209,
+   "7ARC": 0.497
+  },
+  "VAMP2 seating model": {
+   "haemoglobin (2QSP)": 0.298,
+   "eIF3 core, literature": 0.275,
+   "eIF3 core, AlphaFold 3": 0.209,
+   "VAMP2 seating model": 0.0,
+   "7ARC": 0.351
+  },
+  "7ARC": {
+   "haemoglobin (2QSP)": 0.558,
+   "eIF3 core, literature": 0.561,
+   "eIF3 core, AlphaFold 3": 0.497,
+   "VAMP2 seating model": 0.351,
+   "7ARC": 0.0
+  }
+ },
+ "eIF3_literature_against_AlphaFold3": {
+  "distance": 2.0204120362542892,
+  "relative_distance": 0.16375239029836042,
+  "interfaces_in_both": 4,
+  "interfaces_only_in_AlphaFold3": [
+   "Nip1 - Prt1",
+   "Prt1 - Tif35",
+   "Tif32 - Tif35"
+  ],
+  "intermediates": {
+   "possible_in_both": 9,
+   "possible_only_here": 0,
+   "possible_only_in_the_other": 11,
+   "largest_changes_of_support": [
+    {
+     "subunits": [
+      "Nip1",
+      "Prt1",
+      "Tif32",
+      "Tif35"
+     ],
+     "support_here": 0.0,
+     "support_in_the_other": 0.20830310446863565
+    },
+    {
+     "subunits": [
+      "Prt1",
+      "Tif32",
+      "Tif34"
+     ],
+     "support_here": 0.2857142857142857,
+     "support_in_the_other": 0.08480379184041416
+    },
+    {
+     "subunits": [
+      "Nip1",
+      "Prt1",
+      "Tif32",
+      "Tif34"
+     ],
+     "support_here": 0.35714285714285715,
+     "support_in_the_other": 0.1601115284802732
+    },
+    {
+     "subunits": [
+      "Prt1",
+      "Tif32"
+     ],
+     "support_here": 0.35714285714285715,
+     "support_in_the_other": 0.1669746945725252
+    },
+    {
+     "subunits": [
+      "Nip1",
+      "Prt1"
+     ],
+     "support_here": 0.0,
+     "support_in_the_other": 0.1822357322473116
+    },
+    {
+     "subunits": [
+      "Tif32",
+      "Tif35"
+     ],
+     "support_here": 0.0,
+     "support_in_the_other": 0.1818292710828983
+    }
+   ]
+  },
+  "change_of_surroundings": [
+   {
+    "subunit": "Nip1",
+    "difference": 2.061749875154849
+   },
+   {
+    "subunit": "Tif32",
+    "difference": 2.0447485230585443
+   },
+   {
+    "subunit": "Prt1",
+    "difference": 2.013033843535767
+   },
+   {
+    "subunit": "Tif35",
+    "difference": 1.9748969539553503
+   },
+   {
+    "subunit": "Tif34",
+    "difference": 1.9598681258680597
+   }
+  ]
+ }
+}

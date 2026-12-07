@@ -59,6 +59,8 @@ Intermediate Tif34 + Tif35
 | `--sensitivity` with `--intermediate`, and `--computational "A+B"` or `--evidence-column COL` | (modular assembly, at most 16 subunits) how far the supports, and the order of the first two intermediates, hold when interface scores are uncertain: experimental interfaces within a fraction gamma of their score, computational-only interfaces within a fraction rho |
 | `--observed "A+B"` (repeat), with `--candidate other.csv` (repeat) | (modular assembly) the **assembly score** of the model against subcomplexes observed in experiments: for each one its support, how it compares with the other subcomplexes of its size, and the reason when the model does not allow it. No reference structure is needed. With `--candidate`, several interface tables of the same complex are ranked |
 | `--same "A+C"` (repeat for each kind of identical subunit) | (modular assembly) for complexes with **repeated subunits**: the symmetries of the model, the number of assembly trees **up to symmetry**, and for each class of equivalent subcomplexes the support of one copy and of **any copy**, which is the value an experiment sees when it cannot tell the copies apart. `--interface-class-column` names the kinds of interface |
+| `--suggest-same` (with `--proteins`) | proposes the groups for `--same`: copies of one protein whose interface patterns agree (Weisfeiler-Lehman description), and how far each group is from exact equivalence |
+| `--compare other.csv` | compares two complexes: the **Weisfeiler-Lehman distance** (Chen et al. 2022) between their interface patterns, for complexes that need not have the same subunits (two species, two paralogous complexes); and, for two models of one complex, the interfaces that differ, the subunits whose surroundings change most and the intermediates whose exact support changes most |
 | `--unavailable A` | subunit removed: what can still form, and which subunits can no longer be incorporated |
 | `--remove-each-interface` | recompute with each interface removed in turn |
 | `--score-column COL` | interface score (for example `atom_pairs` or `n_interface_res`) for the join weighting of the manuscript |
@@ -110,7 +112,7 @@ when a documented rule for it is accepted (`pcjigsaw.misassembly`).
 
 ```bash
 python reproduce_all.py     # counts and supports for eIF3, VAMP2/SNARE and the proteasome
-python verify_paper.py      # 123 numerical checks
+python verify_paper.py      # 130 numerical checks
 python -m pytest -q
 ```
 

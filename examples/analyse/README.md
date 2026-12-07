@@ -108,6 +108,7 @@ Symmetry: 2 symmetries of the model (the identity included), equivalent subunits
     [A + C]: 1 copy: one copy 0.200, any copy 0.200; with scores 0.131 and 0.131
     [A + D]: 2 copies  (B+C, A+D): one copy 0.200, any copy 0.333; with scores 0.223 and 0.358
     [B + D]: 1 copy: one copy 0.200, any copy 0.200; with scores 0.140 and 0.140
+  the copies are not exactly alike: scores of interfaces treated as the same differ by up to 12.4% (B - C: 268; A - D: 306); descriptions of equivalent subunits by up to 2.5%
 ```
 
 Haemoglobin (PDB 2QSP) has two alpha chains (A, C) and two beta chains (B, D). One copy at a time and with equal weights, the
@@ -122,7 +123,91 @@ Two interfaces are of the same kind when they join the same types of subunit and
 kinds, every alpha-beta interface of haemoglobin counts as the same, and the model has four symmetries where the structure has
 two: the symmetries are those of the declared model, so declare the kinds of interface when they matter.
 
+The line "the copies are not exactly alike" says how far the declared copies are from exact symmetry: here the two
+alpha1-beta2 interfaces differ by 12.4% in size, within the tolerance of 15%, so they are treated as the same.
+
+### Proposing the copies: `--suggest-same`
+
+```
+pcjigsaw-analyse examples/analyse/haemoglobin_2qsp_interfaces.csv --proteins examples/analyse/haemoglobin_2qsp_proteins.csv \
+    --score-column atom_pairs --suggest-same
+```
+
+```
+Copies of one protein with the same interface pattern (descriptions within 5%):
+  A + C  (haemoglobin alpha): differ by at most 2.5%; nearest other subunit at 0.5%
+  B + D  (haemoglobin beta): differ by at most 1.2%; nearest other subunit at 0.5%
+  to analyse them as copies:  --same "A+C" --same "B+D"
+```
+
+Every subunit is described by numbers computed from the model alone: its interfaces and their scores, its binding dependencies
+and competitions, and, in three rounds, the same numbers of its neighbours (Weisfeiler-Lehman refinement in its continuous
+form). Two subunits whose descriptions differ by at most `--same-tolerance` (default 0.05) are grouped. The interface pattern
+cannot tell whether two subunits are the same protein: in haemoglobin an alpha chain is closer to a beta chain (0.5%) than to
+the other alpha chain (2.5%). The command therefore groups copies of one protein only when `--proteins` names the protein of
+each subunit (column `description`, as written by `pcjigsaw-extract --proteins-out`; another column with `--kind-column`).
+Copies of one protein that sit in different surroundings are listed separately, since no symmetry exchanges them. Without
+`--proteins`, the groups are positions that look alike, to be confirmed from the sequences.
+
 The number of pathways falls by at most the number of symmetries (a ring of seven identical subunits: 462 assembly trees, 34 up
 to symmetry). The larger change is in the supports: in a ring of seven alpha subunits on a ring of seven beta, a named
 alpha-alpha dimer has support 0.12 and some alpha-alpha dimer 0.67 (`research/pcj_gfn/symmetry/`). `--intermediate` and
 `--observed` subcomplexes are reported with their classes. In Python: `from pcjigsaw.analyse import symmetry`.
+
+## Comparing two complexes: `--compare`
+
+`--compare other.csv` answers two questions with one option.
+
+**Two complexes with different subunits** (the same complex in two species, two paralogous complexes): how alike are their
+interface patterns?
+
+```
+pcjigsaw-analyse examples/analyse/eif3_interactions.csv --compare examples/analyse/haemoglobin_2qsp_interfaces.csv
+```
+
+```
+Comparison with examples/analyse/haemoglobin_2qsp_interfaces.csv  (5 and 4 subunits, 4 and 6 interfaces):
+  Weisfeiler-Lehman distance: 2.049; relative: 0.179  (0 = the refinement cannot tell the two interface patterns apart; 2 levels)
+  for each subunit, the subunit of the other complex with the most alike surroundings:
+    Prt1  ~  B   difference 1.833
+    ...
+```
+
+The distance is the Weisfeiler-Lehman distance of Chen, Lim, Memoli, Wan and Wang (ICML 2022). Each complex is taken as a
+labelled Markov chain: from a subunit, a walk stays with probability 0.6 and otherwise moves to a neighbour, in proportion to
+the interface scores. A subunit is labelled by its number of interfaces, their summed score, its binding dependencies and
+competitions, and the number of subunits of the complex. The cost between a subunit of one complex and a subunit of the other
+starts as the distance between their labels; at each level it becomes the smallest cost of transporting the walk from the one
+onto the walk from the other, at the costs of the level before. The distance of a level is the smallest cost of transporting
+one stationary distribution onto the other; it does not decrease with the level, and the levels are run until it stops growing
+(`--compare-depth` sets a limit). The transport problems are solved exactly. The relative distance divides by the largest
+possible value, so that it lies between 0 and 1. Names are not used.
+
+**Two models of one complex** (two sources of evidence): when the two tables name the same subunits, the command adds the
+comparison by name.
+
+```
+pcjigsaw-analyse examples/analyse/eif3_interactions.csv --compare examples/analyse/eif3_af3_interactions.csv
+```
+
+```
+Comparison with examples/analyse/eif3_af3_interactions.csv  (5 and 5 subunits, 4 and 7 interfaces):
+  Weisfeiler-Lehman distance: 1.768; relative: 0.145  (0 = the refinement cannot tell the two interface patterns apart; 2 levels)
+  ...
+  The two tables share 5 subunit names; compared by name:
+    interfaces in both: 4; only here: none; only in the other: Nip1 - Prt1; Prt1 - Tif35; Tif32 - Tif35
+    surroundings change most for: Tif35 (2.04); Nip1 (1.81); Tif32 (1.75); Prt1 (1.75); Tif34 (1.53)
+    intermediates possible in both: 9; only here: 0; only in the other: 11. Largest changes of exact support:
+      [Prt1 + Tif32]: 0.357 here, 0.140 in the other
+      [Nip1 + Prt1]: 0.000 here, 0.211 in the other
+      ...
+```
+
+The three interfaces that AlphaFold 3 adds to the literature network make eleven further intermediates possible and lower the
+support of the Prt1-Tif32 dimer from 0.36 to 0.14. The comparison of the exact supports is made for up to 22 subunits.
+
+`research/pcj_gfn/wl_distance/` checks the distance: it is 0 for a copy with renamed and reordered subunits; on 7ARC the
+relative distance grows with the number of interfaces removed (0.012 for one of 46, 0.063 for eight, 0.19 for 32), and with
+one or two interfaces removed 98% and 94% of the subunits still find themselves as their most alike partner. A distance of 0
+means that Weisfeiler-Lehman refinement cannot tell the two patterns apart (a prism and the network K3,3 are such a pair); the
+comparison by name and the exact supports then decide.
