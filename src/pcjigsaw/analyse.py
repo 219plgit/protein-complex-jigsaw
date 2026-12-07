@@ -1,7 +1,7 @@
 """Exact analysis of a user-supplied complex: ``pcjigsaw-analyse``.
 
 The accepted model is a list of interfaces (pairs of subunits), optional binding
-dependencies (``A>B``: A must be bound before B) and optional competitions
+dependencies (``A>B``: A must be bound before B; ``A|C>B``: at least one of A, C) and optional competitions
 (``A|B``: A and B cannot be in the same complex).  The module counts the allowed
 pathways under the two assembly modes of the manuscript and reports the support
 of named intermediates, the reason when an intermediate is excluded, and the
@@ -43,6 +43,7 @@ class Model:
     competitions: list = field(default_factory=list)   # [(a, b)]
     scores: dict = field(default_factory=dict)         # {frozenset((a, b)): raw score > 0}, e.g. atom pairs
     abundance: dict = field(default_factory=dict)      # {name: abundance > 0}
+    any_dependencies: list = field(default_factory=list)   # [((a, c, ...), after)]: at least one of a, c, ... before `after`
 
     def __post_init__(self):
         seen = set()
@@ -54,6 +55,18 @@ class Model:
                 raise ValueError(f"an interface needs two different subunits: {a!r}")
             seen.add(frozenset((a, b)))
         self.interfaces = sorted(tuple(sorted(e)) for e in seen)
+        # a dependency whose first part is a group of subunits means "at least one of them": kept apart
+        sets = [d for d in self.dependencies if not isinstance(d[0], str)] + list(self.any_dependencies)
+        self.dependencies = [tuple(d) for d in self.dependencies if isinstance(d[0], str)]; self.any_dependencies = []
+        for group, after in sets:
+            group = tuple(sorted(set(group)))
+            for x in group + (after,):
+                if x not in self.names:
+                    raise ValueError(f"dependency names an unknown subunit: {x!r}")
+            if not group or after in group:
+                raise ValueError(f"a dependency on any of several subunits needs other subunits than {after!r}")
+            if len(group) == 1: self.dependencies.append((group[0], after))
+            elif (group, after) not in self.any_dependencies: self.any_dependencies.append((group, after))
         for kind, pairs in (("dependency", self.dependencies), ("competition", self.competitions)):
             for a, b in pairs:
                 for x in (a, b):
@@ -62,9 +75,13 @@ class Model:
         if len(set(self.names)) != len(self.names):
             raise ValueError("subunit names must be unique")
 
+    def rules(self):
+        """All binding dependencies, those on one subunit and those on any of several, in the form the constructor reads."""
+        return list(self.dependencies) + list(self.any_dependencies)
+
     def without_interface(self, a, b):
         e = tuple(sorted((a, b)))
-        return Model(list(self.names), [x for x in self.interfaces if x != e], list(self.dependencies),
+        return Model(list(self.names), [x for x in self.interfaces if x != e], self.rules(),
                      list(self.competitions), dict(self.scores), dict(self.abundance))
 
     def without_subunits(self, gone):
@@ -75,9 +92,12 @@ class Model:
             for before, after in self.dependencies:
                 if before in gone | blocked and after not in gone | blocked:
                     blocked.add(after); changed = True
+            for group, after in self.any_dependencies:        # blocked when every one of the group is missing
+                if all(x in gone | blocked for x in group) and after not in gone | blocked:
+                    blocked.add(after); changed = True
         out = gone | blocked; keep = [n for n in self.names if n not in out]
         m = Model(keep, [e for e in self.interfaces if not set(e) & out],
-                  [d for d in self.dependencies if not set(d) & out],
+                  [d for d in self.dependencies if not set(d) & out] + [(tuple(x for x in g if x not in out), b) for g, b in self.any_dependencies if b not in out],
                   [c for c in self.competitions if not set(c) & out],
                   {k: v for k, v in self.scores.items() if not set(k) & out},
                   {k: v for k, v in self.abundance.items() if k not in out})
@@ -90,6 +110,26 @@ def _pairs(items, sep, what):
         if sep not in it:
             raise ValueError(f"{what} must be written A{sep}B, got {it!r}")
         a, b = (x.strip() for x in it.split(sep, 1)); out.append((a, b))
+    return out
+
+
+def _dependencies(items):
+    """``A>B``: A before B.  ``A|C>B``: at least one of A, C before B (for copies of one protein, or alternative partners)."""
+    out = []
+    for before, after in _pairs(items, ">", "a dependency"):
+        group = [x.strip() for x in before.split("|") if x.strip()]
+        if not group: raise ValueError(f"a dependency must be written A>B or A|C>B, got {before!r}>{after!r}")
+        out.append((group[0], after) if len(group) == 1 else (tuple(group), after))
+    return out
+
+
+def _competitions(items):
+    """``A|B``: A and B are never in the same complex.  ``A|B|C``: at most one of them (every pair competes)."""
+    out = []
+    for it in items or ():
+        group = [x.strip() for x in it.split("|") if x.strip()]
+        if len(group) < 2: raise ValueError(f"a competition must be written A|B (or A|B|C), got {it!r}")
+        out += [(group[i], group[j]) for i in range(len(group)) for j in range(i + 1, len(group))]
     return out
 
 
@@ -140,6 +180,9 @@ class _Engine:
         self.req = [0] * n
         for before, after in model.dependencies:
             self.req[self.idx[after]] |= 1 << self.idx[before]
+        self.anyreq = [[] for _ in range(n)]         # for each subunit, groups of which at least one member must be present
+        for group, after in model.any_dependencies:
+            self.anyreq[self.idx[after]].append(sum(1 << self.idx[x] for x in group))
         self.comp = [0] * n
         for a, b in model.competitions:
             i, j = self.idx[a], self.idx[b]; self.comp[i] |= 1 << j; self.comp[j] |= 1 << i
@@ -166,7 +209,7 @@ class _Engine:
         c = object.__new__(_Engine); k = len(units); c.m = self.m; c.n = k; c.full = (1 << k) - 1; c.scale = self.scale
         c.w = self.w; c.weighted = self.weighted; c._mod = None; c.idx = {}
         c.unit_names = [" + ".join(self.names(u)) for u in units]
-        c.nb = [0] * k; c.req = [0] * k; c.comp = [0] * k; c.CNT = [[0] * k for _ in range(k)]; c.Wm = [[0.0] * k for _ in range(k)]
+        c.nb = [0] * k; c.req = [0] * k; c.comp = [0] * k; c.anyreq = [[] for _ in range(k)]; c.CNT = [[0] * k for _ in range(k)]; c.Wm = [[0.0] * k for _ in range(k)]
         of = {}
         for a, u in enumerate(units):
             x = u
@@ -188,6 +231,11 @@ class _Engine:
             while x:
                 q = x & -x; x -= q; j = q.bit_length() - 1
                 if of[i] != of[j]: c.comp[of[i]] |= 1 << of[j]
+            for g in self.anyreq[i]:               # met inside the unit when one of the group belongs to it
+                us = {of[j] for j in range(self.n) if g >> j & 1}
+                if of[i] not in us:
+                    gm = sum(1 << u for u in us)
+                    if gm not in c.anyreq[of[i]]: c.anyreq[of[i]].append(gm)
         return c
 
     def mask(self, names):
@@ -235,6 +283,9 @@ class _Engine:
             if miss:
                 return (f"{self.m.names[i]} is present without {' and '.join(self.names(miss))}, "
                         f"which must be bound before it")
+            for g in self.anyreq[i]:
+                if not g & m:
+                    return f"{self.m.names[i]} is present without any of {', '.join(self.names(g))}, one of which must be bound before it"
         if not self.connected(m):
             parts = [" + ".join(self.names(c)) for c in self.components(m)]
             return "no interface connects " + " to ".join(f"[{p}]" for p in parts)
@@ -242,7 +293,7 @@ class _Engine:
 
     # ---- nucleated assembly ----------------------------------------------------------
     def nucleated(self, nucleus):
-        s0 = 1 << self.idx[nucleus]; n = self.n; full = self.full; nb, req, comp = self.nb, self.req, self.comp
+        s0 = 1 << self.idx[nucleus]; n = self.n; full = self.full; nb, req, comp, anyreq = self.nb, self.req, self.comp, self.anyreq
         # states reachable from the nucleus, by size
         layers = [{s0}]; nxt = {}
         while layers[-1]:
@@ -252,7 +303,7 @@ class _Engine:
                 free = full & ~s
                 while free:
                     q = free & -free; free -= q; u = q.bit_length() - 1
-                    if nb[u] & s and not req[u] & ~s and not comp[u] & s:
+                    if nb[u] & s and not req[u] & ~s and not comp[u] & s and all(g & s for g in anyreq[u]):
                         moves.append(s | q)
                 nxt[s] = moves; new.update(moves)
             layers.append(new)
@@ -290,7 +341,7 @@ class _Engine:
     # ---- modular assembly ------------------------------------------------------------
     def modular(self):
         if self._mod is not None: return self._mod
-        n = self.n; N = 1 << n; nb, req, comp = self.nb, self.req, self.comp
+        n = self.n; N = 1 << n; nb, req, comp, anyreq = self.nb, self.req, self.comp, self.anyreq; sets = any(anyreq)
         if n > 22:
             raise ValueError(f"{n} subunits: the exact modular calculation in this command is limited to 22")
         valid = bytearray(N); EC = [0] * N; EW = [0.0] * N; weighted = self.weighted; W = self.Wm; C = self.CNT
@@ -316,6 +367,7 @@ class _Engine:
             while x:
                 q = x & -x; x -= q; u = q.bit_length() - 1
                 if req[u] & ~m or comp[u] & m: ok = False; break
+                if sets and not all(g & m for g in anyreq[u]): ok = False; break
             valid[m] = ok
         order = sorted((m for m in range(1, N) if valid[m]), key=lambda m: bin(m).count("1"))
         F = {}; Z = {}; Hn = {}; scale = self.scale
@@ -474,6 +526,7 @@ def _why_nucleated(eng, nuc, nucleus, ev):
             i = eng.idx[u]
             if not eng.nb[i] & best: why.append(f"{u} has no interface with it")
             elif eng.req[i] & ~best: why.append(f"{u} needs {' and '.join(eng.names(eng.req[i] & ~best))} first")
+            elif not all(g & best for g in eng.anyreq[i]): why.append(f"{u} needs one of {', '.join(eng.names(next(g for g in eng.anyreq[i] if not g & best)))} first")
             elif eng.comp[i] & best: why.append(f"{u} competes with {' and '.join(eng.names(eng.comp[i] & best))}")
         return f"it cannot be reached one subunit at a time: after [{' + '.join(eng.names(best))}], " + "; ".join(why)
     if not nuc["down"][ev]:
@@ -522,7 +575,7 @@ def analyse(model: Model, nucleus=None, intermediates=(), remove_each_interface=
     if nucleus is not None and nucleus not in model.names: raise ValueError(f"unknown nucleus: {nucleus!r}")
     eng = _Engine(model, scale); n = eng.n; loops = eng.loops()
     out = dict(summary=dict(subunits=n, interfaces=len(model.interfaces), independent_loops=loops,
-                            binding_dependencies=len(model.dependencies), competitions=len(model.competitions)))
+                            binding_dependencies=len(model.dependencies) + len(model.any_dependencies), competitions=len(model.competitions)))
     problem = _complex_problem(eng)
     if problem: out["summary"]["complete_complex"] = "cannot form: " + problem
     nuc = None
@@ -656,6 +709,9 @@ def _wl_description(model, rounds=3):
         w[ix[a]][ix[b]] = s; w[ix[b]][ix[a]] = s
     h = [[float(len(w[i])), sum(w[i].values()), 0.0, 0.0, 0.0] for i in range(n)]
     for a, b in model.dependencies: h[ix[a]][3] += 1; h[ix[b]][2] += 1
+    for g, b in model.any_dependencies:
+        h[ix[b]][2] += 1
+        for a in g: h[ix[a]][3] += 1 / len(g)
     for a, b in model.competitions: h[ix[a]][4] += 1; h[ix[b]][4] += 1
     desc = [list(v) for v in h]
     for _ in range(rounds):
@@ -808,6 +864,9 @@ def _markov_chain(model, lazy=0.6):
         w[ix[a]][ix[b]] = s; w[ix[b]][ix[a]] = s
     lab = [[float(len(w[i])), sum(w[i].values()), 0.0, 0.0, 0.0, float(n)] for i in range(n)]
     for a, b in model.dependencies: lab[ix[a]][3] += 1; lab[ix[b]][2] += 1
+    for g, b in model.any_dependencies:
+        lab[ix[b]][2] += 1
+        for a in g: lab[ix[a]][3] += 1 / len(g)
     for a, b in model.competitions: lab[ix[a]][4] += 1; lab[ix[b]][4] += 1
     kern = []
     for i in range(n):
@@ -915,11 +974,13 @@ def _symmetries(model, types, ecl):
     names = model.names; n = len(names); ix = {x: i for i, x in enumerate(names)}
     E = {frozenset((ix[a], ix[b])): ecl[frozenset((a, b))] for a, b in model.interfaces}
     dep = {(ix[a], ix[b]) for a, b in model.dependencies}; com = {frozenset((ix[a], ix[b])) for a, b in model.competitions}
+    anyd = {(frozenset(ix[a] for a in g), ix[b]) for g, b in model.any_dependencies}
     ids = {s: k for k, s in enumerate(sorted({types[x] for x in names}, key=str))}; col = [ids[types[x]] for x in names]
     while True:
         sig = [(col[i], tuple(sorted((str(E[frozenset((i, j))]), col[j]) for j in range(n) if frozenset((i, j)) in E)),
                 tuple(sorted(col[j] for j in range(n) if (i, j) in dep)), tuple(sorted(col[j] for j in range(n) if (j, i) in dep)),
-                tuple(sorted(col[j] for j in range(n) if frozenset((i, j)) in com))) for i in range(n)]
+                tuple(sorted(col[j] for j in range(n) if frozenset((i, j)) in com)),
+                tuple(sorted(tuple(sorted(col[j] for j in g)) for g, b in anyd if b == i)), tuple(sorted((col[b], len(g)) for g, b in anyd if i in g))) for i in range(n)]
         ids = {s: k for k, s in enumerate(sorted(set(sig)))}; new = [ids[s] for s in sig]
         if len(set(new)) == len(set(col)): break
         col = new
@@ -927,7 +988,9 @@ def _symmetries(model, types, ecl):
 
     def ext(perm, used):
         i = len(perm)
-        if i == n: out.append(tuple(perm)); return
+        if i == n:
+            if not anyd or {(frozenset(perm[j] for j in g), perm[b]) for g, b in anyd} == anyd: out.append(tuple(perm))
+            return
         for t in range(n):
             if t in used or col[t] != col[i]: continue
             ok = True
@@ -1024,6 +1087,7 @@ def symmetry(model: Model, same=(), interface_classes=None, tolerance=0.15, subc
         sub = list(sub)
         for x in sub:
             if x not in names: raise ValueError(f"unknown subunit: {x!r}")
+        if frozenset(sub) in seen: continue
         r = row(sub, "asked"); rows.append(r); seen |= {frozenset(c) for c in r["copies"]}
     for a, b in model.interfaces:
         if frozenset((a, b)) in seen: continue
@@ -1206,7 +1270,7 @@ def _bottlenecks(model, eng, md, scale):
     def groups(e, skip=None):
         full = e.full if skip is None else e.full & ~(1 << skip)
         return len(e.components(full)) if full else 1
-    plain = not model.dependencies and not model.competitions
+    plain = not model.dependencies and not model.any_dependencies and not model.competitions
     if plain or n > 14:
         b["indispensable_interfaces"] = [[x, y] for x, y in model.interfaces if groups(_Engine(model.without_interface(x, y), scale)) > 1]
         if not plain: b["note"] = "interfaces were tested for connecting the network only; binding dependencies and competitions were not considered"
@@ -1238,7 +1302,7 @@ def _with_modules(eng, modules, intermediates=()):
     inside = []; trees = 1; logz = 0.0; weighted = eng.weighted
     for m in masks:
         names = eng.names(m); why = eng.invalid_reason(m)
-        sub = Model(names, [e for e in eng.m.interfaces if set(e) <= set(names)], [d for d in eng.m.dependencies if set(d) <= set(names)],
+        sub = Model(names, [e for e in eng.m.interfaces if set(e) <= set(names)], [d for d in eng.m.dependencies if set(d) <= set(names)] + [(tuple(x for x in g if x in names), b) for g, b in eng.m.any_dependencies if b in names and set(g) & set(names)],
                     [c for c in eng.m.competitions if set(c) <= set(names)])
         e2 = _Engine(sub, eng.scale)
         if weighted:                       # same standardised scores as in the complete model
@@ -1471,8 +1535,9 @@ def main(argv=None):
     ap.add_argument("--proteins", help="optional CSV with a 'name' column, to fix the list of subunits")
     ap.add_argument("--columns", nargs=2, default=("protein_a", "protein_b"), metavar=("A", "B"), help="name columns (default: protein_a protein_b)")
     ap.add_argument("--nucleus", help="subunit from which nucleated assembly starts")
-    ap.add_argument("--dependency", action="append", default=[], metavar="A>B", help="binding dependency: A must be bound before B (repeat)")
-    ap.add_argument("--competition", action="append", default=[], metavar="A|B", help="A and B cannot be in the same complex (repeat)")
+    ap.add_argument("--dependency", action="append", default=[], metavar="A>B", help="binding dependency: A must be bound before B (repeat). "
+                    "'A|C>B': at least one of A, C must be bound before B, for copies of one protein or alternative partners")
+    ap.add_argument("--competition", action="append", default=[], metavar="A|B", help="A and B cannot be in the same complex (repeat). 'A|B|C': at most one of them")
     ap.add_argument("--intermediate", action="append", default=[], metavar="A+B+C", help="subcomplex whose support is wanted (repeat)")
     ap.add_argument("--unavailable", action="append", default=[], metavar="A", help="subunit removed (repeat): what can still form")
     ap.add_argument("--module", action="append", default=[], metavar="A+B+C", help="accepted module, built as a block and then treated as one unit (repeat); "
@@ -1513,7 +1578,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
     try:
         model = read_model(a.interactions, a.proteins, tuple(a.columns), a.score_column,
-                           _pairs(a.dependency, ">", "a dependency"), _pairs(a.competition, "|", "a competition"), a.abundance_column)
+                           _dependencies(a.dependency), _competitions(a.competition), a.abundance_column)
         inter = [[x.strip() for x in s.split("+")] for s in a.intermediate]
         mods = [[x.strip() for x in s.split("+")] for s in a.module]
         out = analyse(model, a.nucleus, inter, a.remove_each_interface, a.unavailable, a.score_scale, mods, a.bottlenecks)
@@ -1557,8 +1622,8 @@ def main(argv=None):
                 models = {a.interactions: model}
                 for f in a.candidate:
                     if f in models: raise ValueError(f"the candidate {f} is given twice")
-                    models[f] = read_model(f, a.proteins, tuple(a.columns), a.score_column, _pairs(a.dependency, ">", "a dependency"),
-                                           _pairs(a.competition, "|", "a competition"), a.abundance_column)
+                    models[f] = read_model(f, a.proteins, tuple(a.columns), a.score_column, _dependencies(a.dependency),
+                                           _competitions(a.competition), a.abundance_column)
                 out["candidates"] = rank_candidates(models, obs, a.score_scale)
     except (ValueError, OSError) as e:
         print(f"pcjigsaw-analyse: {e}", file=sys.stderr); return 2

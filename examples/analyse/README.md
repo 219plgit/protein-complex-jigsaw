@@ -126,6 +126,36 @@ two: the symmetries are those of the declared model, so declare the kinds of int
 The line "the copies are not exactly alike" says how far the declared copies are from exact symmetry: here the two
 alpha1-beta2 interfaces differ by 12.4% in size, within the tolerance of 15%, so they are treated as the same.
 
+### Rules on any copy: `--dependency "A|C>B"`
+
+With copies, a binding rule is usually about the protein and not about one particular copy: "a beta chain binds where an alpha
+chain is already present", whichever alpha chain it is. A dependency can name a group, of which at least one member must be
+bound first:
+
+```
+pcjigsaw-analyse examples/analyse/haemoglobin_2qsp_interfaces.csv --same A+C --same B+D --interface-class-column interface_kind \
+    --dependency "A|C>B" --dependency "A|C>D" --intermediate B+D
+```
+
+```
+Accepted model: 4 subunits, 6 interfaces, 3 independent loops, 2 binding dependencies, 0 competitions
+Modular assembly: 12 assembly trees; 14 allowed subcomplexes
+Intermediate B + D
+  modular: on 0 of 12 (support 0.000)
+    excluded because B is present without any of A, C, one of which must be bound before it
+Symmetry: 2 symmetries of the model (the identity included), equivalent subunits: A = C; B = D
+  assembly trees: 12; up to symmetry: 7  (reduction 1.71-fold)
+```
+
+The rule is an illustration of the notation, not a statement about haemoglobin. It removes the three trees that pass through
+the beta-beta dimer and keeps both symmetries. Written for one named copy (`--dependency "A>B" --dependency "A>D"`), the same
+idea would leave 6 trees and no symmetry, because it forbids the pathways that start from the other alpha chain. The group is
+a set of subunits with a condition, that is, a hyperedge of the model; interfaces remain pairs. In the same way
+`--competition "A|B|C"` states that at most one of several subunits can be in a complex. Rules on groups are read by every
+analysis of the command (supports, reasons for exclusion, removed subunits, modules, bottlenecks, sensitivity, symmetry) and
+are checked against an explicit listing of every pathway on several hundred random models (`tests/test_set_rules.py`). The
+browser view and the teaching material read their own model files and use dependencies on single subunits.
+
 ### Proposing the copies: `--suggest-same`
 
 ```

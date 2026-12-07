@@ -51,8 +51,8 @@ Intermediate Tif34 + Tif35
 | Option | Meaning |
 |---|---|
 | `--nucleus A` | subunit from which nucleated assembly starts |
-| `--dependency "A>B"` | binding dependency: A must be bound before B (repeat as needed) |
-| `--competition "A\|B"` | A and B cannot be in the same complex |
+| `--dependency "A>B"` | binding dependency: A must be bound before B (repeat as needed). `"A\|C>B"`: **at least one of** A, C must be bound before B, for copies of one protein or alternative partners |
+| `--competition "A\|B"` | A and B cannot be in the same complex. `"A\|B\|C"`: at most one of them |
 | `--intermediate "A+B+C"` | subcomplex whose support is wanted; an excluded one comes with the reason |
 | `--module "A+B+C"` | (modular assembly, repeatable) a module known to assemble first: each module is built on its own and then joins as one unit; the report gives the share of all assembly trees that respect the modules, the last join and the first pairs of units |
 | `--bottlenecks` | (modular assembly) three kinds of bottleneck: interfaces and subunits that every pathway needs; the best-supported subcomplex of each size and any obligatory intermediate; the last join |
@@ -112,7 +112,7 @@ when a documented rule for it is accepted (`pcjigsaw.misassembly`).
 
 ```bash
 python reproduce_all.py     # counts and supports for eIF3, VAMP2/SNARE and the proteasome
-python verify_paper.py      # 130 numerical checks
+python verify_paper.py      # 131 numerical checks
 python -m pytest -q
 ```
 

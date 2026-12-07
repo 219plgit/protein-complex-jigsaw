@@ -23,7 +23,7 @@ To analyse a complex of your own, see `README.md` (`pcjigsaw-analyse`).
 ## Quick check (about two minutes)
 
     python reproduce_all.py
-    python verify_paper.py                                 # 130 numerical checks
+    python verify_paper.py                                 # 131 numerical checks
     python -m pytest -q                                    # includes the trained join-proposing GFlowNet against the exact log Z of 7ARC
     cd research/pcj_gfn
     python exact_7arc.py ../results/7arc_contacts_annotated.csv        # 30,846 subcomplexes, 1.2e13 trees, log Z = 30.9458

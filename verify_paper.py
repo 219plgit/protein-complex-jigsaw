@@ -385,6 +385,12 @@ def sec_tool() -> None:
     check(s, "7ARC: subcomplexes of more than one subunit and distinct WL descriptions", [30830, 30827], [lim["7ARC"]["subcomplexes"], lim["7ARC"]["distinct_descriptions"]])
     # proposing the copies and the distance between two complexes (Supplementary Section S12)
     from pcjigsaw.analyse import suggest_same, compare_complexes, symmetry as _sym
+    hset = read_model(os.path.join(ex, "haemoglobin_2qsp_interfaces.csv"), dependencies=[(("A", "C"), "B"), (("A", "C"), "D")])
+    hone = read_model(os.path.join(ex, "haemoglobin_2qsp_interfaces.csv"), dependencies=[("A", "B"), ("A", "D")])
+    kinds = {frozenset(e): k for e, k in zip([("A", "B"), ("A", "C"), ("A", "D"), ("B", "C"), ("B", "D"), ("C", "D")], ["a1b1", "aa", "a1b2", "a1b2", "bb", "a1b1"])}
+    vs, vo = _sym(hset, [["A", "C"], ["B", "D"]], kinds), _sym(hone, [["A", "C"], ["B", "D"]], kinds)
+    check(s, "haemoglobin with a rule on any alpha copy, and on one named copy: trees, symmetries, trees up to symmetry", [[12, 2, 7], [6, 1, 6]],
+          [[v["assembly_trees"], v["symmetries"], v["trees_up_to_symmetry"]] for v in (vs, vo)])
     hbm = read_model(os.path.join(ex, "haemoglobin_2qsp_interfaces.csv"), score_column="atom_pairs")
     sg = suggest_same(hbm, kinds={"A": "alpha", "C": "alpha", "B": "beta", "D": "beta"}); dp = _sym(hbm, [["A", "C"], ["B", "D"]])["departure_from_symmetry"]
     check(s, "haemoglobin: proposed copies; largest difference within the groups", [["A+C", "B+D"], 0.025, 0.012], [sg["same_argument"]] + [round(r["largest_difference_within"], 3) for r in sg["groups"]])
