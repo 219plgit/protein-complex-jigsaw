@@ -1,0 +1,4109 @@
+{
+ "1IRU-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "20S proteasome",
+    "residues": 244
+   },
+   "B": {
+    "name": "20S proteasome",
+    "residues": 233
+   },
+   "C": {
+    "name": "20S proteasome",
+    "residues": 250
+   },
+   "D": {
+    "name": "20S proteasome",
+    "residues": 243
+   },
+   "E": {
+    "name": "20S proteasome",
+    "residues": 234
+   },
+   "F": {
+    "name": "20S proteasome",
+    "residues": 238
+   },
+   "G": {
+    "name": "20S proteasome",
+    "residues": 245
+   },
+   "H": {
+    "name": "20S proteasome",
+    "residues": 202
+   },
+   "I": {
+    "name": "20S proteasome",
+    "residues": 220
+   },
+   "J": {
+    "name": "20S proteasome",
+    "residues": 204
+   },
+   "K": {
+    "name": "20S proteasome",
+    "residues": 199
+   },
+   "L": {
+    "name": "20S proteasome",
+    "residues": 201
+   },
+   "M": {
+    "name": "20S proteasome",
+    "residues": 213
+   },
+   "N": {
+    "name": "20S proteasome",
+    "residues": 217
+   },
+   "O": {
+    "name": "20S proteasome",
+    "residues": 244
+   },
+   "P": {
+    "name": "20S proteasome",
+    "residues": 233
+   },
+   "Q": {
+    "name": "20S proteasome",
+    "residues": 250
+   },
+   "R": {
+    "name": "20S proteasome",
+    "residues": 243
+   },
+   "S": {
+    "name": "20S proteasome",
+    "residues": 234
+   },
+   "T": {
+    "name": "20S proteasome",
+    "residues": 238
+   },
+   "U": {
+    "name": "20S proteasome",
+    "residues": 245
+   },
+   "V": {
+    "name": "20S proteasome",
+    "residues": 202
+   },
+   "W": {
+    "name": "20S proteasome",
+    "residues": 220
+   },
+   "X": {
+    "name": "20S proteasome",
+    "residues": 204
+   },
+   "Y": {
+    "name": "20S proteasome",
+    "residues": 199
+   },
+   "Z": {
+    "name": "20S proteasome",
+    "residues": 201
+   },
+   "1": {
+    "name": "20S proteasome",
+    "residues": 213
+   },
+   "2": {
+    "name": "20S proteasome",
+    "residues": 217
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 930,
+    "ra": 38,
+    "rb": 33
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 876,
+    "ra": 32,
+    "rb": 34
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 173,
+    "ra": 10,
+    "rb": 8
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 305,
+    "ra": 14,
+    "rb": 11
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 903,
+    "ra": 36,
+    "rb": 33
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "atom_pairs": 63,
+    "ra": 4,
+    "rb": 7
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 145,
+    "ra": 9,
+    "rb": 9
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 189,
+    "ra": 9,
+    "rb": 11
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 915,
+    "ra": 37,
+    "rb": 31
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 52,
+    "ra": 3,
+    "rb": 5
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "atom_pairs": 64,
+    "ra": 3,
+    "rb": 4
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 18,
+    "ra": 3,
+    "rb": 4
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 209,
+    "ra": 12,
+    "rb": 9
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 249,
+    "ra": 11,
+    "rb": 12
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 899,
+    "ra": 32,
+    "rb": 32
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 221,
+    "ra": 11,
+    "rb": 8
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 149,
+    "ra": 9,
+    "rb": 12
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 686,
+    "ra": 34,
+    "rb": 33
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 312,
+    "ra": 13,
+    "rb": 10
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 191,
+    "ra": 12,
+    "rb": 14
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 1006,
+    "ra": 34,
+    "rb": 33
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 155,
+    "ra": 11,
+    "rb": 8
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 333,
+    "ra": 11,
+    "rb": 13
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 177,
+    "ra": 11,
+    "rb": 12
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 135,
+    "ra": 8,
+    "rb": 7
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 242,
+    "ra": 15,
+    "rb": 17
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 338,
+    "ra": 18,
+    "rb": 21
+   },
+   {
+    "a": "H",
+    "b": "V",
+    "atom_pairs": 332,
+    "ra": 19,
+    "rb": 19
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 809,
+    "ra": 37,
+    "rb": 41
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 336,
+    "ra": 22,
+    "rb": 19
+   },
+   {
+    "a": "J",
+    "b": "Z",
+    "atom_pairs": 466,
+    "ra": 19,
+    "rb": 24
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 227,
+    "ra": 17,
+    "rb": 15
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "atom_pairs": 639,
+    "ra": 24,
+    "rb": 24
+   },
+   {
+    "a": "K",
+    "b": "Z",
+    "atom_pairs": 379,
+    "ra": 15,
+    "rb": 14
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 284,
+    "ra": 17,
+    "rb": 15
+   },
+   {
+    "a": "L",
+    "b": "X",
+    "atom_pairs": 446,
+    "ra": 23,
+    "rb": 19
+   },
+   {
+    "a": "L",
+    "b": "Y",
+    "atom_pairs": 358,
+    "ra": 14,
+    "rb": 15
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 487,
+    "ra": 26,
+    "rb": 26
+   },
+   {
+    "a": "M",
+    "b": "W",
+    "atom_pairs": 633,
+    "ra": 28,
+    "rb": 31
+   },
+   {
+    "a": "M",
+    "b": "X",
+    "atom_pairs": 360,
+    "ra": 19,
+    "rb": 16
+   },
+   {
+    "a": "N",
+    "b": "V",
+    "atom_pairs": 638,
+    "ra": 24,
+    "rb": 28
+   },
+   {
+    "a": "N",
+    "b": "W",
+    "atom_pairs": 276,
+    "ra": 17,
+    "rb": 18
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "atom_pairs": 934,
+    "ra": 37,
+    "rb": 31
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "atom_pairs": 874,
+    "ra": 32,
+    "rb": 34
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 174,
+    "ra": 11,
+    "rb": 8
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "atom_pairs": 302,
+    "ra": 14,
+    "rb": 11
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 906,
+    "ra": 36,
+    "rb": 33
+   },
+   {
+    "a": "P",
+    "b": "U",
+    "atom_pairs": 62,
+    "ra": 4,
+    "rb": 7
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "atom_pairs": 155,
+    "ra": 9,
+    "rb": 9
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 181,
+    "ra": 9,
+    "rb": 11
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 906,
+    "ra": 37,
+    "rb": 31
+   },
+   {
+    "a": "Q",
+    "b": "S",
+    "atom_pairs": 51,
+    "ra": 3,
+    "rb": 5
+   },
+   {
+    "a": "Q",
+    "b": "T",
+    "atom_pairs": 59,
+    "ra": 3,
+    "rb": 3
+   },
+   {
+    "a": "Q",
+    "b": "U",
+    "atom_pairs": 18,
+    "ra": 3,
+    "rb": 4
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 209,
+    "ra": 12,
+    "rb": 9
+   },
+   {
+    "a": "Q",
+    "b": "Y",
+    "atom_pairs": 249,
+    "ra": 11,
+    "rb": 12
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 902,
+    "ra": 32,
+    "rb": 32
+   },
+   {
+    "a": "R",
+    "b": "Y",
+    "atom_pairs": 223,
+    "ra": 11,
+    "rb": 8
+   },
+   {
+    "a": "R",
+    "b": "Z",
+    "atom_pairs": 148,
+    "ra": 9,
+    "rb": 12
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 658,
+    "ra": 34,
+    "rb": 33
+   },
+   {
+    "a": "S",
+    "b": "Z",
+    "atom_pairs": 311,
+    "ra": 13,
+    "rb": 10
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 918,
+    "ra": 34,
+    "rb": 33
+   },
+   {
+    "a": "U",
+    "b": "V",
+    "atom_pairs": 177,
+    "ra": 11,
+    "rb": 12
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 242,
+    "ra": 15,
+    "rb": 17
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 807,
+    "ra": 37,
+    "rb": 41
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 330,
+    "ra": 22,
+    "rb": 19
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 228,
+    "ra": 17,
+    "rb": 15
+   },
+   {
+    "a": "1",
+    "b": "I",
+    "atom_pairs": 683,
+    "ra": 28,
+    "rb": 31
+   },
+   {
+    "a": "1",
+    "b": "J",
+    "atom_pairs": 403,
+    "ra": 19,
+    "rb": 17
+   },
+   {
+    "a": "1",
+    "b": "S",
+    "atom_pairs": 193,
+    "ra": 14,
+    "rb": 12
+   },
+   {
+    "a": "1",
+    "b": "T",
+    "atom_pairs": 173,
+    "ra": 8,
+    "rb": 11
+   },
+   {
+    "a": "1",
+    "b": "Z",
+    "atom_pairs": 286,
+    "ra": 15,
+    "rb": 17
+   },
+   {
+    "a": "1",
+    "b": "2",
+    "atom_pairs": 485,
+    "ra": 26,
+    "rb": 26
+   },
+   {
+    "a": "2",
+    "b": "H",
+    "atom_pairs": 647,
+    "ra": 24,
+    "rb": 28
+   },
+   {
+    "a": "2",
+    "b": "I",
+    "atom_pairs": 299,
+    "ra": 17,
+    "rb": 18
+   },
+   {
+    "a": "2",
+    "b": "T",
+    "atom_pairs": 335,
+    "ra": 13,
+    "rb": 12
+   },
+   {
+    "a": "2",
+    "b": "U",
+    "atom_pairs": 134,
+    "ra": 7,
+    "rb": 8
+   },
+   {
+    "a": "2",
+    "b": "V",
+    "atom_pairs": 337,
+    "ra": 21,
+    "rb": 18
+   }
+  ]
+ },
+ "1IW7-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "RNA polymerase alpha subunit",
+    "residues": 229
+   },
+   "B": {
+    "name": "RNA polymerase alpha subunit",
+    "residues": 229
+   },
+   "C": {
+    "name": "RNA polymerase beta subunit",
+    "residues": 1119
+   },
+   "D": {
+    "name": "RNA polymerase beta subunit",
+    "residues": 1392
+   },
+   "E": {
+    "name": "RNA polymerase omega subunit",
+    "residues": 95
+   },
+   "F": {
+    "name": "RNA polymerase sigma-70 subunit",
+    "residues": 345
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 754,
+    "ra": 38,
+    "rb": 40
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 1121,
+    "ra": 55,
+    "rb": 57
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 112,
+    "ra": 7,
+    "rb": 9
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 327,
+    "ra": 24,
+    "rb": 26
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 4942,
+    "ra": 198,
+    "rb": 226
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 30,
+    "ra": 5,
+    "rb": 4
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "atom_pairs": 562,
+    "ra": 41,
+    "rb": 40
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 1002,
+    "ra": 49,
+    "rb": 51
+   },
+   {
+    "a": "D",
+    "b": "F",
+    "atom_pairs": 1809,
+    "ra": 111,
+    "rb": 102
+   }
+  ]
+ },
+ "1PMA-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "PROTEASOME",
+    "residues": 221
+   },
+   "B": {
+    "name": "PROTEASOME",
+    "residues": 203
+   },
+   "C": {
+    "name": "PROTEASOME",
+    "residues": 221
+   },
+   "D": {
+    "name": "PROTEASOME",
+    "residues": 221
+   },
+   "E": {
+    "name": "PROTEASOME",
+    "residues": 221
+   },
+   "F": {
+    "name": "PROTEASOME",
+    "residues": 221
+   },
+   "G": {
+    "name": "PROTEASOME",
+    "residues": 221
+   },
+   "H": {
+    "name": "PROTEASOME",
+    "residues": 221
+   },
+   "I": {
+    "name": "PROTEASOME",
+    "residues": 221
+   },
+   "J": {
+    "name": "PROTEASOME",
+    "residues": 221
+   },
+   "K": {
+    "name": "PROTEASOME",
+    "residues": 221
+   },
+   "L": {
+    "name": "PROTEASOME",
+    "residues": 221
+   },
+   "M": {
+    "name": "PROTEASOME",
+    "residues": 221
+   },
+   "N": {
+    "name": "PROTEASOME",
+    "residues": 221
+   },
+   "O": {
+    "name": "PROTEASOME",
+    "residues": 221
+   },
+   "P": {
+    "name": "PROTEASOME",
+    "residues": 203
+   },
+   "Q": {
+    "name": "PROTEASOME",
+    "residues": 203
+   },
+   "R": {
+    "name": "PROTEASOME",
+    "residues": 203
+   },
+   "S": {
+    "name": "PROTEASOME",
+    "residues": 203
+   },
+   "T": {
+    "name": "PROTEASOME",
+    "residues": 203
+   },
+   "U": {
+    "name": "PROTEASOME",
+    "residues": 203
+   },
+   "V": {
+    "name": "PROTEASOME",
+    "residues": 203
+   },
+   "W": {
+    "name": "PROTEASOME",
+    "residues": 203
+   },
+   "X": {
+    "name": "PROTEASOME",
+    "residues": 203
+   },
+   "Y": {
+    "name": "PROTEASOME",
+    "residues": 203
+   },
+   "Z": {
+    "name": "PROTEASOME",
+    "residues": 203
+   },
+   "1": {
+    "name": "PROTEASOME",
+    "residues": 203
+   },
+   "2": {
+    "name": "PROTEASOME",
+    "residues": 203
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 162,
+    "ra": 14,
+    "rb": 9
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 757,
+    "ra": 33,
+    "rb": 27
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 791,
+    "ra": 29,
+    "rb": 33
+   },
+   {
+    "a": "A",
+    "b": "P",
+    "atom_pairs": 175,
+    "ra": 12,
+    "rb": 13
+   },
+   {
+    "a": "B",
+    "b": "H",
+    "atom_pairs": 189,
+    "ra": 13,
+    "rb": 12
+   },
+   {
+    "a": "B",
+    "b": "P",
+    "atom_pairs": 322,
+    "ra": 19,
+    "rb": 24
+   },
+   {
+    "a": "B",
+    "b": "U",
+    "atom_pairs": 284,
+    "ra": 24,
+    "rb": 19
+   },
+   {
+    "a": "B",
+    "b": "Y",
+    "atom_pairs": 363,
+    "ra": 18,
+    "rb": 18
+   },
+   {
+    "a": "B",
+    "b": "Z",
+    "atom_pairs": 283,
+    "ra": 14,
+    "rb": 14
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 746,
+    "ra": 33,
+    "rb": 28
+   },
+   {
+    "a": "C",
+    "b": "P",
+    "atom_pairs": 154,
+    "ra": 14,
+    "rb": 9
+   },
+   {
+    "a": "C",
+    "b": "Q",
+    "atom_pairs": 180,
+    "ra": 11,
+    "rb": 13
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 753,
+    "ra": 32,
+    "rb": 27
+   },
+   {
+    "a": "D",
+    "b": "Q",
+    "atom_pairs": 147,
+    "ra": 14,
+    "rb": 9
+   },
+   {
+    "a": "D",
+    "b": "R",
+    "atom_pairs": 184,
+    "ra": 12,
+    "rb": 13
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 807,
+    "ra": 34,
+    "rb": 29
+   },
+   {
+    "a": "E",
+    "b": "R",
+    "atom_pairs": 159,
+    "ra": 13,
+    "rb": 9
+   },
+   {
+    "a": "E",
+    "b": "S",
+    "atom_pairs": 175,
+    "ra": 12,
+    "rb": 13
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 781,
+    "ra": 33,
+    "rb": 28
+   },
+   {
+    "a": "F",
+    "b": "S",
+    "atom_pairs": 159,
+    "ra": 14,
+    "rb": 9
+   },
+   {
+    "a": "F",
+    "b": "T",
+    "atom_pairs": 181,
+    "ra": 12,
+    "rb": 13
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 765,
+    "ra": 34,
+    "rb": 28
+   },
+   {
+    "a": "G",
+    "b": "T",
+    "atom_pairs": 152,
+    "ra": 14,
+    "rb": 9
+   },
+   {
+    "a": "G",
+    "b": "U",
+    "atom_pairs": 183,
+    "ra": 12,
+    "rb": 13
+   },
+   {
+    "a": "H",
+    "b": "U",
+    "atom_pairs": 162,
+    "ra": 13,
+    "rb": 9
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 805,
+    "ra": 34,
+    "rb": 30
+   },
+   {
+    "a": "I",
+    "b": "O",
+    "atom_pairs": 738,
+    "ra": 28,
+    "rb": 32
+   },
+   {
+    "a": "I",
+    "b": "V",
+    "atom_pairs": 159,
+    "ra": 14,
+    "rb": 9
+   },
+   {
+    "a": "I",
+    "b": "W",
+    "atom_pairs": 192,
+    "ra": 12,
+    "rb": 13
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 757,
+    "ra": 33,
+    "rb": 28
+   },
+   {
+    "a": "J",
+    "b": "W",
+    "atom_pairs": 149,
+    "ra": 13,
+    "rb": 9
+   },
+   {
+    "a": "J",
+    "b": "X",
+    "atom_pairs": 176,
+    "ra": 12,
+    "rb": 13
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 758,
+    "ra": 32,
+    "rb": 28
+   },
+   {
+    "a": "K",
+    "b": "X",
+    "atom_pairs": 153,
+    "ra": 13,
+    "rb": 9
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "atom_pairs": 169,
+    "ra": 12,
+    "rb": 13
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 802,
+    "ra": 33,
+    "rb": 29
+   },
+   {
+    "a": "L",
+    "b": "Y",
+    "atom_pairs": 164,
+    "ra": 14,
+    "rb": 9
+   },
+   {
+    "a": "L",
+    "b": "Z",
+    "atom_pairs": 183,
+    "ra": 12,
+    "rb": 13
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 776,
+    "ra": 33,
+    "rb": 29
+   },
+   {
+    "a": "M",
+    "b": "Z",
+    "atom_pairs": 167,
+    "ra": 14,
+    "rb": 9
+   },
+   {
+    "a": "N",
+    "b": "O",
+    "atom_pairs": 734,
+    "ra": 32,
+    "rb": 27
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 174,
+    "ra": 12,
+    "rb": 12
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 271,
+    "ra": 19,
+    "rb": 22
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 353,
+    "ra": 18,
+    "rb": 18
+   },
+   {
+    "a": "P",
+    "b": "Y",
+    "atom_pairs": 304,
+    "ra": 14,
+    "rb": 14
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 286,
+    "ra": 19,
+    "rb": 24
+   },
+   {
+    "a": "Q",
+    "b": "W",
+    "atom_pairs": 335,
+    "ra": 17,
+    "rb": 18
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 270,
+    "ra": 14,
+    "rb": 14
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 301,
+    "ra": 20,
+    "rb": 23
+   },
+   {
+    "a": "R",
+    "b": "V",
+    "atom_pairs": 368,
+    "ra": 18,
+    "rb": 18
+   },
+   {
+    "a": "R",
+    "b": "W",
+    "atom_pairs": 290,
+    "ra": 14,
+    "rb": 14
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 271,
+    "ra": 20,
+    "rb": 21
+   },
+   {
+    "a": "S",
+    "b": "V",
+    "atom_pairs": 299,
+    "ra": 14,
+    "rb": 14
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 276,
+    "ra": 20,
+    "rb": 24
+   },
+   {
+    "a": "U",
+    "b": "Z",
+    "atom_pairs": 367,
+    "ra": 17,
+    "rb": 17
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 307,
+    "ra": 19,
+    "rb": 23
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 272,
+    "ra": 19,
+    "rb": 22
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 273,
+    "ra": 19,
+    "rb": 21
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 311,
+    "ra": 20,
+    "rb": 24
+   },
+   {
+    "a": "1",
+    "b": "M",
+    "atom_pairs": 179,
+    "ra": 13,
+    "rb": 12
+   },
+   {
+    "a": "1",
+    "b": "N",
+    "atom_pairs": 170,
+    "ra": 9,
+    "rb": 14
+   },
+   {
+    "a": "1",
+    "b": "T",
+    "atom_pairs": 355,
+    "ra": 17,
+    "rb": 17
+   },
+   {
+    "a": "1",
+    "b": "U",
+    "atom_pairs": 277,
+    "ra": 14,
+    "rb": 14
+   },
+   {
+    "a": "1",
+    "b": "Z",
+    "atom_pairs": 289,
+    "ra": 23,
+    "rb": 19
+   },
+   {
+    "a": "1",
+    "b": "2",
+    "atom_pairs": 272,
+    "ra": 19,
+    "rb": 22
+   },
+   {
+    "a": "2",
+    "b": "N",
+    "atom_pairs": 166,
+    "ra": 12,
+    "rb": 12
+   },
+   {
+    "a": "2",
+    "b": "O",
+    "atom_pairs": 145,
+    "ra": 9,
+    "rb": 13
+   },
+   {
+    "a": "2",
+    "b": "S",
+    "atom_pairs": 376,
+    "ra": 18,
+    "rb": 18
+   },
+   {
+    "a": "2",
+    "b": "T",
+    "atom_pairs": 292,
+    "ra": 14,
+    "rb": 14
+   },
+   {
+    "a": "2",
+    "b": "V",
+    "atom_pairs": 304,
+    "ra": 18,
+    "rb": 23
+   }
+  ]
+ },
+ "1Q5Q-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "B": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "C": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "D": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "E": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "F": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "G": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "H": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "I": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "J": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "K": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "L": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "M": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "N": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 264,
+    "ra": 17,
+    "rb": 20
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 282,
+    "ra": 20,
+    "rb": 18
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 275,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 251,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 260,
+    "ra": 18,
+    "rb": 20
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 274,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 258,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 268,
+    "ra": 17,
+    "rb": 20
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 276,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 261,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 250,
+    "ra": 17,
+    "rb": 19
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 271,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 269,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 245,
+    "ra": 17,
+    "rb": 19
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 275,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 246,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 266,
+    "ra": 17,
+    "rb": 20
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 281,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 252,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 268,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 276,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 90,
+    "ra": 13,
+    "rb": 13
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 100,
+    "ra": 13,
+    "rb": 14
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 93,
+    "ra": 13,
+    "rb": 13
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 99,
+    "ra": 14,
+    "rb": 13
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 96,
+    "ra": 13,
+    "rb": 13
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 93,
+    "ra": 13,
+    "rb": 13
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 95,
+    "ra": 13,
+    "rb": 13
+   }
+  ]
+ },
+ "1RYP-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "20S PROTEASOME",
+    "residues": 243
+   },
+   "B": {
+    "name": "20S PROTEASOME",
+    "residues": 250
+   },
+   "C": {
+    "name": "20S PROTEASOME",
+    "residues": 244
+   },
+   "D": {
+    "name": "20S PROTEASOME",
+    "residues": 241
+   },
+   "E": {
+    "name": "20S PROTEASOME",
+    "residues": 242
+   },
+   "F": {
+    "name": "20S PROTEASOME",
+    "residues": 233
+   },
+   "G": {
+    "name": "20S PROTEASOME",
+    "residues": 244
+   },
+   "H": {
+    "name": "20S PROTEASOME",
+    "residues": 205
+   },
+   "I": {
+    "name": "20S PROTEASOME",
+    "residues": 222
+   },
+   "J": {
+    "name": "20S PROTEASOME",
+    "residues": 204
+   },
+   "K": {
+    "name": "20S PROTEASOME",
+    "residues": 198
+   },
+   "L": {
+    "name": "20S PROTEASOME",
+    "residues": 212
+   },
+   "M": {
+    "name": "20S PROTEASOME",
+    "residues": 222
+   },
+   "N": {
+    "name": "20S PROTEASOME",
+    "residues": 233
+   },
+   "O": {
+    "name": "20S PROTEASOME",
+    "residues": 243
+   },
+   "P": {
+    "name": "20S PROTEASOME",
+    "residues": 250
+   },
+   "Q": {
+    "name": "20S PROTEASOME",
+    "residues": 244
+   },
+   "R": {
+    "name": "20S PROTEASOME",
+    "residues": 241
+   },
+   "S": {
+    "name": "20S PROTEASOME",
+    "residues": 242
+   },
+   "T": {
+    "name": "20S PROTEASOME",
+    "residues": 233
+   },
+   "U": {
+    "name": "20S PROTEASOME",
+    "residues": 244
+   },
+   "V": {
+    "name": "20S PROTEASOME",
+    "residues": 205
+   },
+   "W": {
+    "name": "20S PROTEASOME",
+    "residues": 222
+   },
+   "X": {
+    "name": "20S PROTEASOME",
+    "residues": 204
+   },
+   "Y": {
+    "name": "20S PROTEASOME",
+    "residues": 198
+   },
+   "Z": {
+    "name": "20S PROTEASOME",
+    "residues": 212
+   },
+   "1": {
+    "name": "20S PROTEASOME",
+    "residues": 222
+   },
+   "2": {
+    "name": "20S PROTEASOME",
+    "residues": 233
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 872,
+    "ra": 35,
+    "rb": 33
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 833,
+    "ra": 30,
+    "rb": 34
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 144,
+    "ra": 13,
+    "rb": 10
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 362,
+    "ra": 16,
+    "rb": 13
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 847,
+    "ra": 37,
+    "rb": 32
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "atom_pairs": 47,
+    "ra": 4,
+    "rb": 4
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 372,
+    "ra": 19,
+    "rb": 16
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 239,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 1020,
+    "ra": 41,
+    "rb": 32
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "atom_pairs": 85,
+    "ra": 4,
+    "rb": 6
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 58,
+    "ra": 4,
+    "rb": 4
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 208,
+    "ra": 13,
+    "rb": 10
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 287,
+    "ra": 11,
+    "rb": 13
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 816,
+    "ra": 36,
+    "rb": 34
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 167,
+    "ra": 11,
+    "rb": 8
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 104,
+    "ra": 7,
+    "rb": 11
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 672,
+    "ra": 35,
+    "rb": 37
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 170,
+    "ra": 11,
+    "rb": 8
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 294,
+    "ra": 13,
+    "rb": 13
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 876,
+    "ra": 36,
+    "rb": 31
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 154,
+    "ra": 8,
+    "rb": 5
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 277,
+    "ra": 12,
+    "rb": 17
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 176,
+    "ra": 9,
+    "rb": 10
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 181,
+    "ra": 14,
+    "rb": 10
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 255,
+    "ra": 19,
+    "rb": 17
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 274,
+    "ra": 16,
+    "rb": 16
+   },
+   {
+    "a": "H",
+    "b": "V",
+    "atom_pairs": 423,
+    "ra": 14,
+    "rb": 14
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 780,
+    "ra": 38,
+    "rb": 42
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 201,
+    "ra": 20,
+    "rb": 14
+   },
+   {
+    "a": "J",
+    "b": "Z",
+    "atom_pairs": 559,
+    "ra": 22,
+    "rb": 28
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 284,
+    "ra": 15,
+    "rb": 20
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "atom_pairs": 289,
+    "ra": 18,
+    "rb": 18
+   },
+   {
+    "a": "K",
+    "b": "Z",
+    "atom_pairs": 434,
+    "ra": 19,
+    "rb": 20
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 387,
+    "ra": 20,
+    "rb": 20
+   },
+   {
+    "a": "L",
+    "b": "X",
+    "atom_pairs": 562,
+    "ra": 28,
+    "rb": 22
+   },
+   {
+    "a": "L",
+    "b": "Y",
+    "atom_pairs": 448,
+    "ra": 19,
+    "rb": 19
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 463,
+    "ra": 27,
+    "rb": 25
+   },
+   {
+    "a": "M",
+    "b": "W",
+    "atom_pairs": 795,
+    "ra": 35,
+    "rb": 35
+   },
+   {
+    "a": "M",
+    "b": "X",
+    "atom_pairs": 398,
+    "ra": 19,
+    "rb": 18
+   },
+   {
+    "a": "N",
+    "b": "V",
+    "atom_pairs": 808,
+    "ra": 30,
+    "rb": 39
+   },
+   {
+    "a": "N",
+    "b": "W",
+    "atom_pairs": 384,
+    "ra": 23,
+    "rb": 25
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "atom_pairs": 904,
+    "ra": 36,
+    "rb": 33
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "atom_pairs": 857,
+    "ra": 30,
+    "rb": 35
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 129,
+    "ra": 13,
+    "rb": 11
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "atom_pairs": 351,
+    "ra": 16,
+    "rb": 13
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 865,
+    "ra": 38,
+    "rb": 33
+   },
+   {
+    "a": "P",
+    "b": "R",
+    "atom_pairs": 39,
+    "ra": 3,
+    "rb": 3
+   },
+   {
+    "a": "P",
+    "b": "U",
+    "atom_pairs": 51,
+    "ra": 4,
+    "rb": 4
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "atom_pairs": 366,
+    "ra": 18,
+    "rb": 16
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 235,
+    "ra": 11,
+    "rb": 13
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 969,
+    "ra": 41,
+    "rb": 32
+   },
+   {
+    "a": "Q",
+    "b": "T",
+    "atom_pairs": 78,
+    "ra": 4,
+    "rb": 5
+   },
+   {
+    "a": "Q",
+    "b": "U",
+    "atom_pairs": 64,
+    "ra": 4,
+    "rb": 4
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 209,
+    "ra": 13,
+    "rb": 10
+   },
+   {
+    "a": "Q",
+    "b": "Y",
+    "atom_pairs": 291,
+    "ra": 11,
+    "rb": 13
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 770,
+    "ra": 36,
+    "rb": 33
+   },
+   {
+    "a": "R",
+    "b": "Y",
+    "atom_pairs": 158,
+    "ra": 11,
+    "rb": 8
+   },
+   {
+    "a": "R",
+    "b": "Z",
+    "atom_pairs": 113,
+    "ra": 7,
+    "rb": 11
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 663,
+    "ra": 35,
+    "rb": 37
+   },
+   {
+    "a": "S",
+    "b": "Z",
+    "atom_pairs": 170,
+    "ra": 11,
+    "rb": 8
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 908,
+    "ra": 37,
+    "rb": 30
+   },
+   {
+    "a": "U",
+    "b": "V",
+    "atom_pairs": 180,
+    "ra": 9,
+    "rb": 10
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 247,
+    "ra": 19,
+    "rb": 17
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 804,
+    "ra": 37,
+    "rb": 42
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 206,
+    "ra": 20,
+    "rb": 14
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 279,
+    "ra": 15,
+    "rb": 20
+   },
+   {
+    "a": "1",
+    "b": "I",
+    "atom_pairs": 807,
+    "ra": 35,
+    "rb": 35
+   },
+   {
+    "a": "1",
+    "b": "J",
+    "atom_pairs": 401,
+    "ra": 19,
+    "rb": 18
+   },
+   {
+    "a": "1",
+    "b": "S",
+    "atom_pairs": 290,
+    "ra": 13,
+    "rb": 14
+   },
+   {
+    "a": "1",
+    "b": "T",
+    "atom_pairs": 159,
+    "ra": 6,
+    "rb": 10
+   },
+   {
+    "a": "1",
+    "b": "Z",
+    "atom_pairs": 361,
+    "ra": 20,
+    "rb": 19
+   },
+   {
+    "a": "1",
+    "b": "2",
+    "atom_pairs": 472,
+    "ra": 26,
+    "rb": 25
+   },
+   {
+    "a": "2",
+    "b": "H",
+    "atom_pairs": 821,
+    "ra": 30,
+    "rb": 39
+   },
+   {
+    "a": "2",
+    "b": "I",
+    "atom_pairs": 374,
+    "ra": 23,
+    "rb": 25
+   },
+   {
+    "a": "2",
+    "b": "T",
+    "atom_pairs": 288,
+    "ra": 17,
+    "rb": 12
+   },
+   {
+    "a": "2",
+    "b": "U",
+    "atom_pairs": 187,
+    "ra": 10,
+    "rb": 14
+   },
+   {
+    "a": "2",
+    "b": "V",
+    "atom_pairs": 281,
+    "ra": 17,
+    "rb": 16
+   }
+  ]
+ },
+ "1WCM-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "DNA-DIRECTED RNA POLYMERASE II LARGEST SUBUNIT",
+    "residues": 1416
+   },
+   "B": {
+    "name": "DNA-DIRECTED RNA POLYMERASE II SECOND LARGEST SUBUNIT",
+    "residues": 1097
+   },
+   "C": {
+    "name": "DNA-DIRECTED RNA POLYMERASE II 45 KDA POLYPEPTIDE",
+    "residues": 266
+   },
+   "D": {
+    "name": "DNA-DIRECTED RNA POLYMERASE II 32 KDA POLYPEPTIDE",
+    "residues": 177
+   },
+   "E": {
+    "name": "DNA-DIRECTED RNA POLYMERASES I, II, AND III 27 KDA POLYPEPTIDE",
+    "residues": 214
+   },
+   "F": {
+    "name": "DNA-DIRECTED RNA POLYMERASES I, II, AND III 23 KDA POLYPEPTIDE",
+    "residues": 84
+   },
+   "G": {
+    "name": "DNA-DIRECTED RNA POLYMERASE II 19 KD POLYPEPTIDE",
+    "residues": 171
+   },
+   "H": {
+    "name": "DNA-DIRECTED RNA POLYMERASES I, II, AND III 14.5 KDA POLYPEPTIDE",
+    "residues": 133
+   },
+   "I": {
+    "name": "DNA-DIRECTED RNA POLYMERASE II 14.2 KDA POLYPEPTIDE",
+    "residues": 119
+   },
+   "J": {
+    "name": "DNA-DIRECTED RNA POLYMERASES I, II AND III 8.3 KDA POLYPEPTIDE",
+    "residues": 65
+   },
+   "K": {
+    "name": "DNA-DIRECTED RNA POLYMERASE II 13.6 KDA POLYPEPTIDE",
+    "residues": 115
+   },
+   "L": {
+    "name": "DNA-DIRECTED RNA POLYMERASES I, II, AND III 7.7 KDA POLYPEPTIDE",
+    "residues": 46
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 5029,
+    "ra": 241,
+    "rb": 213
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 131,
+    "ra": 10,
+    "rb": 5
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 1096,
+    "ra": 60,
+    "rb": 44
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "atom_pairs": 979,
+    "ra": 45,
+    "rb": 49
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 213,
+    "ra": 13,
+    "rb": 16
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 740,
+    "ra": 40,
+    "rb": 32
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 825,
+    "ra": 37,
+    "rb": 36
+   },
+   {
+    "a": "A",
+    "b": "K",
+    "atom_pairs": 509,
+    "ra": 24,
+    "rb": 25
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 1019,
+    "ra": 44,
+    "rb": 42
+   },
+   {
+    "a": "B",
+    "b": "F",
+    "atom_pairs": 29,
+    "ra": 4,
+    "rb": 4
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "atom_pairs": 21,
+    "ra": 4,
+    "rb": 4
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 531,
+    "ra": 32,
+    "rb": 34
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 781,
+    "ra": 51,
+    "rb": 29
+   },
+   {
+    "a": "B",
+    "b": "K",
+    "atom_pairs": 165,
+    "ra": 14,
+    "rb": 12
+   },
+   {
+    "a": "B",
+    "b": "L",
+    "atom_pairs": 435,
+    "ra": 30,
+    "rb": 24
+   },
+   {
+    "a": "C",
+    "b": "H",
+    "atom_pairs": 61,
+    "ra": 5,
+    "rb": 5
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 472,
+    "ra": 34,
+    "rb": 26
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 791,
+    "ra": 50,
+    "rb": 46
+   },
+   {
+    "a": "C",
+    "b": "L",
+    "atom_pairs": 313,
+    "ra": 18,
+    "rb": 10
+   },
+   {
+    "a": "D",
+    "b": "G",
+    "atom_pairs": 986,
+    "ra": 55,
+    "rb": 47
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 44,
+    "ra": 3,
+    "rb": 6
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 170,
+    "ra": 14,
+    "rb": 12
+   },
+   {
+    "a": "H",
+    "b": "K",
+    "atom_pairs": 50,
+    "ra": 5,
+    "rb": 6
+   }
+  ]
+ },
+ "2WAQ-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "DNA-DIRECTED RNA POLYMERASE RPO1N SUBUNIT",
+    "residues": 841
+   },
+   "B": {
+    "name": "DNA-DIRECTED RNA POLYMERASE RPO2 SUBUNIT",
+    "residues": 1090
+   },
+   "C": {
+    "name": "DNA-DIRECTED RNA POLYMERASE RPO1C SUBUNIT",
+    "residues": 367
+   },
+   "D": {
+    "name": "DNA-DIRECTED RNA POLYMERASE RPO3 SUBUNIT",
+    "residues": 260
+   },
+   "E": {
+    "name": "DNA-DIRECTED RNA POLYMERASE RPO7 SUBUNIT",
+    "residues": 174
+   },
+   "F": {
+    "name": "DNA-DIRECTED RNA POLYMERASE RPO4 SUBUNIT",
+    "residues": 90
+   },
+   "G": {
+    "name": "DNA-DIRECTED RNA POLYMERASE RPO8 SUBUNIT",
+    "residues": 113
+   },
+   "H": {
+    "name": "DNA-DIRECTED RNA POLYMERASE RPO5 SUBUNIT",
+    "residues": 74
+   },
+   "K": {
+    "name": "DNA-DIRECTED RNA POLYMERASE RPO6 SUBUNIT",
+    "residues": 82
+   },
+   "L": {
+    "name": "DNA-DIRECTED RNA POLYMERASE RPO11 SUBUNIT",
+    "residues": 91
+   },
+   "N": {
+    "name": "DNA-DIRECTED RNA POLYMERASE RPO10 SUBUNIT",
+    "residues": 64
+   },
+   "P": {
+    "name": "DNA-DIRECTED RNA POLYMERASE RPO12 SUBUNIT",
+    "residues": 43
+   },
+   "Q": {
+    "name": "DNA-DIRECTED RNA POLYMERASE RPO13 SUBUNIT",
+    "residues": 45
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 4513,
+    "ra": 192,
+    "rb": 183
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 2160,
+    "ra": 93,
+    "rb": 113
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 689,
+    "ra": 37,
+    "rb": 34
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 270,
+    "ra": 19,
+    "rb": 21
+   },
+   {
+    "a": "A",
+    "b": "K",
+    "atom_pairs": 536,
+    "ra": 31,
+    "rb": 32
+   },
+   {
+    "a": "A",
+    "b": "L",
+    "atom_pairs": 399,
+    "ra": 20,
+    "rb": 19
+   },
+   {
+    "a": "A",
+    "b": "Q",
+    "atom_pairs": 65,
+    "ra": 9,
+    "rb": 9
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 255,
+    "ra": 27,
+    "rb": 24
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 791,
+    "ra": 43,
+    "rb": 39
+   },
+   {
+    "a": "B",
+    "b": "E",
+    "atom_pairs": 42,
+    "ra": 5,
+    "rb": 5
+   },
+   {
+    "a": "B",
+    "b": "L",
+    "atom_pairs": 94,
+    "ra": 7,
+    "rb": 7
+   },
+   {
+    "a": "B",
+    "b": "N",
+    "atom_pairs": 819,
+    "ra": 54,
+    "rb": 31
+   },
+   {
+    "a": "B",
+    "b": "P",
+    "atom_pairs": 385,
+    "ra": 25,
+    "rb": 16
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 214,
+    "ra": 11,
+    "rb": 15
+   },
+   {
+    "a": "C",
+    "b": "H",
+    "atom_pairs": 448,
+    "ra": 30,
+    "rb": 23
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 516,
+    "ra": 22,
+    "rb": 23
+   },
+   {
+    "a": "C",
+    "b": "Q",
+    "atom_pairs": 71,
+    "ra": 9,
+    "rb": 3
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 598,
+    "ra": 37,
+    "rb": 35
+   },
+   {
+    "a": "D",
+    "b": "N",
+    "atom_pairs": 392,
+    "ra": 32,
+    "rb": 19
+   },
+   {
+    "a": "D",
+    "b": "P",
+    "atom_pairs": 271,
+    "ra": 17,
+    "rb": 11
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 782,
+    "ra": 42,
+    "rb": 40
+   },
+   {
+    "a": "E",
+    "b": "K",
+    "atom_pairs": 193,
+    "ra": 12,
+    "rb": 9
+   },
+   {
+    "a": "H",
+    "b": "K",
+    "atom_pairs": 146,
+    "ra": 13,
+    "rb": 8
+   },
+   {
+    "a": "H",
+    "b": "Q",
+    "atom_pairs": 215,
+    "ra": 15,
+    "rb": 18
+   }
+  ]
+ },
+ "4R3O-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "Proteasome subunit alpha type-6",
+    "residues": 244
+   },
+   "B": {
+    "name": "Proteasome subunit alpha type-2",
+    "residues": 233
+   },
+   "C": {
+    "name": "Proteasome subunit alpha type-4",
+    "residues": 250
+   },
+   "D": {
+    "name": "Proteasome subunit alpha type-7",
+    "residues": 243
+   },
+   "E": {
+    "name": "Proteasome subunit alpha type-5",
+    "residues": 234
+   },
+   "F": {
+    "name": "Proteasome subunit alpha type-1",
+    "residues": 238
+   },
+   "G": {
+    "name": "Proteasome subunit alpha type-3",
+    "residues": 245
+   },
+   "H": {
+    "name": "Proteasome subunit beta type-6",
+    "residues": 202
+   },
+   "I": {
+    "name": "Proteasome subunit beta type-7",
+    "residues": 220
+   },
+   "J": {
+    "name": "Proteasome subunit beta type-3",
+    "residues": 204
+   },
+   "K": {
+    "name": "Proteasome subunit beta type-2",
+    "residues": 199
+   },
+   "L": {
+    "name": "Proteasome subunit beta type-5",
+    "residues": 201
+   },
+   "M": {
+    "name": "Proteasome subunit beta type-1",
+    "residues": 213
+   },
+   "N": {
+    "name": "Proteasome subunit beta type-4",
+    "residues": 217
+   },
+   "O": {
+    "name": "Proteasome subunit alpha type-6",
+    "residues": 244
+   },
+   "P": {
+    "name": "Proteasome subunit alpha type-2",
+    "residues": 233
+   },
+   "Q": {
+    "name": "Proteasome subunit alpha type-4",
+    "residues": 250
+   },
+   "R": {
+    "name": "Proteasome subunit alpha type-7",
+    "residues": 243
+   },
+   "S": {
+    "name": "Proteasome subunit alpha type-5",
+    "residues": 234
+   },
+   "T": {
+    "name": "Proteasome subunit alpha type-1",
+    "residues": 238
+   },
+   "U": {
+    "name": "Proteasome subunit alpha type-3",
+    "residues": 245
+   },
+   "V": {
+    "name": "Proteasome subunit beta type-6",
+    "residues": 202
+   },
+   "W": {
+    "name": "Proteasome subunit beta type-7",
+    "residues": 220
+   },
+   "X": {
+    "name": "Proteasome subunit beta type-3",
+    "residues": 204
+   },
+   "Y": {
+    "name": "Proteasome subunit beta type-2",
+    "residues": 199
+   },
+   "Z": {
+    "name": "Proteasome subunit beta type-5",
+    "residues": 201
+   },
+   "1": {
+    "name": "Proteasome subunit beta type-1",
+    "residues": 213
+   },
+   "2": {
+    "name": "Proteasome subunit beta type-4",
+    "residues": 217
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 885,
+    "ra": 38,
+    "rb": 34
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 847,
+    "ra": 32,
+    "rb": 35
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 180,
+    "ra": 11,
+    "rb": 8
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 308,
+    "ra": 14,
+    "rb": 11
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 878,
+    "ra": 36,
+    "rb": 33
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "atom_pairs": 62,
+    "ra": 3,
+    "rb": 7
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 171,
+    "ra": 9,
+    "rb": 10
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 177,
+    "ra": 10,
+    "rb": 10
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 876,
+    "ra": 37,
+    "rb": 31
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 43,
+    "ra": 3,
+    "rb": 5
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "atom_pairs": 65,
+    "ra": 3,
+    "rb": 4
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 21,
+    "ra": 3,
+    "rb": 4
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 184,
+    "ra": 13,
+    "rb": 9
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 250,
+    "ra": 11,
+    "rb": 13
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 855,
+    "ra": 35,
+    "rb": 33
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 232,
+    "ra": 11,
+    "rb": 8
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 132,
+    "ra": 9,
+    "rb": 12
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 673,
+    "ra": 36,
+    "rb": 31
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 316,
+    "ra": 14,
+    "rb": 10
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 198,
+    "ra": 12,
+    "rb": 15
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 928,
+    "ra": 34,
+    "rb": 32
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 158,
+    "ra": 11,
+    "rb": 9
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 285,
+    "ra": 11,
+    "rb": 13
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 145,
+    "ra": 12,
+    "rb": 12
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 147,
+    "ra": 8,
+    "rb": 7
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 206,
+    "ra": 14,
+    "rb": 17
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 329,
+    "ra": 18,
+    "rb": 21
+   },
+   {
+    "a": "H",
+    "b": "V",
+    "atom_pairs": 387,
+    "ra": 22,
+    "rb": 21
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 722,
+    "ra": 37,
+    "rb": 40
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 329,
+    "ra": 21,
+    "rb": 20
+   },
+   {
+    "a": "J",
+    "b": "Z",
+    "atom_pairs": 434,
+    "ra": 19,
+    "rb": 23
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 212,
+    "ra": 15,
+    "rb": 15
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "atom_pairs": 526,
+    "ra": 24,
+    "rb": 24
+   },
+   {
+    "a": "K",
+    "b": "Z",
+    "atom_pairs": 394,
+    "ra": 14,
+    "rb": 13
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 257,
+    "ra": 16,
+    "rb": 15
+   },
+   {
+    "a": "L",
+    "b": "X",
+    "atom_pairs": 438,
+    "ra": 23,
+    "rb": 19
+   },
+   {
+    "a": "L",
+    "b": "Y",
+    "atom_pairs": 395,
+    "ra": 13,
+    "rb": 14
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 477,
+    "ra": 26,
+    "rb": 25
+   },
+   {
+    "a": "M",
+    "b": "W",
+    "atom_pairs": 649,
+    "ra": 28,
+    "rb": 31
+   },
+   {
+    "a": "M",
+    "b": "X",
+    "atom_pairs": 370,
+    "ra": 18,
+    "rb": 18
+   },
+   {
+    "a": "N",
+    "b": "V",
+    "atom_pairs": 520,
+    "ra": 23,
+    "rb": 27
+   },
+   {
+    "a": "N",
+    "b": "W",
+    "atom_pairs": 290,
+    "ra": 17,
+    "rb": 18
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "atom_pairs": 877,
+    "ra": 37,
+    "rb": 33
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "atom_pairs": 810,
+    "ra": 31,
+    "rb": 35
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 177,
+    "ra": 11,
+    "rb": 8
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "atom_pairs": 304,
+    "ra": 14,
+    "rb": 11
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 863,
+    "ra": 36,
+    "rb": 33
+   },
+   {
+    "a": "P",
+    "b": "U",
+    "atom_pairs": 57,
+    "ra": 3,
+    "rb": 7
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "atom_pairs": 170,
+    "ra": 9,
+    "rb": 10
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 186,
+    "ra": 10,
+    "rb": 10
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 899,
+    "ra": 40,
+    "rb": 31
+   },
+   {
+    "a": "Q",
+    "b": "S",
+    "atom_pairs": 39,
+    "ra": 3,
+    "rb": 5
+   },
+   {
+    "a": "Q",
+    "b": "T",
+    "atom_pairs": 62,
+    "ra": 3,
+    "rb": 4
+   },
+   {
+    "a": "Q",
+    "b": "U",
+    "atom_pairs": 20,
+    "ra": 3,
+    "rb": 4
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 184,
+    "ra": 13,
+    "rb": 9
+   },
+   {
+    "a": "Q",
+    "b": "Y",
+    "atom_pairs": 254,
+    "ra": 11,
+    "rb": 13
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 791,
+    "ra": 33,
+    "rb": 32
+   },
+   {
+    "a": "R",
+    "b": "Y",
+    "atom_pairs": 234,
+    "ra": 11,
+    "rb": 8
+   },
+   {
+    "a": "R",
+    "b": "Z",
+    "atom_pairs": 146,
+    "ra": 9,
+    "rb": 12
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 606,
+    "ra": 35,
+    "rb": 30
+   },
+   {
+    "a": "S",
+    "b": "Z",
+    "atom_pairs": 314,
+    "ra": 15,
+    "rb": 10
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 942,
+    "ra": 34,
+    "rb": 31
+   },
+   {
+    "a": "U",
+    "b": "V",
+    "atom_pairs": 152,
+    "ra": 11,
+    "rb": 12
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 204,
+    "ra": 14,
+    "rb": 17
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 722,
+    "ra": 37,
+    "rb": 40
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 328,
+    "ra": 21,
+    "rb": 20
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 209,
+    "ra": 14,
+    "rb": 15
+   },
+   {
+    "a": "1",
+    "b": "I",
+    "atom_pairs": 649,
+    "ra": 28,
+    "rb": 31
+   },
+   {
+    "a": "1",
+    "b": "J",
+    "atom_pairs": 372,
+    "ra": 18,
+    "rb": 18
+   },
+   {
+    "a": "1",
+    "b": "S",
+    "atom_pairs": 192,
+    "ra": 14,
+    "rb": 12
+   },
+   {
+    "a": "1",
+    "b": "T",
+    "atom_pairs": 155,
+    "ra": 9,
+    "rb": 11
+   },
+   {
+    "a": "1",
+    "b": "Z",
+    "atom_pairs": 256,
+    "ra": 15,
+    "rb": 16
+   },
+   {
+    "a": "1",
+    "b": "2",
+    "atom_pairs": 485,
+    "ra": 26,
+    "rb": 25
+   },
+   {
+    "a": "2",
+    "b": "H",
+    "atom_pairs": 519,
+    "ra": 23,
+    "rb": 27
+   },
+   {
+    "a": "2",
+    "b": "I",
+    "atom_pairs": 291,
+    "ra": 17,
+    "rb": 19
+   },
+   {
+    "a": "2",
+    "b": "T",
+    "atom_pairs": 283,
+    "ra": 13,
+    "rb": 11
+   },
+   {
+    "a": "2",
+    "b": "U",
+    "atom_pairs": 147,
+    "ra": 7,
+    "rb": 8
+   },
+   {
+    "a": "2",
+    "b": "V",
+    "atom_pairs": 326,
+    "ra": 21,
+    "rb": 18
+   }
+  ]
+ },
+ "1Q5Q-assembly2 (built from 1Q5Q.cif)": {
+  "chains": {
+   "A": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "B": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "C": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "D": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "E": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "F": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "G": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "H": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "I": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "J": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "K": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "L": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "M": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "N": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "A-2": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "B-2": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "C-2": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "D-2": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "E-2": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "F-2": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "G-2": {
+    "name": "proteasome alpha-type subunit 1",
+    "residues": 219
+   },
+   "H-2": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "I-2": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "J-2": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "K-2": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "L-2": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "M-2": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   },
+   "N-2": {
+    "name": "proteasome beta-type subunit 1",
+    "residues": 224
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 264,
+    "ra": 17,
+    "rb": 20
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 282,
+    "ra": 20,
+    "rb": 18
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 275,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 251,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 260,
+    "ra": 18,
+    "rb": 20
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 274,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 258,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 268,
+    "ra": 17,
+    "rb": 20
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 276,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 261,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 250,
+    "ra": 17,
+    "rb": 19
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 271,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 269,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 245,
+    "ra": 17,
+    "rb": 19
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 275,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 246,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 266,
+    "ra": 17,
+    "rb": 20
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 281,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 252,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 268,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 276,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 90,
+    "ra": 13,
+    "rb": 13
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 100,
+    "ra": 13,
+    "rb": 14
+   },
+   {
+    "a": "H",
+    "b": "I-2",
+    "atom_pairs": 424,
+    "ra": 23,
+    "rb": 23
+   },
+   {
+    "a": "H",
+    "b": "J-2",
+    "atom_pairs": 172,
+    "ra": 12,
+    "rb": 12
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 93,
+    "ra": 13,
+    "rb": 13
+   },
+   {
+    "a": "I",
+    "b": "H-2",
+    "atom_pairs": 424,
+    "ra": 23,
+    "rb": 23
+   },
+   {
+    "a": "I",
+    "b": "I-2",
+    "atom_pairs": 169,
+    "ra": 12,
+    "rb": 12
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 99,
+    "ra": 14,
+    "rb": 13
+   },
+   {
+    "a": "J",
+    "b": "H-2",
+    "atom_pairs": 172,
+    "ra": 12,
+    "rb": 12
+   },
+   {
+    "a": "J",
+    "b": "N-2",
+    "atom_pairs": 431,
+    "ra": 23,
+    "rb": 23
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 96,
+    "ra": 13,
+    "rb": 13
+   },
+   {
+    "a": "K",
+    "b": "M-2",
+    "atom_pairs": 425,
+    "ra": 23,
+    "rb": 23
+   },
+   {
+    "a": "K",
+    "b": "N-2",
+    "atom_pairs": 175,
+    "ra": 12,
+    "rb": 12
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 93,
+    "ra": 13,
+    "rb": 13
+   },
+   {
+    "a": "L",
+    "b": "L-2",
+    "atom_pairs": 410,
+    "ra": 23,
+    "rb": 23
+   },
+   {
+    "a": "L",
+    "b": "M-2",
+    "atom_pairs": 175,
+    "ra": 12,
+    "rb": 12
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 95,
+    "ra": 13,
+    "rb": 13
+   },
+   {
+    "a": "M",
+    "b": "K-2",
+    "atom_pairs": 425,
+    "ra": 23,
+    "rb": 23
+   },
+   {
+    "a": "M",
+    "b": "L-2",
+    "atom_pairs": 175,
+    "ra": 12,
+    "rb": 12
+   },
+   {
+    "a": "N",
+    "b": "J-2",
+    "atom_pairs": 431,
+    "ra": 23,
+    "rb": 23
+   },
+   {
+    "a": "N",
+    "b": "K-2",
+    "atom_pairs": 175,
+    "ra": 12,
+    "rb": 12
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "atom_pairs": 264,
+    "ra": 17,
+    "rb": 20
+   },
+   {
+    "a": "A-2",
+    "b": "G-2",
+    "atom_pairs": 282,
+    "ra": 20,
+    "rb": 18
+   },
+   {
+    "a": "A-2",
+    "b": "H-2",
+    "atom_pairs": 275,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "A-2",
+    "b": "I-2",
+    "atom_pairs": 251,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "B-2",
+    "b": "C-2",
+    "atom_pairs": 260,
+    "ra": 18,
+    "rb": 20
+   },
+   {
+    "a": "B-2",
+    "b": "I-2",
+    "atom_pairs": 274,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "B-2",
+    "b": "J-2",
+    "atom_pairs": 258,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "C-2",
+    "b": "D-2",
+    "atom_pairs": 268,
+    "ra": 17,
+    "rb": 20
+   },
+   {
+    "a": "C-2",
+    "b": "J-2",
+    "atom_pairs": 276,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "C-2",
+    "b": "K-2",
+    "atom_pairs": 261,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "D-2",
+    "b": "E-2",
+    "atom_pairs": 250,
+    "ra": 17,
+    "rb": 19
+   },
+   {
+    "a": "D-2",
+    "b": "K-2",
+    "atom_pairs": 271,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "D-2",
+    "b": "L-2",
+    "atom_pairs": 269,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "E-2",
+    "b": "F-2",
+    "atom_pairs": 245,
+    "ra": 17,
+    "rb": 19
+   },
+   {
+    "a": "E-2",
+    "b": "L-2",
+    "atom_pairs": 275,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "E-2",
+    "b": "M-2",
+    "atom_pairs": 246,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "F-2",
+    "b": "G-2",
+    "atom_pairs": 266,
+    "ra": 17,
+    "rb": 20
+   },
+   {
+    "a": "F-2",
+    "b": "M-2",
+    "atom_pairs": 281,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "F-2",
+    "b": "N-2",
+    "atom_pairs": 252,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "G-2",
+    "b": "H-2",
+    "atom_pairs": 268,
+    "ra": 11,
+    "rb": 14
+   },
+   {
+    "a": "G-2",
+    "b": "N-2",
+    "atom_pairs": 276,
+    "ra": 18,
+    "rb": 11
+   },
+   {
+    "a": "H-2",
+    "b": "I-2",
+    "atom_pairs": 90,
+    "ra": 13,
+    "rb": 13
+   },
+   {
+    "a": "H-2",
+    "b": "N-2",
+    "atom_pairs": 100,
+    "ra": 13,
+    "rb": 14
+   },
+   {
+    "a": "I-2",
+    "b": "J-2",
+    "atom_pairs": 93,
+    "ra": 13,
+    "rb": 13
+   },
+   {
+    "a": "J-2",
+    "b": "K-2",
+    "atom_pairs": 99,
+    "ra": 14,
+    "rb": 13
+   },
+   {
+    "a": "K-2",
+    "b": "L-2",
+    "atom_pairs": 96,
+    "ra": 13,
+    "rb": 13
+   },
+   {
+    "a": "L-2",
+    "b": "M-2",
+    "atom_pairs": 93,
+    "ra": 13,
+    "rb": 13
+   },
+   {
+    "a": "M-2",
+    "b": "N-2",
+    "atom_pairs": 95,
+    "ra": 13,
+    "rb": 13
+   }
+  ]
+ },
+ "1GCV-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "HEMOGLOBIN",
+    "residues": 140
+   },
+   "B": {
+    "name": "HEMOGLOBIN",
+    "residues": 136
+   },
+   "C": {
+    "name": "HEMOGLOBIN",
+    "residues": 140
+   },
+   "D": {
+    "name": "HEMOGLOBIN",
+    "residues": 136
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 462,
+    "ra": 22,
+    "rb": 20
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 117,
+    "ra": 7,
+    "rb": 7
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 330,
+    "ra": 15,
+    "rb": 18
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 364,
+    "ra": 18,
+    "rb": 16
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 431,
+    "ra": 21,
+    "rb": 20
+   }
+  ]
+ },
+ "1GCW-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "PROTEIN (HEMOGLOBIN)",
+    "residues": 140
+   },
+   "B": {
+    "name": "PROTEIN (HEMOGLOBIN)",
+    "residues": 129
+   },
+   "C": {
+    "name": "PROTEIN (HEMOGLOBIN)",
+    "residues": 140
+   },
+   "D": {
+    "name": "PROTEIN (HEMOGLOBIN)",
+    "residues": 129
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 427,
+    "ra": 22,
+    "rb": 19
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 80,
+    "ra": 5,
+    "rb": 7
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 290,
+    "ra": 13,
+    "rb": 12
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 298,
+    "ra": 12,
+    "rb": 13
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 452,
+    "ra": 22,
+    "rb": 21
+   }
+  ]
+ }
+}

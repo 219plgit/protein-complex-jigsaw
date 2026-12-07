@@ -5,19 +5,19 @@
 PCJ takes the evidence about a protein complex that you decide to accept (interfaces, binding dependencies,
 competitions between partners, each with its source) and computes, exactly:
 
-- which assembly pathways the evidence **allows**, under two assembly modes:
-  **nucleated** (one subunit at a time joins the subcomplex that contains a nucleus; a pathway is a *binding order*) and
-  **modular** (subcomplexes are built independently and joined in pairs; a pathway is an *assembly tree*);
-- the **support** of any intermediate (the share of allowed pathways that pass through it) and, when the support
-  is zero, **why** the intermediate is excluded;
-- how **scores** (interface size, abundance) change the probabilities of the allowed pathways, without removing any;
-- what happens when a subunit or an interface is **removed**.
+- which assembly pathways the evidence allows, under two assembly modes:
+  nucleated (one subunit at a time joins the subcomplex that contains a nucleus; a pathway is a *binding order*) and
+  modular (subcomplexes are built independently and joined in pairs; a pathway is an *assembly tree*);
+- the support of any intermediate (the share of allowed pathways that pass through it) and, when the support
+  is zero, the reason why the intermediate is excluded;
+- how scores (interface size, abundance) change the probabilities of the allowed pathways, without removing any;
+- what happens when a subunit or an interface is removed.
 
 The same accepted model is drawn as printable jigsaw-like pieces with exercises and answer keys
 (method → tool → education). For complexes too large for the exact calculation, `research/pcj_gfn/` contains
 neural GFlowNets that were checked against the exact answers.
 
-Counts are exact **for the accepted model**. They are not measured frequencies of assembly pathways in the cell.
+Counts are exact for the accepted model. They are not measured frequencies of assembly pathways in the cell.
 
 ## Install
 
@@ -51,16 +51,16 @@ Intermediate Tif34 + Tif35
 | Option | Meaning |
 |---|---|
 | `--nucleus A` | subunit from which nucleated assembly starts |
-| `--dependency "A>B"` | binding dependency: A must be bound before B (repeat as needed). `"A\|C>B"`: **at least one of** A, C must be bound before B, for copies of one protein or alternative partners |
+| `--dependency "A>B"` | binding dependency: A must be bound before B (repeat as needed). `"A\|C>B"`: at least one of A, C must be bound before B, for copies of one protein or alternative partners |
 | `--competition "A\|B"` | A and B cannot be in the same complex. `"A\|B\|C"`: at most one of them |
 | `--intermediate "A+B+C"` | subcomplex whose support is wanted; an excluded one comes with the reason |
 | `--module "A+B+C"` | (modular assembly, repeatable) a module known to assemble first: each module is built on its own and then joins as one unit; the report gives the share of all assembly trees that respect the modules, the last join and the first pairs of units |
 | `--bottlenecks` | (modular assembly) three kinds of bottleneck: interfaces and subunits that every pathway needs; the best-supported subcomplex of each size and any obligatory intermediate; the last join |
 | `--sensitivity` with `--intermediate`, and `--computational "A+B"` or `--evidence-column COL` | (modular assembly, at most 16 subunits) how far the supports, and the order of the first two intermediates, hold when interface scores are uncertain: experimental interfaces within a fraction gamma of their score, computational-only interfaces within a fraction rho |
-| `--observed "A+B"` (repeat), with `--candidate other.csv` (repeat) | (modular assembly) the **assembly score** of the model against subcomplexes observed in experiments: for each one its support, how it compares with the other subcomplexes of its size, and the reason when the model does not allow it. No reference structure is needed. With `--candidate`, several interface tables of the same complex are ranked |
-| `--same "A+C"` (repeat for each kind of identical subunit) | (modular assembly) for complexes with **repeated subunits**: the symmetries of the model, the number of assembly trees **up to symmetry**, and for each class of equivalent subcomplexes the support of one copy and of **any copy**, which is the value an experiment sees when it cannot tell the copies apart. `--interface-class-column` names the kinds of interface |
+| `--observed "A+B"` (repeat), with `--candidate other.csv` (repeat) | (modular assembly) the assembly score of the model against subcomplexes observed in experiments: for each one its support, how it compares with the other subcomplexes of its size, and the reason when the model does not allow it. No reference structure is needed. With `--candidate`, several interface tables of the same complex are ranked |
+| `--same "A+C"` (repeat for each kind of identical subunit) | (modular assembly) for complexes with repeated subunits: the symmetries of the model, the number of assembly trees up to symmetry, and for each class of equivalent subcomplexes the support of one copy and of any copy, which is the value an experiment sees when it cannot tell the copies apart. `--interface-class-column` names the kinds of interface |
 | `--suggest-same` (with `--proteins`) | proposes the groups for `--same`: copies of one protein whose interface patterns agree (Weisfeiler-Lehman description), and how far each group is from exact equivalence |
-| `--compare other.csv` | compares two complexes: the **Weisfeiler-Lehman distance** (Chen et al. 2022) between their interface patterns, for complexes that need not have the same subunits (two species, two paralogous complexes); and, for two models of one complex, the interfaces that differ, the subunits whose surroundings change most and the intermediates whose exact support changes most |
+| `--compare other.csv` | compares two complexes: the Weisfeiler-Lehman distance (Chen et al. 2022) between their interface patterns, for complexes that need not have the same subunits (two species, two paralogous complexes); and, for two models of one complex, the interfaces that differ, the subunits whose surroundings change most and the intermediates whose exact support changes most |
 | `--unavailable A` | subunit removed: what can still form, and which subunits can no longer be incorporated |
 | `--remove-each-interface` | recompute with each interface removed in turn |
 | `--score-column COL` | interface score (for example `atom_pairs` or `n_interface_res`) for the join weighting of the manuscript |
@@ -102,8 +102,8 @@ pcjigsaw-count all                    # built-in models: VAMP2, NLRP3 inflammaso
 pcjigsaw-bench                        # how strongly binding dependencies reduce the number of binding orders
 ```
 
-A declared perturbation is never interpreted for you: PCJ does not infer the molecular effect of a sequence
-variant, and failure of assembly is not treated as evidence of aggregation. An off-pathway state is reported only
+PCJ does not infer the molecular effect of a sequence variant: the user declares what the variant removes.
+Failure of assembly is not treated as evidence of aggregation. An off-pathway state is reported only
 when a documented rule for it is accepted (`pcjigsaw.misassembly`).
 
 ## Reproducing the manuscript
@@ -112,17 +112,24 @@ when a documented rule for it is accepted (`pcjigsaw.misassembly`).
 
 ```bash
 python reproduce_all.py     # counts and supports for eIF3, VAMP2/SNARE and the proteasome
-python verify_paper.py      # 131 numerical checks
+python verify_paper.py      # 142 numerical checks
 python -m pytest -q
 ```
 
 ## Neural GFlowNets
 
-`research/pcj_gfn/` contains the neural samplers of the manuscript: PCJ-GFN, which mirrors the exact recursion and
-was compared with the exact answer on 7ARC, and a GFlowNet that proposes joins with a fixed backward policy, which
-recovers the exact log Z of 7ARC and was run on the complete 51-chain complex I (PDB 7ARD). They use interfaces
-only and are research code for the two networks analysed, not a general command. `research/hgtflow/` is the earlier
-prototype, kept for the record.
+`research/pcj_gfn/` contains the neural samplers of the manuscript, each compared with the exact answer on 7ARC:
+
+- PCJ-GFN, which mirrors the exact recursion with a learned graph encoder (`neural/`);
+- PCJ-WLGFN, in which the encoder is replaced by a fixed Weisfeiler-Lehman description of each subcomplex
+  (`neural/`, `symmetry_gfn/`);
+- a GFlowNet that proposes joins with a fixed backward policy, which recovers the exact log Z of 7ARC and was run on
+  the complete 51-chain complex I (PDB 7ARD) (`joinflow/`).
+
+They use interfaces only and are research code for the networks analysed, not a general command.
+`research/pcj_gfn/heldout/` holds the tests on deposited structures: ten complexes with intermediates reported from
+experiment, and the Weisfeiler-Lehman distance for one complex in several species. `research/hgtflow/` is the earlier
+prototype.
 
 ## The browser view
 
@@ -131,15 +138,15 @@ A model can also be explored in a web page that needs no server and no installat
     python sj_visual.py eif3        # writes jigsaw_eif3.html; also: vamp2, proteasome
     open jigsaw_eif3.html           # or double-click the file
 
-The page shows the allowed binding orders (nucleated assembly) or assembly trees (modular assembly), answers "can this
-subcomplex form?" with the support and the reason when it cannot, and shows what removing one interface or binding
-dependency changes. `jigsaw_eif3.html` and `jigsaw_vamp2.html` are included ready to open. The page uses the same words as
-the article and as `pcjigsaw-analyse`. For VAMP2 the modular view shows the interface-only model (5,412 assembly trees,
-Supplementary Table S2) and says so; `pcjigsaw-analyse` gives the models with binding dependencies.
+The page shows the allowed binding orders (nucleated assembly) or assembly trees (modular assembly), gives the support
+of a chosen subcomplex and the reason when it cannot form, and shows what removing one interface or binding
+dependency changes. `jigsaw_eif3.html` and `jigsaw_vamp2.html` are included. The page uses the same terms as the
+article and as `pcjigsaw-analyse`. For VAMP2 the modular view shows the interface-only model (5,412 assembly trees,
+Supplementary Table S2), as stated on the page; `pcjigsaw-analyse` gives the models with binding dependencies.
 
-## Words used in earlier versions
+## Terms used in earlier versions
 
-Earlier releases and some older scripts use other words for the same things: *seed* or *seed-anchored* for
+Earlier releases and some older scripts use other terms: *seed* or *seed-anchored* for
 nucleus and nucleated assembly, *merger* for modular assembly, *contact* for interface, *prerequisite* for binding
 dependency, *exclusion* for competition. The package was first distributed as `scijigsaw`; that import name and the
 `scijigsaw-*` commands still work.

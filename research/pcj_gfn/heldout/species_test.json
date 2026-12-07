@@ -1,0 +1,105 @@
+{
+ "1KRA|2UBP": {
+  "relative_distance": 0.00657650626781285,
+  "interfaces": [
+   21,
+   21
+  ],
+  "subunits": 9,
+  "matched_to_the_same_kind": 9,
+  "nearest_other_to_first": [
+   "4GWP",
+   0.16631503660476601
+  ],
+  "nearest_other_to_second": [
+   "4GWP",
+   0.16617211399595985
+  ],
+  "closer_than_to_any_other": true,
+  "other_complexes": 19,
+  "matching": [
+   [
+    "C",
+    "C-2"
+   ],
+   [
+    "C-2",
+    "C"
+   ],
+   [
+    "C-3",
+    "C-3"
+   ],
+   [
+    "A",
+    "A"
+   ],
+   [
+    "A-2",
+    "A-2"
+   ],
+   [
+    "A-3",
+    "A-3"
+   ],
+   [
+    "B",
+    "B"
+   ],
+   [
+    "B-2",
+    "B-3"
+   ],
+   [
+    "B-3",
+    "B-2"
+   ]
+  ]
+ },
+ "2QSP|2HHB": {
+  "relative_distance": 0.06547690347955053,
+  "interfaces": [
+   6,
+   5
+  ],
+  "subunits": 4,
+  "matched_to_the_same_kind": 2,
+  "nearest_other_to_first": [
+   "2E9X",
+   0.005788682646245088
+  ],
+  "nearest_other_to_second": [
+   "1KF6",
+   0.046245189077368146
+  ],
+  "closer_than_to_any_other": false,
+  "other_complexes": 19,
+  "matching": [
+   [
+    "C",
+    "C"
+   ],
+   [
+    "D",
+    "D"
+   ],
+   [
+    "B",
+    "A"
+   ],
+   [
+    "A",
+    "B"
+   ]
+  ]
+ },
+ "4IGC, the two polymerases of the crystal": {
+  "relative_distance": 0.03920808577156396,
+  "interfaces": [
+   10,
+   9
+  ],
+  "subunits": 6,
+  "matched_to_the_same_kind": 6
+ }
+}

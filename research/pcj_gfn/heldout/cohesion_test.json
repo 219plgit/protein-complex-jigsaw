@@ -1,0 +1,1542 @@
+{
+ "heldout": {
+  "1S5B": {
+   "0.0": {
+    "mean_percentile": 0.625,
+    "intermediates": [
+     {
+      "intermediate": "B2",
+      "percentile": 0.75,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "B3",
+      "percentile": 0.5,
+      "best_rank": 6
+     },
+     {
+      "intermediate": "A B3",
+      "percentile": 0.6666666666666667,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "A B4",
+      "percentile": 0.5833333333333334,
+      "best_rank": 1
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.5866666666666667,
+    "intermediates": [
+     {
+      "intermediate": "B2",
+      "percentile": 0.75,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "B3",
+      "percentile": 0.8333333333333334,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "A B3",
+      "percentile": 0.3466666666666667,
+      "best_rank": 4
+     },
+     {
+      "intermediate": "A B4",
+      "percentile": 0.4166666666666667,
+      "best_rank": 2
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.5833333333333334,
+    "intermediates": [
+     {
+      "intermediate": "B2",
+      "percentile": 0.75,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "B3",
+      "percentile": 0.8333333333333334,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "A B3",
+      "percentile": 0.33333333333333337,
+      "best_rank": 6
+     },
+     {
+      "intermediate": "A B4",
+      "percentile": 0.4166666666666667,
+      "best_rank": 2
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.5833333333333334,
+    "intermediates": [
+     {
+      "intermediate": "B2",
+      "percentile": 0.75,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "B3",
+      "percentile": 0.8333333333333334,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "A B3",
+      "percentile": 0.33333333333333337,
+      "best_rank": 6
+     },
+     {
+      "intermediate": "A B4",
+      "percentile": 0.4166666666666667,
+      "best_rank": 2
+     }
+    ]
+   }
+  },
+  "3VYT": {
+   "0.0": {
+    "mean_percentile": 0.6468253968253969,
+    "intermediates": [
+     {
+      "intermediate": "HypC HypD",
+      "percentile": 0.42857142857142855,
+      "best_rank": 2
+     },
+     {
+      "intermediate": "HypE2",
+      "percentile": 0.9285714285714286,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "HypC HypD HypE2",
+      "percentile": 0.5833333333333334,
+      "best_rank": 1
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.5515873015873016,
+    "intermediates": [
+     {
+      "intermediate": "HypC HypD",
+      "percentile": 0.14285714285714285,
+      "best_rank": 6
+     },
+     {
+      "intermediate": "HypE2",
+      "percentile": 0.9285714285714286,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "HypC HypD HypE2",
+      "percentile": 0.5833333333333334,
+      "best_rank": 1
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.5238095238095238,
+    "intermediates": [
+     {
+      "intermediate": "HypC HypD",
+      "percentile": 0.14285714285714285,
+      "best_rank": 6
+     },
+     {
+      "intermediate": "HypE2",
+      "percentile": 0.9285714285714286,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "HypC HypD HypE2",
+      "percentile": 0.5,
+      "best_rank": 2
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.5238095238095238,
+    "intermediates": [
+     {
+      "intermediate": "HypC HypD",
+      "percentile": 0.14285714285714285,
+      "best_rank": 6
+     },
+     {
+      "intermediate": "HypE2",
+      "percentile": 0.9285714285714286,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "HypC HypD HypE2",
+      "percentile": 0.5,
+      "best_rank": 2
+     }
+    ]
+   }
+  },
+  "4HI0": {
+   "0.0": {
+    "mean_percentile": 0.4166666666666667,
+    "intermediates": [
+     {
+      "intermediate": "UreF UreH",
+      "percentile": 0.875,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "UreG2",
+      "percentile": 0.3125,
+      "best_rank": 4
+     },
+     {
+      "intermediate": "UreF2 UreH2",
+      "percentile": 0.0625,
+      "best_rank": 8
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.4375,
+    "intermediates": [
+     {
+      "intermediate": "UreF UreH",
+      "percentile": 0.6875,
+      "best_rank": 2
+     },
+     {
+      "intermediate": "UreG2",
+      "percentile": 0.3125,
+      "best_rank": 6
+     },
+     {
+      "intermediate": "UreF2 UreH2",
+      "percentile": 0.3125,
+      "best_rank": 6
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.3958333333333333,
+    "intermediates": [
+     {
+      "intermediate": "UreF UreH",
+      "percentile": 0.5625,
+      "best_rank": 3
+     },
+     {
+      "intermediate": "UreG2",
+      "percentile": 0.3125,
+      "best_rank": 6
+     },
+     {
+      "intermediate": "UreF2 UreH2",
+      "percentile": 0.3125,
+      "best_rank": 6
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.3958333333333333,
+    "intermediates": [
+     {
+      "intermediate": "UreF UreH",
+      "percentile": 0.4375,
+      "best_rank": 4
+     },
+     {
+      "intermediate": "UreG2",
+      "percentile": 0.4375,
+      "best_rank": 5
+     },
+     {
+      "intermediate": "UreF2 UreH2",
+      "percentile": 0.3125,
+      "best_rank": 6
+     }
+    ]
+   }
+  },
+  "4IGC": {
+   "0.0": {
+    "mean_percentile": 0.7265625,
+    "intermediates": [
+     {
+      "intermediate": "alpha2",
+      "percentile": 0.6,
+      "best_rank": 3
+     },
+     {
+      "intermediate": "alpha2 beta",
+      "percentile": 0.90625,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "beta' omega",
+      "percentile": 0.9,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "alpha2 beta beta' omega",
+      "percentile": 0.5,
+      "best_rank": 3
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.44635416666666666,
+    "intermediates": [
+     {
+      "intermediate": "alpha2",
+      "percentile": 0.35,
+      "best_rank": 7
+     },
+     {
+      "intermediate": "alpha2 beta",
+      "percentile": 0.46875,
+      "best_rank": 9
+     },
+     {
+      "intermediate": "beta' omega",
+      "percentile": 0.55,
+      "best_rank": 5
+     },
+     {
+      "intermediate": "alpha2 beta beta' omega",
+      "percentile": 0.4166666666666667,
+      "best_rank": 4
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.3963541666666667,
+    "intermediates": [
+     {
+      "intermediate": "alpha2",
+      "percentile": 0.15,
+      "best_rank": 9
+     },
+     {
+      "intermediate": "alpha2 beta",
+      "percentile": 0.46875,
+      "best_rank": 9
+     },
+     {
+      "intermediate": "beta' omega",
+      "percentile": 0.55,
+      "best_rank": 5
+     },
+     {
+      "intermediate": "alpha2 beta beta' omega",
+      "percentile": 0.4166666666666667,
+      "best_rank": 4
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.3963541666666667,
+    "intermediates": [
+     {
+      "intermediate": "alpha2",
+      "percentile": 0.15,
+      "best_rank": 9
+     },
+     {
+      "intermediate": "alpha2 beta",
+      "percentile": 0.46875,
+      "best_rank": 9
+     },
+     {
+      "intermediate": "beta' omega",
+      "percentile": 0.55,
+      "best_rank": 5
+     },
+     {
+      "intermediate": "alpha2 beta beta' omega",
+      "percentile": 0.4166666666666667,
+      "best_rank": 4
+     }
+    ]
+   }
+  },
+  "3UKU": {
+   "0.0": {
+    "mean_percentile": 0.5898989898989899,
+    "intermediates": [
+     {
+      "intermediate": "ARPC1 ARPC5",
+      "percentile": 0.4090909090909091,
+      "best_rank": 5
+     },
+     {
+      "intermediate": "ARPC2 ARPC4",
+      "percentile": 0.7272727272727273,
+      "best_rank": 3
+     },
+     {
+      "intermediate": "Arp3 ARPC1 ARPC2 ARPC4 ARPC5",
+      "percentile": 0.6333333333333333,
+      "best_rank": 6
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.6636363636363637,
+    "intermediates": [
+     {
+      "intermediate": "ARPC1 ARPC5",
+      "percentile": 0.13636363636363635,
+      "best_rank": 10
+     },
+     {
+      "intermediate": "ARPC2 ARPC4",
+      "percentile": 0.9545454545454546,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "Arp3 ARPC1 ARPC2 ARPC4 ARPC5",
+      "percentile": 0.9,
+      "best_rank": 2
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.6636363636363637,
+    "intermediates": [
+     {
+      "intermediate": "ARPC1 ARPC5",
+      "percentile": 0.13636363636363635,
+      "best_rank": 10
+     },
+     {
+      "intermediate": "ARPC2 ARPC4",
+      "percentile": 0.9545454545454546,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "Arp3 ARPC1 ARPC2 ARPC4 ARPC5",
+      "percentile": 0.9,
+      "best_rank": 2
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.6636363636363637,
+    "intermediates": [
+     {
+      "intermediate": "ARPC1 ARPC5",
+      "percentile": 0.13636363636363635,
+      "best_rank": 10
+     },
+     {
+      "intermediate": "ARPC2 ARPC4",
+      "percentile": 0.9545454545454546,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "Arp3 ARPC1 ARPC2 ARPC4 ARPC5",
+      "percentile": 0.9,
+      "best_rank": 2
+     }
+    ]
+   }
+  },
+  "4GWP": {
+   "0.0": {
+    "mean_percentile": 0.8333333333333334,
+    "intermediates": [
+     {
+      "intermediate": "Med11 Med17 Med22",
+      "percentile": 0.675,
+      "best_rank": 6
+     },
+     {
+      "intermediate": "Med11 Med17 Med8 Med22 Med6",
+      "percentile": 0.8666666666666667,
+      "best_rank": 2
+     },
+     {
+      "intermediate": "Med18 Med20",
+      "percentile": 0.9583333333333334,
+      "best_rank": 1
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.4611111111111111,
+    "intermediates": [
+     {
+      "intermediate": "Med11 Med17 Med22",
+      "percentile": 0.325,
+      "best_rank": 14
+     },
+     {
+      "intermediate": "Med11 Med17 Med8 Med22 Med6",
+      "percentile": 0.1,
+      "best_rank": 14
+     },
+     {
+      "intermediate": "Med18 Med20",
+      "percentile": 0.9583333333333334,
+      "best_rank": 1
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.41111111111111115,
+    "intermediates": [
+     {
+      "intermediate": "Med11 Med17 Med22",
+      "percentile": 0.175,
+      "best_rank": 17
+     },
+     {
+      "intermediate": "Med11 Med17 Med8 Med22 Med6",
+      "percentile": 0.1,
+      "best_rank": 14
+     },
+     {
+      "intermediate": "Med18 Med20",
+      "percentile": 0.9583333333333334,
+      "best_rank": 1
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.41111111111111115,
+    "intermediates": [
+     {
+      "intermediate": "Med11 Med17 Med22",
+      "percentile": 0.175,
+      "best_rank": 14
+     },
+     {
+      "intermediate": "Med11 Med17 Med8 Med22 Med6",
+      "percentile": 0.1,
+      "best_rank": 13
+     },
+     {
+      "intermediate": "Med18 Med20",
+      "percentile": 0.9583333333333334,
+      "best_rank": 1
+     }
+    ]
+   }
+  },
+  "1BXR": {
+   "0.0": {
+    "mean_percentile": 0.5911764705882353,
+    "intermediates": [
+     {
+      "intermediate": "alpha beta",
+      "percentile": 0.75,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "alpha2 beta2",
+      "percentile": 0.8235294117647058,
+      "best_rank": 2
+     },
+     {
+      "intermediate": "alpha3 beta3",
+      "percentile": 0.2,
+      "best_rank": 7
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.6774509803921568,
+    "intermediates": [
+     {
+      "intermediate": "alpha beta",
+      "percentile": 0.75,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "alpha2 beta2",
+      "percentile": 0.8823529411764706,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "alpha3 beta3",
+      "percentile": 0.4,
+      "best_rank": 5
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.8107843137254903,
+    "intermediates": [
+     {
+      "intermediate": "alpha beta",
+      "percentile": 0.75,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "alpha2 beta2",
+      "percentile": 0.8823529411764706,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "alpha3 beta3",
+      "percentile": 0.8,
+      "best_rank": 1
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.8107843137254903,
+    "intermediates": [
+     {
+      "intermediate": "alpha beta",
+      "percentile": 0.75,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "alpha2 beta2",
+      "percentile": 0.8823529411764706,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "alpha3 beta3",
+      "percentile": 0.8,
+      "best_rank": 1
+     }
+    ]
+   }
+  },
+  "1KRA": {
+   "0.0": {
+    "mean_percentile": 0.7443009014305311,
+    "intermediates": [
+     {
+      "intermediate": "alpha3 beta2 gamma3",
+      "percentile": 0.8333333333333334,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "alpha3 beta gamma3",
+      "percentile": 0.875,
+      "best_rank": 4
+     },
+     {
+      "intermediate": "alpha3 gamma3",
+      "percentile": 0.6851851851851852,
+      "best_rank": 26
+     },
+     {
+      "intermediate": "alpha2 beta gamma3",
+      "percentile": 0.7551440329218106,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "gamma3",
+      "percentile": 0.96,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "alpha2",
+      "percentile": 0.35714285714285715,
+      "best_rank": 13
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.5840931804820694,
+    "intermediates": [
+     {
+      "intermediate": "alpha3 beta2 gamma3",
+      "percentile": 0.5,
+      "best_rank": 4
+     },
+     {
+      "intermediate": "alpha3 beta gamma3",
+      "percentile": 0.625,
+      "best_rank": 13
+     },
+     {
+      "intermediate": "alpha3 gamma3",
+      "percentile": 0.7962962962962963,
+      "best_rank": 17
+     },
+     {
+      "intermediate": "alpha2 beta gamma3",
+      "percentile": 0.5246913580246914,
+      "best_rank": 24
+     },
+     {
+      "intermediate": "gamma3",
+      "percentile": 0.13,
+      "best_rank": 44
+     },
+     {
+      "intermediate": "alpha2",
+      "percentile": 0.9285714285714285,
+      "best_rank": 1
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.5779203409758965,
+    "intermediates": [
+     {
+      "intermediate": "alpha3 beta2 gamma3",
+      "percentile": 0.5,
+      "best_rank": 4
+     },
+     {
+      "intermediate": "alpha3 beta gamma3",
+      "percentile": 0.625,
+      "best_rank": 13
+     },
+     {
+      "intermediate": "alpha3 gamma3",
+      "percentile": 0.7962962962962963,
+      "best_rank": 17
+     },
+     {
+      "intermediate": "alpha2 beta gamma3",
+      "percentile": 0.4876543209876544,
+      "best_rank": 24
+     },
+     {
+      "intermediate": "gamma3",
+      "percentile": 0.13,
+      "best_rank": 44
+     },
+     {
+      "intermediate": "alpha2",
+      "percentile": 0.9285714285714285,
+      "best_rank": 1
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.5569464040760337,
+    "intermediates": [
+     {
+      "intermediate": "alpha3 beta2 gamma3",
+      "percentile": 0.5,
+      "best_rank": 4
+     },
+     {
+      "intermediate": "alpha3 beta gamma3",
+      "percentile": 0.625,
+      "best_rank": 13
+     },
+     {
+      "intermediate": "alpha3 gamma3",
+      "percentile": 0.7962962962962963,
+      "best_rank": 17
+     },
+     {
+      "intermediate": "alpha2 beta gamma3",
+      "percentile": 0.4218106995884774,
+      "best_rank": 24
+     },
+     {
+      "intermediate": "gamma3",
+      "percentile": 0.07,
+      "best_rank": 44
+     },
+     {
+      "intermediate": "alpha2",
+      "percentile": 0.9285714285714285,
+      "best_rank": 1
+     }
+    ]
+   }
+  },
+  "2NS1": {
+   "0.0": {
+    "mean_percentile": 0.8,
+    "intermediates": [
+     {
+      "intermediate": "AmtB3",
+      "percentile": 0.8,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "GlnK3",
+      "percentile": 0.8,
+      "best_rank": 1
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.725,
+    "intermediates": [
+     {
+      "intermediate": "AmtB3",
+      "percentile": 0.975,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "GlnK3",
+      "percentile": 0.475,
+      "best_rank": 11
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.725,
+    "intermediates": [
+     {
+      "intermediate": "AmtB3",
+      "percentile": 0.975,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "GlnK3",
+      "percentile": 0.475,
+      "best_rank": 11
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.725,
+    "intermediates": [
+     {
+      "intermediate": "AmtB3",
+      "percentile": 0.975,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "GlnK3",
+      "percentile": 0.475,
+      "best_rank": 11
+     }
+    ]
+   }
+  },
+  "1D09": {
+   "0.0": {
+    "mean_percentile": 0.899122807017544,
+    "intermediates": [
+     {
+      "intermediate": "C3 (catalytic trimer)",
+      "percentile": 0.9736842105263158,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "C6 R4 (one regulatory dimer lost)",
+      "percentile": 0.9736842105263158,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "R2 (regulatory dimer)",
+      "percentile": 0.75,
+      "best_rank": 1
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.7880116959064328,
+    "intermediates": [
+     {
+      "intermediate": "C3 (catalytic trimer)",
+      "percentile": 0.9736842105263157,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "C6 R4 (one regulatory dimer lost)",
+      "percentile": 0.9736842105263158,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "R2 (regulatory dimer)",
+      "percentile": 0.4166666666666667,
+      "best_rank": 10
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.7880116959064328,
+    "intermediates": [
+     {
+      "intermediate": "C3 (catalytic trimer)",
+      "percentile": 0.9736842105263157,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "C6 R4 (one regulatory dimer lost)",
+      "percentile": 0.9736842105263158,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "R2 (regulatory dimer)",
+      "percentile": 0.4166666666666667,
+      "best_rank": 10
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.7880116959064328,
+    "intermediates": [
+     {
+      "intermediate": "C3 (catalytic trimer)",
+      "percentile": 0.9736842105263157,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "C6 R4 (one regulatory dimer lost)",
+      "percentile": 0.9736842105263158,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "R2 (regulatory dimer)",
+      "percentile": 0.4166666666666667,
+      "best_rank": 10
+     }
+    ]
+   }
+  }
+ },
+ "pilot": {
+  "1A0R": {
+   "0.0": {
+    "mean_percentile": 0.5,
+    "intermediates": [
+     {
+      "intermediate": "BG",
+      "percentile": 0.5,
+      "best_rank": 1
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.25,
+    "intermediates": [
+     {
+      "intermediate": "BG",
+      "percentile": 0.25,
+      "best_rank": 2
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.25,
+    "intermediates": [
+     {
+      "intermediate": "BG",
+      "percentile": 0.25,
+      "best_rank": 2
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.25,
+    "intermediates": [
+     {
+      "intermediate": "BG",
+      "percentile": 0.25,
+      "best_rank": 2
+     }
+    ]
+   }
+  },
+  "1IKN": {
+   "0.0": {
+    "mean_percentile": 0.5,
+    "intermediates": [
+     {
+      "intermediate": "AC",
+      "percentile": 0.5,
+      "best_rank": 1
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.5,
+    "intermediates": [
+     {
+      "intermediate": "AC",
+      "percentile": 0.5,
+      "best_rank": 2
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.5,
+    "intermediates": [
+     {
+      "intermediate": "AC",
+      "percentile": 0.5,
+      "best_rank": 2
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.5,
+    "intermediates": [
+     {
+      "intermediate": "AC",
+      "percentile": 0.5,
+      "best_rank": 2
+     }
+    ]
+   }
+  },
+  "1VCB": {
+   "0.0": {
+    "mean_percentile": 0.5,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.5,
+      "best_rank": 1
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.75,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.75,
+      "best_rank": 1
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.75,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.75,
+      "best_rank": 1
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.75,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.75,
+      "best_rank": 1
+     }
+    ]
+   }
+  },
+  "2AZE": {
+   "0.0": {
+    "mean_percentile": 0.5,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.5,
+      "best_rank": 1
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.8333333333333334,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.8333333333333334,
+      "best_rank": 1
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.8333333333333334,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.8333333333333334,
+      "best_rank": 1
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.8333333333333334,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.8333333333333334,
+      "best_rank": 1
+     }
+    ]
+   }
+  },
+  "2E9X": {
+   "0.0": {
+    "mean_percentile": 0.5,
+    "intermediates": [
+     {
+      "intermediate": "BD",
+      "percentile": 0.5,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "ABD",
+      "percentile": 0.5,
+      "best_rank": 1
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.7708333333333333,
+    "intermediates": [
+     {
+      "intermediate": "BD",
+      "percentile": 0.9166666666666666,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "ABD",
+      "percentile": 0.625,
+      "best_rank": 2
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.7708333333333333,
+    "intermediates": [
+     {
+      "intermediate": "BD",
+      "percentile": 0.9166666666666666,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "ABD",
+      "percentile": 0.625,
+      "best_rank": 2
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.7708333333333333,
+    "intermediates": [
+     {
+      "intermediate": "BD",
+      "percentile": 0.9166666666666666,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "ABD",
+      "percentile": 0.625,
+      "best_rank": 2
+     }
+    ]
+   }
+  },
+  "1KF6": {
+   "0.0": {
+    "mean_percentile": 0.675,
+    "intermediates": [
+     {
+      "intermediate": "CD",
+      "percentile": 0.6,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "BCD",
+      "percentile": 0.75,
+      "best_rank": 1
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.6625,
+    "intermediates": [
+     {
+      "intermediate": "CD",
+      "percentile": 0.7,
+      "best_rank": 2
+     },
+     {
+      "intermediate": "BCD",
+      "percentile": 0.625,
+      "best_rank": 2
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.6625,
+    "intermediates": [
+     {
+      "intermediate": "CD",
+      "percentile": 0.7,
+      "best_rank": 2
+     },
+     {
+      "intermediate": "BCD",
+      "percentile": 0.625,
+      "best_rank": 2
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.6625,
+    "intermediates": [
+     {
+      "intermediate": "CD",
+      "percentile": 0.7,
+      "best_rank": 2
+     },
+     {
+      "intermediate": "BCD",
+      "percentile": 0.625,
+      "best_rank": 2
+     }
+    ]
+   }
+  },
+  "2BQ1": {
+   "0.0": {
+    "mean_percentile": 0.5,
+    "intermediates": [
+     {
+      "intermediate": "EF",
+      "percentile": 0.5,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "IJ",
+      "percentile": 0.5,
+      "best_rank": 1
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.3333333333333333,
+    "intermediates": [
+     {
+      "intermediate": "EF",
+      "percentile": 0.16666666666666666,
+      "best_rank": 3
+     },
+     {
+      "intermediate": "IJ",
+      "percentile": 0.5,
+      "best_rank": 2
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.3333333333333333,
+    "intermediates": [
+     {
+      "intermediate": "EF",
+      "percentile": 0.16666666666666666,
+      "best_rank": 3
+     },
+     {
+      "intermediate": "IJ",
+      "percentile": 0.5,
+      "best_rank": 2
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.5,
+    "intermediates": [
+     {
+      "intermediate": "EF",
+      "percentile": 0.16666666666666666,
+      "best_rank": 3
+     },
+     {
+      "intermediate": "IJ",
+      "percentile": 0.8333333333333334,
+      "best_rank": 1
+     }
+    ]
+   }
+  },
+  "2QSP": {
+   "0.0": {
+    "mean_percentile": 0.5,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.5,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "CD",
+      "percentile": 0.5,
+      "best_rank": 1
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.8333333333333333,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.9166666666666666,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "CD",
+      "percentile": 0.75,
+      "best_rank": 2
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.8333333333333333,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.9166666666666666,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "CD",
+      "percentile": 0.75,
+      "best_rank": 2
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.8333333333333333,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.9166666666666666,
+      "best_rank": 1
+     },
+     {
+      "intermediate": "CD",
+      "percentile": 0.75,
+      "best_rank": 2
+     }
+    ]
+   }
+  },
+  "3FH6": {
+   "0.0": {
+    "mean_percentile": 0.6,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.6,
+      "best_rank": 1
+     }
+    ]
+   },
+   "0.5": {
+    "mean_percentile": 0.3,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.3,
+      "best_rank": 4
+     }
+    ]
+   },
+   "1.0": {
+    "mean_percentile": 0.1,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.1,
+      "best_rank": 5
+     }
+    ]
+   },
+   "2.0": {
+    "mean_percentile": 0.1,
+    "intermediates": [
+     {
+      "intermediate": "AB",
+      "percentile": 0.1,
+      "best_rank": 5
+     }
+    ]
+   }
+  }
+ },
+ "summary": {
+  "heldout_all": {
+   "0.5": {
+    "complexes": 10,
+    "better_than_uniform": 3,
+    "worse": 7,
+    "ties": 0,
+    "sign_test_p": 0.34375,
+    "mean_percentile": 0.5921411466448768,
+    "mean_percentile_uniform": 0.6872887065760697,
+    "intermediates": 34,
+    "intermediates_better": 9,
+    "intermediates_worse": 17,
+    "top_ranked": 12,
+    "top_ranked_uniform": 18
+   },
+   "1.0": {
+    "complexes": 10,
+    "better_than_uniform": 2,
+    "worse": 8,
+    "ties": 0,
+    "sign_test_p": 0.109375,
+    "mean_percentile": 0.5875794182498152,
+    "mean_percentile_uniform": 0.6872887065760697,
+    "intermediates": 34,
+    "intermediates_better": 9,
+    "intermediates_worse": 18,
+    "top_ranked": 12,
+    "top_ranked_uniform": 18
+   },
+   "2.0": {
+    "complexes": 10,
+    "better_than_uniform": 2,
+    "worse": 8,
+    "ties": 0,
+    "sign_test_p": 0.109375,
+    "mean_percentile": 0.5854820245598289,
+    "mean_percentile_uniform": 0.6872887065760697,
+    "intermediates": 34,
+    "intermediates_better": 10,
+    "intermediates_worse": 18,
+    "top_ranked": 12,
+    "top_ranked_uniform": 18
+   }
+  },
+  "heldout_set_A": {
+   "0.5": {
+    "complexes": 6,
+    "better_than_uniform": 2,
+    "worse": 4,
+    "ties": 0,
+    "sign_test_p": 0.6875,
+    "mean_percentile": 0.5244759349446849,
+    "mean_percentile_uniform": 0.6397144811207311,
+    "intermediates": 20,
+    "intermediates_better": 4,
+    "intermediates_worse": 11,
+    "top_ranked": 6,
+    "top_ranked_uniform": 9
+   },
+   "1.0": {
+    "complexes": 6,
+    "better_than_uniform": 1,
+    "worse": 5,
+    "ties": 0,
+    "sign_test_p": 0.21875,
+    "mean_percentile": 0.49567963864838865,
+    "mean_percentile_uniform": 0.6397144811207311,
+    "intermediates": 20,
+    "intermediates_better": 4,
+    "intermediates_worse": 12,
+    "top_ranked": 5,
+    "top_ranked_uniform": 9
+   },
+   "2.0": {
+    "complexes": 6,
+    "better_than_uniform": 1,
+    "worse": 5,
+    "ties": 0,
+    "sign_test_p": 0.21875,
+    "mean_percentile": 0.49567963864838865,
+    "mean_percentile_uniform": 0.6397144811207311,
+    "intermediates": 20,
+    "intermediates_better": 5,
+    "intermediates_worse": 12,
+    "top_ranked": 5,
+    "top_ranked_uniform": 9
+   }
+  },
+  "heldout_set_B": {
+   "0.5": {
+    "complexes": 4,
+    "better_than_uniform": 1,
+    "worse": 3,
+    "ties": 0,
+    "sign_test_p": 0.625,
+    "mean_percentile": 0.6936389641951648,
+    "mean_percentile_uniform": 0.7586500447590776,
+    "intermediates": 14,
+    "intermediates_better": 5,
+    "intermediates_worse": 6,
+    "top_ranked": 6,
+    "top_ranked_uniform": 9
+   },
+   "1.0": {
+    "complexes": 4,
+    "better_than_uniform": 1,
+    "worse": 3,
+    "ties": 0,
+    "sign_test_p": 0.625,
+    "mean_percentile": 0.7254290876519549,
+    "mean_percentile_uniform": 0.7586500447590776,
+    "intermediates": 14,
+    "intermediates_better": 5,
+    "intermediates_worse": 6,
+    "top_ranked": 7,
+    "top_ranked_uniform": 9
+   },
+   "2.0": {
+    "complexes": 4,
+    "better_than_uniform": 1,
+    "worse": 3,
+    "ties": 0,
+    "sign_test_p": 0.625,
+    "mean_percentile": 0.7201856034269892,
+    "mean_percentile_uniform": 0.7586500447590776,
+    "intermediates": 14,
+    "intermediates_better": 5,
+    "intermediates_worse": 6,
+    "top_ranked": 7,
+    "top_ranked_uniform": 9
+   }
+  },
+  "pilot": {
+   "0.5": {
+    "complexes": 9,
+    "better_than_uniform": 4,
+    "worse": 4,
+    "ties": 1,
+    "sign_test_p": 1.0,
+    "mean_percentile": 0.5814814814814815,
+    "mean_percentile_uniform": 0.5305555555555556,
+    "intermediates": 13,
+    "intermediates_better": 7,
+    "intermediates_worse": 4,
+    "top_ranked": 4,
+    "top_ranked_uniform": 13
+   },
+   "1.0": {
+    "complexes": 9,
+    "better_than_uniform": 4,
+    "worse": 4,
+    "ties": 1,
+    "sign_test_p": 1.0,
+    "mean_percentile": 0.5592592592592592,
+    "mean_percentile_uniform": 0.5305555555555556,
+    "intermediates": 13,
+    "intermediates_better": 7,
+    "intermediates_worse": 4,
+    "top_ranked": 4,
+    "top_ranked_uniform": 13
+   },
+   "2.0": {
+    "complexes": 9,
+    "better_than_uniform": 4,
+    "worse": 3,
+    "ties": 2,
+    "sign_test_p": 1.0,
+    "mean_percentile": 0.5777777777777778,
+    "mean_percentile_uniform": 0.5305555555555556,
+    "intermediates": 13,
+    "intermediates_better": 8,
+    "intermediates_worse": 4,
+    "top_ranked": 5,
+    "top_ranked_uniform": 13
+   }
+  }
+ }
+}

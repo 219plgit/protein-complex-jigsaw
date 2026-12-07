@@ -1,0 +1,383 @@
+{
+ "2HHB-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "HEMOGLOBIN (DEOXY) (ALPHA CHAIN)",
+    "residues": 141
+   },
+   "B": {
+    "name": "HEMOGLOBIN (DEOXY) (BETA CHAIN)",
+    "residues": 146
+   },
+   "C": {
+    "name": "HEMOGLOBIN (DEOXY) (ALPHA CHAIN)",
+    "residues": 141
+   },
+   "D": {
+    "name": "HEMOGLOBIN (DEOXY) (BETA CHAIN)",
+    "residues": 146
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 489,
+    "ra": 22,
+    "rb": 21
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 111,
+    "ra": 7,
+    "rb": 7
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 348,
+    "ra": 15,
+    "rb": 16
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 359,
+    "ra": 16,
+    "rb": 15
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 505,
+    "ra": 22,
+    "rb": 22
+   }
+  ]
+ },
+ "2HHB.cif": {
+  "chains": {
+   "A": {
+    "name": "HEMOGLOBIN (DEOXY) (ALPHA CHAIN)",
+    "residues": 141
+   },
+   "B": {
+    "name": "HEMOGLOBIN (DEOXY) (BETA CHAIN)",
+    "residues": 146
+   },
+   "C": {
+    "name": "HEMOGLOBIN (DEOXY) (ALPHA CHAIN)",
+    "residues": 141
+   },
+   "D": {
+    "name": "HEMOGLOBIN (DEOXY) (BETA CHAIN)",
+    "residues": 146
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 489,
+    "ra": 22,
+    "rb": 21
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 111,
+    "ra": 7,
+    "rb": 7
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 348,
+    "ra": 15,
+    "rb": 16
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 359,
+    "ra": 16,
+    "rb": 15
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 505,
+    "ra": 22,
+    "rb": 22
+   }
+  ]
+ },
+ "2UBP-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "PROTEIN (UREASE GAMMA SUBUNIT)",
+    "residues": 100
+   },
+   "B": {
+    "name": "PROTEIN (UREASE BETA SUBUNIT)",
+    "residues": 122
+   },
+   "C": {
+    "name": "PROTEIN (UREASE ALPHA SUBUNIT)",
+    "residues": 569
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 133,
+    "ra": 8,
+    "rb": 5
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 441,
+    "ra": 27,
+    "rb": 20
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 1260,
+    "ra": 43,
+    "rb": 53
+   }
+  ]
+ },
+ "2UBP.cif": {
+  "chains": {
+   "A": {
+    "name": "PROTEIN (UREASE GAMMA SUBUNIT)",
+    "residues": 100
+   },
+   "B": {
+    "name": "PROTEIN (UREASE BETA SUBUNIT)",
+    "residues": 122
+   },
+   "C": {
+    "name": "PROTEIN (UREASE ALPHA SUBUNIT)",
+    "residues": 569
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 133,
+    "ra": 8,
+    "rb": 5
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 441,
+    "ra": 27,
+    "rb": 20
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 1260,
+    "ra": 43,
+    "rb": 53
+   }
+  ]
+ },
+ "2UBP-assembly2 (built from 2UBP.cif)": {
+  "chains": {
+   "A": {
+    "name": "PROTEIN (UREASE GAMMA SUBUNIT)",
+    "residues": 100
+   },
+   "B": {
+    "name": "PROTEIN (UREASE BETA SUBUNIT)",
+    "residues": 122
+   },
+   "C": {
+    "name": "PROTEIN (UREASE ALPHA SUBUNIT)",
+    "residues": 569
+   },
+   "A-2": {
+    "name": "PROTEIN (UREASE GAMMA SUBUNIT)",
+    "residues": 100
+   },
+   "B-2": {
+    "name": "PROTEIN (UREASE BETA SUBUNIT)",
+    "residues": 122
+   },
+   "C-2": {
+    "name": "PROTEIN (UREASE ALPHA SUBUNIT)",
+    "residues": 569
+   },
+   "A-3": {
+    "name": "PROTEIN (UREASE GAMMA SUBUNIT)",
+    "residues": 100
+   },
+   "B-3": {
+    "name": "PROTEIN (UREASE BETA SUBUNIT)",
+    "residues": 122
+   },
+   "C-3": {
+    "name": "PROTEIN (UREASE ALPHA SUBUNIT)",
+    "residues": 569
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 133,
+    "ra": 8,
+    "rb": 5
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 441,
+    "ra": 27,
+    "rb": 20
+   },
+   {
+    "a": "A",
+    "b": "A-2",
+    "atom_pairs": 320,
+    "ra": 12,
+    "rb": 19
+   },
+   {
+    "a": "A",
+    "b": "C-2",
+    "atom_pairs": 890,
+    "ra": 35,
+    "rb": 39
+   },
+   {
+    "a": "A",
+    "b": "A-3",
+    "atom_pairs": 320,
+    "ra": 19,
+    "rb": 12
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 1260,
+    "ra": 43,
+    "rb": 53
+   },
+   {
+    "a": "B",
+    "b": "C-2",
+    "atom_pairs": 542,
+    "ra": 24,
+    "rb": 24
+   },
+   {
+    "a": "C",
+    "b": "C-2",
+    "atom_pairs": 1562,
+    "ra": 51,
+    "rb": 66
+   },
+   {
+    "a": "C",
+    "b": "A-3",
+    "atom_pairs": 890,
+    "ra": 39,
+    "rb": 35
+   },
+   {
+    "a": "C",
+    "b": "B-3",
+    "atom_pairs": 542,
+    "ra": 24,
+    "rb": 24
+   },
+   {
+    "a": "C",
+    "b": "C-3",
+    "atom_pairs": 1562,
+    "ra": 66,
+    "rb": 51
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "atom_pairs": 133,
+    "ra": 8,
+    "rb": 5
+   },
+   {
+    "a": "A-2",
+    "b": "C-2",
+    "atom_pairs": 441,
+    "ra": 27,
+    "rb": 20
+   },
+   {
+    "a": "A-2",
+    "b": "A-3",
+    "atom_pairs": 320,
+    "ra": 12,
+    "rb": 19
+   },
+   {
+    "a": "A-2",
+    "b": "C-3",
+    "atom_pairs": 890,
+    "ra": 35,
+    "rb": 39
+   },
+   {
+    "a": "B-2",
+    "b": "C-2",
+    "atom_pairs": 1260,
+    "ra": 43,
+    "rb": 53
+   },
+   {
+    "a": "B-2",
+    "b": "C-3",
+    "atom_pairs": 542,
+    "ra": 24,
+    "rb": 24
+   },
+   {
+    "a": "C-2",
+    "b": "C-3",
+    "atom_pairs": 1562,
+    "ra": 51,
+    "rb": 66
+   },
+   {
+    "a": "A-3",
+    "b": "B-3",
+    "atom_pairs": 133,
+    "ra": 8,
+    "rb": 5
+   },
+   {
+    "a": "A-3",
+    "b": "C-3",
+    "atom_pairs": 441,
+    "ra": 27,
+    "rb": 20
+   },
+   {
+    "a": "B-3",
+    "b": "C-3",
+    "atom_pairs": 1260,
+    "ra": 43,
+    "rb": 53
+   }
+  ]
+ }
+}

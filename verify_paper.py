@@ -405,6 +405,32 @@ def sec_tool() -> None:
     check(s, "eIF3: support of the Prt1-Tif32 dimer, literature network and AlphaFold 3 network", [0.36, 0.17], [round(pt["support_here"], 2), round(pt["support_in_the_other"], 2)])
     check(s, "eIF3 literature against AlphaFold 3: relative distance; interfaces in both, only in AlphaFold 3; intermediates in both, only AlphaFold 3", [0.164, 4, 3, 9, 11],
           [round(e3["relative_distance"], 3), e3["interfaces_in_both"], len(e3["interfaces_only_in_AlphaFold3"]), e3["intermediates"]["possible_in_both"], e3["intermediates"]["possible_only_in_the_other"]])
+    # held-out complexes: do interface scores improve the ranking of reported intermediates? (Supplementary Section S7)
+    hd = os.path.join(res, "heldout"); ho = json.load(open(os.path.join(hd, "heldout_test.json")))["summary"]; hall = ho["all"]
+    check(s, "held-out test, ten complexes: scores better, uniform better, ties; sign test p", [6, 2, 2, 0.29], [hall["scores_better"], hall["uniform_better"], hall["ties"], round(hall["sign_test_two_sided_p"], 2)])
+    check(s, "held-out test: mean percentile with scores and with uniform weights; set A and set B", [[0.74, 0.69], [0.71, 0.64], [0.79, 0.76]], [[round(ho[k]["mean_percentile_scores"], 2), round(ho[k]["mean_percentile_uniform"], 2)] for k in ("all", "set_A", "set_B")])
+    hc = json.load(open(os.path.join(hd, "heldout_test.json")))["complexes"]
+    check(s, "held-out test: complexes above the middle (0.5), with scores and with uniform weights", [10, 9], [sum(v["mean_percentile_scores"] > 0.5 for v in hc.values()), sum(v["mean_percentile_uniform"] > 0.5 for v in hc.values())])
+    co = json.load(open(os.path.join(hd, "cohesion_test.json")))["summary"]["heldout_all"]
+    check(s, "weight on intermediates, lambda 0.5, 1, 2: complexes better and worse than uniform", [[3, 7], [2, 8], [2, 8]], [[co[k]["better_than_uniform"], co[k]["worse"]] for k in ("0.5", "1.0", "2.0")])
+    ca = json.load(open(os.path.join(hd, "calibrated_test.json")))
+    check(s, "weight on intermediates calibrated on the pilot: lambda; held-out better, worse, ties", [0.02, 2, 6, 2], [ca["chosen_lambda"], ca["summary"]["weighted_better"], ca["summary"]["uniform_better"], ca["summary"]["ties"]])
+    es = json.load(open(os.path.join(hd, "early_strong_test.json")))["summary"]
+    check(s, "interfaces that close early are larger: complexes as predicted, opposite, total; sign test p; held-out alone", [15, 2, 19, 0.002, 9, 1],
+          [es["all"]["negative_as_predicted"], es["all"]["positive"], es["all"]["complexes"], round(es["all"]["sign_test_two_sided_p"], 3), es["heldout"]["negative_as_predicted"], es["heldout"]["positive"]])
+    sp = json.load(open(os.path.join(hd, "species_test.json"))); ur, hb2, pol = sp["1KRA|2UBP"], sp["2QSP|2HHB"], sp["4IGC, the two polymerases of the crystal"]
+    check(s, "WL distance, urease of two bacteria: distance, nearest other complex, subunits matched to the same kind", [0.007, 0.17, 9, 9], [round(ur["relative_distance"], 3), round(min(ur["nearest_other_to_first"][1], ur["nearest_other_to_second"][1]), 2), ur["matched_to_the_same_kind"], ur["subunits"]])
+    check(s, "WL distance, the two polymerases of 4IGC and haemoglobin of two species; nearest other complex of bovine haemoglobin", [0.04, 6, 0.065, "2E9X", 0.006],
+          [round(pol["relative_distance"], 2), pol["matched_to_the_same_kind"], round(hb2["relative_distance"], 3), hb2["nearest_other_to_first"][0], round(hb2["nearest_other_to_first"][1], 3)])
+    ev = json.load(open(os.path.join(hd, "evolution_test.json"))); rd = ev["relative_distance"]; su = ev["rules_2_and_3_summary"]; pk = ev["proteasome_interfaces_by_kind"]
+    check(s, "WL distance over large evolutionary distances: proteasome (cattle-man, yeast-cattle, archaeon-yeast, nearest outside), polymerase (two bacteria, archaeon-yeast)", [0.002, 0.011, 0.021, 0.35, 0.045, 0.076],
+          [round(rd["1IRU|4R3O"], 3), round(rd["1IRU|1RYP"], 3), round(rd["1PMA|1RYP"], 3), round(min(v["nearest_outside"][1] for v in ev["nearest"].values() if v["family"] == "proteasome"), 2), round(rd["1IW7|4IGC"], 3), round(rd["1WCM|2WAQ"], 3)])
+    check(s, "interfaces across species: pairs, lowest Spearman, unshared interfaces and how many are below the median of the shared; alpha-alpha over alpha-beta in archaeon, Rhodococcus, man", [8, 0.8, 12, 12, 4.6, 1.0, 2.7],
+          [su["pairs"], round(su["spearman_min"], 2), su["unshared_interfaces"], su["unshared_below_the_median_of_the_shared"], round(pk["1PMA"]["alpha-alpha over alpha-beta"], 1), round(pk["1Q5Q"]["alpha-alpha over alpha-beta"], 1), round(pk["4R3O"]["alpha-alpha over alpha-beta"], 1)])
+    hbv = ev["haemoglobin"]
+    check(s, "haemoglobin of man and shark, both deoxy: distance, nearest other complex, chains matched to the same kind; cattle against man; alpha-alpha contact in shark, deoxy and with CO", [0.006, 0.045, 4, 0.065, 117, 80],
+          [round(hbv["relative_distance"]["2HHB|1GCV"], 3), round(min(hbv["nearest_other_complex"]["2HHB"][1], hbv["nearest_other_complex"]["1GCV"][1]), 3), hbv["man_and_shark_matched_to_the_same_kind"], round(hbv["relative_distance"]["2QSP|2HHB"], 3),
+           hbv["sizes"]["1GCV, shark, deoxy"]["A-C"], hbv["sizes"]["1GCW, shark, with CO"]["A-C"]])
     ps = json.load(open(os.path.join(res, "composition", "pilot_sensitivity.json")))
     hold = {(p, r["intermediate"]): r["same_side_up_to_gamma"] for p, c in ps.items() for r in c["intermediates"]}
     check(s, "pilot: firm cases hold up to gamma 0.5-0.6", [0.6, 0.6, 0.6, 0.5], [hold[k] for k in (("2AZE", "AB"), ("2QSP", "AB"), ("2QSP", "CD"), ("2E9X", "BD"))])

@@ -1,0 +1,1918 @@
+{
+ "1BXR-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 1073
+   },
+   "B": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 379
+   },
+   "C": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 1073
+   },
+   "D": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 379
+   },
+   "E": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 1073
+   },
+   "F": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 379
+   },
+   "G": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 1073
+   },
+   "H": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 379
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 1383,
+    "ra": 64,
+    "rb": 58
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 263,
+    "ra": 14,
+    "rb": 14
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 289,
+    "ra": 15,
+    "rb": 16
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 1380,
+    "ra": 63,
+    "rb": 57
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 310,
+    "ra": 16,
+    "rb": 15
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 278,
+    "ra": 14,
+    "rb": 14
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 1333,
+    "ra": 64,
+    "rb": 58
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 1363,
+    "ra": 64,
+    "rb": 57
+   }
+  ]
+ },
+ "1BXR.cif": {
+  "chains": {
+   "A": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 1073
+   },
+   "B": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 379
+   },
+   "C": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 1073
+   },
+   "D": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 379
+   },
+   "E": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 1073
+   },
+   "F": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 379
+   },
+   "G": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 1073
+   },
+   "H": {
+    "name": "CARBAMOYL-PHOSPHATE SYNTHASE",
+    "residues": 379
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 1383,
+    "ra": 64,
+    "rb": 58
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 263,
+    "ra": 14,
+    "rb": 14
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 289,
+    "ra": 15,
+    "rb": 16
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 1380,
+    "ra": 63,
+    "rb": 57
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 310,
+    "ra": 16,
+    "rb": 15
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 278,
+    "ra": 14,
+    "rb": 14
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 1333,
+    "ra": 64,
+    "rb": 58
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 1363,
+    "ra": 64,
+    "rb": 57
+   }
+  ]
+ },
+ "1D09-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE CATALYTIC CHAIN",
+    "residues": 310
+   },
+   "B": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE REGULATORY CHAIN",
+    "residues": 153
+   },
+   "C": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE CATALYTIC CHAIN",
+    "residues": 310
+   },
+   "D": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE REGULATORY CHAIN",
+    "residues": 153
+   },
+   "A-2": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE CATALYTIC CHAIN",
+    "residues": 310
+   },
+   "B-2": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE REGULATORY CHAIN",
+    "residues": 153
+   },
+   "C-2": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE CATALYTIC CHAIN",
+    "residues": 310
+   },
+   "D-2": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE REGULATORY CHAIN",
+    "residues": 153
+   },
+   "A-3": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE CATALYTIC CHAIN",
+    "residues": 310
+   },
+   "B-3": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE REGULATORY CHAIN",
+    "residues": 153
+   },
+   "C-3": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE CATALYTIC CHAIN",
+    "residues": 310
+   },
+   "D-3": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE REGULATORY CHAIN",
+    "residues": 153
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 499,
+    "ra": 26,
+    "rb": 17
+   },
+   {
+    "a": "A",
+    "b": "A-2",
+    "atom_pairs": 531,
+    "ra": 28,
+    "rb": 25
+   },
+   {
+    "a": "A",
+    "b": "C-2",
+    "atom_pairs": 65,
+    "ra": 4,
+    "rb": 4
+   },
+   {
+    "a": "A",
+    "b": "A-3",
+    "atom_pairs": 531,
+    "ra": 25,
+    "rb": 28
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 628,
+    "ra": 24,
+    "rb": 23
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 404,
+    "ra": 24,
+    "rb": 16
+   },
+   {
+    "a": "C",
+    "b": "C-2",
+    "atom_pairs": 515,
+    "ra": 27,
+    "rb": 27
+   },
+   {
+    "a": "C",
+    "b": "C-3",
+    "atom_pairs": 515,
+    "ra": 27,
+    "rb": 27
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "atom_pairs": 499,
+    "ra": 26,
+    "rb": 17
+   },
+   {
+    "a": "A-2",
+    "b": "A-3",
+    "atom_pairs": 531,
+    "ra": 28,
+    "rb": 25
+   },
+   {
+    "a": "A-2",
+    "b": "C-3",
+    "atom_pairs": 65,
+    "ra": 4,
+    "rb": 4
+   },
+   {
+    "a": "B-2",
+    "b": "D-2",
+    "atom_pairs": 628,
+    "ra": 24,
+    "rb": 23
+   },
+   {
+    "a": "C-2",
+    "b": "D-2",
+    "atom_pairs": 404,
+    "ra": 24,
+    "rb": 16
+   },
+   {
+    "a": "C-2",
+    "b": "C-3",
+    "atom_pairs": 515,
+    "ra": 27,
+    "rb": 27
+   },
+   {
+    "a": "A-3",
+    "b": "C",
+    "atom_pairs": 65,
+    "ra": 4,
+    "rb": 4
+   },
+   {
+    "a": "A-3",
+    "b": "B-3",
+    "atom_pairs": 499,
+    "ra": 26,
+    "rb": 17
+   },
+   {
+    "a": "B-3",
+    "b": "D-3",
+    "atom_pairs": 628,
+    "ra": 24,
+    "rb": 23
+   },
+   {
+    "a": "C-3",
+    "b": "D-3",
+    "atom_pairs": 404,
+    "ra": 24,
+    "rb": 16
+   }
+  ]
+ },
+ "1D09.cif": {
+  "chains": {
+   "A": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE CATALYTIC CHAIN",
+    "residues": 310
+   },
+   "B": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE REGULATORY CHAIN",
+    "residues": 153
+   },
+   "C": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE CATALYTIC CHAIN",
+    "residues": 310
+   },
+   "D": {
+    "name": "ASPARTATE CARBAMOYLTRANSFERASE REGULATORY CHAIN",
+    "residues": 153
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 499,
+    "ra": 26,
+    "rb": 17
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 628,
+    "ra": 24,
+    "rb": 23
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 404,
+    "ra": 24,
+    "rb": 16
+   }
+  ]
+ },
+ "1KRA-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "UREASE",
+    "residues": 100
+   },
+   "B": {
+    "name": "UREASE",
+    "residues": 101
+   },
+   "C": {
+    "name": "UREASE",
+    "residues": 566
+   },
+   "A-2": {
+    "name": "UREASE",
+    "residues": 100
+   },
+   "B-2": {
+    "name": "UREASE",
+    "residues": 101
+   },
+   "C-2": {
+    "name": "UREASE",
+    "residues": 566
+   },
+   "A-3": {
+    "name": "UREASE",
+    "residues": 100
+   },
+   "B-3": {
+    "name": "UREASE",
+    "residues": 101
+   },
+   "C-3": {
+    "name": "UREASE",
+    "residues": 566
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 62,
+    "ra": 4,
+    "rb": 3
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 461,
+    "ra": 24,
+    "rb": 21
+   },
+   {
+    "a": "A",
+    "b": "A-2",
+    "atom_pairs": 289,
+    "ra": 14,
+    "rb": 19
+   },
+   {
+    "a": "A",
+    "b": "C-2",
+    "atom_pairs": 865,
+    "ra": 33,
+    "rb": 38
+   },
+   {
+    "a": "A",
+    "b": "A-3",
+    "atom_pairs": 289,
+    "ra": 19,
+    "rb": 14
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 1172,
+    "ra": 38,
+    "rb": 48
+   },
+   {
+    "a": "B",
+    "b": "C-2",
+    "atom_pairs": 560,
+    "ra": 24,
+    "rb": 24
+   },
+   {
+    "a": "C",
+    "b": "C-2",
+    "atom_pairs": 1408,
+    "ra": 57,
+    "rb": 66
+   },
+   {
+    "a": "C",
+    "b": "C-3",
+    "atom_pairs": 1408,
+    "ra": 66,
+    "rb": 57
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "atom_pairs": 62,
+    "ra": 4,
+    "rb": 3
+   },
+   {
+    "a": "A-2",
+    "b": "C-2",
+    "atom_pairs": 461,
+    "ra": 24,
+    "rb": 21
+   },
+   {
+    "a": "A-2",
+    "b": "A-3",
+    "atom_pairs": 289,
+    "ra": 14,
+    "rb": 19
+   },
+   {
+    "a": "A-2",
+    "b": "C-3",
+    "atom_pairs": 865,
+    "ra": 33,
+    "rb": 38
+   },
+   {
+    "a": "B-2",
+    "b": "C-2",
+    "atom_pairs": 1172,
+    "ra": 38,
+    "rb": 48
+   },
+   {
+    "a": "B-2",
+    "b": "C-3",
+    "atom_pairs": 560,
+    "ra": 24,
+    "rb": 24
+   },
+   {
+    "a": "C-2",
+    "b": "C-3",
+    "atom_pairs": 1408,
+    "ra": 57,
+    "rb": 66
+   },
+   {
+    "a": "A-3",
+    "b": "C",
+    "atom_pairs": 865,
+    "ra": 33,
+    "rb": 38
+   },
+   {
+    "a": "A-3",
+    "b": "B-3",
+    "atom_pairs": 62,
+    "ra": 4,
+    "rb": 3
+   },
+   {
+    "a": "A-3",
+    "b": "C-3",
+    "atom_pairs": 461,
+    "ra": 24,
+    "rb": 21
+   },
+   {
+    "a": "B-3",
+    "b": "C",
+    "atom_pairs": 560,
+    "ra": 24,
+    "rb": 24
+   },
+   {
+    "a": "B-3",
+    "b": "C-3",
+    "atom_pairs": 1172,
+    "ra": 38,
+    "rb": 48
+   }
+  ]
+ },
+ "1KRA.cif": {
+  "chains": {
+   "A": {
+    "name": "UREASE",
+    "residues": 100
+   },
+   "B": {
+    "name": "UREASE",
+    "residues": 101
+   },
+   "C": {
+    "name": "UREASE",
+    "residues": 566
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 62,
+    "ra": 4,
+    "rb": 3
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 461,
+    "ra": 24,
+    "rb": 21
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 1172,
+    "ra": 38,
+    "rb": 48
+   }
+  ]
+ },
+ "1S5B-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "Cholera enterotoxin, A chain precursor",
+    "residues": 208
+   },
+   "D": {
+    "name": "cholera toxin B protein (CTB)",
+    "residues": 103
+   },
+   "E": {
+    "name": "cholera toxin B protein (CTB)",
+    "residues": 103
+   },
+   "F": {
+    "name": "cholera toxin B protein (CTB)",
+    "residues": 103
+   },
+   "G": {
+    "name": "cholera toxin B protein (CTB)",
+    "residues": 103
+   },
+   "H": {
+    "name": "cholera toxin B protein (CTB)",
+    "residues": 103
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 47,
+    "ra": 4,
+    "rb": 4
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 170,
+    "ra": 9,
+    "rb": 11
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "atom_pairs": 239,
+    "ra": 12,
+    "rb": 12
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 305,
+    "ra": 15,
+    "rb": 13
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 107,
+    "ra": 8,
+    "rb": 8
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 731,
+    "ra": 33,
+    "rb": 27
+   },
+   {
+    "a": "D",
+    "b": "H",
+    "atom_pairs": 731,
+    "ra": 26,
+    "rb": 32
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 774,
+    "ra": 33,
+    "rb": 30
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 736,
+    "ra": 33,
+    "rb": 25
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 725,
+    "ra": 32,
+    "rb": 25
+   }
+  ]
+ },
+ "1S5B.cif": {
+  "chains": {
+   "A": {
+    "name": "Cholera enterotoxin, A chain precursor",
+    "residues": 208
+   },
+   "D": {
+    "name": "cholera toxin B protein (CTB)",
+    "residues": 103
+   },
+   "E": {
+    "name": "cholera toxin B protein (CTB)",
+    "residues": 103
+   },
+   "F": {
+    "name": "cholera toxin B protein (CTB)",
+    "residues": 103
+   },
+   "G": {
+    "name": "cholera toxin B protein (CTB)",
+    "residues": 103
+   },
+   "H": {
+    "name": "cholera toxin B protein (CTB)",
+    "residues": 103
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 47,
+    "ra": 4,
+    "rb": 4
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 170,
+    "ra": 9,
+    "rb": 11
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "atom_pairs": 239,
+    "ra": 12,
+    "rb": 12
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 305,
+    "ra": 15,
+    "rb": 13
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 107,
+    "ra": 8,
+    "rb": 8
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 731,
+    "ra": 33,
+    "rb": 27
+   },
+   {
+    "a": "D",
+    "b": "H",
+    "atom_pairs": 731,
+    "ra": 26,
+    "rb": 32
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 774,
+    "ra": 33,
+    "rb": 30
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 736,
+    "ra": 33,
+    "rb": 25
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 725,
+    "ra": 32,
+    "rb": 25
+   }
+  ]
+ },
+ "2NS1-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "Ammonia channel",
+    "residues": 404
+   },
+   "B": {
+    "name": "Nitrogen regulatory protein P-II 2",
+    "residues": 113
+   },
+   "A-2": {
+    "name": "Ammonia channel",
+    "residues": 404
+   },
+   "B-2": {
+    "name": "Nitrogen regulatory protein P-II 2",
+    "residues": 113
+   },
+   "A-3": {
+    "name": "Ammonia channel",
+    "residues": 404
+   },
+   "B-3": {
+    "name": "Nitrogen regulatory protein P-II 2",
+    "residues": 113
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 243,
+    "ra": 18,
+    "rb": 9
+   },
+   {
+    "a": "A",
+    "b": "A-2",
+    "atom_pairs": 1005,
+    "ra": 50,
+    "rb": 52
+   },
+   {
+    "a": "A",
+    "b": "B-2",
+    "atom_pairs": 214,
+    "ra": 11,
+    "rb": 10
+   },
+   {
+    "a": "A",
+    "b": "A-3",
+    "atom_pairs": 1005,
+    "ra": 52,
+    "rb": 50
+   },
+   {
+    "a": "B",
+    "b": "B-2",
+    "atom_pairs": 610,
+    "ra": 34,
+    "rb": 25
+   },
+   {
+    "a": "B",
+    "b": "B-3",
+    "atom_pairs": 610,
+    "ra": 25,
+    "rb": 34
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "atom_pairs": 243,
+    "ra": 18,
+    "rb": 9
+   },
+   {
+    "a": "A-2",
+    "b": "A-3",
+    "atom_pairs": 1005,
+    "ra": 50,
+    "rb": 52
+   },
+   {
+    "a": "A-2",
+    "b": "B-3",
+    "atom_pairs": 214,
+    "ra": 11,
+    "rb": 10
+   },
+   {
+    "a": "B-2",
+    "b": "B-3",
+    "atom_pairs": 610,
+    "ra": 34,
+    "rb": 25
+   },
+   {
+    "a": "A-3",
+    "b": "B",
+    "atom_pairs": 214,
+    "ra": 11,
+    "rb": 10
+   },
+   {
+    "a": "A-3",
+    "b": "B-3",
+    "atom_pairs": 243,
+    "ra": 18,
+    "rb": 9
+   }
+  ]
+ },
+ "2NS1.cif": {
+  "chains": {
+   "A": {
+    "name": "Ammonia channel",
+    "residues": 404
+   },
+   "B": {
+    "name": "Nitrogen regulatory protein P-II 2",
+    "residues": 113
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 243,
+    "ra": 18,
+    "rb": 9
+   }
+  ]
+ },
+ "3UKU-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "ACTIN-LIKE PROTEIN 3",
+    "residues": 399
+   },
+   "B": {
+    "name": "ACTIN-LIKE PROTEIN 2",
+    "residues": 195
+   },
+   "C": {
+    "name": "Actin-related protein 2/3 complex subunit 1B",
+    "residues": 341
+   },
+   "D": {
+    "name": "Actin-related protein 2/3 complex subunit 2",
+    "residues": 277
+   },
+   "E": {
+    "name": "Actin-related protein 2/3 complex subunit 3",
+    "residues": 173
+   },
+   "F": {
+    "name": "Actin-related protein 2/3 complex subunit 4",
+    "residues": 166
+   },
+   "G": {
+    "name": "Actin-related protein 2/3 complex subunit 5",
+    "residues": 138
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 231,
+    "ra": 16,
+    "rb": 13
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 881,
+    "ra": 40,
+    "rb": 41
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 535,
+    "ra": 23,
+    "rb": 19
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "atom_pairs": 151,
+    "ra": 11,
+    "rb": 12
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 25,
+    "ra": 4,
+    "rb": 5
+   },
+   {
+    "a": "B",
+    "b": "F",
+    "atom_pairs": 440,
+    "ra": 25,
+    "rb": 19
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "atom_pairs": 292,
+    "ra": 17,
+    "rb": 11
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "atom_pairs": 492,
+    "ra": 36,
+    "rb": 28
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 311,
+    "ra": 18,
+    "rb": 19
+   },
+   {
+    "a": "D",
+    "b": "F",
+    "atom_pairs": 1056,
+    "ra": 48,
+    "rb": 43
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 489,
+    "ra": 24,
+    "rb": 23
+   }
+  ]
+ },
+ "3UKU.cif": {
+  "chains": {
+   "A": {
+    "name": "ACTIN-LIKE PROTEIN 3",
+    "residues": 399
+   },
+   "B": {
+    "name": "ACTIN-LIKE PROTEIN 2",
+    "residues": 195
+   },
+   "C": {
+    "name": "Actin-related protein 2/3 complex subunit 1B",
+    "residues": 341
+   },
+   "D": {
+    "name": "Actin-related protein 2/3 complex subunit 2",
+    "residues": 277
+   },
+   "E": {
+    "name": "Actin-related protein 2/3 complex subunit 3",
+    "residues": 173
+   },
+   "F": {
+    "name": "Actin-related protein 2/3 complex subunit 4",
+    "residues": 166
+   },
+   "G": {
+    "name": "Actin-related protein 2/3 complex subunit 5",
+    "residues": 138
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 231,
+    "ra": 16,
+    "rb": 13
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 881,
+    "ra": 40,
+    "rb": 41
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 535,
+    "ra": 23,
+    "rb": 19
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "atom_pairs": 151,
+    "ra": 11,
+    "rb": 12
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 25,
+    "ra": 4,
+    "rb": 5
+   },
+   {
+    "a": "B",
+    "b": "F",
+    "atom_pairs": 440,
+    "ra": 25,
+    "rb": 19
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "atom_pairs": 292,
+    "ra": 17,
+    "rb": 11
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "atom_pairs": 492,
+    "ra": 36,
+    "rb": 28
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 311,
+    "ra": 18,
+    "rb": 19
+   },
+   {
+    "a": "D",
+    "b": "F",
+    "atom_pairs": 1056,
+    "ra": 48,
+    "rb": 43
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 489,
+    "ra": 24,
+    "rb": 23
+   }
+  ]
+ },
+ "3VYT-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "Hydrogenase expression/formation protein HypC",
+    "residues": 52
+   },
+   "B": {
+    "name": "Hydrogenase expression/formation protein HypD",
+    "residues": 368
+   },
+   "C": {
+    "name": "Hydrogenase expression/formation protein HypE",
+    "residues": 336
+   },
+   "A-2": {
+    "name": "Hydrogenase expression/formation protein HypC",
+    "residues": 52
+   },
+   "B-2": {
+    "name": "Hydrogenase expression/formation protein HypD",
+    "residues": 368
+   },
+   "C-2": {
+    "name": "Hydrogenase expression/formation protein HypE",
+    "residues": 336
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 341,
+    "ra": 17,
+    "rb": 27
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 194,
+    "ra": 9,
+    "rb": 12
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 427,
+    "ra": 26,
+    "rb": 19
+   },
+   {
+    "a": "C",
+    "b": "C-2",
+    "atom_pairs": 1942,
+    "ra": 88,
+    "rb": 88
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "atom_pairs": 341,
+    "ra": 17,
+    "rb": 27
+   },
+   {
+    "a": "A-2",
+    "b": "C-2",
+    "atom_pairs": 194,
+    "ra": 9,
+    "rb": 12
+   },
+   {
+    "a": "B-2",
+    "b": "C-2",
+    "atom_pairs": 427,
+    "ra": 26,
+    "rb": 19
+   }
+  ]
+ },
+ "3VYT.cif": {
+  "chains": {
+   "A": {
+    "name": "Hydrogenase expression/formation protein HypC",
+    "residues": 52
+   },
+   "B": {
+    "name": "Hydrogenase expression/formation protein HypD",
+    "residues": 368
+   },
+   "C": {
+    "name": "Hydrogenase expression/formation protein HypE",
+    "residues": 336
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 341,
+    "ra": 17,
+    "rb": 27
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 194,
+    "ra": 9,
+    "rb": 12
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 427,
+    "ra": 26,
+    "rb": 19
+   }
+  ]
+ },
+ "4GWP-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "Mediator of RNA polymerase II transcription subunit 11",
+    "residues": 112
+   },
+   "B": {
+    "name": "Mediator of RNA polymerase II transcription subunit 17",
+    "residues": 492
+   },
+   "C": {
+    "name": "Mediator of RNA polymerase II transcription subunit 8",
+    "residues": 184
+   },
+   "D": {
+    "name": "Mediator of RNA polymerase II transcription subunit 22",
+    "residues": 121
+   },
+   "E": {
+    "name": "Mediator of RNA polymerase II transcription subunit 18",
+    "residues": 253
+   },
+   "F": {
+    "name": "Mediator of RNA polymerase II transcription subunit 20",
+    "residues": 209
+   },
+   "G": {
+    "name": "Mediator of RNA polymerase II transcription subunit 6",
+    "residues": 170
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 124,
+    "ra": 18,
+    "rb": 18
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 12,
+    "ra": 5,
+    "rb": 3
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 38,
+    "ra": 8,
+    "rb": 8
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 81,
+    "ra": 9,
+    "rb": 8
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 271,
+    "ra": 25,
+    "rb": 26
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 153,
+    "ra": 19,
+    "rb": 19
+   },
+   {
+    "a": "B",
+    "b": "E",
+    "atom_pairs": 145,
+    "ra": 10,
+    "rb": 12
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "atom_pairs": 170,
+    "ra": 18,
+    "rb": 14
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 13,
+    "ra": 5,
+    "rb": 5
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 496,
+    "ra": 13,
+    "rb": 33
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 174,
+    "ra": 17,
+    "rb": 16
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 1011,
+    "ra": 55,
+    "rb": 48
+   }
+  ]
+ },
+ "4GWP.cif": {
+  "chains": {
+   "A": {
+    "name": "Mediator of RNA polymerase II transcription subunit 11",
+    "residues": 112
+   },
+   "B": {
+    "name": "Mediator of RNA polymerase II transcription subunit 17",
+    "residues": 492
+   },
+   "C": {
+    "name": "Mediator of RNA polymerase II transcription subunit 8",
+    "residues": 184
+   },
+   "D": {
+    "name": "Mediator of RNA polymerase II transcription subunit 22",
+    "residues": 121
+   },
+   "E": {
+    "name": "Mediator of RNA polymerase II transcription subunit 18",
+    "residues": 253
+   },
+   "F": {
+    "name": "Mediator of RNA polymerase II transcription subunit 20",
+    "residues": 209
+   },
+   "G": {
+    "name": "Mediator of RNA polymerase II transcription subunit 6",
+    "residues": 170
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 124,
+    "ra": 18,
+    "rb": 18
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 12,
+    "ra": 5,
+    "rb": 3
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 38,
+    "ra": 8,
+    "rb": 8
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 81,
+    "ra": 9,
+    "rb": 8
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 271,
+    "ra": 25,
+    "rb": 26
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 153,
+    "ra": 19,
+    "rb": 19
+   },
+   {
+    "a": "B",
+    "b": "E",
+    "atom_pairs": 145,
+    "ra": 10,
+    "rb": 12
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "atom_pairs": 170,
+    "ra": 18,
+    "rb": 14
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 13,
+    "ra": 5,
+    "rb": 5
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 496,
+    "ra": 13,
+    "rb": 33
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 174,
+    "ra": 17,
+    "rb": 16
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 1011,
+    "ra": 55,
+    "rb": 48
+   }
+  ]
+ },
+ "4HI0-assembly1.cif": {
+  "chains": {
+   "A": {
+    "name": "Urease accessory protein UreF",
+    "residues": 227
+   },
+   "B": {
+    "name": "Urease accessory protein UreH",
+    "residues": 255
+   },
+   "C": {
+    "name": "Urease accessory protein UreF",
+    "residues": 227
+   },
+   "D": {
+    "name": "Urease accessory protein UreH",
+    "residues": 255
+   },
+   "E": {
+    "name": "Urease accessory protein UreG",
+    "residues": 196
+   },
+   "F": {
+    "name": "Urease accessory protein UreG",
+    "residues": 196
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 748,
+    "ra": 38,
+    "rb": 32
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 831,
+    "ra": 39,
+    "rb": 39
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 520,
+    "ra": 21,
+    "rb": 22
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "atom_pairs": 236,
+    "ra": 13,
+    "rb": 17
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 731,
+    "ra": 37,
+    "rb": 32
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 205,
+    "ra": 13,
+    "rb": 17
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "atom_pairs": 426,
+    "ra": 21,
+    "rb": 22
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 524,
+    "ra": 35,
+    "rb": 35
+   }
+  ]
+ },
+ "4HI0.cif": {
+  "chains": {
+   "A": {
+    "name": "Urease accessory protein UreF",
+    "residues": 227
+   },
+   "B": {
+    "name": "Urease accessory protein UreH",
+    "residues": 255
+   },
+   "C": {
+    "name": "Urease accessory protein UreF",
+    "residues": 227
+   },
+   "D": {
+    "name": "Urease accessory protein UreH",
+    "residues": 255
+   },
+   "E": {
+    "name": "Urease accessory protein UreG",
+    "residues": 196
+   },
+   "F": {
+    "name": "Urease accessory protein UreG",
+    "residues": 196
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 748,
+    "ra": 38,
+    "rb": 32
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 831,
+    "ra": 39,
+    "rb": 39
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 520,
+    "ra": 21,
+    "rb": 22
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "atom_pairs": 236,
+    "ra": 13,
+    "rb": 17
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 731,
+    "ra": 37,
+    "rb": 32
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 205,
+    "ra": 13,
+    "rb": 17
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "atom_pairs": 426,
+    "ra": 21,
+    "rb": 22
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 524,
+    "ra": 35,
+    "rb": 35
+   }
+  ]
+ },
+ "4IGC.cif": {
+  "chains": {
+   "A": {
+    "name": "DNA-directed RNA polymerase subunit alpha",
+    "residues": 323
+   },
+   "B": {
+    "name": "DNA-directed RNA polymerase subunit alpha",
+    "residues": 221
+   },
+   "C": {
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "residues": 1335
+   },
+   "D": {
+    "name": "DNA-directed RNA polymerase subunit beta'",
+    "residues": 1160
+   },
+   "E": {
+    "name": "DNA-directed RNA polymerase subunit omega",
+    "residues": 90
+   },
+   "X": {
+    "name": "RNA polymerase sigma factor RpoD",
+    "residues": 517
+   },
+   "F": {
+    "name": "DNA-directed RNA polymerase subunit alpha",
+    "residues": 229
+   },
+   "G": {
+    "name": "DNA-directed RNA polymerase subunit alpha",
+    "residues": 217
+   },
+   "H": {
+    "name": "DNA-directed RNA polymerase subunit beta",
+    "residues": 1335
+   },
+   "I": {
+    "name": "DNA-directed RNA polymerase subunit beta'",
+    "residues": 1160
+   },
+   "J": {
+    "name": "DNA-directed RNA polymerase subunit omega",
+    "residues": 76
+   },
+   "Y": {
+    "name": "RNA polymerase sigma factor RpoD",
+    "residues": 458
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 723,
+    "ra": 43,
+    "rb": 48
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 830,
+    "ra": 49,
+    "rb": 55
+   },
+   {
+    "a": "A",
+    "b": "X",
+    "atom_pairs": 84,
+    "ra": 9,
+    "rb": 6
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 119,
+    "ra": 8,
+    "rb": 8
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 328,
+    "ra": 25,
+    "rb": 20
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 4009,
+    "ra": 170,
+    "rb": 193
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 94,
+    "ra": 7,
+    "rb": 5
+   },
+   {
+    "a": "C",
+    "b": "X",
+    "atom_pairs": 754,
+    "ra": 47,
+    "rb": 48
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 543,
+    "ra": 31,
+    "rb": 28
+   },
+   {
+    "a": "D",
+    "b": "X",
+    "atom_pairs": 1364,
+    "ra": 82,
+    "rb": 76
+   },
+   {
+    "a": "D",
+    "b": "I",
+    "atom_pairs": 421,
+    "ra": 39,
+    "rb": 41
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 674,
+    "ra": 37,
+    "rb": 38
+   },
+   {
+    "a": "F",
+    "b": "H",
+    "atom_pairs": 720,
+    "ra": 42,
+    "rb": 49
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 141,
+    "ra": 8,
+    "rb": 8
+   },
+   {
+    "a": "G",
+    "b": "I",
+    "atom_pairs": 380,
+    "ra": 25,
+    "rb": 20
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 3990,
+    "ra": 172,
+    "rb": 189
+   },
+   {
+    "a": "H",
+    "b": "J",
+    "atom_pairs": 97,
+    "ra": 7,
+    "rb": 5
+   },
+   {
+    "a": "H",
+    "b": "Y",
+    "atom_pairs": 564,
+    "ra": 34,
+    "rb": 37
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 547,
+    "ra": 33,
+    "rb": 28
+   },
+   {
+    "a": "I",
+    "b": "Y",
+    "atom_pairs": 1023,
+    "ra": 62,
+    "rb": 60
+   }
+  ]
+ }
+}
