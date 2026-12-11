@@ -1,0 +1,64 @@
+{
+ "1WBJ": {
+  "chains": 4,
+  "interfaces": 3,
+  "reported": 2,
+  "recovered": {
+   "pairwise size rule, buried_surface": 2.0,
+   "pairwise size rule, assembly_score": 2.0,
+   "subcomplex size rule, buried_surface": 2.0,
+   "subcomplex size rule, assembly_score": 2.0,
+   "PCJ with time, buried_surface": 2.0,
+   "PCJ with time, assembly_score": 2.0
+  }
+ },
+ "2F9Y": {
+  "chains": 4,
+  "interfaces": 5,
+  "reported": 1,
+  "recovered": {
+   "pairwise size rule, buried_surface": 1.0,
+   "pairwise size rule, assembly_score": 1.0,
+   "subcomplex size rule, buried_surface": 1.0,
+   "subcomplex size rule, assembly_score": 1.0,
+   "PCJ with time, buried_surface": 1.0,
+   "PCJ with time, assembly_score": 1.0
+  }
+ },
+ "1I7Q": {
+  "chains": 4,
+  "interfaces": 5,
+  "reported": 1,
+  "recovered": {
+   "pairwise size rule, buried_surface": 1.0,
+   "pairwise size rule, assembly_score": 1.0,
+   "subcomplex size rule, buried_surface": 1.0,
+   "subcomplex size rule, assembly_score": 1.0,
+   "PCJ with time, buried_surface": 1.0,
+   "PCJ with time, assembly_score": 1.0
+  }
+ },
+ "3QGA": {
+  "chains": 24,
+  "interfaces": 66,
+  "reported": 4,
+  "recovered": {
+   "pairwise size rule, buried_surface": 3.111,
+   "pairwise size rule, assembly_score": 3.0,
+   "subcomplex size rule, buried_surface": 4.0,
+   "subcomplex size rule, assembly_score": 3.0,
+   "PCJ with time, buried_surface": null,
+   "PCJ with time, assembly_score": null
+  }
+ },
+ "totals": {
+  "pairwise size rule, buried_surface": 7.111000000000001,
+  "pairwise size rule, assembly_score": 7.0,
+  "subcomplex size rule, buried_surface": 8.0,
+  "subcomplex size rule, assembly_score": 7.0,
+  "PCJ with time, buried_surface": 4.0,
+  "PCJ with time, assembly_score": 4.0
+ },
+ "reported_size_rules": 8,
+ "reported_PCJ": 4
+}

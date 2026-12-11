@@ -1,0 +1,41 @@
+25 complexes, 195 interfaces.  early = complexes in which the measure goes with closing early
+measure                         mean  early  late        p  corrected  median  with size
+close contacts               129.523     22     1   0.0000        nan   -0.71       0.96
+salt bridges                   4.344     15     7   0.1338        nan   -0.22       0.60
+main-chain contacts           12.431     15     8   0.2100        nan   -0.31       0.54
+share aromatic_aromatic        0.027     15     4   0.0192      0.447   -0.08       0.45
+share HIS                      0.055     16     6   0.0525      0.447   -0.32       0.34
+share PHE                      0.126     15     6   0.0784      0.447   -0.19       0.30
+share VAL                      0.082     16     7   0.0931      0.447   -0.41       0.23
+share GLN                      0.085     15     7   0.1338      0.447   -0.16       0.46
+share main_main                0.096     13     6   0.1671      0.447   -0.02       0.17
+share ARG                      0.229      7    14   0.1892      0.447    0.21       0.14
+share ASN                      0.100     14     7   0.1892      0.447   -0.08       0.27
+share LEU                      0.122     14     7   0.1892      0.447   -0.17       0.20
+share apolar_apolar            0.189     14     7   0.1892      0.447   -0.31       0.23
+share polar_polar              0.385      7    14   0.1892      0.447    0.06       0.03
+share ALA                      0.085     15     8   0.2100      0.455   -0.29       0.37
+share ILE                      0.082     12     7   0.3593      0.702    0.00       0.26
+share TYR                      0.114     14     9   0.4049      0.702   -0.04       0.22
+share side_side                0.508     14     9   0.4049      0.702   -0.24       0.02
+share TRP                      0.039     11     7   0.4807      0.781   -0.31       0.39
+share GLU                      0.175     10    14   0.5413      0.828    0.09       0.20
+share MET                      0.055     10     8   0.8145      1.000    0.00       0.29
+share PRO                      0.089     10    12   0.8318      1.000    0.00       0.13
+share ASP                      0.110     10    10   1.0000      1.000    0.00       0.31
+share CYS                      0.021      7     8   1.0000      1.000    0.00       0.22
+share GLY                      0.075     11    12   1.0000      1.000    0.00       0.16
+share LYS                      0.089     12    11   1.0000      1.000    0.00       0.25
+share SER                      0.118     10    11   1.0000      1.000    0.00       0.01
+share THR                      0.087     11    11   1.0000      1.000    0.00       0.31
+share salt_bridges             0.031     11    10   1.0000      1.000    0.00       0.33
+
+shares that pass the correction: none; used as descriptors: ['share aromatic_aromatic', 'share HIS', 'share PHE']
+score weighted by importance, each complex left out: reported subcomplexes recovered of 66
+descriptors                                                         pairwise size rule  subcomplex size rule         PCJ with time
+size and the five earlier descriptors                                             48.3                  48.5                  45.0
+size and the chosen shares                                                        38.5                  41.0                  36.0
+size, the five earlier and the chosen shares                                      41.5                  42.0                  39.0
+size, the five earlier and share aromatic_aromatic                                48.3                  48.5                  45.0
+size, the five earlier and share HIS                                              42.5                  42.0                  41.0
+size, the five earlier and share PHE                                              48.8                  48.5                  44.0

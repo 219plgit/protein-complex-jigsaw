@@ -436,6 +436,83 @@ def sec_tool() -> None:
     check(s, "pilot: firm cases hold up to gamma 0.5-0.6", [0.6, 0.6, 0.6, 0.5], [hold[k] for k in (("2AZE", "AB"), ("2QSP", "AB"), ("2QSP", "CD"), ("2E9X", "BD"))])
     check(s, "pilot: complexes independent of the scores", 3, sum(all(r["enriched"] is None for r in c["intermediates"]) for c in ps.values()))
 
+    # comparison with existing methods of predicting the assembly order (version 5.10)
+    bt = json.load(open(os.path.join(hd, "benchmark_test.json"))); M5 = ["subcomplex size rule", "pairwise size rule", "PCJ with time, most probable", "PCJ, most probable", "uniform, expected"]
+    check(s, "benchmark of Peterson et al., 21 complexes, buried surface: subcomplex rule, pairwise rule, PCJ with time, PCJ, uniform; of", [36.8, 35.0, 33.0, 25.6, 15.5, 52],
+          [round(bt["buried surface"]["totals"][m]["recovered"], 1) for m in M5] + [bt["buried surface"]["totals"][M5[0]]["reported"]])
+    check(s, "benchmark, atom pairs: subcomplex rule, pairwise rule, PCJ with time, PCJ", [31.0, 31.0, 31.0, 23.2], [round(bt["atom pairs"]["totals"][m]["recovered"], 1) for m in M5[:4]])
+    pt5 = bt["buried surface"]["published_by_Peterson_et_al"]["totals"]
+    check(s, "benchmark, as published: subcomplex BSA, Path-LZerD final and consensus, of", [42, 35, 37, 58], [pt5["subcomplex BSA"]["steps_correct"], pt5["final generation, GOAP"]["steps_correct"], pt5["consensus, GOAP"]["steps_correct"], pt5["subcomplex BSA"]["steps"]])
+    from pcjigsaw.analyse import Model as _M, size_rule as _sr
+    sys.path.insert(0, hd); import benchmark_test as _B; bs = json.load(open(os.path.join(hd, "bsa_tables.json"))); same = 0; tot5 = 0.0
+    for pdb5, d5 in bs.items():
+        E5 = [(e["a"], e["b"], e["buried_surface"]) for e in d5["interfaces"]]; ref5 = _B.subcomplex_rule(d5["chains"], E5, None, 0.02)
+        v5 = _sr(_M(d5["chains"], [(a, b) for a, b, _ in E5], scores={frozenset((a, b)): x for a, b, x in E5}), "subcomplex", 0.02)
+        same += ({frozenset(r["subunits"]) for r in v5["subcomplexes"]} == {frozenset(c) for t in ref5 for c in _B.clusters_of(t)}) and v5["trees"] == len({frozenset(frozenset(c) for c in _B.clusters_of(t)) for t in ref5})
+        sc5 = [_B.score(_B.clusters_of(t), _B.REPORTED[pdb5], _B.KIND.get(pdb5, {c: c for c in d5["chains"]})) for t in ref5]; tot5 += sum(x[1] for x in sc5) / len(sc5)
+    check(s, "size rule of pcjigsaw-analyse (--size-rule subcomplex): complexes with the trees of the benchmark script; reported subcomplexes recovered", [21, 36.7], [int(same), round(tot5, 1)])
+    it = json.load(open(os.path.join(hd, "independent_test.json")))["buried_surface"]
+    check(s, "four complexes of Marsh et al., buried surface: subcomplex rule, pairwise rule, PCJ with time, PCJ, uniform; of", [8.6, 7.0, 7.0, 5.2, 2.6, 14], [round(it["totals"][m], 1) for m in M5] + [it["reported"]])
+    jf = os.path.join(res, "joinflow", "results"); ex = json.load(open(os.path.join(jf, "exact_7ARC_time.json"))); nt = json.load(open(os.path.join(jf, "7ARC_s22_time.json")))["result"]
+    check(s, "7ARC, join weight time: exact log Z; N core support with equal trees, article weight, time; network log Z error below 0.005, effective samples", [30.9491, 0.0053, 0.0079, 0.0186, True, 0.98],
+          [round(ex["time"]["log_Z"], 4)] + [round(x, 4) for x in (ex["time"]["supports"]["N core"]["equal_trees"], ex["interfaces"]["supports"]["N core"]["with_scores"], ex["time"]["supports"]["N core"]["with_scores"])] + [abs(nt["logZ_error"]) < 0.005, round(nt["ess"], 2)])
+    sz = json.load(open(os.path.join(jf, "size_rule_7ARD.json")))["buried surface"]; an = lambda t: [round(json.load(open(os.path.join(jf, f"analysis_7ARD_s{q}{t}.json")))["order_of_three"]["QP_then_N"], 3) for q in (22, 23)]
+    check(s, "complex I, 51 chains, known order of the modules: pairwise and subcomplex size rule; networks with equal trees, article weight, time (two runs each)", [0.0, 0.25, [0.426, 0.426], [0.439, 0.432], [0.446, 0.449]],
+          [sz["pairwise size rule"]["order_of_three"]["QP_then_N"], sz["subcomplex size rule"]["order_of_three"]["QP_then_N"], an("_equal"), an(""), an("_time")])
+    lz = [json.load(open(os.path.join(jf, f"analysis_7ARD_s{q}_time.json"))) for q in (22, 23)]
+    check(s, "complex I, join weight time: the two runs agree on log Z within 0.03; three-chain module V1+V2+S1 above 0.013 in both", [True, True], [abs(lz[0]["logZ"] - lz[1]["logZ"]) < 0.03, all(x["support"]["V1_V2_S1"] > 0.013 for x in lz)])
+    lg = json.load(open(os.path.join(hd, "large_test.json"))); g = lambda pdb, sub, m, k: lg[pdb]["exact"][sub + ", buried_surface"]["methods"][m][k]
+    check(s, "larger complexes, buried surface, reported subcomplexes recovered: polymerase II (size rule, PCJ with time; of 6), yeast half-proteasome (size rule, PCJ with time; of 3)", [2.0, 1.0, 1.0, 0.0],
+          [g("1WCM", "polymerase", "subcomplex size rule", "recovered"), g("1WCM", "polymerase", "PCJ with time, most probable", "recovered"), g("1RYP", "half-proteasome", "pairwise size rule", "recovered"), g("1RYP", "half-proteasome", "PCJ with time, most probable", "recovered")])
+    check(s, "yeast half-proteasome, two alpha chains before the beta chain: pairwise size rule, PCJ with time; archaeal: both", [1.0, 0.43, 1.0, 1.0],
+          [g("1RYP", "half-proteasome", "pairwise size rule", "two alpha before the beta"), round(g("1RYP", "half-proteasome", "PCJ with time, most probable", "two alpha before the beta"), 2), g("1PMA", "half-proteasome", "pairwise size rule", "two alpha before the beta"), g("1PMA", "half-proteasome", "PCJ with time, most probable", "two alpha before the beta")])
+    sk = json.load(open(os.path.join(hd, "single_clock.json")))
+    check(s, "one clock for the whole complex, standardised scores: 21 complexes (buried surface, atom pairs), four complexes (buried surface), complex I known order (buried surface)", [36.0, 27.0, 8.0, 0.75],
+          [sk["21 complexes"]["buried surface, standardised"]["recovered"], sk["21 complexes"]["atom pairs, standardised"]["recovered"], sk["4 complexes"]["buried_surface, standardised"]["recovered"], sk["complex I"]["buried surface, standardised"]["order_of_three"]["QP_then_N"]])
+    cs = json.load(open(os.path.join(res, "complex_sizes", "complex_sizes.json")))
+    check(s, "curated human complexes of the Complex Portal: number; share above 12 and above 20 chains; entries above 20 chains, proteasome forms, spliceosome states", [2533, 0.054, 0.026, 66, 14, 17],
+          [cs["complexes"], round(cs["chains"]["share"]["more than 12"], 3), round(cs["chains"]["share"]["more than 20"], 3), cs["more_than_20_chains"]["entries"], cs["more_than_20_chains"]["proteasome_forms"], cs["more_than_20_chains"]["spliceosome_states"]])
+    ct = json.load(open(os.path.join(hd, "composition_test.json"))); cb = json.load(open(os.path.join(hd, "combined_score_test.json")))["21 complexes"]
+    check(s, "composition as a score, 21 complexes: surface x apolar fraction with the pairwise rule and with PCJ with time; fitted combination, each complex left out (pairwise, subcomplex, PCJ with time)", [37.0, 34.0, 34.5, 31.8, 31.0],
+          [round(ct["21 complexes"]["pairwise size rule"]["surface x apolar fraction"], 1), round(ct["21 complexes"]["PCJ with time"]["surface x apolar fraction"], 1)] + [round(cb[q]["left_one_out"], 1) for q in ("pairwise size rule", "subcomplex size rule", "PCJ with time")])
+    hbt = json.load(open(os.path.join(hd, "hbond_disorder_test.json"))); mcl = json.load(open(os.path.join(hd, "module_clocks.json"))); prt = json.load(open(os.path.join(hd, "proteasome_rule_test.json")))["buried_surface, join weight time"]
+    check(s, "polymerase II triples in the known order, surface and hydrogen bonds; complex I, least compact chain; module clocks on the 21; proteasome with the ring rule: trees, rank of beta2-3-4, rank of beta7 as last", [0.375, 0.75, 0.94, 36.5, 7282800, 2, 5],
+          [hbt["large"]["1WCM, polymerase"]["buried surface"]["subcomplex size rule"][1], hbt["large"]["1WCM, polymerase"]["hydrogen bonds"]["subcomplex size rule"][1], round(hbt["complex I"]["least compact chain"]["subcomplex size rule"], 2),
+           mcl["21 complexes"]["buried surface, standardised"]["recovered"], prt["assembly_trees"], prt["rank_among_three_beta"], prt["rank_of_beta7_as_last"]])
+    ei = json.load(open(os.path.join(hd, "early_interfaces_test.json"))); dsc = json.load(open(os.path.join(hd, "declared_score_test.json"))); frt = json.load(open(os.path.join(hd, "fractal_test.json")))
+    check(s, "single interfaces closing early (complexes for, against): buried surface, roughness beyond size, apolar fraction, hot-spot fraction, extended chain beyond size; roughness against size (Spearman)", [[22, 2], [11, 12], [16, 5], [6, 17], [5, 17], 0.8],
+          [[ei[q]["negative"], ei[q]["positive"]] for q in ("buried surface", "roughness, beyond size", "apolar fraction", "hot-spot fraction", "least compact chain, beyond size")] + [round(ei["roughness"]["spearman_with_buried_surface_over_all_interfaces"], 2)])
+    check(s, "score declared from the three tendencies: 21 complexes and four complexes (pairwise rule, subcomplex rule, PCJ with time); roughness alone and beyond size (subcomplex rule)", [40.0, 39.0, 35.0, 6.0, 7.0, 6.0, 27.2, 19.4],
+          [round(dsc[k][q]["surface, all three"], 1) for k in ("21 complexes", "4 complexes") for q in ("pairwise size rule", "subcomplex size rule", "PCJ with time")] + [round(frt["21 complexes"]["subcomplex size rule"][q], 1) for q in ("roughness", "roughness beyond size")])
+    iw = json.load(open(os.path.join(hd, "importance_weighted_test.json"))); from pcjigsaw.contacts import IMPORTANCE as _imp
+    check(s, "descriptors weighted by importance, 25 complexes, of 66: left out (pairwise, subcomplex, PCJ with time), buried surface alone; importances in the tool equal those of the test (size, extended chain)", [48.3, 48.5, 45.0, 42.0, 45.3, 40.0, 0.7559, -0.4526],
+          [round(iw["25 complexes"]["weighted, left out"][q], 1) for q in ("pairwise size rule", "subcomplex size rule", "PCJ with time")] + [round(iw["25 complexes"]["buried surface"][q], 1) for q in ("pairwise size rule", "subcomplex size rule", "PCJ with time")]
+          + [round(iw["importance_all_25"]["size"], 4) if abs(iw["importance_all_25"]["size"] - _imp["size"]) < 1e-4 else None, round(iw["importance_all_25"]["least compact chain"], 4) if abs(iw["importance_all_25"]["least compact chain"] - _imp["least_compact_chain"]) < 1e-4 else None])
+    m5 = json.load(open(os.path.join(hd, "marsh5_test.json")))
+    check(s, "five further complexes of Marsh et al.: PCJ with time on the three tetramers (surface, weighted score; of 4); 3QGA subcomplex rule (surface, weighted) and pairwise rule (surface, weighted), of 4", [4.0, 4.0, 4.0, 3.0, 3.1, 3.0],
+          [m5["totals"]["PCJ with time, buried_surface"], m5["totals"]["PCJ with time, assembly_score"]] + [round(m5["3QGA"]["recovered"][k], 1) for k in ("subcomplex size rule, buried_surface", "subcomplex size rule, assembly_score", "pairwise size rule, buried_surface", "pairwise size rule, assembly_score")])
+    ps = json.load(open(os.path.join(hd, "proteasome_species_test.json")))
+    check(s, "20S proteasome of eleven species, distance against sequence divergence: Spearman and permutation p over 55 pairs, Spearman among six eukaryotes; largest distance between two proteasomes, smallest to another complex", [0.45, 0.002, 0.89, 0.028, 0.344],
+          [round(ps["all eleven species"]["spearman"], 2), round(ps["all eleven species"]["permutation_p"], 3), round(ps["six eukaryotes"]["spearman"], 2), round(ps["largest_distance_between_two_proteasomes"], 3), round(ps["smallest_distance_to_another_complex"], 3)])
+    pf = json.load(open(os.path.join(hd, "proteasome_same_species_test.json"))); pfl = pf["with_distances_below_the_floor_set_equal"]
+    check(s, "noise floor of the distance: two human and two yeast proteasome structures; pairs at the floor; Spearman over 55 pairs and among eukaryotes with the floor applied", [0.0061, 0.0085, 7, 0.45, 0.89],
+          [round(pf["5LE5"]["distance_to_the_same_species"], 4), round(pf["5CZ4"]["distance_to_the_same_species"], 4), pfl["all eleven species"]["below_the_floor"], round(pfl["all eleven species"]["spearman"], 2), round(pfl["six eukaryotes"]["spearman"], 2)])
+    s3 = json.load(open(os.path.join(hd, "shape3d_test.json")))
+    check(s, "shape of the interface region: rugosity with closing early (for, against), beyond size, size beyond rugosity; Spearman with buried surface; rugosity alone as the score with PCJ with time", [[21, 3], [12, 13], [17, 8], 0.87, 35.0],
+          [[s3["single interfaces"][q]["negative"], s3["single interfaces"][q]["positive"]] for q in ("rugosity", "rugosity, beyond size")] + [[s3["size beyond shape"]["rugosity"]["negative"], s3["size beyond shape"]["rugosity"]["positive"]],
+           round(s3["single interfaces"]["rugosity"]["spearman_with_buried_surface"], 2), round(s3["alone as the score"]["rugosity"]["PCJ with time"], 1)])
+    dt = json.load(open(os.path.join(hd, "distance_test.json"))); d21 = dt["pairs within 12 A as the size"]["21 complexes"]
+    check(s, "distances between atoms: pairs within 12 A with closing early (for, against), Spearman with buried surface; as the size on the 21 complexes (pairwise, subcomplex, PCJ with time), buried surface for PCJ with time", [[23, 2], 0.99, 37.8, 35.5, 38.0, 33.0],
+          [[dt["single interfaces"]["pairs_12"]["negative"], dt["single interfaces"]["pairs_12"]["positive"]], round(dt["single interfaces"]["pairs_12"]["spearman_with_buried_surface"], 2)] + [round(d21["pairs_12"][q], 1) for q in ("pairwise size rule", "subcomplex size rule", "PCJ with time")] + [round(d21["s"]["PCJ with time"], 1)])
+    dq = json.load(open(os.path.join(hd, "distance_profile_test.json")))
+    check(s, "atom pairs within 4, 5, 6, 8, 10, 12, 14, 16, 20, 24 A as the size, PCJ with time on the 21 complexes; form of the profile with closing early (for, against)", [31.0, 31.0, 32.0, 32.0, 36.0, 38.0, 37.0, 37.0, 35.0, 35.0, [12, 12]],
+          [round(dq[f"pairs within {r} A"]["recovered_21"]["PCJ with time"], 1) for r in (4, 5, 6, 8, 10, 12, 14, 16, 20, 24)] + [[dq["far share (8-12 over 12)"]["early"], dq["far share (8-12 over 12)"]["late"]]])
+    cq = json.load(open(os.path.join(hd, "close_contact_test.json"))); cr = {x["measure"]: x for x in cq["single interfaces"]}
+    check(s, "close contacts by amino acid: shares passing the correction; aromatic-aromatic and arginine (complexes early, late)", [0, [15, 4], [7, 14]],
+          [len(cq["pass_the_correction"]), [cr["share aromatic_aromatic"]["early"], cr["share aromatic_aromatic"]["late"]], [cr["share ARG"]["early"], cr["share ARG"]["late"]]])
+    fq = json.load(open(os.path.join(hd, "fractal_distance_test.json")))
+    check(s, "atom pairs against distance: median R2 of the power law; local exponent at 4-5, 8-10 and 20-24 A; exponent 6-16 A with closing early (for, against)", [0.994, 6.3, 4.2, 3.5, [9, 13]],
+          [round(fq["power law"]["median_R2"], 3)] + [round(fq["power law"]["local_exponent_median"][k], 1) for k in ("4-5", "8-10", "20-24")] + [[fq["single interfaces"]["exponent 6-16 A"]["early"], fq["single interfaces"]["exponent 6-16 A"]["late"]]])
 
 SECTIONS: Dict[str, Callable[[], None]] = {
     "eif3": sec_eif3, "additivity": sec_additivity, "deletion": sec_deletion,

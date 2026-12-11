@@ -1,0 +1,211 @@
+{
+ "alone": {
+  "apolar fraction": {
+   "mean": -0.2329409907823764,
+   "negative": 14,
+   "positive": 6,
+   "p": 0.019596080783843232
+  },
+  "hot-spot fraction": {
+   "mean": 0.18465961611019488,
+   "negative": 8,
+   "positive": 14,
+   "p": 0.07478504299140172
+  },
+  "uncharged fraction": {
+   "mean": -0.06347372788449292,
+   "negative": 16,
+   "positive": 7,
+   "p": 0.5368926214757048
+  },
+  "hydrogen-bond density": {
+   "mean": 0.17802980575825283,
+   "negative": 7,
+   "positive": 14,
+   "p": 0.08138372325534893
+  },
+  "least compact chain": {
+   "mean": 0.3490748942313136,
+   "negative": 5,
+   "positive": 17,
+   "p": 0.0003999200159968006
+  },
+  "roughness": {
+   "mean": 0.09939666876019283,
+   "negative": 11,
+   "positive": 12,
+   "p": 0.33933213357328534
+  },
+  "atom pairs within 8 A": {
+   "mean": 0.007155794973015701,
+   "negative": 11,
+   "positive": 11,
+   "p": 0.9486102779444111
+  },
+  "carbon pairs within 4.5 A": {
+   "mean": -0.0926372101240658,
+   "negative": 10,
+   "positive": 12,
+   "p": 0.3727254549090182
+  },
+  "N/O pairs within 3.5 A": {
+   "mean": 0.17802980575825283,
+   "negative": 7,
+   "positive": 14,
+   "p": 0.08138372325534893
+  },
+  "N/O pairs at 5-7 A": {
+   "mean": 0.2804897104321893,
+   "negative": 6,
+   "positive": 17,
+   "p": 0.004799040191961607
+  },
+  "charged groups within 12 A": {
+   "mean": 0.15771249824515232,
+   "negative": 8,
+   "positive": 13,
+   "p": 0.1261747650469906
+  },
+  "polar share at 5-10 A": {
+   "mean": 0.3471420511659082,
+   "negative": 4,
+   "positive": 18,
+   "p": 0.0005998800239952009
+  }
+ },
+ "whole set": {
+  "statistic": 0.5201999677100638,
+  "null_mean": 0.12812119118345214,
+  "p": 0.0005998800239952009
+ },
+ "composite": {
+  "mean": -0.2827394391146987,
+  "negative": 15,
+  "positive": 6,
+  "null_mean": -0.00019728829907034818,
+  "p": 0.018196360727854428,
+  "per_complex": {
+   "1A0R": -0.9999999999999998,
+   "1IKN": -2.4514267852689627e-17,
+   "1VCB": 0.9999999999999998,
+   "2AZE": -0.8660254037844387,
+   "2E9X": 0.4629100498862757,
+   "1KF6": -0.9486832980505138,
+   "2BQ1": 2.4514267852689627e-17,
+   "2QSP": -0.20701966780270625,
+   "3FH6": -1.808502105534581e-17,
+   "1S5B": -0.5222329678670935,
+   "3VYT": -0.8660254037844386,
+   "4HI0": -0.2869022920265155,
+   "4IGC": -0.0500244319584578,
+   "3UKU": -0.3972306732771373,
+   "4GWP": 0.22824371104167437,
+   "1ES7": -0.7071067811865476,
+   "1GPQ": -0.7071067811865476,
+   "1HEZ": -0.894427190999916,
+   "1W88": 0.1259881576697424,
+   "1DU3": -0.8215838362577491,
+   "1RLB": 0.14484136487558028,
+   "1BXR": 1.7741183516525253e-17,
+   "1KRA": 0.04413674147523746,
+   "2NS1": -0.4345240946267408,
+   "1D09": -0.3657131800071742
+  }
+ },
+ "diversity": {
+  "apolar fraction": 7,
+  "hot-spot fraction": 2,
+  "hydrogen-bond density": 3,
+  "charged groups within 12 A": 1,
+  "N/O pairs at 5-7 A": 2,
+  "least compact chain": 6,
+  "carbon pairs within 4.5 A": 2,
+  "roughness": 2
+ },
+ "order": {
+  "buried surface alone": {
+   "total": {
+    "pairwise size rule": 42.0,
+    "subcomplex size rule": 45.266666666666666,
+    "PCJ with time": 40.0
+   },
+   "by_set": {
+    "pairwise size rule": [
+     35.0,
+     7.0
+    ],
+    "subcomplex size rule": [
+     36.666666666666664,
+     8.6
+    ],
+    "PCJ with time": [
+     33.0,
+     7.0
+    ]
+   }
+  },
+  "with the five earlier descriptors": {
+   "total": {
+    "pairwise size rule": 48.333333333333336,
+    "subcomplex size rule": 48.5,
+    "PCJ with time": 45.0
+   },
+   "by_set": {
+    "pairwise size rule": [
+     37.5,
+     10.833333333333334
+    ],
+    "subcomplex size rule": [
+     37.0,
+     11.5
+    ],
+    "PCJ with time": [
+     38.0,
+     7.0
+    ]
+   }
+  },
+  "with the six distance descriptors": {
+   "total": {
+    "pairwise size rule": 40.66666666666667,
+    "subcomplex size rule": 43.5,
+    "PCJ with time": 42.0
+   },
+   "by_set": {
+    "pairwise size rule": [
+     33.333333333333336,
+     7.333333333333334
+    ],
+    "subcomplex size rule": [
+     32.5,
+     11.0
+    ],
+    "PCJ with time": [
+     31.0,
+     11.0
+    ]
+   }
+  },
+  "with all twelve descriptors": {
+   "total": {
+    "pairwise size rule": 40.0,
+    "subcomplex size rule": 44.0,
+    "PCJ with time": 37.0
+   },
+   "by_set": {
+    "pairwise size rule": [
+     30.0,
+     10.0
+    ],
+    "subcomplex size rule": [
+     33.0,
+     11.0
+    ],
+    "PCJ with time": [
+     30.0,
+     7.0
+    ]
+   }
+  }
+ }
+}

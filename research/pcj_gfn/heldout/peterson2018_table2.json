@@ -1,0 +1,800 @@
+{
+ "1A0R": {
+  "subcomplex BSA": [
+   1,
+   1
+  ],
+  "low RMSD decoys, shape": [
+   1,
+   1
+  ],
+  "low RMSD decoys, sum": [
+   1,
+   1
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   1,
+   1
+  ],
+  "lowest RMSD, sum": [
+   1,
+   1
+  ],
+  "final generation, GOAP": [
+   1,
+   1
+  ],
+  "final generation, sum": [
+   1,
+   1
+  ],
+  "consensus, GOAP": [
+   1,
+   1
+  ],
+  "consensus, sum": [
+   1,
+   1
+  ]
+ },
+ "1IKN": {
+  "subcomplex BSA": [
+   0,
+   1
+  ],
+  "low RMSD decoys, shape": [
+   0,
+   1
+  ],
+  "low RMSD decoys, sum": [
+   0,
+   1
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   0,
+   1
+  ],
+  "lowest RMSD, sum": [
+   0,
+   1
+  ],
+  "final generation, GOAP": [
+   1,
+   1
+  ],
+  "final generation, sum": [
+   1,
+   1
+  ],
+  "consensus, GOAP": [
+   1,
+   1
+  ],
+  "consensus, sum": [
+   1,
+   1
+  ]
+ },
+ "1VCB": {
+  "subcomplex BSA": [
+   1,
+   1
+  ],
+  "low RMSD decoys, shape": [
+   1,
+   1
+  ],
+  "low RMSD decoys, sum": [
+   1,
+   1
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   1,
+   1
+  ],
+  "lowest RMSD, sum": [
+   1,
+   1
+  ],
+  "final generation, GOAP": [
+   1,
+   1
+  ],
+  "final generation, sum": [
+   1,
+   1
+  ],
+  "consensus, GOAP": [
+   1,
+   1
+  ],
+  "consensus, sum": [
+   1,
+   1
+  ]
+ },
+ "2AZE": {
+  "subcomplex BSA": [
+   1,
+   1
+  ],
+  "low RMSD decoys, shape": [
+   1,
+   1
+  ],
+  "low RMSD decoys, sum": [
+   1,
+   1
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   1,
+   1
+  ],
+  "lowest RMSD, sum": [
+   1,
+   1
+  ],
+  "final generation, GOAP": [
+   1,
+   1
+  ],
+  "final generation, sum": [
+   1,
+   1
+  ],
+  "consensus, GOAP": [
+   1,
+   1
+  ],
+  "consensus, sum": [
+   1,
+   1
+  ]
+ },
+ "1ES7": {
+  "subcomplex BSA": [
+   2,
+   2
+  ],
+  "low RMSD decoys, shape": [
+   2,
+   2
+  ],
+  "low RMSD decoys, sum": [
+   1,
+   2
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   2,
+   2
+  ],
+  "lowest RMSD, sum": [
+   2,
+   2
+  ],
+  "final generation, GOAP": [
+   2,
+   2
+  ],
+  "final generation, sum": [
+   2,
+   2
+  ],
+  "consensus, GOAP": [
+   2,
+   2
+  ],
+  "consensus, sum": [
+   2,
+   2
+  ]
+ },
+ "1GPQ": {
+  "subcomplex BSA": [
+   2,
+   2
+  ],
+  "low RMSD decoys, shape": [
+   2,
+   2
+  ],
+  "low RMSD decoys, sum": [
+   2,
+   2
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   2,
+   2
+  ],
+  "lowest RMSD, sum": [
+   2,
+   2
+  ],
+  "final generation, GOAP": [
+   2,
+   2
+  ],
+  "final generation, sum": [
+   2,
+   2
+  ],
+  "consensus, GOAP": [
+   2,
+   2
+  ],
+  "consensus, sum": [
+   2,
+   2
+  ]
+ },
+ "2E9X": {
+  "subcomplex BSA": [
+   1,
+   2
+  ],
+  "low RMSD decoys, shape": [
+   0,
+   2
+  ],
+  "low RMSD decoys, sum": [
+   0,
+   2
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   2,
+   2
+  ],
+  "lowest RMSD, sum": [
+   2,
+   2
+  ],
+  "final generation, GOAP": [
+   0,
+   2
+  ],
+  "final generation, sum": [
+   0,
+   2
+  ],
+  "consensus, GOAP": [
+   0,
+   2
+  ],
+  "consensus, sum": [
+   0,
+   2
+  ]
+ },
+ "1KF6": {
+  "subcomplex BSA": [
+   0,
+   2
+  ],
+  "low RMSD decoys, shape": [
+   0,
+   2
+  ],
+  "low RMSD decoys, sum": [
+   2,
+   2
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   1,
+   2
+  ],
+  "lowest RMSD, sum": [
+   1,
+   2
+  ],
+  "final generation, GOAP": [
+   1,
+   2
+  ],
+  "final generation, sum": [
+   1,
+   2
+  ],
+  "consensus, GOAP": [
+   1,
+   2
+  ],
+  "consensus, sum": [
+   1,
+   2
+  ]
+ },
+ "2BQ1": {
+  "subcomplex BSA": [
+   2,
+   2
+  ],
+  "low RMSD decoys, shape": [
+   2,
+   2
+  ],
+  "low RMSD decoys, sum": [
+   1,
+   2
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   2,
+   2
+  ],
+  "lowest RMSD, sum": [
+   1,
+   2
+  ],
+  "final generation, GOAP": [
+   0,
+   2
+  ],
+  "final generation, sum": [
+   0,
+   2
+  ],
+  "consensus, GOAP": [
+   0,
+   2
+  ],
+  "consensus, sum": [
+   0,
+   2
+  ]
+ },
+ "2QSP": {
+  "subcomplex BSA": [
+   2,
+   2
+  ],
+  "low RMSD decoys, shape": [
+   1,
+   2
+  ],
+  "low RMSD decoys, sum": [
+   1,
+   2
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   1,
+   2
+  ],
+  "lowest RMSD, sum": [
+   0,
+   2
+  ],
+  "final generation, GOAP": [
+   2,
+   2
+  ],
+  "final generation, sum": [
+   2,
+   2
+  ],
+  "consensus, GOAP": [
+   2,
+   2
+  ],
+  "consensus, sum": [
+   2,
+   2
+  ]
+ },
+ "3FH6": {
+  "subcomplex BSA": [
+   2,
+   2
+  ],
+  "low RMSD decoys, shape": [
+   2,
+   2
+  ],
+  "low RMSD decoys, sum": [
+   2,
+   2
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   0,
+   2
+  ],
+  "lowest RMSD, sum": [
+   1,
+   2
+  ],
+  "final generation, GOAP": [
+   0,
+   2
+  ],
+  "final generation, sum": [
+   1,
+   2
+  ],
+  "consensus, GOAP": [
+   1,
+   2
+  ],
+  "consensus, sum": [
+   1,
+   2
+  ]
+ },
+ "1HEZ": {
+  "subcomplex BSA": [
+   3,
+   3
+  ],
+  "low RMSD decoys, shape": [
+   0,
+   3
+  ],
+  "low RMSD decoys, sum": [
+   0,
+   3
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   3,
+   3
+  ],
+  "lowest RMSD, sum": [
+   3,
+   3
+  ],
+  "final generation, GOAP": [
+   3,
+   3
+  ],
+  "final generation, sum": [
+   3,
+   3
+  ],
+  "consensus, GOAP": [
+   3,
+   3
+  ],
+  "consensus, sum": [
+   3,
+   3
+  ]
+ },
+ "1W88": {
+  "subcomplex BSA": [
+   2,
+   3
+  ],
+  "low RMSD decoys, shape": [
+   3,
+   3
+  ],
+  "low RMSD decoys, sum": [
+   1,
+   3
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   3,
+   3
+  ],
+  "lowest RMSD, sum": [
+   3,
+   3
+  ],
+  "final generation, GOAP": [
+   1,
+   3
+  ],
+  "final generation, sum": [
+   1,
+   3
+  ],
+  "consensus, GOAP": [
+   1,
+   3
+  ],
+  "consensus, sum": [
+   1,
+   3
+  ]
+ },
+ "1DU3": {
+  "subcomplex BSA": [
+   4,
+   4
+  ],
+  "low RMSD decoys, shape": [
+   4,
+   4
+  ],
+  "low RMSD decoys, sum": [
+   4,
+   4
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   2,
+   4
+  ],
+  "lowest RMSD, sum": [
+   3,
+   4
+  ],
+  "final generation, GOAP": [
+   3,
+   4
+  ],
+  "final generation, sum": [
+   3,
+   4
+  ],
+  "consensus, GOAP": [
+   3,
+   4
+  ],
+  "consensus, sum": [
+   3,
+   4
+  ]
+ },
+ "1RLB": {
+  "subcomplex BSA": [
+   4,
+   4
+  ],
+  "low RMSD decoys, shape": [
+   4,
+   4
+  ],
+  "low RMSD decoys, sum": [
+   4,
+   4
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   4,
+   4
+  ],
+  "lowest RMSD, sum": [
+   3,
+   4
+  ],
+  "final generation, GOAP": [
+   2,
+   4
+  ],
+  "final generation, sum": [
+   3,
+   4
+  ],
+  "consensus, GOAP": [
+   3,
+   4
+  ],
+  "consensus, sum": [
+   3,
+   4
+  ]
+ },
+ "1S5B": {
+  "subcomplex BSA": [
+   4,
+   4
+  ],
+  "low RMSD decoys, shape": [
+   1,
+   4
+  ],
+  "low RMSD decoys, sum": [
+   2,
+   4
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   4,
+   4
+  ],
+  "lowest RMSD, sum": [
+   4,
+   4
+  ],
+  "final generation, GOAP": [
+   3,
+   4
+  ],
+  "final generation, sum": [
+   4,
+   4
+  ],
+  "consensus, GOAP": [
+   3,
+   4
+  ],
+  "consensus, sum": [
+   4,
+   4
+  ]
+ },
+ "3VYT": {
+  "subcomplex BSA": [
+   4,
+   4
+  ],
+  "low RMSD decoys, shape": [
+   2,
+   4
+  ],
+  "low RMSD decoys, sum": [
+   2,
+   4
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   1,
+   4
+  ],
+  "lowest RMSD, sum": [
+   1,
+   4
+  ],
+  "final generation, GOAP": [
+   2,
+   4
+  ],
+  "final generation, sum": [
+   2,
+   4
+  ],
+  "consensus, GOAP": [
+   2,
+   4
+  ],
+  "consensus, sum": [
+   2,
+   4
+  ]
+ },
+ "4HI0": {
+  "subcomplex BSA": [
+   1,
+   4
+  ],
+  "low RMSD decoys, shape": [
+   3,
+   4
+  ],
+  "low RMSD decoys, sum": [
+   2,
+   4
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   0,
+   4
+  ],
+  "lowest RMSD, sum": [
+   2,
+   4
+  ],
+  "final generation, GOAP": [
+   4,
+   4
+  ],
+  "final generation, sum": [
+   0,
+   4
+  ],
+  "consensus, GOAP": [
+   4,
+   4
+  ],
+  "consensus, sum": [
+   0,
+   4
+  ]
+ },
+ "4IGC": {
+  "subcomplex BSA": [
+   0,
+   4
+  ],
+  "low RMSD decoys, shape": [
+   4,
+   4
+  ],
+  "low RMSD decoys, sum": [
+   2,
+   4
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   0,
+   4
+  ],
+  "lowest RMSD, sum": [
+   2,
+   4
+  ],
+  "final generation, GOAP": [
+   4,
+   4
+  ],
+  "final generation, sum": [
+   3,
+   4
+  ],
+  "consensus, GOAP": [
+   4,
+   4
+  ],
+  "consensus, sum": [
+   3,
+   4
+  ]
+ },
+ "3UKU": {
+  "subcomplex BSA": [
+   2,
+   5
+  ],
+  "low RMSD decoys, shape": [
+   0,
+   5
+  ],
+  "low RMSD decoys, sum": [
+   0,
+   5
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   2,
+   5
+  ],
+  "lowest RMSD, sum": [
+   0,
+   5
+  ],
+  "final generation, GOAP": [
+   2,
+   5
+  ],
+  "final generation, sum": [
+   1,
+   5
+  ],
+  "consensus, GOAP": [
+   2,
+   5
+  ],
+  "consensus, sum": [
+   1,
+   5
+  ]
+ },
+ "4GWP": {
+  "subcomplex BSA": [
+   4,
+   5
+  ],
+  "low RMSD decoys, shape": [
+   1,
+   5
+  ],
+  "low RMSD decoys, sum": [
+   1,
+   5
+  ],
+  "lowest RMSD, OPUS-PSP": [
+   0,
+   5
+  ],
+  "lowest RMSD, sum": [
+   0,
+   5
+  ],
+  "final generation, GOAP": [
+   0,
+   5
+  ],
+  "final generation, sum": [
+   0,
+   5
+  ],
+  "consensus, GOAP": [
+   0,
+   5
+  ],
+  "consensus, sum": [
+   0,
+   5
+  ]
+ }
+}

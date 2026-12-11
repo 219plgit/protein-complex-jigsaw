@@ -1,0 +1,43 @@
+importance of each descriptor, from all 25 complexes: size +0.76, apolar fraction +0.08, hot-spot fraction -0.21, uncharged fraction +0.15, hydrogen-bond density -0.13, least compact chain -0.45
+
+25 complexes, reported subcomplexes recovered of 66
+                            pairwise size rule  subcomplex size rule         PCJ with time
+buried surface                           42.00                 45.27                 40.00
+weighted, all 25                         48.00                 47.00                 45.00
+weighted, left out                       48.33                 48.50                 45.00
+  pairwise size rule: left out against buried surface, complexes better 7, worse 2
+  subcomplex size rule: left out against buried surface, complexes better 6, worse 4
+  PCJ with time: left out against buried surface, complexes better 5, worse 3
+
+which descriptors do the work (each complex left out):
+  size alone                                42.0      47.2      39.0
+  size + apolar fraction                    46.2      44.8      43.0
+  size + hot-spot fraction                  46.5      47.5      38.0
+  size + uncharged fraction                 43.7      43.0      44.0
+  size + hydrogen-bond density              43.2      44.2      42.0
+  size + least compact chain                44.8      45.0      45.0
+  all without apolar fraction               48.4      46.7      45.0
+  all without hot-spot fraction             46.0      43.0      41.0
+  all without uncharged fraction            47.2      48.0      42.0
+  all without hydrogen-bond density         48.8      47.5      44.0
+  all without least compact chain           43.5      43.8      42.0
+  all, with roughness                       47.9      47.5      45.0
+
+1WCM polymerase: reported recovered of 6 (share of triples in the known order): buried surface -> weighted
+  pairwise size rule     2.00 (0.188) -> 1.00 (0.625)
+  subcomplex size rule   2.00 (0.375) -> 1.00 (0.391)
+  PCJ with time          1.00 (0.250) -> 2.00 (0.500)
+
+1RYP half-proteasome: reported recovered of 3 (share of triples in the known order): buried surface -> weighted
+  pairwise size rule     1.00 (1.000) -> 1.00 (1.000)
+  subcomplex size rule   1.00 (0.718) -> 1.00 (1.000)
+  PCJ with time          0.00 (0.429) -> 0.00 (0.429)
+
+1PMA half-proteasome: reported recovered of 1 (share of triples in the known order): buried surface -> weighted
+  pairwise size rule     1.00 (1.000) -> 1.00 (1.000)
+  subcomplex size rule   1.00 (1.000) -> 1.00 (1.000)
+  PCJ with time          1.00 (1.000) -> 1.00 (1.000)
+
+complex I: share of triples in the known order: buried surface -> weighted
+  pairwise size rule     0.000 -> 0.000
+  subcomplex size rule   0.250 -> 1.000

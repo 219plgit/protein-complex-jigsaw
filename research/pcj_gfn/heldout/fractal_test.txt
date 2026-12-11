@@ -1,0 +1,54 @@
+21 complexes of Peterson et al.: reported subcomplexes recovered, of 52
+                                      pairwise size rule  subcomplex size rule         PCJ with time
+buried surface                                     35.00                 36.67                 33.00
+roughness                                          27.19                 27.21                 23.00
+smoothness                                          8.33                 12.83                  9.00
+surface x roughness above 2                        37.00                 37.50                 32.00
+roughness beyond size                              14.34                 19.40                 16.00
+surface x roughness beyond size                    35.33                 35.33                 32.50
+chosen: {"pairwise size rule": "surface x roughness above 2", "subcomplex size rule": "surface x roughness above 2", "PCJ with time": "buried surface"}
+
+4 complexes of Marsh et al.: reported subcomplexes recovered, of 14
+                                      pairwise size rule  subcomplex size rule         PCJ with time
+buried surface                                      7.00                  8.60                  7.00
+roughness                                           9.83                 10.02                  8.00
+smoothness                                          0.00                  4.00                  0.00
+surface x roughness above 2                         7.00                  9.00                  7.00
+roughness beyond size                               2.84                  5.19                  4.00
+surface x roughness beyond size                    11.00                 11.00                  7.00
+
+1WCM polymerase (12 chains): reported recovered of 6; share of triples in the known order
+                                      pairwise size rule  subcomplex size rule         PCJ with time
+buried surface                              2.00   0.188          2.00   0.375          1.00   0.250
+roughness                                   2.00   0.087          0.00   0.292          1.00   0.625
+smoothness                                  0.00   0.062          0.00   0.125          0.00   0.312
+surface x roughness above 2                 2.00   0.188          2.00   0.188          1.00   0.250
+roughness beyond size                       1.81   0.400          0.00   0.417          1.00   0.250
+surface x roughness beyond size             2.00   0.094          2.00   0.188          1.00   0.438
+
+1RYP half-proteasome (14 chains): reported recovered of 3; share of triples in the known order
+                                      pairwise size rule  subcomplex size rule         PCJ with time
+buried surface                              1.00   1.000          1.00   0.718          0.00   0.429
+roughness                                   0.30   0.803          0.04   0.429          0.00   0.374
+smoothness                                  0.00   0.648          0.00   0.592          0.00   0.272
+surface x roughness above 2                 1.00   1.000          1.00   0.751          0.00   0.429
+roughness beyond size                       0.00   0.271          0.00   0.341          0.00   0.204
+surface x roughness beyond size             1.00   1.000          1.00   0.707          0.00   0.238
+
+1PMA half-proteasome (14 chains): reported recovered of 1; share of triples in the known order
+                                      pairwise size rule  subcomplex size rule         PCJ with time
+buried surface                              1.00   1.000          1.00   1.000          1.00   1.000
+roughness                                   0.00   0.519          0.00   0.318          0.00   0.367
+smoothness                                  0.00   0.199          0.00   0.233          0.00   0.136
+surface x roughness above 2                 1.00   1.000          1.00   1.000          1.00   1.000
+roughness beyond size                       0.00   0.245          0.00   0.312          0.00   0.238
+surface x roughness beyond size             1.00   1.000          0.27   0.720          1.00   1.000
+
+complex I (51 chains): share of triples with the Q module and the membrane arm together first (known order)
+                                      pairwise size rule  subcomplex size rule
+buried surface                                     0.000                 0.250
+roughness                                          0.080                 0.250
+smoothness                                         0.607                 0.938
+surface x roughness above 2                        0.000                 0.250
+roughness beyond size                              0.339                 0.250
+surface x roughness beyond size                    0.000                 0.250

@@ -18,7 +18,10 @@ def released():
 
 class Problem:
     """One interface network with scores: every state, its legal splits, their exact probabilities."""
-    def __init__(self, adj, W):
+    def __init__(self, adj, W, join_weight="interfaces"):
+        """join_weight "interfaces": mean crossing score x log(1 + number), the weighting of the manuscript; "time": the summed crossing scores divided
+        by the time of the join (subunits of the new subcomplex - 1), as pcjigsaw-analyse --join-weight time."""
+        self.join_weight = join_weight
         self.adj = np.asarray(adj, dtype=np.float32); self.W = np.asarray(W, dtype=np.float32); n = self.n = len(adj); N = 1 << n
         nb = [sum(1 << j for j in range(n) if adj[i][j]) for i in range(n)]
         conn = bytearray(N)
@@ -42,7 +45,7 @@ class Problem:
             while True:
                 a = sub | anchor; b = m ^ a
                 if b and conn[a] and conn[b]:
-                    c = EC[m] - EC[a] - EC[b]; w = EW[m] - EW[a] - EW[b]; p = (w / c) * math.log1p(c)
+                    c = EC[m] - EC[a] - EC[b]; w = EW[m] - EW[a] - EW[b]; p = w / (bin(m).count("1") - 1) if join_weight == "time" else (w / c) * math.log1p(c)
                     A.append(a); Bp.append(b); pot.append(p); L.append(logZ[a] + logZ[b] + p)
                 if sub == 0: break
                 sub = (sub - 1) & rest
@@ -63,16 +66,22 @@ class Problem:
                 if b & (b - 1): r[b] = r.get(b, 0.0) + rm * pr
         return r
 
-def arc_problem(cache="arc_problem.pkl"):
+def arc_problem(cache="arc_problem.pkl", scores=None, join_weight="interfaces"):
+    """scores: a JSON file {"chainA+chainB": score} that replaces the atom pairs as the score of each interface of 7ARC."""
+    if scores or join_weight != "interfaces": cache = "arc_problem_%s_%s.pkl" % (join_weight, os.path.splitext(os.path.basename(scores))[0] if scores else "atom_pairs")
     if os.path.exists(cache): return pickle.load(open(cache, "rb"))
     rows = list(csv.DictReader(open(REPO / "results" / "7arc_contacts_annotated.csv")))
+    if scores:
+        import json as _json
+        sc = _json.load(open(scores)); sc = sc.get("scores", sc)
+        for r in rows: r["atom_pairs"] = sc[r["chain_a"] + "+" + r["chain_b"]] if r["chain_a"] + "+" + r["chain_b"] in sc else sc[r["chain_b"] + "+" + r["chain_a"]]
     chains = sorted({r["chain_a"] for r in rows} | {r["chain_b"] for r in rows}); idx = {c: i for i, c in enumerate(chains)}; n = len(chains)
-    vals = np.array([math.log1p(int(r["atom_pairs"])) for r in rows]); mean = vals.mean(); sd = max(vals.std(), 1.0)
+    vals = np.array([math.log1p(float(r["atom_pairs"])) for r in rows]); mean = vals.mean(); sd = max(vals.std(), 1.0)
     adj = np.zeros((n, n), dtype=np.float32); W = np.zeros((n, n), dtype=np.float32)
     for r in rows:
         i, j = idx[r["chain_a"]], idx[r["chain_b"]]; adj[i, j] = adj[j, i] = 1
-        W[i, j] = W[j, i] = float(np.clip((math.log1p(int(r["atom_pairs"])) - mean) / sd, -1.5, 1.5))
-    P = Problem(adj, W); P.reach = P.exact_reach(); pickle.dump(P, open(cache, "wb")); return P
+        W[i, j] = W[j, i] = float(np.clip((math.log1p(float(r["atom_pairs"])) - mean) / sd, -1.5, 1.5))
+    P = Problem(adj, W, join_weight); P.reach = P.exact_reach(); pickle.dump(P, open(cache, "wb")); return P
 
 class Encoder(nn.Module):
     def __init__(self, nin, d=32, heads=4, layers=2):

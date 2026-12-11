@@ -1,0 +1,465 @@
+{
+ "1WCM": {
+  "chains": 12,
+  "interfaces": 23,
+  "reported": 6,
+  "size_rules": {
+   "pairwise size rule, atom_pairs": {
+    "trees": 1,
+    "recovered": 2.0,
+    "Rpb3 with Rpb2 subassembly first": 0.21875
+   },
+   "subcomplex size rule, atom_pairs": {
+    "trees": 1,
+    "recovered": 2.0,
+    "Rpb3 with Rpb2 subassembly first": 0.5625
+   },
+   "pairwise size rule, buried_surface": {
+    "trees": 4,
+    "recovered": 2.0,
+    "Rpb3 with Rpb2 subassembly first": 0.1875
+   },
+   "subcomplex size rule, buried_surface": {
+    "trees": 8,
+    "recovered": 2.0,
+    "Rpb3 with Rpb2 subassembly first": 0.375
+   }
+  },
+  "exact": {
+   "polymerase, atom_pairs": {
+    "chains": 12,
+    "interfaces": 23,
+    "assembly_trees": 94242336,
+    "independent_loops": 12,
+    "reported": [
+     "C+J+K+L",
+     "B+I",
+     "A+E+F+H",
+     "B+C+I+J+K+L",
+     "A+B+C+E+F+H+I+J+K+L",
+     "D+G"
+    ],
+    "methods": {
+     "PCJ, most probable": {
+      "trees": 2000,
+      "recovered": 0.1075,
+      "Rpb3 with Rpb2 subassembly first": 0.4509375
+     },
+     "PCJ, expected": {
+      "recovered": 0.3175,
+      "Rpb3 with Rpb2 subassembly first": 0.34265625
+     },
+     "PCJ, support of each reported": [
+      0.00775,
+      0.08425,
+      0.013,
+      0.005,
+      0.033,
+      0.1745
+     ],
+     "PCJ with time, most probable": {
+      "trees": 1,
+      "recovered": 1.0,
+      "Rpb3 with Rpb2 subassembly first": 0.25
+     },
+     "PCJ with time, expected": {
+      "recovered": 0.53875,
+      "Rpb3 with Rpb2 subassembly first": 0.39925
+     },
+     "PCJ with time, support of each reported": [
+      0.00875,
+      0.1075,
+      0.01375,
+      0.01025,
+      0.0635,
+      0.335
+     ],
+     "uniform, expected": {
+      "recovered": 0.3125,
+      "Rpb3 with Rpb2 subassembly first": 0.36615625
+     },
+     "uniform, support of each reported": [
+      0.004,
+      0.092,
+      0.0085,
+      0.00425,
+      0.03025,
+      0.1735
+     ],
+     "pairwise size rule": {
+      "trees": 1,
+      "recovered": 2.0,
+      "Rpb3 with Rpb2 subassembly first": 0.21875
+     },
+     "subcomplex size rule": {
+      "trees": 1,
+      "recovered": 2.0,
+      "Rpb3 with Rpb2 subassembly first": 0.5625
+     }
+    }
+   },
+   "polymerase, buried_surface": {
+    "chains": 12,
+    "interfaces": 23,
+    "assembly_trees": 94242336,
+    "independent_loops": 12,
+    "reported": [
+     "C+J+K+L",
+     "B+I",
+     "A+E+F+H",
+     "B+C+I+J+K+L",
+     "A+B+C+E+F+H+I+J+K+L",
+     "D+G"
+    ],
+    "methods": {
+     "PCJ, most probable": {
+      "trees": 2000,
+      "recovered": 0.1075,
+      "Rpb3 with Rpb2 subassembly first": 0.4509375
+     },
+     "PCJ, expected": {
+      "recovered": 0.31475,
+      "Rpb3 with Rpb2 subassembly first": 0.3365
+     },
+     "PCJ, support of each reported": [
+      0.00725,
+      0.086,
+      0.00975,
+      0.004,
+      0.0325,
+      0.17525
+     ],
+     "PCJ with time, most probable": {
+      "trees": 1,
+      "recovered": 1.0,
+      "Rpb3 with Rpb2 subassembly first": 0.25
+     },
+     "PCJ with time, expected": {
+      "recovered": 0.5715,
+      "Rpb3 with Rpb2 subassembly first": 0.38696875
+     },
+     "PCJ with time, support of each reported": [
+      0.011,
+      0.118,
+      0.012,
+      0.0095,
+      0.05825,
+      0.36275
+     ],
+     "uniform, expected": {
+      "recovered": 0.298,
+      "Rpb3 with Rpb2 subassembly first": 0.35109375
+     },
+     "uniform, support of each reported": [
+      0.005,
+      0.09,
+      0.0065,
+      0.00475,
+      0.02925,
+      0.1625
+     ],
+     "pairwise size rule": {
+      "trees": 4,
+      "recovered": 2.0,
+      "Rpb3 with Rpb2 subassembly first": 0.1875
+     },
+     "subcomplex size rule": {
+      "trees": 8,
+      "recovered": 2.0,
+      "Rpb3 with Rpb2 subassembly first": 0.375
+     }
+    }
+   }
+  }
+ },
+ "1RYP": {
+  "chains": 28,
+  "interfaces": 77,
+  "reported": 8,
+  "size_rules": {
+   "pairwise size rule, atom_pairs": {
+    "trees": 1,
+    "recovered": 2.0,
+    "two alpha before the beta": 1.0,
+    "two of one half before the other half": 0.519
+   },
+   "subcomplex size rule, atom_pairs": {
+    "trees": 2,
+    "recovered": 2.0,
+    "two alpha before the beta": 1.0,
+    "two of one half before the other half": 0.478
+   },
+   "pairwise size rule, buried_surface": {
+    "trees": 2000,
+    "recovered": 2.0,
+    "two alpha before the beta": 1.0,
+    "two of one half before the other half": 0.5312525
+   },
+   "subcomplex size rule, buried_surface": {
+    "trees": 42,
+    "recovered": 0.0,
+    "two alpha before the beta": 0.047619047619047616,
+    "two of one half before the other half": 0.3497738095238095
+   }
+  },
+  "exact": {
+   "half-proteasome, atom_pairs": {
+    "chains": 14,
+    "interfaces": 32,
+    "assembly_trees": 29535796359,
+    "independent_loops": 19,
+    "reported": [
+     "O+P+Q+R+S+T+U",
+     "O+P+Q+R+S+T+U+W+X+Y",
+     "1+O+P+Q+R+S+T+U+V+W+X+Y+Z"
+    ],
+    "methods": {
+     "PCJ, most probable": {
+      "trees": 2000,
+      "recovered": 0.0,
+      "two alpha before the beta": 0.37261904761904757
+     },
+     "PCJ, expected": {
+      "recovered": 0.0655,
+      "two alpha before the beta": 0.39151700680272106
+     },
+     "PCJ, support of each reported": [
+      0.003,
+      0.003,
+      0.0595
+     ],
+     "PCJ with time, most probable": {
+      "trees": 1,
+      "recovered": 0.0,
+      "two alpha before the beta": 0.42857142857142855
+     },
+     "PCJ with time, expected": {
+      "recovered": 0.068,
+      "two alpha before the beta": 0.4230680272108843
+     },
+     "PCJ with time, support of each reported": [
+      0.005,
+      0.0055,
+      0.0575
+     ],
+     "uniform, expected": {
+      "recovered": 0.0605,
+      "two alpha before the beta": 0.4072176870748299
+     },
+     "uniform, support of each reported": [
+      0.00225,
+      0.003,
+      0.05525
+     ],
+     "pairwise size rule": {
+      "trees": 1,
+      "recovered": 2.0,
+      "two alpha before the beta": 1.0
+     },
+     "subcomplex size rule": {
+      "trees": 2,
+      "recovered": 2.0,
+      "two alpha before the beta": 1.0
+     }
+    }
+   },
+   "half-proteasome, buried_surface": {
+    "chains": 14,
+    "interfaces": 32,
+    "assembly_trees": 29535796359,
+    "independent_loops": 19,
+    "reported": [
+     "O+P+Q+R+S+T+U",
+     "O+P+Q+R+S+T+U+W+X+Y",
+     "1+O+P+Q+R+S+T+U+V+W+X+Y+Z"
+    ],
+    "methods": {
+     "PCJ, most probable": {
+      "trees": 2000,
+      "recovered": 0.0,
+      "two alpha before the beta": 0.37261904761904757
+     },
+     "PCJ, expected": {
+      "recovered": 0.0595,
+      "two alpha before the beta": 0.4041700680272109
+     },
+     "PCJ, support of each reported": [
+      0.0025,
+      0.00375,
+      0.05325
+     ],
+     "PCJ with time, most probable": {
+      "trees": 1,
+      "recovered": 0.0,
+      "two alpha before the beta": 0.42857142857142855
+     },
+     "PCJ with time, expected": {
+      "recovered": 0.069,
+      "two alpha before the beta": 0.41864625850340137
+     },
+     "PCJ with time, support of each reported": [
+      0.00375,
+      0.00425,
+      0.061
+     ],
+     "uniform, expected": {
+      "recovered": 0.0655,
+      "two alpha before the beta": 0.3979795918367347
+     },
+     "uniform, support of each reported": [
+      0.00125,
+      0.00275,
+      0.0615
+     ],
+     "pairwise size rule": {
+      "trees": 72,
+      "recovered": 1.0,
+      "two alpha before the beta": 1.0
+     },
+     "subcomplex size rule": {
+      "trees": 2,
+      "recovered": 1.0,
+      "two alpha before the beta": 0.717687074829932
+     }
+    }
+   }
+  }
+ },
+ "1PMA": {
+  "chains": 28,
+  "interfaces": 70,
+  "reported": 4,
+  "size_rules": {
+   "pairwise size rule, atom_pairs": {
+    "trees": 2,
+    "recovered": 2.0,
+    "two alpha before the beta": 1.0,
+    "two of one half before the other half": 0.512
+   },
+   "subcomplex size rule, atom_pairs": {
+    "trees": 2,
+    "recovered": 2.0,
+    "two alpha before the beta": 1.0,
+    "two of one half before the other half": 0.456
+   },
+   "pairwise size rule, buried_surface": {
+    "trees": 2000,
+    "recovered": 2.0,
+    "two alpha before the beta": 1.0,
+    "two of one half before the other half": 0.599
+   },
+   "subcomplex size rule, buried_surface": {
+    "trees": 2000,
+    "recovered": 3.0,
+    "two alpha before the beta": 1.0,
+    "two of one half before the other half": 0.6145
+   }
+  },
+  "exact": {
+   "half-proteasome, atom_pairs": {
+    "chains": 14,
+    "interfaces": 28,
+    "assembly_trees": 7718355393,
+    "independent_loops": 15,
+    "reported": [
+     "A+C+D+E+F+G+H"
+    ],
+    "methods": {
+     "PCJ, most probable": {
+      "trees": 420,
+      "recovered": 1.0,
+      "two alpha before the beta": 1.0
+     },
+     "PCJ, expected": {
+      "recovered": 0.0065,
+      "two alpha before the beta": 0.4289727891156463
+     },
+     "PCJ, support of each reported": [
+      0.0065
+     ],
+     "PCJ with time, most probable": {
+      "trees": 1,
+      "recovered": 1.0,
+      "two alpha before the beta": 1.0
+     },
+     "PCJ with time, expected": {
+      "recovered": 0.007,
+      "two alpha before the beta": 0.43682312925170064
+     },
+     "PCJ with time, support of each reported": [
+      0.007
+     ],
+     "uniform, expected": {
+      "recovered": 0.00125,
+      "two alpha before the beta": 0.34301360544217685
+     },
+     "uniform, support of each reported": [
+      0.00125
+     ],
+     "pairwise size rule": {
+      "trees": 2,
+      "recovered": 1.0,
+      "two alpha before the beta": 1.0
+     },
+     "subcomplex size rule": {
+      "trees": 1,
+      "recovered": 1.0,
+      "two alpha before the beta": 1.0
+     }
+    }
+   },
+   "half-proteasome, buried_surface": {
+    "chains": 14,
+    "interfaces": 28,
+    "assembly_trees": 7718355393,
+    "independent_loops": 15,
+    "reported": [
+     "A+C+D+E+F+G+H"
+    ],
+    "methods": {
+     "PCJ, most probable": {
+      "trees": 588,
+      "recovered": 1.0,
+      "two alpha before the beta": 1.0
+     },
+     "PCJ, expected": {
+      "recovered": 0.0015,
+      "two alpha before the beta": 0.39421768707482996
+     },
+     "PCJ, support of each reported": [
+      0.0015
+     ],
+     "PCJ with time, most probable": {
+      "trees": 1,
+      "recovered": 1.0,
+      "two alpha before the beta": 1.0
+     },
+     "PCJ with time, expected": {
+      "recovered": 0.0035,
+      "two alpha before the beta": 0.40680272108843535
+     },
+     "PCJ with time, support of each reported": [
+      0.0035
+     ],
+     "uniform, expected": {
+      "recovered": 0.0005,
+      "two alpha before the beta": 0.34793197278911564
+     },
+     "uniform, support of each reported": [
+      0.0005
+     ],
+     "pairwise size rule": {
+      "trees": 2000,
+      "recovered": 1.0,
+      "two alpha before the beta": 1.0
+     },
+     "subcomplex size rule": {
+      "trees": 2000,
+      "recovered": 1.0,
+      "two alpha before the beta": 1.0
+     }
+    }
+   }
+  }
+ }
+}

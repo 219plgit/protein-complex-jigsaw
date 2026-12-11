@@ -31,10 +31,14 @@ import sys
 from dataclasses import dataclass, field
 from math import factorial
 
-__all__ = ["Model", "read_model", "analyse", "main"]
+__all__ = ["Model", "read_model", "analyse", "size_rule", "main"]
 
 
 # ----------------------------------------------------------------------------- model
+JOIN_WEIGHTS = ("interfaces", "time")
+SIZE_RULES = ("pairwise", "subcomplex")
+
+
 @dataclass
 class Model:
     names: list                                   # subunits
@@ -44,8 +48,11 @@ class Model:
     scores: dict = field(default_factory=dict)         # {frozenset((a, b)): raw score > 0}, e.g. atom pairs
     abundance: dict = field(default_factory=dict)      # {name: abundance > 0}
     any_dependencies: list = field(default_factory=list)   # [((a, c, ...), after)]: at least one of a, c, ... before `after`
+    join_weight: str = "interfaces"                # "interfaces": mean crossing score x log(1 + number); "time": crossing scores / time of the join
 
     def __post_init__(self):
+        if self.join_weight not in JOIN_WEIGHTS:
+            raise ValueError(f"join weight must be one of {', '.join(JOIN_WEIGHTS)}: {self.join_weight!r}")
         seen = set()
         for a, b in self.interfaces:
             for x in (a, b):
@@ -82,7 +89,7 @@ class Model:
     def without_interface(self, a, b):
         e = tuple(sorted((a, b)))
         return Model(list(self.names), [x for x in self.interfaces if x != e], self.rules(),
-                     list(self.competitions), dict(self.scores), dict(self.abundance))
+                     list(self.competitions), dict(self.scores), dict(self.abundance), join_weight=self.join_weight)
 
     def without_subunits(self, gone):
         """Removes subunits and, in turn, every subunit one of whose dependencies has been removed."""
@@ -100,7 +107,7 @@ class Model:
                   [d for d in self.dependencies if not set(d) & out] + [(tuple(x for x in g if x not in out), b) for g, b in self.any_dependencies if b not in out],
                   [c for c in self.competitions if not set(c) & out],
                   {k: v for k, v in self.scores.items() if not set(k) & out},
-                  {k: v for k, v in self.abundance.items() if k not in out})
+                  {k: v for k, v in self.abundance.items() if k not in out}, join_weight=self.join_weight)
         return m, sorted(blocked)
 
 
@@ -188,6 +195,11 @@ class _Engine:
             i, j = self.idx[a], self.idx[b]; self.comp[i] |= 1 << j; self.comp[j] |= 1 << i
         # standardised interface scores, as in the manuscript: log(1 + score), z-score, limited to +-1.5
         self.w = {}; self.scale = scale
+        # factor of the summed crossing scores in the log weight of a join that forms subcomplex m across c interfaces.
+        # "interfaces": log(1 + c) / c, the weighting of the manuscript.  "time": 1 / (subunits of m - 1); a subcomplex of k
+        # subunits is complete after k - 1 joins, which is the time of the join, so early joins count more.
+        self.join_weight = model.join_weight
+        self.jf = (lambda m, c: 1.0 / (bin(m).count("1") - 1)) if model.join_weight == "time" else (lambda m, c: math.log1p(c) / c)
         if model.scores:
             vals = [math.log1p(model.scores[frozenset(e)]) for e in model.interfaces if frozenset(e) in model.scores]
             if len(vals) != len(model.interfaces):
@@ -207,7 +219,10 @@ class _Engine:
         unit.  Interfaces between two units are counted and their scores summed, so that the join weight of the
         manuscript is unchanged; a unit depends on (competes with) another when one of its subunits does."""
         c = object.__new__(_Engine); k = len(units); c.m = self.m; c.n = k; c.full = (1 << k) - 1; c.scale = self.scale
-        c.w = self.w; c.weighted = self.weighted; c._mod = None; c.idx = {}
+        c.w = self.w; c.weighted = self.weighted; c._mod = None; c.idx = {}; c.join_weight = self.join_weight
+        if self.join_weight == "time":         # the time of a join counts subunits, not units
+            size = [bin(u).count("1") for u in units]; c.jf = lambda m, cc: 1.0 / (sum(size[i] for i in range(k) if m >> i & 1) - 1)
+        else: c.jf = self.jf
         c.unit_names = [" + ".join(self.names(u)) for u in units]
         c.nb = [0] * k; c.req = [0] * k; c.comp = [0] * k; c.anyreq = [[] for _ in range(k)]; c.CNT = [[0] * k for _ in range(k)]; c.Wm = [[0.0] * k for _ in range(k)]
         of = {}
@@ -384,7 +399,7 @@ class _Engine:
                         if fa and fb:
                             tot += fa * fb
                             if weighted:
-                                terms.append((math.exp(scale * (EW[m] - EW[a] - EW[b]) / c * math.log1p(c)) * Z[a] * Z[b], a, b))
+                                terms.append((math.exp(scale * (EW[m] - EW[a] - EW[b]) * self.jf(m, c)) * Z[a] * Z[b], a, b))
                 if sub == 0: break
                 sub = (sub - 1) & rest
             F[m] = tot
@@ -412,7 +427,7 @@ class _Engine:
                     c = EC[m] - EC[a] - EC[b]
                     if c:
                         tot += F[a] * F[b]
-                        if weighted: zt += math.exp(scale * (EW[m] - EW[a] - EW[b]) / c * math.log1p(c)) * Z[a] * Z[b]
+                        if weighted: zt += math.exp(scale * (EW[m] - EW[a] - EW[b]) * self.jf(m, c)) * Z[a] * Z[b]
                 if sub == 0: break
                 sub = (sub - 1) & rest
             F[m] = tot; Z[m] = zt
@@ -438,7 +453,7 @@ class _Engine:
                         if c:
                             tot += G[inner] * F[outer]
                             if weighted:
-                                zt += math.exp(scale * (EW[m] - EW[a] - EW[b]) / c * math.log1p(c)) * GZ[inner] * Z[outer]
+                                zt += math.exp(scale * (EW[m] - EW[a] - EW[b]) * self.jf(m, c)) * GZ[inner] * Z[outer]
                 if sub == 0: break
                 sub = (sub - 1) & rest
             if tot: G[m] = tot; GZ[m] = zt
@@ -461,7 +476,7 @@ class _Engine:
                     if c:
                         Oc[a] = Oc.get(a, 0) + oc * F[b]; Oc[b] = Oc.get(b, 0) + oc * F[a]
                         if weighted:
-                            wj = math.exp(scale * (EW[m] - EW[a] - EW[b]) / c * math.log1p(c))
+                            wj = math.exp(scale * (EW[m] - EW[a] - EW[b]) * self.jf(m, c))
                             Ow[a] = Ow.get(a, 0.0) + ow * wj * Z[b]; Ow[b] = Ow.get(b, 0.0) + ow * wj * Z[a]
                 if sub == 0: break
                 sub = (sub - 1) & rest
@@ -484,7 +499,7 @@ class _Engine:
                     if c:
                         Oc[a] = Oc.get(a, 0) + oc * F[b]; Oc[b] = Oc.get(b, 0) + oc * F[a]; wj = 0.0
                         if weighted:
-                            wj = math.exp(scale * (EW[m] - EW[a] - EW[b]) / c * math.log1p(c))
+                            wj = math.exp(scale * (EW[m] - EW[a] - EW[b]) * self.jf(m, c))
                             Ow[a] = Ow.get(a, 0.0) + ow * wj * Z[b]; Ow[b] = Ow.get(b, 0.0) + ow * wj * Z[a]
                         if m == full: last.append((a, b, F[a] * F[b], wj * Z[a] * Z[b] if weighted else 0.0))
                 if sub == 0: break
@@ -602,9 +617,12 @@ def analyse(model: Model, nucleus=None, intermediates=(), remove_each_interface=
         if md["weighted"] and trees:
             out["modular"]["log_Z_with_scores"] = math.log(md["Z"][eng.full])
             out["modular"]["effective_number_of_trees_with_scores"] = math.exp(md["H"][eng.full])
+        if md["weighted"] and eng.join_weight == "time":
+            out["modular"]["join_weight"] = "time: the scores of the interfaces crossing a join are divided by the time of the join"
         if loops == 0 and trees > 1:
             out["modular"]["note"] = ("the interface network has no loop: interface scores cannot make one assembly tree "
-                                      "more likely than another (Supplementary Proposition S5)")
+                                      "more likely than another (Supplementary Proposition S5)") if eng.join_weight != "time" else (
+                                      "the interface network has no loop: the trees are separated by the time of the joins, not by the interface scores alone")
     else:
         out["modular"] = dict(note=f"{n} subunits: beyond the limit of the exact modular calculation in this command (22)")
     if modules and md:
@@ -642,6 +660,73 @@ def analyse(model: Model, nucleus=None, intermediates=(), remove_each_interface=
         out["each_interface_removed"] = rows
     if bottlenecks:
         out["bottlenecks"] = _bottlenecks(model, eng, md, scale); out["bottlenecks"]["all_subunits"] = list(model.names)
+    return out
+
+
+def size_rule(model: Model, rule="subcomplex", tolerance=0.02, scale=1.0, max_trees=1000):
+    """The assembly order that the size of the interfaces predicts (Levy et al. 2008; Marsh et al. 2013; Peterson et al. 2018).
+
+    ``pairwise``: the interfaces are taken in descending order of size, and each joins the subcomplexes of its two subunits.
+    ``subcomplex``: at each step the two subcomplexes with the largest total interface between them are joined.
+    The size of an interface is its score (``--score-column``: buried surface from ``pcjigsaw-contacts --buried-surface``, or
+    atom pairs).  Sizes within ``tolerance`` of the largest are taken as equal (identical copies of an interface differ by
+    numerical noise), and every order of equal sizes is followed, so the rule can give several trees.  The rule gives one
+    order; the exact analysis gives the share of all assembly trees that contain each of its subcomplexes."""
+    if rule not in SIZE_RULES: raise ValueError(f"size rule must be one of {', '.join(SIZE_RULES)}: {rule!r}")
+    if not 0 <= tolerance < 1: raise ValueError("the tolerance of the size rule is a fraction between 0 and 1")
+    missing = [f"{a} + {b}" for a, b in model.interfaces if frozenset((a, b)) not in model.scores]
+    if missing or not model.interfaces:
+        raise ValueError("the size rule needs the size of every interface (--score-column)" + (": missing for " + ", ".join(missing[:5]) if missing else ""))
+    eng = _Engine(model, scale)
+    if not eng.connected(eng.full): raise ValueError("the size rule needs a connected interface network")
+    idx = {x: i for i, x in enumerate(model.names)}; E = [(idx[a], idx[b], float(model.scores[frozenset((a, b))])) for a, b in model.interfaces]
+    trees = []; seen = set()
+
+    def canon(t): return t if isinstance(t, int) else frozenset((canon(t[0]), canon(t[1])))
+
+    def keep(tree, joins):
+        k = canon(tree)
+        if k not in seen: seen.add(k); trees.append(joins)
+
+    def go(nodes, part, joins, live):            # nodes: {id: (mask, tree)}; part: subunit -> id
+        if len(trees) >= max_trees: return
+        if len(nodes) == 1: keep(next(iter(nodes.values()))[1], joins); return
+        if rule == "pairwise":
+            live = [e for e in live if part[e[0]] != part[e[1]]]; top = max(s for _, _, s in live)
+            cand = {}
+            for i, j, s in live:
+                if s >= top * (1 - tolerance): cand.setdefault(frozenset((part[i], part[j])), s)
+        else:
+            tot = {}
+            for i, j, s in live:
+                if part[i] != part[j]: k = frozenset((part[i], part[j])); tot[k] = tot.get(k, 0.0) + s
+            top = max(tot.values()); cand = {k: v for k, v in tot.items() if v >= top * (1 - tolerance)}
+        for k, size in sorted(cand.items(), key=lambda kv: sorted(kv[0])):
+            x, y = sorted(k); (ma, ta), (mb, tb) = nodes[x], nodes[y]; nn = {q: v for q, v in nodes.items() if q not in (x, y)}; nid = min(x, y)
+            nn[nid] = (ma | mb, (ta, tb)); pp = [nid if q in (x, y) else q for q in part]
+            go(nn, pp, joins + [(ma, mb, size)], live)
+
+    go({i: (1 << i, i) for i in range(eng.n)}, list(range(eng.n)), [], E)
+    capped = len(trees) >= max_trees; count = {}
+    for joins in trees:
+        for ma, mb, _ in joins[:-1]: count[ma | mb] = count.get(ma | mb, 0) + 1
+    out = dict(rule=rule, tolerance=tolerance, trees=len(trees), unique=len(trees) == 1,
+               joins=[dict(step=q + 1, part_1=eng.names(ma), part_2=eng.names(mb), size=size) for q, (ma, mb, size) in enumerate(trees[0])])
+    if capped: out["note_trees"] = f"more than {max_trees} trees of equal sizes; the first {max_trees} are used"
+    exact = eng.n <= 22; md = eng.modular() if exact else None; ok = bool(exact and md["F"].get(eng.full))
+    rows = []
+    for m, c in sorted(count.items(), key=lambda kv: (bin(kv[0]).count("1"), -kv[1], kv[0])):
+        r = dict(subunits=eng.names(m), share_of_rule_trees=c / len(trees))
+        if ok:
+            cnt, w = eng.modular_support(m); r["support"] = cnt / md["F"][eng.full]
+            if md["weighted"]: r["support_with_scores"] = w
+        rows.append(r)
+    out["subcomplexes"] = rows
+    if ok: out["assembly_trees"] = md["F"][eng.full]
+    elif exact: out["note"] = "the complete complex has no assembly tree under the rules of the model; the size rule uses the interfaces only"
+    else: out["note"] = f"{eng.n} subunits: the exact supports are limited to 22"
+    if model.dependencies or model.competitions or model.any_dependencies:
+        out["note_rules"] = "the size rule uses the interfaces only; dependencies and competitions are not applied to it"
     return out
 
 
@@ -1135,7 +1220,7 @@ class _FastSupport:
                 total += len(im)
                 if total > max_joins: raise ValueError("too many possible joins for the sensitivity analysis of this complex")
                 c = np.array(cc, float); has = np.array([first[r] < (first[r + 1] if r + 1 < len(first) else len(im)) for r in range(len(first))])
-                self.levels.append((start, end, np.array(im, np.int64), np.array(ia, np.int64), np.array(ib, np.int64), np.log1p(c) / c if len(cc) else c,
+                self.levels.append((start, end, np.array(im, np.int64), np.array(ia, np.int64), np.array(ib, np.int64), np.array([eng.jf(order[k], x) for k, x in zip(im, cc)], float) if len(cc) else c,
                                     np.array(first, np.int64), has))
             start = end
         self.ns = ns; self.single = [k for k in range(ns) if size[k] == 1]; self.joins = total
@@ -1303,7 +1388,7 @@ def _with_modules(eng, modules, intermediates=()):
     for m in masks:
         names = eng.names(m); why = eng.invalid_reason(m)
         sub = Model(names, [e for e in eng.m.interfaces if set(e) <= set(names)], [d for d in eng.m.dependencies if set(d) <= set(names)] + [(tuple(x for x in g if x in names), b) for g, b in eng.m.any_dependencies if b in names and set(g) & set(names)],
-                    [c for c in eng.m.competitions if set(c) <= set(names)])
+                    [c for c in eng.m.competitions if set(c) <= set(names)], join_weight=eng.m.join_weight)
         e2 = _Engine(sub, eng.scale)
         if weighted:                       # same standardised scores as in the complete model
             e2.weighted = True
@@ -1334,7 +1419,7 @@ def _with_modules(eng, modules, intermediates=()):
                     row = dict(part_1=[c.unit_names[i] for i in range(c.n) if a >> i & 1], part_2=[c.unit_names[i] for i in range(c.n) if b >> i & 1],
                                share_of_trees=cm["F"][a] * cm["F"][b] / ft)
                     if weighted:
-                        row["probability_with_scores"] = math.exp(c.scale * (cm["EW"][full] - cm["EW"][a] - cm["EW"][b]) / cc * math.log1p(cc)) * cm["Z"][a] * cm["Z"][b] / cm["Z"][full]
+                        row["probability_with_scores"] = math.exp(c.scale * (cm["EW"][full] - cm["EW"][a] - cm["EW"][b]) * c.jf(full, cc)) * cm["Z"][a] * cm["Z"][b] / cm["Z"][full]
                     last.append(row)
             if sub == 0: break
             sub = (sub - 1) & rest
@@ -1481,6 +1566,18 @@ def report(out, source=""):
                 for r in q["largest_changes_of_support"]:
                     L.append(f"      [{' + '.join(r['subunits'])}]: {r['support_here']:.3f} here, {r['support_in_the_other']:.3f} in the other")
         L.append("  The distance is that of Chen et al. (2022). A distance of 0 means that the refinement cannot tell the two apart, which does not prove them the same.")
+    if "size_rule" in out:
+        v = out["size_rule"]; g = lambda names: " + ".join(names)
+        L.append(f"Size rule ({v['rule']}; sizes within {v['tolerance']:g} of the largest taken as equal): "
+                 + ("one assembly order" if v["unique"] else f"{v['trees']} assembly orders of equal sizes; the first is shown"))
+        for j in v["joins"]: L.append(f"  step {j['step']}: ({g(j['part_1'])}) joins ({g(j['part_2'])}), size {j['size']:.6g}")
+        if v["subcomplexes"]:
+            L.append("  subcomplexes of the rule, and the share of all assembly trees that contain each:")
+            for r in v["subcomplexes"]:
+                x = r.get("support_with_scores", r.get("support"))
+                L.append("    " + g(r["subunits"]) + (f"  {x:.3f}" if x is not None else "") + ("" if v["unique"] else f"  (in {r['share_of_rule_trees']:.2f} of the rule's orders)"))
+        for k in ("note_trees", "note", "note_rules"):
+            if k in v: L.append("  Note: " + v[k])
     if "assembly_score" in out:
         v = out["assembly_score"]
         L.append(f"Assembly score against {v['of']} observed subcomplex{'es' if v['of'] != 1 else ''}: {v['score']:.3f}  ({v['allowed']} of {v['of']} allowed by the model)")
@@ -1573,12 +1670,21 @@ def main(argv=None):
                     "are ranked by assembly score against the --observed subcomplexes")
     ap.add_argument("--score-column", help="column with a positive interface score (e.g. atom_pairs, n_interface_res) for the join weighting of the manuscript")
     ap.add_argument("--score-scale", type=float, default=1.0, help="multiplier of the standardised scores (default 1)")
+    ap.add_argument("--join-weight", choices=JOIN_WEIGHTS, default="interfaces", help="how the scores of the interfaces crossing a join give its weight: "
+                    "interfaces (default) = their mean times log(1 + their number); time = their sum divided by the time of the join, "
+                    "the number of joins after which the new subcomplex is complete, so that early joins count more")
+    ap.add_argument("--size-rule", choices=SIZE_RULES, help="also give the assembly order that the size of the interfaces predicts: 'pairwise' takes "
+                    "the interfaces in descending order of size; 'subcomplex' joins at each step the two subcomplexes with the largest total "
+                    "interface between them.  Needs --score-column (buried_surface from pcjigsaw-contacts --buried-surface, or atom_pairs)")
+    ap.add_argument("--size-tolerance", type=float, default=0.02, metavar="T", help="with --size-rule: sizes within this fraction of the largest are taken "
+                    "as equal (default 0.02)")
     ap.add_argument("--abundance-column", help="column of --proteins with a positive abundance, for nucleated assembly")
     ap.add_argument("--json", action="store_true", help="print the result as JSON")
     a = ap.parse_args(argv)
     try:
         model = read_model(a.interactions, a.proteins, tuple(a.columns), a.score_column,
                            _dependencies(a.dependency), _competitions(a.competition), a.abundance_column)
+        model.join_weight = a.join_weight
         inter = [[x.strip() for x in s.split("+")] for s in a.intermediate]
         mods = [[x.strip() for x in s.split("+")] for s in a.module]
         out = analyse(model, a.nucleus, inter, a.remove_each_interface, a.unavailable, a.score_scale, mods, a.bottlenecks)
@@ -1612,8 +1718,9 @@ def main(argv=None):
                     elif a.kind_column != "description": raise ValueError(f"column {a.kind_column!r} not found in {a.proteins}")
             out["suggested_same"] = suggest_same(model, a.same_tolerance, kinds=kinds)
         if a.compare:
-            other = read_model(a.compare, None, tuple(a.columns), a.score_column)
+            other = read_model(a.compare, None, tuple(a.columns), a.score_column); other.join_weight = a.join_weight
             out["comparison"] = dict(other=a.compare, **compare_complexes(model, other, a.compare_depth, a.score_scale))
+        if a.size_rule: out["size_rule"] = size_rule(model, a.size_rule, a.size_tolerance, a.score_scale)
         if a.candidate and not a.observed: raise ValueError("--candidate needs at least one --observed subcomplex")
         if a.observed:
             obs = [[x.strip() for x in s.split("+")] for s in a.observed]
@@ -1623,7 +1730,7 @@ def main(argv=None):
                 for f in a.candidate:
                     if f in models: raise ValueError(f"the candidate {f} is given twice")
                     models[f] = read_model(f, a.proteins, tuple(a.columns), a.score_column, _dependencies(a.dependency),
-                                           _competitions(a.competition), a.abundance_column)
+                                           _competitions(a.competition), a.abundance_column); models[f].join_weight = a.join_weight
                 out["candidates"] = rank_candidates(models, obs, a.score_scale)
     except (ValueError, OSError) as e:
         print(f"pcjigsaw-analyse: {e}", file=sys.stderr); return 2

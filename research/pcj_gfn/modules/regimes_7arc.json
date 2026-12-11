@@ -1,0 +1,110 @@
+{
+ "no weights": {
+  "logZ": 30.1204160440318,
+  "N module core": {
+   "support": 0.0053082597144794835,
+   "rank": 2,
+   "of": 621
+  },
+  "Q module": {
+   "support": 0.0014827441857868191,
+   "rank": 17,
+   "of": 1604
+  },
+  "Q core without NDUFA5": {
+   "support": 0.002329116204312569,
+   "rank": 137,
+   "of": 621
+  }
+ },
+ "atom pairs, weighting of the manuscript": {
+  "logZ": 30.9457861647262,
+  "N module core": {
+   "support": 0.007867054035641887,
+   "rank": 1,
+   "of": 621
+  },
+  "Q module": {
+   "support": 0.0021640035967303638,
+   "rank": 10,
+   "of": 1604
+  },
+  "Q core without NDUFA5": {
+   "support": 0.004354347866729926,
+   "rank": 24,
+   "of": 621
+  }
+ },
+ "atom pairs, weighting with time": {
+  "logZ": 30.9490749137452,
+  "N module core": {
+   "support": 0.01860147483344544,
+   "rank": 1,
+   "of": 621
+  },
+  "Q module": {
+   "support": 0.00397778120737146,
+   "rank": 7,
+   "of": 1604
+  },
+  "Q core without NDUFA5": {
+   "support": 0.008435641128497175,
+   "rank": 7,
+   "of": 621
+  }
+ },
+ "buried surface, weighting with time": {
+  "logZ": 30.854391257377447,
+  "N module core": {
+   "support": 0.018658266277496782,
+   "rank": 1,
+   "of": 621
+  },
+  "Q module": {
+   "support": 0.0039010604929532026,
+   "rank": 7,
+   "of": 1604
+  },
+  "Q core without NDUFA5": {
+   "support": 0.00737606651527643,
+   "rank": 9,
+   "of": 621
+  }
+ },
+ "ensemble with fixed importances, weighting with time": {
+  "logZ": 30.527213373579656,
+  "N module core": {
+   "support": 0.021116025569268927,
+   "rank": 1,
+   "of": 621
+  },
+  "Q module": {
+   "support": 0.0037124052694811342,
+   "rank": 6,
+   "of": 1604
+  },
+  "Q core without NDUFA5": {
+   "support": 0.005535501561790248,
+   "rank": 18,
+   "of": 621
+  }
+ },
+ "ensemble with learned weights, weighting with time": {
+  "logZ": 30.51897986118954,
+  "N module core": {
+   "support": 0.023729678145596907,
+   "rank": 1,
+   "of": 621
+  },
+  "Q module": {
+   "support": 0.004005346131251966,
+   "rank": 6,
+   "of": 1604
+  },
+  "Q core without NDUFA5": {
+   "support": 0.004360305894456444,
+   "rank": 48,
+   "of": 621
+  }
+ }
+}

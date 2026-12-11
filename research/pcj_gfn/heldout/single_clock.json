@@ -1,0 +1,306 @@
+{
+ "21 complexes": {
+  "atom pairs, standardised": {
+   "recovered": 27.0,
+   "perfect": 7.0,
+   "per_complex": {
+    "1A0R": 0.0,
+    "1IKN": 0.0,
+    "1VCB": 1.0,
+    "2AZE": 1.0,
+    "2E9X": 1.0,
+    "1KF6": 1.0,
+    "2BQ1": 1.0,
+    "2QSP": 2.0,
+    "3FH6": 2.0,
+    "1S5B": 2.0,
+    "3VYT": 1.0,
+    "4HI0": 2.0,
+    "4IGC": 1.0,
+    "3UKU": 1.0,
+    "4GWP": 1.0,
+    "1ES7": 0.0,
+    "1GPQ": 0.0,
+    "1HEZ": 3.0,
+    "1W88": 1.0,
+    "1DU3": 4.0,
+    "1RLB": 2.0
+   }
+  },
+  "atom pairs, relative size": {
+   "recovered": 30.0,
+   "perfect": 9.0,
+   "per_complex": {
+    "1A0R": 0.0,
+    "1IKN": 0.0,
+    "1VCB": 1.0,
+    "2AZE": 1.0,
+    "2E9X": 1.0,
+    "1KF6": 1.0,
+    "2BQ1": 1.0,
+    "2QSP": 2.0,
+    "3FH6": 1.0,
+    "1S5B": 2.0,
+    "3VYT": 2.0,
+    "4HI0": 0.0,
+    "4IGC": 0.0,
+    "3UKU": 1.0,
+    "4GWP": 1.0,
+    "1ES7": 2.0,
+    "1GPQ": 2.0,
+    "1HEZ": 3.0,
+    "1W88": 1.0,
+    "1DU3": 4.0,
+    "1RLB": 4.0
+   }
+  },
+  "buried surface, standardised": {
+   "recovered": 36.0,
+   "perfect": 11.0,
+   "per_complex": {
+    "1A0R": 1.0,
+    "1IKN": 0.0,
+    "1VCB": 0.5,
+    "2AZE": 1.0,
+    "2E9X": 1.0,
+    "1KF6": 1.0,
+    "2BQ1": 1.5,
+    "2QSP": 2.0,
+    "3FH6": 2.0,
+    "1S5B": 2.0,
+    "3VYT": 4.0,
+    "4HI0": 2.0,
+    "4IGC": 1.0,
+    "3UKU": 1.0,
+    "4GWP": 2.0,
+    "1ES7": 2.0,
+    "1GPQ": 0.0,
+    "1HEZ": 3.0,
+    "1W88": 1.0,
+    "1DU3": 4.0,
+    "1RLB": 4.0
+   }
+  },
+  "buried surface, relative size": {
+   "recovered": 35.0,
+   "perfect": 13.0,
+   "per_complex": {
+    "1A0R": 1.0,
+    "1IKN": 0.0,
+    "1VCB": 0.5,
+    "2AZE": 1.0,
+    "2E9X": 2.0,
+    "1KF6": 1.0,
+    "2BQ1": 1.5,
+    "2QSP": 2.0,
+    "3FH6": 2.0,
+    "1S5B": 2.0,
+    "3VYT": 4.0,
+    "4HI0": 0.0,
+    "4IGC": 0.0,
+    "3UKU": 1.0,
+    "4GWP": 1.0,
+    "1ES7": 2.0,
+    "1GPQ": 2.0,
+    "1HEZ": 3.0,
+    "1W88": 1.0,
+    "1DU3": 4.0,
+    "1RLB": 4.0
+   }
+  }
+ },
+ "4 complexes": {
+  "atom_pairs, standardised": {
+   "recovered": 7.0,
+   "per_complex": {
+    "1BXR": 2.0,
+    "1KRA": 1.0,
+    "2NS1": 2.0,
+    "1D09": 2.0
+   }
+  },
+  "atom_pairs, relative size": {
+   "recovered": 8.0,
+   "per_complex": {
+    "1BXR": 2.0,
+    "1KRA": 1.0,
+    "2NS1": 2.0,
+    "1D09": 3.0
+   }
+  },
+  "buried_surface, standardised": {
+   "recovered": 8.0,
+   "per_complex": {
+    "1BXR": 2.0,
+    "1KRA": 2.0,
+    "2NS1": 2.0,
+    "1D09": 2.0
+   }
+  },
+  "buried_surface, relative size": {
+   "recovered": 11.0,
+   "per_complex": {
+    "1BXR": 2.0,
+    "1KRA": 4.0,
+    "2NS1": 2.0,
+    "1D09": 3.0
+   }
+  }
+ },
+ "large": {
+  "1WCM, atom_pairs, standardised": {
+   "trees": 1,
+   "recovered": 1.0,
+   "Rpb3 with Rpb2 subassembly first": 0.3125
+  },
+  "1WCM, atom_pairs, relative size": {
+   "trees": 1,
+   "recovered": 2.0,
+   "Rpb3 with Rpb2 subassembly first": 0.5625
+  },
+  "1WCM, buried_surface, standardised": {
+   "trees": 1,
+   "recovered": 1.0,
+   "Rpb3 with Rpb2 subassembly first": 0.3125
+  },
+  "1WCM, buried_surface, relative size": {
+   "trees": 1,
+   "recovered": 2.0,
+   "Rpb3 with Rpb2 subassembly first": 0.5625
+  },
+  "1RYP, atom_pairs, standardised": {
+   "trees": 1,
+   "recovered": 0.0,
+   "two alpha before the beta": 0.42857142857142855,
+   "two of one half before the other half": 0.3415
+  },
+  "1RYP, half-proteasome, atom_pairs, standardised": {
+   "trees": 1,
+   "recovered": 0.0,
+   "two alpha before the beta": 0.3741496598639456
+  },
+  "1RYP, atom_pairs, relative size": {
+   "trees": 1,
+   "recovered": 1.0,
+   "two alpha before the beta": 0.6768707482993197,
+   "two of one half before the other half": 0.405
+  },
+  "1RYP, half-proteasome, atom_pairs, relative size": {
+   "trees": 1,
+   "recovered": 1.0,
+   "two alpha before the beta": 1.0
+  },
+  "1RYP, buried_surface, standardised": {
+   "trees": 2,
+   "recovered": 0.0,
+   "two alpha before the beta": 0.3979591836734694,
+   "two of one half before the other half": 0.338
+  },
+  "1RYP, half-proteasome, buried_surface, standardised": {
+   "trees": 1,
+   "recovered": 0.0,
+   "two alpha before the beta": 0.5238095238095238
+  },
+  "1RYP, buried_surface, relative size": {
+   "trees": 1,
+   "recovered": 0.0,
+   "two alpha before the beta": 0.19727891156462585,
+   "two of one half before the other half": 0.379
+  },
+  "1RYP, half-proteasome, buried_surface, relative size": {
+   "trees": 1,
+   "recovered": 0.0,
+   "two alpha before the beta": 0.7278911564625851
+  },
+  "1PMA, atom_pairs, standardised": {
+   "trees": 1,
+   "recovered": 2.0,
+   "two alpha before the beta": 1.0,
+   "two of one half before the other half": 0.399
+  },
+  "1PMA, half-proteasome, atom_pairs, standardised": {
+   "trees": 1,
+   "recovered": 1.0,
+   "two alpha before the beta": 1.0
+  },
+  "1PMA, atom_pairs, relative size": {
+   "trees": 1,
+   "recovered": 2.0,
+   "two alpha before the beta": 1.0,
+   "two of one half before the other half": 0.4635
+  },
+  "1PMA, half-proteasome, atom_pairs, relative size": {
+   "trees": 1,
+   "recovered": 1.0,
+   "two alpha before the beta": 1.0
+  },
+  "1PMA, buried_surface, standardised": {
+   "trees": 12,
+   "recovered": 2.0,
+   "two alpha before the beta": 1.0,
+   "two of one half before the other half": 0.44650000000000006
+  },
+  "1PMA, half-proteasome, buried_surface, standardised": {
+   "trees": 12,
+   "recovered": 1.0,
+   "two alpha before the beta": 1.0
+  },
+  "1PMA, buried_surface, relative size": {
+   "trees": 12,
+   "recovered": 2.0,
+   "two alpha before the beta": 0.5238095238095238,
+   "two of one half before the other half": 0.507
+  },
+  "1PMA, half-proteasome, buried_surface, relative size": {
+   "trees": 12,
+   "recovered": 1.0,
+   "two alpha before the beta": 1.0
+  }
+ },
+ "complex I": {
+  "atom pairs, standardised": {
+   "trees": 3,
+   "order_of_three": {
+    "QP_then_N": 0.42857142857142855,
+    "NQ_then_P": 0.25,
+    "NP_then_Q": 0.32142857142857145
+   },
+   "N_core": 0.0,
+   "Q_core": 0.0,
+   "V1_V2_S1": 1.0
+  },
+  "atom pairs, relative size": {
+   "trees": 1,
+   "order_of_three": {
+    "QP_then_N": 0.25,
+    "NQ_then_P": 0.75,
+    "NP_then_Q": 0.0
+   },
+   "N_core": 0.0,
+   "Q_core": 1.0,
+   "V1_V2_S1": 0.0
+  },
+  "buried surface, standardised": {
+   "trees": 2,
+   "order_of_three": {
+    "QP_then_N": 0.75,
+    "NQ_then_P": 0.25,
+    "NP_then_Q": 0.0
+   },
+   "N_core": 0.0,
+   "Q_core": 0.0,
+   "V1_V2_S1": 0.0
+  },
+  "buried surface, relative size": {
+   "trees": 1,
+   "order_of_three": {
+    "QP_then_N": 0.25,
+    "NQ_then_P": 0.75,
+    "NP_then_Q": 0.0
+   },
+   "N_core": 0.0,
+   "Q_core": 0.0,
+   "V1_V2_S1": 0.0
+  }
+ }
+}

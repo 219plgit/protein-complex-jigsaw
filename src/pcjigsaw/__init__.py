@@ -30,7 +30,7 @@ from .flow import (
     effective_number,
 )
 
-__version__ = "5.9"
+__version__ = "5.10"
 __all__ = list(_legacy_all) + [
     "Perturbation",
     "VariantImpactReport",

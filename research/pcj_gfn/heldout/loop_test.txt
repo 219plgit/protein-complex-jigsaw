@@ -1,0 +1,55 @@
+25 complexes with secondary structure, 21 of them in the benchmark of Peterson et al.
+
+coil fraction against the closing step (positive: coil-rich interfaces close late)
+complex  as it stands      beyond size
+1IKN           +0.866           +0.866
+2AZE           +0.866           +0.866
+2E9X           -0.370           -0.278
+1KF6           +0.949           +0.949
+2BQ1           +0.000           +0.000
+2QSP           +0.840           +0.828
+3FH6           +0.289           +0.289
+1S5B           -0.524           -0.522
+3VYT           +0.297           +0.289
+4HI0           -0.094           +0.261
+4IGC           +0.325           +0.119
+3UKU           +0.471           +0.471
+4GWP           -0.199           -0.169
+1ES7           -0.745           -0.707
+1GPQ           +0.354           +0.707
+1HEZ           -0.894           -0.894
+1W88           +0.756           +0.756
+1DU3           +0.822           +0.822
+1RLB           +0.145           +0.193
+1BXR           -0.873           -0.655
+1KRA           +0.401           +0.397
+2NS1           +0.894           +0.869
+1D09           -0.309           -0.305
+  as it stands  median +0.297 over 23 complexes; positive in 14, negative in 8
+  beyond size   median +0.289 over 23 complexes; positive in 15, negative in 7
+  permutation p (steps shuffled within each complex, 20000 draws): 0.0056
+
+composite score: buried surface raised or lowered by how structured the interface is
+                                          pairwise size rule      subcomplex size rule             PCJ with time
+                                       Peterson          all     Peterson          all     Peterson          all
+buried surface alone                      35.00        42.00        36.67        45.27        33.00        40.00
+surface and structure                     33.00        43.00        35.00        46.00        33.00        41.00
+surface, structure, hydrogen-bond share        33.50        43.50        34.50        45.50        37.00        44.00
+
+the coil fraction in the ensemble of importance_weighted_test.py, each complex read with the importances of the others
+the six, as published                     37.50        48.33        37.00        48.50        38.00        45.00
+the six and the coil fraction             36.00        47.00        36.00        47.00        36.00        45.00
+
+the composite on the complexes that play no part in it: reported recovered (share of triples in the known order), buried surface -> composite
+  1WCM polymerase, of 6 reported (structure term only; no hydrogen-bond counts for this complex)
+    pairwise size rule     2.00 (0.188) -> 1.00 (0.188)
+    subcomplex size rule   2.00 (0.375) -> 2.00 (0.438)
+    PCJ with time          1.00 (0.250) -> 1.00 (0.500)
+  1RYP half-proteasome, of 3 reported (structure term only; no hydrogen-bond counts for this complex)
+    pairwise size rule     1.00 (1.000) -> 1.00 (1.000)
+    subcomplex size rule   1.00 (0.718) -> 1.00 (0.565)
+    PCJ with time          0.00 (0.429) -> 0.00 (0.238)
+  1PMA half-proteasome, of 1 reported (structure term only; no hydrogen-bond counts for this complex)
+    pairwise size rule     1.00 (1.000) -> 1.00 (1.000)
+    subcomplex size rule   1.00 (1.000) -> 0.00 (0.429)
+    PCJ with time          1.00 (1.000) -> 1.00 (1.000)

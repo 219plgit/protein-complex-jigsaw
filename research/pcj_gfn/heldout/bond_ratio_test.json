@@ -1,0 +1,429 @@
+{
+ "reported": {
+  "peterson21": 52,
+  "all25": 66
+ },
+ "grid": {
+  "-0.60": {
+   "pairwise size rule": {
+    "peterson21": 28.5,
+    "all25": 36.5
+   },
+   "subcomplex size rule": {
+    "peterson21": 28.0,
+    "all25": 35.0
+   },
+   "PCJ with time": {
+    "peterson21": 28.0,
+    "all25": 34.0
+   }
+  },
+  "-0.40": {
+   "pairwise size rule": {
+    "peterson21": 31.0,
+    "all25": 38.0
+   },
+   "subcomplex size rule": {
+    "peterson21": 30.5,
+    "all25": 37.5
+   },
+   "PCJ with time": {
+    "peterson21": 30.0,
+    "all25": 37.0
+   }
+  },
+  "-0.30": {
+   "pairwise size rule": {
+    "peterson21": 33.5,
+    "all25": 40.5
+   },
+   "subcomplex size rule": {
+    "peterson21": 31.5,
+    "all25": 38.75
+   },
+   "PCJ with time": {
+    "peterson21": 33.0,
+    "all25": 40.0
+   }
+  },
+  "-0.20": {
+   "pairwise size rule": {
+    "peterson21": 37.0,
+    "all25": 44.0
+   },
+   "subcomplex size rule": {
+    "peterson21": 34.0,
+    "all25": 42.0
+   },
+   "PCJ with time": {
+    "peterson21": 34.0,
+    "all25": 41.0
+   }
+  },
+  "-0.10": {
+   "pairwise size rule": {
+    "peterson21": 37.333333333333336,
+    "all25": 44.333333333333336
+   },
+   "subcomplex size rule": {
+    "peterson21": 36.5,
+    "all25": 44.5
+   },
+   "PCJ with time": {
+    "peterson21": 36.0,
+    "all25": 43.0
+   }
+  },
+  "+0.00": {
+   "pairwise size rule": {
+    "peterson21": 35.0,
+    "all25": 42.0
+   },
+   "subcomplex size rule": {
+    "peterson21": 36.666666666666664,
+    "all25": 45.266666666666666
+   },
+   "PCJ with time": {
+    "peterson21": 33.0,
+    "all25": 40.0
+   }
+  },
+  "+0.10": {
+   "pairwise size rule": {
+    "peterson21": 30.833333333333332,
+    "all25": 37.833333333333336
+   },
+   "subcomplex size rule": {
+    "peterson21": 33.7,
+    "all25": 44.7
+   },
+   "PCJ with time": {
+    "peterson21": 30.0,
+    "all25": 37.0
+   }
+  },
+  "+0.20": {
+   "pairwise size rule": {
+    "peterson21": 31.5,
+    "all25": 41.5
+   },
+   "subcomplex size rule": {
+    "peterson21": 32.0,
+    "all25": 43.0
+   },
+   "PCJ with time": {
+    "peterson21": 30.0,
+    "all25": 37.0
+   }
+  },
+  "+0.30": {
+   "pairwise size rule": {
+    "peterson21": 24.5,
+    "all25": 30.858
+   },
+   "subcomplex size rule": {
+    "peterson21": 27.0,
+    "all25": 35.494089834515364
+   },
+   "PCJ with time": {
+    "peterson21": 26.0,
+    "all25": 33.0
+   }
+  },
+  "+0.40": {
+   "pairwise size rule": {
+    "peterson21": 23.5,
+    "all25": 28.5
+   },
+   "subcomplex size rule": {
+    "peterson21": 27.0,
+    "all25": 34.2
+   },
+   "PCJ with time": {
+    "peterson21": 21.0,
+    "all25": 26.0
+   }
+  },
+  "+0.60": {
+   "pairwise size rule": {
+    "peterson21": 21.0,
+    "all25": 27.108
+   },
+   "subcomplex size rule": {
+    "peterson21": 24.0,
+    "all25": 30.25
+   },
+   "PCJ with time": {
+    "peterson21": 18.0,
+    "all25": 23.0
+   }
+  }
+ },
+ "left_out": {
+  "peterson21": {
+   "pairwise size rule": {
+    "recovered": 36.83333333333333,
+    "c_zero": 35.0,
+    "picks": {
+     "1A0R": -0.1,
+     "1IKN": -0.1,
+     "1VCB": -0.1,
+     "2AZE": -0.1,
+     "2E9X": -0.1,
+     "1KF6": -0.1,
+     "2BQ1": -0.1,
+     "2QSP": -0.1,
+     "3FH6": -0.1,
+     "1S5B": -0.2,
+     "3VYT": -0.1,
+     "4HI0": -0.1,
+     "4IGC": -0.1,
+     "3UKU": -0.1,
+     "4GWP": -0.1,
+     "1ES7": -0.1,
+     "1GPQ": -0.1,
+     "1HEZ": -0.1,
+     "1W88": -0.1,
+     "1DU3": -0.1,
+     "1RLB": -0.1
+    }
+   },
+   "subcomplex size rule": {
+    "recovered": 35.0,
+    "c_zero": 36.666666666666664,
+    "picks": {
+     "1A0R": 0.0,
+     "1IKN": 0.0,
+     "1VCB": 0.0,
+     "2AZE": 0.0,
+     "2E9X": -0.1,
+     "1KF6": 0.0,
+     "2BQ1": -0.1,
+     "2QSP": 0.0,
+     "3FH6": -0.1,
+     "1S5B": 0.0,
+     "3VYT": 0.0,
+     "4HI0": -0.1,
+     "4IGC": 0.0,
+     "3UKU": 0.0,
+     "4GWP": 0.0,
+     "1ES7": 0.0,
+     "1GPQ": 0.0,
+     "1HEZ": 0.0,
+     "1W88": 0.0,
+     "1DU3": 0.0,
+     "1RLB": 0.0
+    }
+   },
+   "PCJ with time": {
+    "recovered": 36.0,
+    "c_zero": 33.0,
+    "picks": {
+     "1A0R": -0.1,
+     "1IKN": -0.1,
+     "1VCB": -0.1,
+     "2AZE": -0.1,
+     "2E9X": -0.1,
+     "1KF6": -0.1,
+     "2BQ1": -0.1,
+     "2QSP": -0.1,
+     "3FH6": -0.1,
+     "1S5B": -0.1,
+     "3VYT": -0.1,
+     "4HI0": -0.1,
+     "4IGC": -0.1,
+     "3UKU": -0.1,
+     "4GWP": -0.1,
+     "1ES7": -0.1,
+     "1GPQ": -0.1,
+     "1HEZ": -0.1,
+     "1W88": -0.1,
+     "1DU3": -0.1,
+     "1RLB": -0.1
+    }
+   }
+  },
+  "all25": {
+   "pairwise size rule": {
+    "recovered": 40.83333333333333,
+    "c_zero": 42.0,
+    "picks": {
+     "1A0R": -0.1,
+     "1IKN": -0.1,
+     "1VCB": -0.1,
+     "2AZE": -0.1,
+     "2E9X": -0.1,
+     "1KF6": -0.1,
+     "2BQ1": -0.1,
+     "2QSP": -0.1,
+     "3FH6": -0.1,
+     "1S5B": -0.2,
+     "3VYT": 0.2,
+     "4HI0": -0.1,
+     "4IGC": -0.1,
+     "3UKU": -0.1,
+     "4GWP": -0.1,
+     "1ES7": -0.1,
+     "1GPQ": -0.1,
+     "1HEZ": -0.1,
+     "1W88": -0.1,
+     "1DU3": -0.1,
+     "1RLB": -0.1,
+     "1BXR": -0.1,
+     "1KRA": -0.1,
+     "2NS1": -0.1,
+     "1D09": -0.1
+    }
+   },
+   "subcomplex size rule": {
+    "recovered": 39.46666666666667,
+    "c_zero": 45.266666666666666,
+    "picks": {
+     "1A0R": 0.1,
+     "1IKN": 0.0,
+     "1VCB": 0.0,
+     "2AZE": 0.0,
+     "2E9X": 0.0,
+     "1KF6": 0.0,
+     "2BQ1": 0.0,
+     "2QSP": 0.0,
+     "3FH6": 0.0,
+     "1S5B": 0.1,
+     "3VYT": 0.1,
+     "4HI0": 0.0,
+     "4IGC": 0.0,
+     "3UKU": 0.1,
+     "4GWP": 0.0,
+     "1ES7": 0.0,
+     "1GPQ": 0.0,
+     "1HEZ": 0.0,
+     "1W88": 0.0,
+     "1DU3": 0.0,
+     "1RLB": 0.0,
+     "1BXR": 0.0,
+     "1KRA": 0.0,
+     "2NS1": 0.0,
+     "1D09": 0.0
+    }
+   },
+   "PCJ with time": {
+    "recovered": 43.0,
+    "c_zero": 40.0,
+    "picks": {
+     "1A0R": -0.1,
+     "1IKN": -0.1,
+     "1VCB": -0.1,
+     "2AZE": -0.1,
+     "2E9X": -0.1,
+     "1KF6": -0.1,
+     "2BQ1": -0.1,
+     "2QSP": -0.1,
+     "3FH6": -0.1,
+     "1S5B": -0.1,
+     "3VYT": -0.1,
+     "4HI0": -0.1,
+     "4IGC": -0.1,
+     "3UKU": -0.1,
+     "4GWP": -0.1,
+     "1ES7": -0.1,
+     "1GPQ": -0.1,
+     "1HEZ": -0.1,
+     "1W88": -0.1,
+     "1DU3": -0.1,
+     "1RLB": -0.1,
+     "1BXR": -0.1,
+     "1KRA": -0.1,
+     "2NS1": -0.1,
+     "1D09": -0.1
+    }
+   }
+  }
+ },
+ "descriptor": {
+  "size alone": {
+   "pairwise size rule": {
+    "peterson21": 35.0,
+    "all25": 42.0
+   },
+   "subcomplex size rule": {
+    "peterson21": 36.666666666666664,
+    "all25": 45.266666666666666
+   },
+   "PCJ with time": {
+    "peterson21": 33.0,
+    "all25": 40.0
+   }
+  },
+  "six descriptors, as published": {
+   "pairwise size rule": {
+    "peterson21": 37.5,
+    "all25": 48.333333333333336
+   },
+   "subcomplex size rule": {
+    "peterson21": 37.0,
+    "all25": 48.5
+   },
+   "PCJ with time": {
+    "peterson21": 38.0,
+    "all25": 45.0
+   }
+  },
+  "the six and the ratio": {
+   "pairwise size rule": {
+    "peterson21": 38.0,
+    "all25": 48.333333333333336
+   },
+   "subcomplex size rule": {
+    "peterson21": 36.0,
+    "all25": 47.0
+   },
+   "PCJ with time": {
+    "peterson21": 38.0,
+    "all25": 45.0
+   }
+  },
+  "hydrogen-bond density -> ratio": {
+   "pairwise size rule": {
+    "peterson21": 37.5,
+    "all25": 47.84782608695652
+   },
+   "subcomplex size rule": {
+    "peterson21": 37.0,
+    "all25": 48.0
+   },
+   "PCJ with time": {
+    "peterson21": 37.0,
+    "all25": 44.0
+   }
+  },
+  "size and the ratio": {
+   "pairwise size rule": {
+    "peterson21": 36.0,
+    "all25": 43.0
+   },
+   "subcomplex size rule": {
+    "peterson21": 36.0,
+    "all25": 44.0
+   },
+   "PCJ with time": {
+    "peterson21": 32.0,
+    "all25": 40.0
+   }
+  }
+ },
+ "importances_all_25": {
+  "size": 0.7559289460184544,
+  "apolar fraction": 0.08128970193249391,
+  "hot-spot fraction": -0.2135183103293083,
+  "uncharged fraction": 0.14712247158412492,
+  "hydrogen-bond density": -0.13241022442571243,
+  "least compact chain": -0.4526019054848143,
+  "hb/vdw": -0.13241022442571243
+ },
+ "same_quantity": {
+  "median_spearman": 0.753702346348183,
+  "above_0.8": 12,
+  "complexes": 25,
+  "pooled_spearman": 0.8153142589674724
+ }
+}

@@ -1,0 +1,293 @@
+{
+ "21 complexes": {
+  "pairwise size rule": {
+   "buried surface": 35.0,
+   "surface, apolar first": 32.0,
+   "surface, hot-spot-rich last": 28.0,
+   "surface, extended chains last": 31.0,
+   "surface, all three": 40.0
+  },
+  "subcomplex size rule": {
+   "buried surface": 36.666666666666664,
+   "surface, apolar first": 36.0,
+   "surface, hot-spot-rich last": 27.0,
+   "surface, extended chains last": 30.0,
+   "surface, all three": 39.0
+  },
+  "PCJ with time": {
+   "buried surface": 33.0,
+   "surface, apolar first": 33.0,
+   "surface, hot-spot-rich last": 23.0,
+   "surface, extended chains last": 32.0,
+   "surface, all three": 35.0
+  }
+ },
+ "chosen": {
+  "pairwise size rule": "surface, all three",
+  "subcomplex size rule": "surface, all three",
+  "PCJ with time": "surface, all three"
+ },
+ "4 complexes": {
+  "pairwise size rule": {
+   "buried surface": 7.0,
+   "surface, apolar first": 5.333333333333334,
+   "surface, hot-spot-rich last": 8.0,
+   "surface, extended chains last": 11.555555555555555,
+   "surface, all three": 6.0
+  },
+  "subcomplex size rule": {
+   "buried surface": 8.6,
+   "surface, apolar first": 5.5,
+   "surface, hot-spot-rich last": 6.909090909090909,
+   "surface, extended chains last": 12.0,
+   "surface, all three": 7.0
+  },
+  "PCJ with time": {
+   "buried surface": 7.0,
+   "surface, apolar first": 4.0,
+   "surface, hot-spot-rich last": 6.0,
+   "surface, extended chains last": 10.0,
+   "surface, all three": 6.0
+  }
+ },
+ "large": {
+  "1WCM, polymerase": {
+   "buried surface": {
+    "pairwise size rule": [
+     2.0,
+     0.1875
+    ],
+    "subcomplex size rule": [
+     2.0,
+     0.375
+    ],
+    "PCJ with time": [
+     1.0,
+     0.25
+    ]
+   },
+   "surface, apolar first": {
+    "pairwise size rule": [
+     1.0,
+     0.09375
+    ],
+    "subcomplex size rule": [
+     1.0,
+     0.234375
+    ],
+    "PCJ with time": [
+     1.0,
+     0.0625
+    ]
+   },
+   "surface, hot-spot-rich last": {
+    "pairwise size rule": [
+     2.0,
+     0.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     0.5
+    ],
+    "PCJ with time": [
+     2.0,
+     0.25
+    ]
+   },
+   "surface, extended chains last": {
+    "pairwise size rule": [
+     1.0,
+     0.75
+    ],
+    "subcomplex size rule": [
+     1.0,
+     0.75
+    ],
+    "PCJ with time": [
+     2.0,
+     0.5
+    ]
+   },
+   "surface, all three": {
+    "pairwise size rule": [
+     1.0,
+     0.25
+    ],
+    "subcomplex size rule": [
+     1.0,
+     0.375
+    ],
+    "PCJ with time": [
+     2.0,
+     0.25
+    ]
+   }
+  },
+  "1RYP, half-proteasome": {
+   "buried surface": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     0.717687074829932
+    ],
+    "PCJ with time": [
+     0.0,
+     0.42857142857142855
+    ]
+   },
+   "surface, apolar first": {
+    "pairwise size rule": [
+     2.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     2.0,
+     1.0
+    ],
+    "PCJ with time": [
+     0.0,
+     0.42857142857142855
+    ]
+   },
+   "surface, hot-spot-rich last": {
+    "pairwise size rule": [
+     0.0,
+     0.6643990929705216
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.4013605442176871
+    ],
+    "PCJ with time": [
+     0.0,
+     0.3741496598639456
+    ]
+   },
+   "surface, extended chains last": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     1.0
+    ],
+    "PCJ with time": [
+     0.0,
+     0.3469387755102041
+    ]
+   },
+   "surface, all three": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     1.0
+    ],
+    "PCJ with time": [
+     0.0,
+     0.42857142857142855
+    ]
+   }
+  },
+  "1PMA, half-proteasome": {
+   "buried surface": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     1.0
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   },
+   "surface, apolar first": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     1.0
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   },
+   "surface, hot-spot-rich last": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.047619047619047616
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   },
+   "surface, extended chains last": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.19047619047619047
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   },
+   "surface, all three": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     1.0
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "complex I": {
+  "buried surface": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  },
+  "surface, apolar first": {
+   "pairwise size rule": 1.0,
+   "subcomplex size rule": 1.0
+  },
+  "surface, hot-spot-rich last": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  },
+  "surface, extended chains last": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.10714285714285714
+  },
+  "surface, all three": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.0
+  }
+ }
+}

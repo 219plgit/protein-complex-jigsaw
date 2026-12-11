@@ -1,0 +1,48 @@
+interfaces by step, median buried surface (A^2), and depth at 12 A (atom pairs within 12 A per A^2)
+entry  species                         n1  n2  n3    surf 1  surf 2  surf 3    depth 1  depth 2  depth 3
+1PMA   Thermoplasma acidophilum        14  42  14      2390     870    1178      10.51    10.86    10.72
+1J2Q   Archaeoglobus fulgidus          14  42  14      2533     999    1220      10.86    11.71    10.78
+3H4P   Methanocaldococcus jannaschii   14  42  14      2516     865    1219      10.64    11.05    10.10
+2FHG   Mycobacterium tuberculosis       0  56  14       nan    1082    1164        nan    10.87     9.90
+1RYP   Saccharomyces cerevisiae        21  42  14      2574    1064    1750      10.85    11.34    11.02
+6QM7   Leishmania tarentolae           20  44  14      2536    1114    1701      11.15    11.69    11.08
+5FMG   Plasmodium falciparum           14  42  14      1674     558     934      10.33    12.65    11.15
+3UNE   Mus musculus                    24  42  14      2633    1007    1584       9.91    10.81    10.04
+1IRU   Bos taurus                      22  42  14      2525     928    1517      10.79    11.46    11.09
+4R3O   Homo sapiens                    22  42  14      2523     977    1621      10.43    11.29    10.16
+
+(a) depth of the earlier step against the later step: species where the earlier is deeper / the later is deeper
+ r (A)     1 vs 2     2 vs 3     1 vs 3
+     4     9 /  0     0 / 10     4 /  5
+     6     9 /  0     1 /  9     8 /  1
+     8     9 /  0     0 / 10     8 /  1
+    10     7 /  2     4 /  6     7 /  2
+    12     0 /  9    10 /  0     4 /  5
+    14     0 /  9    10 /  0     6 /  3
+    16     0 /  9    10 /  0     5 /  4
+    20     0 /  9    10 /  0     7 /  2
+    24     0 /  9    10 /  0     7 /  2
+
+(b) pairs of interfaces of different steps that buried surface and the pair count put in opposite order: count right / surface right
+ r (A)  pairs  count  surface   species: count / surface / tied   p over species
+     4    856    371      485    6 /  4 /  0   0.7539
+     6    859    256      603    5 /  5 /  0   1.0000
+     8    492    213      279    7 /  3 /  0   0.3438
+    10    372    283       89    8 /  1 /  1   0.0391
+    12    378    344       34    8 /  0 /  2   0.0078
+    14    599    568       31    9 /  0 /  1   0.0039
+    16    908    877       31    9 /  0 /  1   0.0039
+    20   1317   1286       31    9 /  0 /  1   0.0039
+    24   1538   1511       27   10 /  0 /  0   0.0020
+
+(c) one measure as the size of an interface: pairs of interfaces of different steps where the earlier is the larger (%), all species
+  buried_surface          52.3%  of 15384
+  pairs within 4 A        51.6%  of 15356
+  pairs within 6 A        50.1%  of 15379
+  pairs within 8 A        51.9%  of 15381
+  pairs within 10 A       53.6%  of 15384
+  pairs within 12 A       54.4%  of 15384
+  pairs within 14 A       55.8%  of 15384
+  pairs within 16 A       57.8%  of 15384
+  pairs within 20 A       60.5%  of 15384
+  pairs within 24 A       62.0%  of 15384

@@ -1,0 +1,234 @@
+{
+ "importance_all_25": {
+  "size": 0.7559289460184544,
+  "apolar fraction": 0.08128970193249391,
+  "hot-spot fraction": -0.2135183103293083,
+  "uncharged fraction": 0.14712247158412492,
+  "hydrogen-bond density": -0.13241022442571243,
+  "least compact chain": -0.4526019054848143
+ },
+ "25 complexes": {
+  "buried surface": {
+   "pairwise size rule": 42.0,
+   "subcomplex size rule": 45.266666666666666,
+   "PCJ with time": 40.0
+  },
+  "weighted, all 25": {
+   "pairwise size rule": 48.0,
+   "subcomplex size rule": 47.0,
+   "PCJ with time": 45.0
+  },
+  "weighted, left out": {
+   "pairwise size rule": 48.333333333333336,
+   "subcomplex size rule": 48.5,
+   "PCJ with time": 45.0
+  }
+ },
+ "reported": 66,
+ "left out against buried surface": {
+  "pairwise size rule": {
+   "better": 7,
+   "worse": 2
+  },
+  "subcomplex size rule": {
+   "better": 6,
+   "worse": 4
+  },
+  "PCJ with time": {
+   "better": 5,
+   "worse": 3
+  }
+ },
+ "lines_on_log_buried_surface_all_25": {
+  "apolar fraction": {
+   "intercept": 0.3548795288849046,
+   "slope": 0.015248178196128025
+  },
+  "hot-spot fraction": {
+   "intercept": 0.18867873691693804,
+   "slope": -0.007903963848583002
+  },
+  "uncharged fraction": {
+   "intercept": 0.7243571152423037,
+   "slope": 0.011936230071798599
+  },
+  "hydrogen-bond density": {
+   "intercept": -0.40289182352137465,
+   "slope": 0.143901766598884
+  },
+  "least compact chain": {
+   "intercept": 1.1293089071417568,
+   "slope": 0.019347644002178845
+  }
+ },
+ "ablation": {
+  "size alone": {
+   "pairwise size rule": 42.0,
+   "subcomplex size rule": 47.25,
+   "PCJ with time": 39.0
+  },
+  "size + apolar fraction": {
+   "pairwise size rule": 46.166666666666664,
+   "subcomplex size rule": 44.83333333333333,
+   "PCJ with time": 43.0
+  },
+  "size + hot-spot fraction": {
+   "pairwise size rule": 46.5,
+   "subcomplex size rule": 47.5,
+   "PCJ with time": 38.0
+  },
+  "size + uncharged fraction": {
+   "pairwise size rule": 43.666666666666664,
+   "subcomplex size rule": 43.0,
+   "PCJ with time": 44.0
+  },
+  "size + hydrogen-bond density": {
+   "pairwise size rule": 43.166666666666664,
+   "subcomplex size rule": 44.22222222222222,
+   "PCJ with time": 42.0
+  },
+  "size + least compact chain": {
+   "pairwise size rule": 44.833333333333336,
+   "subcomplex size rule": 45.0,
+   "PCJ with time": 45.0
+  },
+  "all without apolar fraction": {
+   "pairwise size rule": 48.42857142857143,
+   "subcomplex size rule": 46.666666666666664,
+   "PCJ with time": 45.0
+  },
+  "all without hot-spot fraction": {
+   "pairwise size rule": 46.0,
+   "subcomplex size rule": 43.0,
+   "PCJ with time": 41.0
+  },
+  "all without uncharged fraction": {
+   "pairwise size rule": 47.233333333333334,
+   "subcomplex size rule": 48.0,
+   "PCJ with time": 42.0
+  },
+  "all without hydrogen-bond density": {
+   "pairwise size rule": 48.84782608695652,
+   "subcomplex size rule": 47.5,
+   "PCJ with time": 44.0
+  },
+  "all without least compact chain": {
+   "pairwise size rule": 43.5,
+   "subcomplex size rule": 43.782051282051285,
+   "PCJ with time": 42.0
+  },
+  "all, with roughness": {
+   "pairwise size rule": 47.9,
+   "subcomplex size rule": 47.5,
+   "PCJ with time": 45.0
+  }
+ },
+ "large": {
+  "1WCM, polymerase": {
+   "pairwise size rule": [
+    [
+     2.0,
+     0.1875
+    ],
+    [
+     1.0,
+     0.625
+    ]
+   ],
+   "subcomplex size rule": [
+    [
+     2.0,
+     0.375
+    ],
+    [
+     1.0,
+     0.390625
+    ]
+   ],
+   "PCJ with time": [
+    [
+     1.0,
+     0.25
+    ],
+    [
+     2.0,
+     0.5
+    ]
+   ]
+  },
+  "1RYP, half-proteasome": {
+   "pairwise size rule": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "subcomplex size rule": [
+    [
+     1.0,
+     0.717687074829932
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "PCJ with time": [
+    [
+     0.0,
+     0.42857142857142855
+    ],
+    [
+     0.0,
+     0.42857142857142855
+    ]
+   ]
+  },
+  "1PMA, half-proteasome": {
+   "pairwise size rule": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "subcomplex size rule": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "PCJ with time": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ]
+  }
+ },
+ "complex I": {
+  "pairwise size rule": [
+   0.0,
+   0.0
+  ],
+  "subcomplex size rule": [
+   0.25,
+   1.0
+  ]
+ }
+}

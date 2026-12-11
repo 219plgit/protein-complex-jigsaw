@@ -1,0 +1,72 @@
+{
+ "5LE5": {
+  "species": "Homo sapiens",
+  "chains": 28,
+  "interfaces": 76,
+  "interfaces_of_the_first_structure": 78,
+  "same_species_structure": "4R3O",
+  "distance_to_the_same_species": 0.006127123722010226,
+  "distance_to_each_species": {
+   "Thermoplasma acidophilum": 0.015879473082814788,
+   "Archaeoglobus fulgidus": 0.01558100727312895,
+   "Methanocaldococcus jannaschii": 0.015289749152027993,
+   "Rhodococcus erythropolis": 0.0177528506998412,
+   "Mycobacterium tuberculosis": 0.016435803001852885,
+   "Saccharomyces cerevisiae": 0.011939992829526295,
+   "Leishmania tarentolae": 0.017488209148133087,
+   "Plasmodium falciparum": 0.017092759033086533,
+   "Mus musculus": 0.009181494302603054,
+   "Bos taurus": 0.0060389717702888455,
+   "Homo sapiens": 0.006127123722010226
+  }
+ },
+ "5CZ4": {
+  "species": "Saccharomyces cerevisiae",
+  "chains": 28,
+  "interfaces": 78,
+  "interfaces_of_the_first_structure": 77,
+  "same_species_structure": "1RYP",
+  "distance_to_the_same_species": 0.008457809212113672,
+  "distance_to_each_species": {
+   "Thermoplasma acidophilum": 0.021518247301873367,
+   "Archaeoglobus fulgidus": 0.021029633140794635,
+   "Methanocaldococcus jannaschii": 0.020373853373933624,
+   "Rhodococcus erythropolis": 0.01913536897882217,
+   "Mycobacterium tuberculosis": 0.018717770221602825,
+   "Saccharomyces cerevisiae": 0.008457809212113672,
+   "Leishmania tarentolae": 0.015278914612515888,
+   "Plasmodium falciparum": 0.02064871781896452,
+   "Mus musculus": 0.010450299825951758,
+   "Bos taurus": 0.009874151213693533,
+   "Homo sapiens": 0.00963900271896062
+  }
+ },
+ "distances_between_species_for_comparison": {
+  "cattle and man": 0.002483586037038088,
+  "mouse and man": 0.005876320034024019,
+  "mouse and cattle": 0.005947228242333261,
+  "yeast and man": 0.010610500169120006
+ },
+ "largest_distance_between_two_structures_of_one_species": 0.008457809212113672,
+ "with_distances_below_the_floor_set_equal": {
+  "floor": 0.008457809212113672,
+  "all eleven species": {
+   "pairs": 55,
+   "below_the_floor": 7,
+   "spearman": 0.4492996663353562,
+   "permutation_p": 0.0023
+  },
+  "six eukaryotes": {
+   "pairs": 15,
+   "below_the_floor": 3,
+   "spearman": 0.888894598588491,
+   "permutation_p": 0.0081
+  },
+  "five prokaryotes": {
+   "pairs": 10,
+   "below_the_floor": 4,
+   "spearman": 0.8066439653301319,
+   "permutation_p": 0.0506
+  }
+ }
+}

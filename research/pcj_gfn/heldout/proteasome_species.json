@@ -1,0 +1,4579 @@
+{
+ "1PMA": {
+  "species": "Thermoplasma acidophilum",
+  "domain": "archaeon",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z",
+   "1",
+   "2"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 162
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 757
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 791
+   },
+   {
+    "a": "A",
+    "b": "P",
+    "atom_pairs": 175
+   },
+   {
+    "a": "B",
+    "b": "H",
+    "atom_pairs": 189
+   },
+   {
+    "a": "B",
+    "b": "P",
+    "atom_pairs": 322
+   },
+   {
+    "a": "B",
+    "b": "U",
+    "atom_pairs": 284
+   },
+   {
+    "a": "B",
+    "b": "Y",
+    "atom_pairs": 363
+   },
+   {
+    "a": "B",
+    "b": "Z",
+    "atom_pairs": 283
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 746
+   },
+   {
+    "a": "C",
+    "b": "P",
+    "atom_pairs": 154
+   },
+   {
+    "a": "C",
+    "b": "Q",
+    "atom_pairs": 180
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 753
+   },
+   {
+    "a": "D",
+    "b": "Q",
+    "atom_pairs": 147
+   },
+   {
+    "a": "D",
+    "b": "R",
+    "atom_pairs": 184
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 807
+   },
+   {
+    "a": "E",
+    "b": "R",
+    "atom_pairs": 159
+   },
+   {
+    "a": "E",
+    "b": "S",
+    "atom_pairs": 175
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 781
+   },
+   {
+    "a": "F",
+    "b": "S",
+    "atom_pairs": 159
+   },
+   {
+    "a": "F",
+    "b": "T",
+    "atom_pairs": 181
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 765
+   },
+   {
+    "a": "G",
+    "b": "T",
+    "atom_pairs": 152
+   },
+   {
+    "a": "G",
+    "b": "U",
+    "atom_pairs": 183
+   },
+   {
+    "a": "H",
+    "b": "U",
+    "atom_pairs": 162
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 805
+   },
+   {
+    "a": "I",
+    "b": "O",
+    "atom_pairs": 738
+   },
+   {
+    "a": "I",
+    "b": "V",
+    "atom_pairs": 159
+   },
+   {
+    "a": "I",
+    "b": "W",
+    "atom_pairs": 192
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 757
+   },
+   {
+    "a": "J",
+    "b": "W",
+    "atom_pairs": 149
+   },
+   {
+    "a": "J",
+    "b": "X",
+    "atom_pairs": 176
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 758
+   },
+   {
+    "a": "K",
+    "b": "X",
+    "atom_pairs": 153
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "atom_pairs": 169
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 802
+   },
+   {
+    "a": "L",
+    "b": "Y",
+    "atom_pairs": 164
+   },
+   {
+    "a": "L",
+    "b": "Z",
+    "atom_pairs": 183
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 776
+   },
+   {
+    "a": "M",
+    "b": "Z",
+    "atom_pairs": 167
+   },
+   {
+    "a": "N",
+    "b": "O",
+    "atom_pairs": 734
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 174
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 271
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 353
+   },
+   {
+    "a": "P",
+    "b": "Y",
+    "atom_pairs": 304
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 286
+   },
+   {
+    "a": "Q",
+    "b": "W",
+    "atom_pairs": 335
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 270
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 301
+   },
+   {
+    "a": "R",
+    "b": "V",
+    "atom_pairs": 368
+   },
+   {
+    "a": "R",
+    "b": "W",
+    "atom_pairs": 290
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 271
+   },
+   {
+    "a": "S",
+    "b": "V",
+    "atom_pairs": 299
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 276
+   },
+   {
+    "a": "U",
+    "b": "Z",
+    "atom_pairs": 367
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 307
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 272
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 273
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 311
+   },
+   {
+    "a": "1",
+    "b": "M",
+    "atom_pairs": 179
+   },
+   {
+    "a": "1",
+    "b": "N",
+    "atom_pairs": 170
+   },
+   {
+    "a": "1",
+    "b": "T",
+    "atom_pairs": 355
+   },
+   {
+    "a": "1",
+    "b": "U",
+    "atom_pairs": 277
+   },
+   {
+    "a": "1",
+    "b": "Z",
+    "atom_pairs": 289
+   },
+   {
+    "a": "1",
+    "b": "2",
+    "atom_pairs": 272
+   },
+   {
+    "a": "2",
+    "b": "N",
+    "atom_pairs": 166
+   },
+   {
+    "a": "2",
+    "b": "O",
+    "atom_pairs": 145
+   },
+   {
+    "a": "2",
+    "b": "S",
+    "atom_pairs": 376
+   },
+   {
+    "a": "2",
+    "b": "T",
+    "atom_pairs": 292
+   },
+   {
+    "a": "2",
+    "b": "V",
+    "atom_pairs": 304
+   }
+  ],
+  "sequences": [
+   "TTTVGITLKDAVIMATERRVTMENFIMHKNGKKLFQIDTYTGMTIAGLVGDAQVLVRYMKAELELYRLQRRVNMPIEAVATLLSNMLNQVKYMPYMVQLLVGGIDTAPHVFSIDAAGGSVEDIYASTGSGSPFVYGVLESQYSEKMTVDEGVDLVIRAISAAKQRDSASGGMIDVAVITRKDGYVQLPTDQIESRIRKLGLIL",
+   "TVFSPDGRLFQVEYAREAVKKGSTALGMKFANGVLLISDKKVRSRLIEQNSIEKIQLIDDYVAAVTSGLVADARVLVDFARISAQQEKVTYGSLVNIENLVKRVADQMQQYTQYGGVRPYGVSLIFAGIDQIGPRLFDCDPAGTINEYKATAIGSGKDAVVSFLEREYKENLPEKEAVTLGIKALKSSLEEGEELKAPEIASITVGNKYRIYDQEEVKKFL"
+  ]
+ },
+ "1J2Q": {
+  "species": "Archaeoglobus fulgidus",
+  "domain": "archaeon",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "A-2",
+   "B-2",
+   "C-2",
+   "D-2",
+   "E-2",
+   "F-2",
+   "G-2",
+   "H-2",
+   "I-2",
+   "J-2",
+   "K-2",
+   "L-2",
+   "M-2",
+   "N-2"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 910
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 895
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 171
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 246
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 889
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 176
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 239
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 830
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 170
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 230
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 804
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 175
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 241
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 844
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 171
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 236
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 897
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 173
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 238
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 259
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 184
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 320
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 297
+   },
+   {
+    "a": "H",
+    "b": "M-2",
+    "atom_pairs": 373
+   },
+   {
+    "a": "H",
+    "b": "N-2",
+    "atom_pairs": 438
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 303
+   },
+   {
+    "a": "I",
+    "b": "L-2",
+    "atom_pairs": 362
+   },
+   {
+    "a": "I",
+    "b": "M-2",
+    "atom_pairs": 426
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 312
+   },
+   {
+    "a": "J",
+    "b": "K-2",
+    "atom_pairs": 360
+   },
+   {
+    "a": "J",
+    "b": "L-2",
+    "atom_pairs": 439
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 302
+   },
+   {
+    "a": "K",
+    "b": "K-2",
+    "atom_pairs": 421
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 314
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 316
+   },
+   {
+    "a": "N",
+    "b": "N-2",
+    "atom_pairs": 397
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "atom_pairs": 910
+   },
+   {
+    "a": "A-2",
+    "b": "G-2",
+    "atom_pairs": 895
+   },
+   {
+    "a": "A-2",
+    "b": "H-2",
+    "atom_pairs": 171
+   },
+   {
+    "a": "A-2",
+    "b": "I-2",
+    "atom_pairs": 246
+   },
+   {
+    "a": "B-2",
+    "b": "C-2",
+    "atom_pairs": 889
+   },
+   {
+    "a": "B-2",
+    "b": "I-2",
+    "atom_pairs": 176
+   },
+   {
+    "a": "B-2",
+    "b": "J-2",
+    "atom_pairs": 239
+   },
+   {
+    "a": "C-2",
+    "b": "D-2",
+    "atom_pairs": 830
+   },
+   {
+    "a": "C-2",
+    "b": "J-2",
+    "atom_pairs": 170
+   },
+   {
+    "a": "C-2",
+    "b": "K-2",
+    "atom_pairs": 230
+   },
+   {
+    "a": "D-2",
+    "b": "E-2",
+    "atom_pairs": 804
+   },
+   {
+    "a": "D-2",
+    "b": "K-2",
+    "atom_pairs": 175
+   },
+   {
+    "a": "D-2",
+    "b": "L-2",
+    "atom_pairs": 241
+   },
+   {
+    "a": "E-2",
+    "b": "F-2",
+    "atom_pairs": 844
+   },
+   {
+    "a": "E-2",
+    "b": "L-2",
+    "atom_pairs": 171
+   },
+   {
+    "a": "E-2",
+    "b": "M-2",
+    "atom_pairs": 236
+   },
+   {
+    "a": "F-2",
+    "b": "G-2",
+    "atom_pairs": 897
+   },
+   {
+    "a": "F-2",
+    "b": "M-2",
+    "atom_pairs": 173
+   },
+   {
+    "a": "F-2",
+    "b": "N-2",
+    "atom_pairs": 238
+   },
+   {
+    "a": "G-2",
+    "b": "H-2",
+    "atom_pairs": 259
+   },
+   {
+    "a": "G-2",
+    "b": "N-2",
+    "atom_pairs": 184
+   },
+   {
+    "a": "H-2",
+    "b": "M",
+    "atom_pairs": 373
+   },
+   {
+    "a": "H-2",
+    "b": "N",
+    "atom_pairs": 438
+   },
+   {
+    "a": "H-2",
+    "b": "I-2",
+    "atom_pairs": 320
+   },
+   {
+    "a": "H-2",
+    "b": "N-2",
+    "atom_pairs": 297
+   },
+   {
+    "a": "I-2",
+    "b": "L",
+    "atom_pairs": 362
+   },
+   {
+    "a": "I-2",
+    "b": "M",
+    "atom_pairs": 426
+   },
+   {
+    "a": "I-2",
+    "b": "J-2",
+    "atom_pairs": 303
+   },
+   {
+    "a": "J-2",
+    "b": "K",
+    "atom_pairs": 360
+   },
+   {
+    "a": "J-2",
+    "b": "L",
+    "atom_pairs": 439
+   },
+   {
+    "a": "J-2",
+    "b": "K-2",
+    "atom_pairs": 312
+   },
+   {
+    "a": "K-2",
+    "b": "L-2",
+    "atom_pairs": 302
+   },
+   {
+    "a": "L-2",
+    "b": "M-2",
+    "atom_pairs": 314
+   },
+   {
+    "a": "M-2",
+    "b": "N-2",
+    "atom_pairs": 316
+   }
+  ],
+  "sequences": [
+   "RAITVFSPDGRLFQVEYAREAVKRGATAIGIKCKEGVILIADKRVGSKLLEADTIEKIYKIDEHICAATSGLVADARVLIDRARIEAQINRLTYDEPITVKELAKKICDFKQQYTQYGGVRPFGVSLLIAGVDEVPKLYETDPSGALLEYKATAIGMGRNAVTEFFEKEYRDDLSFDDAMVLGLVAMGLSIESELVPENIEVGYVKVDDRTFKEVSPEELKPYVERANERIRELLKK",
+   "TTTVGLVCKDGVVMATEKRATMGNFIASKAAKKIYQIADRMAMTTAGSVGDAQFLARIIKIEANLYEIRRERKPTVRAIATLTSNLLNSYRYFPYLVQLLIGGIDSEGKSIYSIDPIGGAIEEKDIVATGSGSLTAYGVLEDRFTPEIGVDEAVELAVRAIYSAMKRDSASGDGIDVVKITEDEFYQYSPEEVEQILAKFRK"
+  ]
+ },
+ "3H4P": {
+  "species": "Methanocaldococcus jannaschii",
+  "domain": "archaeon",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "a",
+   "b",
+   "c",
+   "d",
+   "e",
+   "f",
+   "g",
+   "H-2",
+   "I-2",
+   "J-2",
+   "K-2",
+   "L-2",
+   "M-2",
+   "N-2",
+   "h-2",
+   "i-2",
+   "j-2",
+   "k-2",
+   "l-2",
+   "m-2",
+   "n-2"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 828
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 744
+   },
+   {
+    "a": "A",
+    "b": "a",
+    "atom_pairs": 222
+   },
+   {
+    "a": "A",
+    "b": "b",
+    "atom_pairs": 187
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 735
+   },
+   {
+    "a": "B",
+    "b": "b",
+    "atom_pairs": 198
+   },
+   {
+    "a": "B",
+    "b": "c",
+    "atom_pairs": 165
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 834
+   },
+   {
+    "a": "C",
+    "b": "c",
+    "atom_pairs": 220
+   },
+   {
+    "a": "C",
+    "b": "d",
+    "atom_pairs": 190
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 900
+   },
+   {
+    "a": "D",
+    "b": "d",
+    "atom_pairs": 209
+   },
+   {
+    "a": "D",
+    "b": "e",
+    "atom_pairs": 193
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 793
+   },
+   {
+    "a": "E",
+    "b": "e",
+    "atom_pairs": 220
+   },
+   {
+    "a": "E",
+    "b": "f",
+    "atom_pairs": 184
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 743
+   },
+   {
+    "a": "F",
+    "b": "f",
+    "atom_pairs": 191
+   },
+   {
+    "a": "F",
+    "b": "g",
+    "atom_pairs": 186
+   },
+   {
+    "a": "G",
+    "b": "a",
+    "atom_pairs": 150
+   },
+   {
+    "a": "G",
+    "b": "g",
+    "atom_pairs": 196
+   },
+   {
+    "a": "a",
+    "b": "b",
+    "atom_pairs": 352
+   },
+   {
+    "a": "a",
+    "b": "g",
+    "atom_pairs": 352
+   },
+   {
+    "a": "a",
+    "b": "h-2",
+    "atom_pairs": 278
+   },
+   {
+    "a": "a",
+    "b": "n-2",
+    "atom_pairs": 363
+   },
+   {
+    "a": "b",
+    "b": "c",
+    "atom_pairs": 367
+   },
+   {
+    "a": "b",
+    "b": "m-2",
+    "atom_pairs": 317
+   },
+   {
+    "a": "b",
+    "b": "n-2",
+    "atom_pairs": 294
+   },
+   {
+    "a": "c",
+    "b": "d",
+    "atom_pairs": 359
+   },
+   {
+    "a": "c",
+    "b": "l-2",
+    "atom_pairs": 391
+   },
+   {
+    "a": "c",
+    "b": "m-2",
+    "atom_pairs": 319
+   },
+   {
+    "a": "d",
+    "b": "e",
+    "atom_pairs": 352
+   },
+   {
+    "a": "d",
+    "b": "k-2",
+    "atom_pairs": 338
+   },
+   {
+    "a": "d",
+    "b": "l-2",
+    "atom_pairs": 297
+   },
+   {
+    "a": "e",
+    "b": "f",
+    "atom_pairs": 344
+   },
+   {
+    "a": "e",
+    "b": "j-2",
+    "atom_pairs": 366
+   },
+   {
+    "a": "e",
+    "b": "k-2",
+    "atom_pairs": 298
+   },
+   {
+    "a": "f",
+    "b": "g",
+    "atom_pairs": 367
+   },
+   {
+    "a": "f",
+    "b": "i-2",
+    "atom_pairs": 363
+   },
+   {
+    "a": "f",
+    "b": "j-2",
+    "atom_pairs": 278
+   },
+   {
+    "a": "g",
+    "b": "h-2",
+    "atom_pairs": 312
+   },
+   {
+    "a": "g",
+    "b": "i-2",
+    "atom_pairs": 304
+   },
+   {
+    "a": "H-2",
+    "b": "I-2",
+    "atom_pairs": 771
+   },
+   {
+    "a": "H-2",
+    "b": "N-2",
+    "atom_pairs": 781
+   },
+   {
+    "a": "H-2",
+    "b": "h-2",
+    "atom_pairs": 185
+   },
+   {
+    "a": "H-2",
+    "b": "i-2",
+    "atom_pairs": 208
+   },
+   {
+    "a": "I-2",
+    "b": "J-2",
+    "atom_pairs": 720
+   },
+   {
+    "a": "I-2",
+    "b": "i-2",
+    "atom_pairs": 191
+   },
+   {
+    "a": "I-2",
+    "b": "j-2",
+    "atom_pairs": 201
+   },
+   {
+    "a": "J-2",
+    "b": "K-2",
+    "atom_pairs": 811
+   },
+   {
+    "a": "J-2",
+    "b": "j-2",
+    "atom_pairs": 178
+   },
+   {
+    "a": "J-2",
+    "b": "k-2",
+    "atom_pairs": 203
+   },
+   {
+    "a": "K-2",
+    "b": "L-2",
+    "atom_pairs": 761
+   },
+   {
+    "a": "K-2",
+    "b": "k-2",
+    "atom_pairs": 182
+   },
+   {
+    "a": "K-2",
+    "b": "l-2",
+    "atom_pairs": 172
+   },
+   {
+    "a": "L-2",
+    "b": "M-2",
+    "atom_pairs": 821
+   },
+   {
+    "a": "L-2",
+    "b": "l-2",
+    "atom_pairs": 230
+   },
+   {
+    "a": "L-2",
+    "b": "m-2",
+    "atom_pairs": 191
+   },
+   {
+    "a": "M-2",
+    "b": "N-2",
+    "atom_pairs": 728
+   },
+   {
+    "a": "M-2",
+    "b": "m-2",
+    "atom_pairs": 220
+   },
+   {
+    "a": "M-2",
+    "b": "n-2",
+    "atom_pairs": 174
+   },
+   {
+    "a": "N-2",
+    "b": "h-2",
+    "atom_pairs": 203
+   },
+   {
+    "a": "N-2",
+    "b": "n-2",
+    "atom_pairs": 199
+   },
+   {
+    "a": "h-2",
+    "b": "i-2",
+    "atom_pairs": 324
+   },
+   {
+    "a": "h-2",
+    "b": "n-2",
+    "atom_pairs": 332
+   },
+   {
+    "a": "i-2",
+    "b": "j-2",
+    "atom_pairs": 308
+   },
+   {
+    "a": "j-2",
+    "b": "k-2",
+    "atom_pairs": 350
+   },
+   {
+    "a": "k-2",
+    "b": "l-2",
+    "atom_pairs": 353
+   },
+   {
+    "a": "l-2",
+    "b": "m-2",
+    "atom_pairs": 373
+   },
+   {
+    "a": "m-2",
+    "b": "n-2",
+    "atom_pairs": 346
+   }
+  ],
+  "sequences": [
+   "ITVFSPEGRLYQVEYAREAVRRGTTAIGIACKDGVVLAVDRRITSKLVKIRSIEKIFQIDDHVAAATSGLVADARVLIDRARLEAQIYRLTYGEEISIEMLAKKICDIKQAYTQHGGVRPFGVSLLIAGIDKNEARLFETDPSGALIEYKATAIGSGRPVVMELLEKEYRDDITLDEGLELAITALTKANEDIKPENVDVCIITVKDAQFKKIPVEEIKKLIEKVKKKLNEE",
+   "TTTVGLICDDAVILATDKRASLGNLVADKEAKKLYKIDDYIAMTIAGSVGDAQAIVRLLIAEAKLYKMRTGRNIPPLACATLLSNILHSSRMFPFLTQIIIGGYDLLEGAKLFSLDPLGGMNEEKTFTATGSGSPIAYGVLEAGYDRDMSVEEGIKLALNALKSAMERDTFSGNGISLAVITKDGVKIFEDEEIEKILDSMK"
+  ]
+ },
+ "1Q5Q": {
+  "species": "Rhodococcus erythropolis",
+  "domain": "bacterium",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "A-2",
+   "B-2",
+   "C-2",
+   "D-2",
+   "E-2",
+   "F-2",
+   "G-2",
+   "H-2",
+   "I-2",
+   "J-2",
+   "K-2",
+   "L-2",
+   "M-2",
+   "N-2"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 264
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 282
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 275
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 251
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 260
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 274
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 258
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 268
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 276
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 261
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 250
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 271
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 269
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 245
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 275
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 246
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 266
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 281
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 252
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 268
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 276
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 90
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 100
+   },
+   {
+    "a": "H",
+    "b": "I-2",
+    "atom_pairs": 424
+   },
+   {
+    "a": "H",
+    "b": "J-2",
+    "atom_pairs": 172
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 93
+   },
+   {
+    "a": "I",
+    "b": "H-2",
+    "atom_pairs": 424
+   },
+   {
+    "a": "I",
+    "b": "I-2",
+    "atom_pairs": 169
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 99
+   },
+   {
+    "a": "J",
+    "b": "H-2",
+    "atom_pairs": 172
+   },
+   {
+    "a": "J",
+    "b": "N-2",
+    "atom_pairs": 431
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 96
+   },
+   {
+    "a": "K",
+    "b": "M-2",
+    "atom_pairs": 425
+   },
+   {
+    "a": "K",
+    "b": "N-2",
+    "atom_pairs": 175
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 93
+   },
+   {
+    "a": "L",
+    "b": "L-2",
+    "atom_pairs": 410
+   },
+   {
+    "a": "L",
+    "b": "M-2",
+    "atom_pairs": 175
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 95
+   },
+   {
+    "a": "M",
+    "b": "K-2",
+    "atom_pairs": 425
+   },
+   {
+    "a": "M",
+    "b": "L-2",
+    "atom_pairs": 175
+   },
+   {
+    "a": "N",
+    "b": "J-2",
+    "atom_pairs": 431
+   },
+   {
+    "a": "N",
+    "b": "K-2",
+    "atom_pairs": 175
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "atom_pairs": 264
+   },
+   {
+    "a": "A-2",
+    "b": "G-2",
+    "atom_pairs": 282
+   },
+   {
+    "a": "A-2",
+    "b": "H-2",
+    "atom_pairs": 275
+   },
+   {
+    "a": "A-2",
+    "b": "I-2",
+    "atom_pairs": 251
+   },
+   {
+    "a": "B-2",
+    "b": "C-2",
+    "atom_pairs": 260
+   },
+   {
+    "a": "B-2",
+    "b": "I-2",
+    "atom_pairs": 274
+   },
+   {
+    "a": "B-2",
+    "b": "J-2",
+    "atom_pairs": 258
+   },
+   {
+    "a": "C-2",
+    "b": "D-2",
+    "atom_pairs": 268
+   },
+   {
+    "a": "C-2",
+    "b": "J-2",
+    "atom_pairs": 276
+   },
+   {
+    "a": "C-2",
+    "b": "K-2",
+    "atom_pairs": 261
+   },
+   {
+    "a": "D-2",
+    "b": "E-2",
+    "atom_pairs": 250
+   },
+   {
+    "a": "D-2",
+    "b": "K-2",
+    "atom_pairs": 271
+   },
+   {
+    "a": "D-2",
+    "b": "L-2",
+    "atom_pairs": 269
+   },
+   {
+    "a": "E-2",
+    "b": "F-2",
+    "atom_pairs": 245
+   },
+   {
+    "a": "E-2",
+    "b": "L-2",
+    "atom_pairs": 275
+   },
+   {
+    "a": "E-2",
+    "b": "M-2",
+    "atom_pairs": 246
+   },
+   {
+    "a": "F-2",
+    "b": "G-2",
+    "atom_pairs": 266
+   },
+   {
+    "a": "F-2",
+    "b": "M-2",
+    "atom_pairs": 281
+   },
+   {
+    "a": "F-2",
+    "b": "N-2",
+    "atom_pairs": 252
+   },
+   {
+    "a": "G-2",
+    "b": "H-2",
+    "atom_pairs": 268
+   },
+   {
+    "a": "G-2",
+    "b": "N-2",
+    "atom_pairs": 276
+   },
+   {
+    "a": "H-2",
+    "b": "I-2",
+    "atom_pairs": 90
+   },
+   {
+    "a": "H-2",
+    "b": "N-2",
+    "atom_pairs": 100
+   },
+   {
+    "a": "I-2",
+    "b": "J-2",
+    "atom_pairs": 93
+   },
+   {
+    "a": "J-2",
+    "b": "K-2",
+    "atom_pairs": 99
+   },
+   {
+    "a": "K-2",
+    "b": "L-2",
+    "atom_pairs": 96
+   },
+   {
+    "a": "L-2",
+    "b": "M-2",
+    "atom_pairs": 93
+   },
+   {
+    "a": "M-2",
+    "b": "N-2",
+    "atom_pairs": 95
+   }
+  ],
+  "sequences": [
+   "AEQIMRDRSELARKGIARGRSVVVLTFRDGVLFVAENPSTALHKVSELYDRLGFAAVGKYNEFENLRRAGIVHADMRGYSYDRRDVTGRSLANAYAQTLGTIFTEQPKPYEVEICVAEVGRVGSPKAPQLYRITYDGSIVDEQHFVVMGGTTEPIATAMRESYRADLDLEAAVGIAVNALRQGGVDVASLEVAVLDQSRPRRAFRRIAGTALEQLVPAE",
+   "TTIVALTYKGGVLLAGDRRATQGNLIASRDVEKVYVTDEYSAAGIAGTAGIAIELVRLFAVELEHYEKIEGVPLTFDGKANRLASMVRGNLGAAMQGLAVVPLLVGYDLDADDESRAGRIVSYDVVGGRYEERAGYHAVGSGSLFAKSALKKIYSPDSDEETALRAAIESLYDAADDDSATGGPDLTRGIYPTAVTITQAGAVHVSEETTSELARRIVAERTEQ"
+  ]
+ },
+ "2FHG": {
+  "species": "Mycobacterium tuberculosis",
+  "domain": "bacterium",
+  "chains": [
+   "A",
+   "H",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z",
+   "1",
+   "2"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 276
+   },
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 381
+   },
+   {
+    "a": "A",
+    "b": "O",
+    "atom_pairs": 261
+   },
+   {
+    "a": "A",
+    "b": "P",
+    "atom_pairs": 167
+   },
+   {
+    "a": "H",
+    "b": "L",
+    "atom_pairs": 385
+   },
+   {
+    "a": "H",
+    "b": "P",
+    "atom_pairs": 104
+   },
+   {
+    "a": "B",
+    "b": "H",
+    "atom_pairs": 176
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 292
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 305
+   },
+   {
+    "a": "C",
+    "b": "H",
+    "atom_pairs": 151
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 328
+   },
+   {
+    "a": "C",
+    "b": "I",
+    "atom_pairs": 226
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 122
+   },
+   {
+    "a": "C",
+    "b": "R",
+    "atom_pairs": 190
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 294
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 320
+   },
+   {
+    "a": "D",
+    "b": "Q",
+    "atom_pairs": 241
+   },
+   {
+    "a": "D",
+    "b": "R",
+    "atom_pairs": 130
+   },
+   {
+    "a": "E",
+    "b": "H",
+    "atom_pairs": 187
+   },
+   {
+    "a": "E",
+    "b": "K",
+    "atom_pairs": 168
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 98
+   },
+   {
+    "a": "E",
+    "b": "R",
+    "atom_pairs": 103
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 332
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 328
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 202
+   },
+   {
+    "a": "F",
+    "b": "W",
+    "atom_pairs": 337
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 133
+   },
+   {
+    "a": "G",
+    "b": "V",
+    "atom_pairs": 356
+   },
+   {
+    "a": "G",
+    "b": "W",
+    "atom_pairs": 222
+   },
+   {
+    "a": "G",
+    "b": "X",
+    "atom_pairs": 128
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 314
+   },
+   {
+    "a": "I",
+    "b": "S",
+    "atom_pairs": 302
+   },
+   {
+    "a": "J",
+    "b": "R",
+    "atom_pairs": 303
+   },
+   {
+    "a": "J",
+    "b": "S",
+    "atom_pairs": 199
+   },
+   {
+    "a": "J",
+    "b": "T",
+    "atom_pairs": 101
+   },
+   {
+    "a": "J",
+    "b": "Z",
+    "atom_pairs": 181
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 314
+   },
+   {
+    "a": "K",
+    "b": "M",
+    "atom_pairs": 336
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 204
+   },
+   {
+    "a": "L",
+    "b": "N",
+    "atom_pairs": 105
+   },
+   {
+    "a": "L",
+    "b": "P",
+    "atom_pairs": 189
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 351
+   },
+   {
+    "a": "N",
+    "b": "P",
+    "atom_pairs": 366
+   },
+   {
+    "a": "N",
+    "b": "V",
+    "atom_pairs": 176
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "atom_pairs": 311
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "atom_pairs": 275
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 184
+   },
+   {
+    "a": "P",
+    "b": "V",
+    "atom_pairs": 108
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 305
+   },
+   {
+    "a": "Q",
+    "b": "Y",
+    "atom_pairs": 302
+   },
+   {
+    "a": "Q",
+    "b": "Z",
+    "atom_pairs": 200
+   },
+   {
+    "a": "R",
+    "b": "Z",
+    "atom_pairs": 111
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 283
+   },
+   {
+    "a": "T",
+    "b": "X",
+    "atom_pairs": 156
+   },
+   {
+    "a": "T",
+    "b": "Z",
+    "atom_pairs": 369
+   },
+   {
+    "a": "U",
+    "b": "V",
+    "atom_pairs": 297
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 275
+   },
+   {
+    "a": "W",
+    "b": "Y",
+    "atom_pairs": 230
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 229
+   },
+   {
+    "a": "X",
+    "b": "Z",
+    "atom_pairs": 105
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 265
+   },
+   {
+    "a": "1",
+    "b": "S",
+    "atom_pairs": 279
+   },
+   {
+    "a": "1",
+    "b": "T",
+    "atom_pairs": 182
+   },
+   {
+    "a": "1",
+    "b": "U",
+    "atom_pairs": 301
+   },
+   {
+    "a": "1",
+    "b": "2",
+    "atom_pairs": 259
+   },
+   {
+    "a": "2",
+    "b": "G",
+    "atom_pairs": 165
+   },
+   {
+    "a": "2",
+    "b": "T",
+    "atom_pairs": 96
+   },
+   {
+    "a": "2",
+    "b": "U",
+    "atom_pairs": 205
+   },
+   {
+    "a": "2",
+    "b": "V",
+    "atom_pairs": 110
+   },
+   {
+    "a": "2",
+    "b": "X",
+    "atom_pairs": 366
+   }
+  ],
+  "sequences": [
+   "SPEQAMRERSELARKGIARAKSVVALAYAGGVLFVAENPSRSLQKISELYDRVGFAAAGKFNEFDNLRRGGIQFADTRGYAYDRRDVTGRQLANVYAQTLGTIFTEQAKPYEVELCVAEVAHYGETKRPELYRITYDGSIADEPHFVVMGGTTEPIANALKESYAENASLTDALRIAVAALRAGSLGVASLEVAVLDANRPRRAFRRITGSALQALLVDQ",
+   "TTIVALKYPGGVVMAGDRRSTQGNMISGRDVRKVYITDDYTATGIAGTAAVAVEFARLYAVELEHYEKLEGVPLTFAGKINRLAIMVRGNLAAAMQGLLALPLLAGYDIHASDPQSAGRIVSFDAAGGWNIEEEGYQAVGSGSLFAKSSMKKLYSQVTDGDSGLRVAVEALYDAADDDSATGGPDLVRGIFPTAVIIDADGAVDVPESRIAELARAIIESRS"
+  ]
+ },
+ "1RYP": {
+  "species": "Saccharomyces cerevisiae",
+  "domain": "eukaryote",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z",
+   "1",
+   "2"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 872
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 833
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 144
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 362
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 847
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "atom_pairs": 47
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 372
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 239
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 1020
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "atom_pairs": 85
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 58
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 208
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 287
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 816
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 167
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 104
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 672
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 170
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 294
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 876
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 154
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 277
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 176
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 181
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 255
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 274
+   },
+   {
+    "a": "H",
+    "b": "V",
+    "atom_pairs": 423
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 780
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 201
+   },
+   {
+    "a": "J",
+    "b": "Z",
+    "atom_pairs": 559
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 284
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "atom_pairs": 289
+   },
+   {
+    "a": "K",
+    "b": "Z",
+    "atom_pairs": 434
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 387
+   },
+   {
+    "a": "L",
+    "b": "X",
+    "atom_pairs": 562
+   },
+   {
+    "a": "L",
+    "b": "Y",
+    "atom_pairs": 448
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 463
+   },
+   {
+    "a": "M",
+    "b": "W",
+    "atom_pairs": 795
+   },
+   {
+    "a": "M",
+    "b": "X",
+    "atom_pairs": 398
+   },
+   {
+    "a": "N",
+    "b": "V",
+    "atom_pairs": 808
+   },
+   {
+    "a": "N",
+    "b": "W",
+    "atom_pairs": 384
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "atom_pairs": 904
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "atom_pairs": 857
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 129
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "atom_pairs": 351
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 865
+   },
+   {
+    "a": "P",
+    "b": "R",
+    "atom_pairs": 39
+   },
+   {
+    "a": "P",
+    "b": "U",
+    "atom_pairs": 51
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "atom_pairs": 366
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 235
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 969
+   },
+   {
+    "a": "Q",
+    "b": "T",
+    "atom_pairs": 78
+   },
+   {
+    "a": "Q",
+    "b": "U",
+    "atom_pairs": 64
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 209
+   },
+   {
+    "a": "Q",
+    "b": "Y",
+    "atom_pairs": 291
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 770
+   },
+   {
+    "a": "R",
+    "b": "Y",
+    "atom_pairs": 158
+   },
+   {
+    "a": "R",
+    "b": "Z",
+    "atom_pairs": 113
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 663
+   },
+   {
+    "a": "S",
+    "b": "Z",
+    "atom_pairs": 170
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 908
+   },
+   {
+    "a": "U",
+    "b": "V",
+    "atom_pairs": 180
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 247
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 804
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 206
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 279
+   },
+   {
+    "a": "1",
+    "b": "I",
+    "atom_pairs": 807
+   },
+   {
+    "a": "1",
+    "b": "J",
+    "atom_pairs": 401
+   },
+   {
+    "a": "1",
+    "b": "S",
+    "atom_pairs": 290
+   },
+   {
+    "a": "1",
+    "b": "T",
+    "atom_pairs": 159
+   },
+   {
+    "a": "1",
+    "b": "Z",
+    "atom_pairs": 361
+   },
+   {
+    "a": "1",
+    "b": "2",
+    "atom_pairs": 472
+   },
+   {
+    "a": "2",
+    "b": "H",
+    "atom_pairs": 821
+   },
+   {
+    "a": "2",
+    "b": "I",
+    "atom_pairs": 374
+   },
+   {
+    "a": "2",
+    "b": "T",
+    "atom_pairs": 288
+   },
+   {
+    "a": "2",
+    "b": "U",
+    "atom_pairs": 187
+   },
+   {
+    "a": "2",
+    "b": "V",
+    "atom_pairs": 281
+   }
+  ],
+  "sequences": [
+   "AGYDRHITIFSPEGRLYQVEYAFKATNQTNINSLAVRGKDCTVVISQKKVPDKLLDPTTVSYIFCISRTIGMVVNGPIPDARNAALRAKAEAAEFRYKYGYDMPCDVLAKRMANLSQIYTQRAYMRPLGVILTFVSVDEELGPSIYKTDPAGYYVGYKATATGPKQQEITTNLENHFKKSKIDHINEESWEKVVEFAITHMIDALGTEFSKNDLEVGVATKDKFFTLSAENIEERLVAIAEQD",
+   "DRGVSTFSPEGRLFQVEYSLEAIKLGSTAIGIATKEGVVLGVEKRATSPLLESDSIEKIVEIDRHIGCAMSGLTADARSMIEHARTAAVTHNLYYDEDINVESLTQSVCDLALRFGEGASGEERLMSRPFGVALLIAGHDADDGYQLFHAEPSGTFYRYNAKAIGSGSEGAQAELLNEWHSSLTLKEAELLVLKILKQVMEEKLDENNAQLSCITKQDGFKIYDNEKTAELIKELKEKEAAE",
+   "FRNNYDGDTVTFSPTGRLFQVEYALEAIKQGSVTVGLRSNTHAVLVALKRNADELSSYQKKIIKCDEHMGLSLAGLAPDARVLSNYLRQQCNYSSLVFNRKLAVERAGHLLCDKAQKNTQSYGGRPYGVGLLIIGYDKSGAHLLEFQPSGNVTELYGTAIGARSQGAKTYLERTLDTFIKIDGNPDELIKAGVEAISQSLRDESLTVDNLSIAIVGKDTPFTIYDGEAVAKYI",
+   "GSRRYDSRTTIFSPEGRLYQVEYALESISHAGTAIGIMASDGIVLAAERKVTSTLLEQDTSTEKLYKLNDKIAVAVAGLTADAEILINTARIHAQNYLKTYNEDIPVEILVRRLSDIKQGYTQHGGLRPFGVSFIYAGYDDRYGYQLYTSNPSGNYTGWKAISVGANTSAAQTLLQMDYKDDMKVDDAIELALKTLSKTTDSSALTYDRLEFATIRKGANDGEVYQKIFKPQEIKDILVKTGIT",
+   "GTGYDLSNSVFSPDGRNFQVEYAVKAVENGTTSIGIKCNDGVVFAVEKLITSKLLVPQKNVKIQVVDRHIGCVYSGLIPDGRHLVNRGREEAASFKKLYKTPIPIPAFADRLGQYVQAHTLYNSVRPFGVSTIFGGVDKNGAHLYMLEPSGSYWGYKGAATGKGRQSAKAELEKLVDHHPEGLSAREAVKQAAKIIYLAHEDNKEKDFELEISWCSLSETNGLHKFVKGDLLQEAIDFAQKEIN",
+   "GYDRALSIFSPDGHIFQVEYALEAVKRGTCAVGVKGKNCVVLGCERRSTLKLQDTRITPSKVSKIDSHVVLSFSGLNADSRILIEKARVEAQSHRLTLEDPVTVEYLTRYVAGVQQRYTQSGGVRPFGVSTLIAGFDPRDDEPKLYQTEPSGIYSSWSAQTIGRNSKTVREFLEKNYDRKEPPATVEECVKLTVRSLLEVVQTGAKNIEITVVKPDSDIVALSSEEINQYVTQIEQEKQEQ",
+   "LKKGEVSLGASIMAVTFKDGVILGADSRTTTGAYIANRVTDKLTRVHDKIWCCRSGSAADTQAIADIVQYHLELYTSQYGTPSTETAASVFKELCYENKDNLTAGIIVAGYDDKNKGEVYTIPLGGSVHKLPYAIAGSGSTFIYGYCDKNFRENMSKEETVDFIKHSLSQAIKWDGSSGGVIRMVVLTAAGVERLIFYPDEYEQL",
+   "MDIILGIRVQDSVILASSKAVTRGISVLKDSDDKTRQLSPHTLMSFAGEAGDTVQFAEYIQANIQLYSIREDYELSPQAVSSFVRQELAKSIRSRRPYQVNVLIGGYDKKKNKPELYQIDYLGTKVELPYGAHGYSGFYTFSLLDHHYRPDMTTEEGLDLLKLCVQELEKRMPMDFKGVIVKIVDKDGIRQVDDFQAQ",
+   "MTDRYSFSLTTFSPSGKLGQIDYALTAVKQGVTSLGIKATNGVVIATEKKSSSPLAMSETLSKVSLLTPDIGAVYSGMGPDYRVLVDKSRKVAHTSYKRIYGEYPPTKLLVSEVAKIMQEATQSGGVRPFGVSLLIAGHDEFNGFSLYQVDPSGSYFPWKATAIGKGSVAAKTFLEKRWNDELELEDAIHIALLTLKESVEGEFNGDTIELAIIGDENPDLLGYTGIPTDKGPRFRKLTSQEINDRLEAL",
+   "QFNPYGDNGGTILGIAGEDFAVLAGDTRNITDYSINSRYEPKVFDCGDNIVMSANGFAADGDALVKRFKNSVKWYHFDHNDKKLSINSAARNIQHLLYGKRFFPYYVHTIIAGLDEDGKGAVYSFDPVGSYEREQCRAGGAAASLIMPFLDNQVNFKNQYEPGTNGKVKKPLKYLSVEEVIKLVRDSFTSATERHIQVGDGLEILIVTKDGVRKEFYELKRD",
+   "SDPSSINGGIVVAMTGKDCVAIACDLRLGSQSLGVSNKFEKIFHYGHVFLGITGLATDVTTLNEMFRYKTNLYKLKEERAIEPETFTQLVSSSLYERRFGPYFVGPVVAGINSKSGKPFIAGFDLIGCIDEAKDFIVSGTASDQLFGMCESLYEPNLEPEDLFETISQALLNAADRDALSGWGAVVYIIKKDEVVKRYLKMRQD",
+   "TQQPIVTGTSVISMKYDNGVIIAADNLGSYGSLLRFNGVERLIPVGDNTVVGISGDISDMQHIERLLKDLVTENAYDNPLADAEEALEPSYIFEYLATVMYQRRSKMNPLWNAIIVAGVQSNGDQFLRYVNLLGVTYSSPTLATGFGAHMANPLLRKVVDRESDIPKTTVQVAEEAIVNAMRVLYYRDARSSRNFSLAIIDKNTGLTFKKNLQVENMKWDFAKDIKGYGTQKI",
+   "TTIVGVKFNNGVVIAADTRSTQGPIVADKNCAKLHRISPKIWCAGAGTAADTEAVTQLIGSNIELHSLYTSREPRVVSALQMLKQHLFKYQGHIGAYLIVAGVDPTGSHLFSIHAHGSTDVGYYLSLGSGSLAAMAVLESHWKQDLTKEEAIKLASDAIQAGIWNDLGSGSNVDVCVMEIGKDAEYLRNYLTPNVREEKQKSYKFPRGTTAVLKESIVNICD",
+   "TTTLAFRFQGGIIVAVDSRATAGNWVASQTVKRVIEINPFLLGTMAGGAADCQFWETWLGSQCRLHELREKERISVAAASKILSNLVYQYKGAGLSMGTMICGYTRKEGPTIYYVDSDGTRLKGDIFCVGSGQTFAYGVLDSNYKWDLSVEDALYLGKRSILAAAHRDAYSGGSVNLYHVTEDGWIYHGNHDVGELFWKVKEEEGSFNNVIG"
+  ]
+ },
+ "6QM7": {
+  "species": "Leishmania tarentolae",
+  "domain": "eukaryote",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z",
+   "a",
+   "b"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 828
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 71
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 957
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 172
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 342
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 990
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 133
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 232
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 979
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 39
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 42
+   },
+   {
+    "a": "C",
+    "b": "I",
+    "atom_pairs": 64
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 491
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 521
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 863
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 201
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 211
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 666
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 268
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 293
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 1027
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 253
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 419
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 204
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 188
+   },
+   {
+    "a": "G",
+    "b": "V",
+    "atom_pairs": 225
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 252
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 284
+   },
+   {
+    "a": "H",
+    "b": "U",
+    "atom_pairs": 225
+   },
+   {
+    "a": "H",
+    "b": "V",
+    "atom_pairs": 797
+   },
+   {
+    "a": "H",
+    "b": "b",
+    "atom_pairs": 1443
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 794
+   },
+   {
+    "a": "I",
+    "b": "a",
+    "atom_pairs": 635
+   },
+   {
+    "a": "I",
+    "b": "b",
+    "atom_pairs": 389
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 309
+   },
+   {
+    "a": "J",
+    "b": "Z",
+    "atom_pairs": 639
+   },
+   {
+    "a": "J",
+    "b": "a",
+    "atom_pairs": 397
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 242
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "atom_pairs": 531
+   },
+   {
+    "a": "K",
+    "b": "Z",
+    "atom_pairs": 429
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 312
+   },
+   {
+    "a": "L",
+    "b": "X",
+    "atom_pairs": 636
+   },
+   {
+    "a": "L",
+    "b": "Y",
+    "atom_pairs": 419
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 540
+   },
+   {
+    "a": "M",
+    "b": "W",
+    "atom_pairs": 629
+   },
+   {
+    "a": "M",
+    "b": "X",
+    "atom_pairs": 401
+   },
+   {
+    "a": "N",
+    "b": "V",
+    "atom_pairs": 1448
+   },
+   {
+    "a": "N",
+    "b": "W",
+    "atom_pairs": 391
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "atom_pairs": 832
+   },
+   {
+    "a": "O",
+    "b": "Q",
+    "atom_pairs": 70
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "atom_pairs": 959
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 171
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "atom_pairs": 342
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 988
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "atom_pairs": 134
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 232
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 979
+   },
+   {
+    "a": "Q",
+    "b": "S",
+    "atom_pairs": 39
+   },
+   {
+    "a": "Q",
+    "b": "U",
+    "atom_pairs": 42
+   },
+   {
+    "a": "Q",
+    "b": "W",
+    "atom_pairs": 65
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 491
+   },
+   {
+    "a": "Q",
+    "b": "Y",
+    "atom_pairs": 520
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 870
+   },
+   {
+    "a": "R",
+    "b": "Y",
+    "atom_pairs": 195
+   },
+   {
+    "a": "R",
+    "b": "Z",
+    "atom_pairs": 209
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 667
+   },
+   {
+    "a": "S",
+    "b": "Z",
+    "atom_pairs": 260
+   },
+   {
+    "a": "S",
+    "b": "a",
+    "atom_pairs": 290
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 1030
+   },
+   {
+    "a": "T",
+    "b": "a",
+    "atom_pairs": 255
+   },
+   {
+    "a": "T",
+    "b": "b",
+    "atom_pairs": 419
+   },
+   {
+    "a": "U",
+    "b": "V",
+    "atom_pairs": 207
+   },
+   {
+    "a": "U",
+    "b": "b",
+    "atom_pairs": 189
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 252
+   },
+   {
+    "a": "V",
+    "b": "b",
+    "atom_pairs": 274
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 790
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 309
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 235
+   },
+   {
+    "a": "Z",
+    "b": "a",
+    "atom_pairs": 308
+   },
+   {
+    "a": "a",
+    "b": "b",
+    "atom_pairs": 541
+   }
+  ],
+  "sequences": [
+   "ASGGSVIAIKYKGGVLMAADTLLSYGSLAKWPNIPRIRLLGSHSAVCATGSYADFQMMAKQVEDNIERQKMYHNVDELSPSEVFSYLHRSIYQKRCDFDPCLCQMVFIGVRDGETFLAGVDDVGTRWEDDCIATGYGAYIALPLLRQALEKNPDGLSRGEAMRILTDCLRVLFYRECRAINKFQVADAASDGVRISEPFDVETHWEYEGYCFEKTAII",
+   "EAFYGLTTFSPSGKLIQIEYATTAAGKGTTALGVKATDGVVIAAKKKAPSTLVDASSIQKVFVLDEHVGCTYSGMGPDCRVLIDSARKNCQQYKLMYNEPIPISQLVRKISAIYQEFTQSGGVRPFGCSLLVAGVDANGYHLYQVDPSGTFWAWKATAIGTGSPDAKAFLEKRYTVDMELEDAVHTALLTLKEGFDGQMTSENTQVGRVVENRFEILSVDQLRDYLDQI",
+   "EYDRGVNTFSPEGRIFQIEYAVEAIKLGSTSLGIRTPEGVVLAAEKRVPSTLVVPSSMSKIMEVDSHIAAVMSGMVADARILVEHARVESQNHRFTYNEPMSVESCTLATCDLSIQFGLMSRPFGVSLLIAGVDEKGPQLWQTDPSGTHTRYDAQAIGGGAEAAQSVFTERYHRNMTLEEGETLAVDILKQVMEDQLSPENIEVAVVRADDGKLHMYTPTEIKAIMSRM",
+   "FDKYITVFSPEGSLYQVEYAFKAVTYPGLLTVAIRCKDAVLVVTQHLIPDRLMRPDSVTALYEVTPNIGCCMTGRAPDGRALVQRAREEASDYQYRYGVEIPIAVLAKRMGDKAQVRTQQAGLRPMGVVSTFIGMDQSDQDGSLKPQIYTVDPAGWTGGHIACAAGKKQVEAMAFLEKRQKSTELDALTQKEAAMIALAALQSAIGTAVKAKEVEVGRCTAANPAFQRVPNSEVEEWLTAVAEA",
+   "MAETAIAFRCKDYVMVAAAGLNAFYYIKITDAEDKITQLDTHQLVACTGENGPRVNFTEYIKCNLALNRMRQHGRHSSCESTANFMRNCLASAIRSREGAYQVNCLFAGYDTPVSEDDDGVVGPQLFYMDYLGTLQAVPYGCHGYGACFVTALLDRLWRPDLSQQEGLELMQKCCDEVKRRVIISNSYFFVKAVTKNGVEVITAVH",
+   "NEYDSDITTWSPTGRLFQIEYANEAVNNGSATVGVKGKNFVVLAALKRSPVAELSSYQEKVFEIDEHVGMSISGLVADGRVLARYLRTECMNYRYMYSNGMPMNQMADMIGEKHQRHIQCSGKRPFGVGLLLAGYDRQGPHLYQTVPSGDVYDYKATAMGVRSQASRTYLERHFEHFSDCTLDELVTHALKALASATSEGIELNVKNTTIAIVGKDTPFTIFEEESARKYLDGFKMRP",
+   "SGHDQSTDVFSAEGRVFQVEYAGKAVDNSSTAVAACCKDGVVVAVEKVHTSRMLEKGSNNRIHAVDRQAGICICGLLPDGRAIVSRARQEAENSRDIFATPIRGSVLANRVGEFMHAYTTHFAYRPFGCSAIIASYADDGPQLFVSDPSGTVAGYYGVALGKAKTVAKSELEKLDFSSLTCDEAVGKLASILHEVHDKQKDKLYEVEVAWVCDKSDRKFVHVPADMVP",
+   "SHRYDSRTTTFSPEGRLYQVEYAVEAIQQAGTVIGVCTKDGVVLAGEKMVPHPLFDSESMQDKNTSGEKMYKIAEHIGCSVAGVTSDAYALLNYARLSALRHQYTFQEPMAIEDLCRILCDEKQLYTQYGGVRPYGVSFLLVGWDRYYGYQLYSTEPSGDYSAWSAYAIGQNDQVAHALLKKDWHESMTLEDGMLLALRVLGKTMDTAKIDLDRVEVAVMRKVPASNIDQLLDPFKHHPKTTPRFQILTRSELKPHAERADQAREAEEKAEAERQR",
+   "SIMAYSGGSVMAMAGKECFVIISDNRLGEQLKTISTEVPKLHVVNDSIVYGLTGLRTDQQTFANKVQFRTEMYKLREERDITGKAFAAMITSMLYEARFGPWFVEPVIGSIDKSTGEVYLCATDLIGAPCEPEDYVCAGTAAESLHGMCEALWRPGMSPEELFEIAAQAMLSACDRDSLSGYGAVAMIVTKDKVTTRLIKGRKD",
+   "SYDRAITVFSPDGHLFQVEYAQEAVKKGLAAVGVLGSDSVVIAVEKKSAVKLQDSRTIRKIYKVDANIYLAFAGLSADARVLINKAQLECQRFSLNYEDTMDVDMLVRYVAGVQQKSTQSGGSRPFGVATVIGGFNEDGKPHLWKTDPSGMCSAWRAVAIGRHDQTVIEYMEKSYKDGMSRDECVHFAIKSLLEVVESGSRNIELLVLQYKEARYLTEEELQKFVVEVEKEREEEAAAK",
+   "TTILAVSYNGGVVLAADSRTSSGTYVVNRASNKLTKLTKKIYCCRSGSAADTQALAERVSNYLGSYQTDIGAGVNVATAANLFQKMCYMNRWNISAGIIVAGYDPINGGSVYSIPSGGSCVKLDYALGGSGSIFLYSFFDANYKPGMSKSECVAFCQRAVAHAYSRDGSSGGLIRTITLDADEPEDQTIPWNRSPYCMEKDPKYVTQATQNQPFSSSAKITGNRMSSTG",
+   "TTIVGVVYRDGVVLGADTRATEGSIVADKRCRKIHYMAPNIMCCGAGTSADTEAVTNMVSSHLALHRLETGKQSRVLEALTLLKRHLYRYQGHVSAALVLGGVDVEGPFLATIAPHGSTDRLPFVTMGSGSIAAMAQLEAAYKDNMTCEEAKELVASAIRKGIFNDPYSGTQVDVCVITKDKTELTIGYDKPNERMYPRQEVLLPPGTTPVLKEEIRQL",
+   "TTTLAFRFNGGIIVAVDSRASTGQYIASQTVMKVLEINDYLLGTLAGGAADCQYWERVLGMECRLWELRNGSRITVAAASKILANITYAYRNHGLSMGTMVAGWDQFGPSLYYVDDKGSRVKQDLFSVGSGSIYAYGVLDTGYRKDLSVEDACDLARRSIFHATYRDGASGGIVTVYHVHEKGWTKISRDDQTKLYHRYFPS",
+   "WSPYQDNGGTTAAIAGKDFVILAGDTRLNGDFCLHSRHDQSKIFQLTPYTYMASNGMQADRLQLQQMLKYRVKWYKYNNGGKVPSTKAIAQLMSTMLYHRRFFPYYTFNMVVGLDEEGHGVCYSYDAVGSTEPFLYGTRGSAASFVEPLLDCLINRQHMTSQAPPEMTKEETLAMLKNAFTGAAERDIYTGDSVSFFIITKDGVQQESFELRKD"
+  ]
+ },
+ "5FMG": {
+  "species": "Plasmodium falciparum",
+  "domain": "eukaryote",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z",
+   "a",
+   "b"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 385
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 564
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 91
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 163
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 442
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 119
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 47
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 469
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 210
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 237
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 458
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 138
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 62
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 314
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 148
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 115
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 507
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 75
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 39
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 103
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 36
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 92
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 93
+   },
+   {
+    "a": "H",
+    "b": "V",
+    "atom_pairs": 400
+   },
+   {
+    "a": "H",
+    "b": "b",
+    "atom_pairs": 219
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 70
+   },
+   {
+    "a": "I",
+    "b": "a",
+    "atom_pairs": 226
+   },
+   {
+    "a": "I",
+    "b": "b",
+    "atom_pairs": 215
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 188
+   },
+   {
+    "a": "J",
+    "b": "Z",
+    "atom_pairs": 190
+   },
+   {
+    "a": "J",
+    "b": "a",
+    "atom_pairs": 179
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 63
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "atom_pairs": 195
+   },
+   {
+    "a": "K",
+    "b": "Z",
+    "atom_pairs": 314
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 149
+   },
+   {
+    "a": "L",
+    "b": "X",
+    "atom_pairs": 190
+   },
+   {
+    "a": "L",
+    "b": "Y",
+    "atom_pairs": 314
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 254
+   },
+   {
+    "a": "M",
+    "b": "W",
+    "atom_pairs": 226
+   },
+   {
+    "a": "M",
+    "b": "X",
+    "atom_pairs": 179
+   },
+   {
+    "a": "N",
+    "b": "V",
+    "atom_pairs": 219
+   },
+   {
+    "a": "N",
+    "b": "W",
+    "atom_pairs": 215
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "atom_pairs": 385
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "atom_pairs": 564
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 91
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "atom_pairs": 163
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 442
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "atom_pairs": 119
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 47
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 469
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 210
+   },
+   {
+    "a": "Q",
+    "b": "Y",
+    "atom_pairs": 237
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 458
+   },
+   {
+    "a": "R",
+    "b": "Y",
+    "atom_pairs": 138
+   },
+   {
+    "a": "R",
+    "b": "Z",
+    "atom_pairs": 62
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 314
+   },
+   {
+    "a": "S",
+    "b": "Z",
+    "atom_pairs": 148
+   },
+   {
+    "a": "S",
+    "b": "a",
+    "atom_pairs": 115
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 507
+   },
+   {
+    "a": "T",
+    "b": "a",
+    "atom_pairs": 75
+   },
+   {
+    "a": "T",
+    "b": "b",
+    "atom_pairs": 39
+   },
+   {
+    "a": "U",
+    "b": "V",
+    "atom_pairs": 103
+   },
+   {
+    "a": "U",
+    "b": "b",
+    "atom_pairs": 36
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 92
+   },
+   {
+    "a": "V",
+    "b": "b",
+    "atom_pairs": 93
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 70
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 188
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 63
+   },
+   {
+    "a": "Z",
+    "b": "a",
+    "atom_pairs": 149
+   },
+   {
+    "a": "a",
+    "b": "b",
+    "atom_pairs": 254
+   }
+  ],
+  "sequences": [
+   "DTDNIIYSPEGRLYQVEYASEAIKQGTCAVAIKSKDYVVVSGLKKCISKLSFPQEKIFKIDDYIGISMSGITSDAKVLTKFMQNECLSHKFLYNENINIESLVRSVADKYQKNTQKSSKRAFGVGLMIAAYHNEPCIFETRPNGSYFEYDALSFGARSHASKTYLEKNLHLFEECSLEELILHCLKALKNTALAVVGKNHPWQEISSLQLEEYLSKVKM",
+   "DTLIGLRGNNFVVLAADTYSINSIIKLKNDDNTKFYDIHGNKCLLLGGSIGDRLQFGEFIRKNVHLYQYQNNTDMFVKSFAFFTRKNLAYYLRRNPFEVNCLIAGYDKKDGYQLYWCDYLSNMDSVNKGAHGYGAYLVSAILDKYYHENLTVDEALDIFKLCFEELKKRFLLTQINYELRIMYDNKVETQYVTV",
+   "GCVLGMSGSNCVAIACDLRLGANTFTTVSTKFSKIFKMNNNVYVGLSGLATDIQTLYEILRYRVNLYEVRQDAEMDVECFANMLSSILYSNRFSPYFVNPIVVGFKYEPYLTAYDLIGAKCETRDFVVNGVTSEQLFGMCESLYVKDQDENGLFETISQCLLSALDRDCISGWGAEVLVLTPEKIIKKKLK",
+   "PYIDNGGTVIGLTGKDYVILAADTRLSLSYSIYTRFCPKISKLTDKCIIGSSGMQSDIKTLHSLLQKKIQLFVLEHSHYPDIHVIARLLCVILYSRRFFPYYAFNILAGVDEKGVLYNYDSVGSYCEATHSCVGSGSQLILPILDNRVEQKNQTNFNLGDDINFVKDAITSATERDIYTGDKTLIYVIDKMGINVNTLD",
+   "SFSLTTFSPTGKLVQIEYALNRVSSSSPALGIRAKNGVIIATEKELIEENSIFKIQQISEHIGIVYAGMPGDFRVLLKRARKEAIRYSLQYGSEILVKELVKIIASIVQEFTQTGGVRPFGLSLLICGVDVYGYHLYQIDPSGCYFNWMATCVGKDYQNNMSFLEKRYNKDIEIEDAIHTAILTLKNIEIGVAYDNKPFKILTQNEIKDYLI",
+   "TTICGLVCQNAVILGADTRATEGPIVADKNCSKLHYISKNIWCAGAGVAGDLEHTTLWLQHNVELHRLNTNTQPRVSMCVSRLTQELFKYVCAIVLGGVDVNGPQLYGIHPHGSSCLLPFTALGSGSLNAMAVLEAKYRDNMTIEEGKNLVCEAICAGIFNDLGSGGNVDICVITKDSYQHIRPYK",
+   "TTIIGIIYDNGVMLACDSRTSSGTFISNKCSRKINRINENLYVCRSGASAHSQKIIEIIKHYCVSMKNENRKKGRFHEGETIYDETTYDFLSCALIFGGYDKIKKQQLYAVNLNGSIIEKHDFAVSGSGSIYIQSYLQDKYKKFMTKKECFNLILNCVKYAMHNDNSSGGLIRIVNITKSFVEEFTVVNTQ",
+   "TTTFSPEGRLYQVEYALEAINNASITIGLITKDGVILGADKYEKIYKIDKHIFCGVAGLNADANILINQSRLYAQRYLYNYNEVQPVSQLVVQICDIKQSYTQYGGLRPYGVSFLIGGYDTKDGYQLYHTDPSGNYSGWFATAIGTNNLTASSVLKQEWKNDMTLEEGLLLALKTLAKSTDTEIPKSEKIELAYLTNKDGEVYQKYLTEKEIEELIKLYT",
+   "TTTLAFKFKDGIIVAVDSRASMGSFISSQNVEKIIEINKNILGTMAGGAADCLYWEKYLGKIIKIYELRNNEKISVRAASTILSNILYQYCCGIILSGYDHTGFNMFYVDDSGKKVEGNLFSCGSGSTYAYSILDSAYDYNLNLDQAVELARNAIYHATFRDGGSGGKVRVFHIHKNGYDKIIEGEDVF",
+   "TVFSPDGHLLQVEHALEAVKKGGCAVAIKSSNFAVLAVEKKNIPKLQNPKTTEKLIKLDEHNCLAFAGLNADARVLVNKTRLECQRYYLNMDEPAPVDYIAKYVAKVQQKFTHRGGVRPFGIATLIAGFEICIYQTEPSGIYAAWKAQAIGKNAKIVQEFLEKNYQENMEQKDCIFLALKAINVEVALLTEKDLTFIEEQEINSMVELIDQERTK",
+   "VNTFSPEGRLFQVEYALGAIKLGSTAVGICVNDGVILASERRISSTLIEKDSVEKLLSIDDHIGCAMSGLMADARTLIDYARVECNHYKFIYNENINIKSCVELISELALDSRPFGVALLIGGVDKNGPCLWYTEPSGTNTRFSAASIGSAQEGAELLLQENYKKDMTFEQAEILALTVLRQVMEDKLSTSNVEICAIKKSDQTFYKYNTDDISRII",
+   "VVTGTSVIAIKYKHGIMIAADRKASYGSYAKFQNVERIFKINNKTVMGFSGELADAQYLHELLTRKNINNLDMYTPQHYHSYVSRVFYVRKNPLFNNIIIAGIDLYIGFVDMHGTNFCDDYITTGYARYFALTLLRDHYKDNMTEEEARILINECLRILYFRDATSSNFIQIVKVTSKGVEYEEPYI",
+   "YDLSVSTFSPDGRLYQVEYIYKSINNNNTALCLECKDGIICCCINSNMIKKNSYNRIYHVNNNIIITYSGFDGDARNIIDRARSEANTYYYNFHTNIPLHILVNRISLYIHAYTLYWHMRPFAASIIISSFNEKDKGDIYCIEPNGACYKYSGIVIGKNKEMFKTEIEKKDYKDINVRDAIEDIYKFILLVNFSWICKESSYEFQNIHEEILTPALNKA",
+   "YDRHLTIFSPDGNLYQIEYAIKAVKNTNITSVGVKGENCAVIISQKKKLLDYNNITNIYNITDEIGCSMVGMPGDCLSMVYKARSEASEFLYSNGYNVNAETLCRNICDKIQVYTQHAYMRLHACSGMIIGIDENNKPELFKFDPSGFCAGYRACVIGNKEQESISVLERLLEKRDIRNTTILAIEALQTIEIEVAIVSTKNRNFTQISEKEIDNYLTY"
+  ]
+ },
+ "3UNE": {
+  "species": "Mus musculus",
+  "domain": "eukaryote",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z",
+   "a",
+   "b"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 865
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 41
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "atom_pairs": 66
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 855
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 173
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 197
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 892
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 35
+   },
+   {
+    "a": "B",
+    "b": "E",
+    "atom_pairs": 62
+   },
+   {
+    "a": "B",
+    "b": "F",
+    "atom_pairs": 26
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 194
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 268
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 932
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 180
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 142
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 615
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 319
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 204
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 887
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 147
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 286
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 814
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 138
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 157
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 284
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 175
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 753
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 213
+   },
+   {
+    "a": "H",
+    "b": "Z",
+    "atom_pairs": 641
+   },
+   {
+    "a": "H",
+    "b": "a",
+    "atom_pairs": 311
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 314
+   },
+   {
+    "a": "I",
+    "b": "Y",
+    "atom_pairs": 443
+   },
+   {
+    "a": "I",
+    "b": "Z",
+    "atom_pairs": 382
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 235
+   },
+   {
+    "a": "J",
+    "b": "X",
+    "atom_pairs": 423
+   },
+   {
+    "a": "J",
+    "b": "Y",
+    "atom_pairs": 394
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 269
+   },
+   {
+    "a": "K",
+    "b": "W",
+    "atom_pairs": 449
+   },
+   {
+    "a": "K",
+    "b": "X",
+    "atom_pairs": 384
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 460
+   },
+   {
+    "a": "L",
+    "b": "V",
+    "atom_pairs": 672
+   },
+   {
+    "a": "L",
+    "b": "W",
+    "atom_pairs": 381
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 335
+   },
+   {
+    "a": "M",
+    "b": "V",
+    "atom_pairs": 303
+   },
+   {
+    "a": "M",
+    "b": "b",
+    "atom_pairs": 573
+   },
+   {
+    "a": "N",
+    "b": "a",
+    "atom_pairs": 581
+   },
+   {
+    "a": "N",
+    "b": "b",
+    "atom_pairs": 436
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "atom_pairs": 855
+   },
+   {
+    "a": "O",
+    "b": "Q",
+    "atom_pairs": 38
+   },
+   {
+    "a": "O",
+    "b": "T",
+    "atom_pairs": 56
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "atom_pairs": 879
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 152
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "atom_pairs": 193
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 902
+   },
+   {
+    "a": "P",
+    "b": "R",
+    "atom_pairs": 48
+   },
+   {
+    "a": "P",
+    "b": "S",
+    "atom_pairs": 60
+   },
+   {
+    "a": "P",
+    "b": "T",
+    "atom_pairs": 24
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "atom_pairs": 204
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 267
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 917
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 203
+   },
+   {
+    "a": "Q",
+    "b": "Y",
+    "atom_pairs": 163
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 628
+   },
+   {
+    "a": "R",
+    "b": "Y",
+    "atom_pairs": 302
+   },
+   {
+    "a": "R",
+    "b": "Z",
+    "atom_pairs": 203
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 874
+   },
+   {
+    "a": "S",
+    "b": "Z",
+    "atom_pairs": 160
+   },
+   {
+    "a": "S",
+    "b": "a",
+    "atom_pairs": 277
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 846
+   },
+   {
+    "a": "T",
+    "b": "a",
+    "atom_pairs": 145
+   },
+   {
+    "a": "T",
+    "b": "b",
+    "atom_pairs": 165
+   },
+   {
+    "a": "U",
+    "b": "V",
+    "atom_pairs": 291
+   },
+   {
+    "a": "U",
+    "b": "b",
+    "atom_pairs": 179
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 746
+   },
+   {
+    "a": "V",
+    "b": "b",
+    "atom_pairs": 194
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 309
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 232
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 253
+   },
+   {
+    "a": "Z",
+    "b": "a",
+    "atom_pairs": 464
+   },
+   {
+    "a": "a",
+    "b": "b",
+    "atom_pairs": 332
+   }
+  ],
+  "sequences": [
+   "AKRGYSFSLTTFSPSGKLVQIEYALAAVAGGAPSVGIKAANGVVLATEKKQKSILYDERSVHKVEPITKHIGLVYSGMGPDYRVLVHRARKLAQQYYLVYQEPIPTAQLVQRVASVMQEYTQSGGVRPFGVSLLICGWNEGRPYLFQSDPSGAYFAWKATAMGKNYVNGKTFLEKRYNEDLELEDAIHTAILTLKESFEGQMTEDNIEVGICNEAGFRRLTPTEVRDYLAAIA",
+   "DRGVNTFSPEGRLFQVEYAIEAIKLGSTAIGIQTSEGVCLAVEKRITSPLMEPSSIEKIVEIDAHIGCAMSGLIADAKTLIDKARVETQNHWFTYNETMTVESVTQAVSNLALQFGEEDADPGAMSRPFGVALLFGGVDEKGPQLFHMDPSGTFVQCDARAIGSASEGAQSSLQEVYHKSMTLKEAIKSSLIILKQVMEEKLNATNIELATVQPGQNFHMFTKEELEEVIKDI",
+   "MEYLIGIQGPDYVLVASDRVAASNIVQMKDDHDKMFKMSEKILLLCVGEAGDTVQFAEYIQKNVQLYKMRNGYELSPTAAANFTRRNLADCLRSRTPYHVNLLLAGYDEHEGPALYYMDYLAALAKAPFAAHGYGAFLTLSILDRYYTPTISRERAVELLRKCLEELQKRFILNLPTFSVRVIDKDGIHNLENIAF",
+   "NQYDNDVTVWSPQGRIHQIEYAMEAVKQGSATVGLKSKTHAVLVALKRAQSELAAHQKKILHVDNHIGISIAGLTADARLLCNFMRQECLDSRFVFDRPLPVSRLVSLIGSKTQIPTQRYGRRPYGVGLLIAGYDDMGPHIFQTCPSANYFDCRAMSIGARSQSARTYLERHMSEFMECNLDELVKHGLRALRETLPAEQDLTTKNVSIGIVGKDLEFTIYDDDDVSPFLDGLEERPQ",
+   "RFSPYAFNGGTVLAIAGEDFSIVASDTRLSEGFSIHTRDSPKCYKLTDKTVIGCSGFHGDCLTLTKIIEARLKMYKHSNNKAMTTGAIAAMLSTILYSRRFFPYYVYNIIGGLDEEGKGAVYSFDPVGSYQRDSFKAGGSASAMLQPLLDNQVGFKNMQNVEHVPLTLDRAMRLVKDVFISAAERDVYTGDALRICIVTKEGIREETVPLRKD",
+   "SIMSYNGGAVMAMKGKNCVAIAADRRFGIQAQMVTTDFQKIFPMGDRLYIGLAGLATDVQTVAQRLKFRLNLYELKEGRQIKPYTLMSMVANLLYEKRFGPYYTEPVIAGLDPKTFKPFICSLDLIGCPMVTDDFVVSGTCSEQMYGMCESLWEPNMDPEHLFETISQAMLNAVDRDAVSGMGVIVHVIEKDKITTRTLKARMD",
+   "SRGSSAGFDRHITIFSPEGRLYQVEYAFKAINQGGLTSVAVRGKDCAVIVTQKKVPDKLLDSSTVTHLFKITESIGCVMTGMTADSRSQVQRARYEAANWKYKYGYEIPVDMLCKRIADISQVYTQNAEMRPLGCCMILIGIDEEQGPQVYKCDPAGYYCGFKATAAGVKQTESTSFLEKKVKKKFDWTFEQTVETAITCLSTVLSIDFKPSEIEVGVVTVENPKFRILTEAEIDAHLVALAER",
+   "SRRYDSRTTIFSPEGRLYQVEYAMEAIGHAGTCLGILANDGVLLAAERRNIHKLLDEVFFSEKIYKLNEDMACSVAGITSDANVLTNELRLIAQRYLLQYQEPIPCEQLVTALCDIKQAYTQFGGKRPFGVSLLYIGWDKHYGFQLYQSDPSGNYGGWKATCIGNNSAAAVSMLKQDYKEGEMTLKSALALAVKVLNKTMDVSKLSAEKVEIATLTRESGKTVIRVLKQKEVEQLIKKHEEEEAKAER",
+   "SSIGTGYDLSASTFSPDGRVFQVEYAMKAVENSSTAIGIRCKDGVVFGVEKLVLSKLYEEGSNKRLFNVDRHVGMAVAGLLADARSLADIAREEASNFRSNFGYNIPLKHLADRVAMYVHAYTLYSAVRPFGCSFMLGSYSANDGAQLYMIDPSGVSYGYWGCAIGKARQAAKTEIEKLQMKEMTCRDVVKEVAKIIYIVHDEVKDKAFELELSWVGELTKGRHEIVPKDIREEAEKYAKESLK",
+   "SYDRAITVFSPDGHLFQVEYAQEAVKKGSTAVGVRGKDIVVLGVEKKSVAKLQDERTVRKICALDDNVCMAFAGLTADARIVINRARVECQSHRLTVEDPVTVEYITRYIASLKQRYTQSNGRRPFGISALIVGFDFDGTPRLYQTDPSGTYHAWKANAIGRGAKSVREFLEKNYTDDAIETDDLTIKLVIKALLEVVQSGGKNIELAVMRRDQPLKILNPEEIEKYVAEIEKEKEENE",
+   "TQNPMVTGTSVLGVKFDGGVVIAADMLGSYGSLARFRNISRIMRVNDSTMLGASGDYADFQYLKQVLGQMVIDEELLGDGHSYSPRAIHSWLTRAMYSRRSKMNPLWNTMVIGGYADGESFLGYVDMLGVAYEAPSLATGYGAYLAQPLLREVLEKQPVLSQTEARELVERCMRVLYYRDARSYNRFQIATVTEKGVEIEGPLSAQTNWDIAHMIS",
+   "TTIAGVVYKDGIVLGADTRATEGMVVADKNCSKIHFISPNIYCCGAGTAADTDMTTQLISSNLELHSLTTGRLPRVVTANRMLKQMLFRYQGYIGAALVLGGVDVTGPHLYSIYPHGSTDKLPYVTMGSGSLAAMAVFEDKFRPDMEEEEAKKLVSEAIAAGIFNDLGSGSNIDLCVISKSKLDFLRPFSVPNKKGTRLGRYRCEKGTTAVLTEKVTPLE",
+   "TTIMAVQFNGGVVLGADSRTTTGSYIANRVTDKLTPIHDHIFCCRSGSAADTQAVADAVTYQLGFHSIELNEPPLVHTAASLFKEMCYRYREDLMAGIIIAGWDPQEGGQVYSVPMGGMMVRQSFAIGGSGSSYIYGYVDATYREGMTKDECLQFTANALALAMERDGSSGGVIRLAAIQESGVERQVLLGDQIPKFTIATL",
+   "TTTLAFKFLHGVIVAADSRATAGAYIASQTVKKVIEINPYLLGTMAGGAADCSFWERLLARQCRIYELRNKERISVAAASKLLANMVYQYKGMGLSMGTMICGWDKRGPGLYYVDSEGNRISGTAFSVGSGSVYAYGVMDRGYSYDLKVEEAYDLARRAIYQATYRDAYSGGAVNLYHVREDGWIRVSSDNVADLHDKYSS"
+  ]
+ },
+ "1IRU": {
+  "species": "Bos taurus",
+  "domain": "eukaryote",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z",
+   "1",
+   "2"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 930
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 876
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 173
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 305
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 903
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "atom_pairs": 63
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 145
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 189
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 915
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 52
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "atom_pairs": 64
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 18
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 209
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 249
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 899
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 221
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 149
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 686
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 312
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 191
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 1006
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 155
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 333
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 177
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 135
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 242
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 338
+   },
+   {
+    "a": "H",
+    "b": "V",
+    "atom_pairs": 332
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 809
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 336
+   },
+   {
+    "a": "J",
+    "b": "Z",
+    "atom_pairs": 466
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 227
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "atom_pairs": 639
+   },
+   {
+    "a": "K",
+    "b": "Z",
+    "atom_pairs": 379
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 284
+   },
+   {
+    "a": "L",
+    "b": "X",
+    "atom_pairs": 446
+   },
+   {
+    "a": "L",
+    "b": "Y",
+    "atom_pairs": 358
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 487
+   },
+   {
+    "a": "M",
+    "b": "W",
+    "atom_pairs": 633
+   },
+   {
+    "a": "M",
+    "b": "X",
+    "atom_pairs": 360
+   },
+   {
+    "a": "N",
+    "b": "V",
+    "atom_pairs": 638
+   },
+   {
+    "a": "N",
+    "b": "W",
+    "atom_pairs": 276
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "atom_pairs": 934
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "atom_pairs": 874
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 174
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "atom_pairs": 302
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 906
+   },
+   {
+    "a": "P",
+    "b": "U",
+    "atom_pairs": 62
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "atom_pairs": 155
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 181
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 906
+   },
+   {
+    "a": "Q",
+    "b": "S",
+    "atom_pairs": 51
+   },
+   {
+    "a": "Q",
+    "b": "T",
+    "atom_pairs": 59
+   },
+   {
+    "a": "Q",
+    "b": "U",
+    "atom_pairs": 18
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 209
+   },
+   {
+    "a": "Q",
+    "b": "Y",
+    "atom_pairs": 249
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 902
+   },
+   {
+    "a": "R",
+    "b": "Y",
+    "atom_pairs": 223
+   },
+   {
+    "a": "R",
+    "b": "Z",
+    "atom_pairs": 148
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 658
+   },
+   {
+    "a": "S",
+    "b": "Z",
+    "atom_pairs": 311
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 918
+   },
+   {
+    "a": "U",
+    "b": "V",
+    "atom_pairs": 177
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 242
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 807
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 330
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 228
+   },
+   {
+    "a": "1",
+    "b": "I",
+    "atom_pairs": 683
+   },
+   {
+    "a": "1",
+    "b": "J",
+    "atom_pairs": 403
+   },
+   {
+    "a": "1",
+    "b": "S",
+    "atom_pairs": 193
+   },
+   {
+    "a": "1",
+    "b": "T",
+    "atom_pairs": 173
+   },
+   {
+    "a": "1",
+    "b": "Z",
+    "atom_pairs": 286
+   },
+   {
+    "a": "1",
+    "b": "2",
+    "atom_pairs": 485
+   },
+   {
+    "a": "2",
+    "b": "H",
+    "atom_pairs": 647
+   },
+   {
+    "a": "2",
+    "b": "I",
+    "atom_pairs": 299
+   },
+   {
+    "a": "2",
+    "b": "T",
+    "atom_pairs": 335
+   },
+   {
+    "a": "2",
+    "b": "U",
+    "atom_pairs": 134
+   },
+   {
+    "a": "2",
+    "b": "V",
+    "atom_pairs": 337
+   }
+  ],
+  "sequences": [
+   "AERGYSFSLTTFSPSGKLVQIEYALAAVAGGAPSVGIKAANGVVLATEKKQKSILYDERSVHKVEPITKHIGLVYSGMGPDYRVLVHRARKLAQQYYLVYQEPIPTAQLVQRVASVMQEYTQSGGVRPFGVSLLICGWNEGRPYLFQSDPSGAYFAWKATAMGKNYVNGKTFLEKRYNEDLELEDAIHTAILTLKESFEGQMTEDNIEVGICNEAGFRRLTPTEVKDYLAAIA",
+   "MEYLIGIQGPDYVLVASDRVAASNIVQMKDDHDKMFKMSEKILLLCVGEAGDTVQFAEYIQKNVQLYKMRNGYELSPTAAANFTRRNLADCLRSRTPYHVNLLLAGYDEHEGPALYYMDYLAALAKAPFAAHGYGAFLTLSILDRYYTPTISRERAVELLRKCLEELQKRFILNLPTFSVRIIDKNGIHDLDNISFPKQ",
+   "NQYDNDVTVWSPQGRIHQIEYAMEAVKQGSATVGLKSKTHAVLVALKRAQSELAAHQKKILHVDNHIGISIAGLTADARLLCNFMRQECLDSRFVFDRPLPVSRLVSLIGSKTQIPTQRYGRRPYGVGLLIAGYDDMGPHIFQTCPSANYFDCRAMSIGARSQSARTYLERHMSEFMECNLNELVKHGLRALRETLPAEQDLTTKNVSIGIVGKDLEFTIYDDDDVSPFLEGLEERPQ",
+   "RFSPYVFNGGTILAIAGEDFAIVASDTRLSEGFSIHTRDSPKCYKLTDKTVIGCSGFHGDCLTLTKIIEARLKMYKHSNNKAMTTGAIAAMLSTILYSRRFFPYYVYNIIGGLDEEGKGAVYSFDPVGSYQRDSFKAGGSASAMLQPLLDNQVGFKNMQNVEHVPLSLDRAMRLVKDVFISAAERDVYTGDALRICIVTKEGIREETVSLRKD",
+   "SIMSYNGGAVMAMKGKNCVAIAADRRFGIQAQLVTTDFQKIFPMGDRLYIGLAGLATDVQTVAQRLKFRLNLYELKEGRQIKPYTLMSMVANLLYEKRFGPYYTEPVIAGLDPKTFKPFICSLDLIGCPMVTDDFVVSGTCAEQMYGMCESLWEPNMDPDHLFETISQAMLNAVDRDAVSGMGVIVHIIEKDKITTRTLKARMD",
+   "SRGSSAGFDRHITIFSPEGRLYQVEYAFKAINQGGLTSVAVRGKDCAVIVTQKKVPDKLLDSSTVTHLFKITENIGCVMTGMTADSRSQVQRARYEAANWKYKYGYEIPVDMLCKRIADISQVYTQNAEMRPLGCCMILIGIDEEQGPQVYKCDPAGYYCGFKATAAGVKQTESTSFLEKKVKKKFDWTFEQTVETAITCLSTVLSIDFKPSEIEVGVVTVENPKFRILTEAEIDAHLVALAER",
+   "SRRYDSRTTIFSPEGRLYQVEYAMEAIGHAGTCLGILANDGVLLAAERRNIHKLLDEVFFSEKIYKLNEDMACSVAGITSDANVLTNELRLIAQRYLLQYQEPIPCEQLVTALCDIKQAYTQFGGKRPFGVSLLYIGWDKHYGFQLYQSDPSGNYGGWKATCIGNNSAAAVSMLKQDYKEGEMTLKSALALAIKVLNKTMDVSKLSAEKVEIATLTRENGKTVIRVLKQKEVEQLIKKHEEEEAKAEREK",
+   "SSIGTGYDLSASTFSPDGRVFQVEYAMKAVENSSTAIGIRCKDGVVFGVEKLVLSKLYEEGSNKRLFNVDRHVGMAVAGLLADARSLADIAREEASNFRSNFGYNIPLKHLADRVAMYVHAYTLYSAVRPFGCSFMLGSYSVNDGAQLYMIDPSGVSYGYWGCAIGKARQAAKTEIEKLQMKEMTCRDIVKEVAKIIYIVHDEVKDKAFELELSWVGELTNGRHEIVPKDIREEAEKYAKESLKE",
+   "SYDRAITVFSPDGHLFQVEYAQEAVKKGSTAVGVRGRDIVVLGVEKKSVAKLQDERTVRKICALDDNVCMAFAGLTADARIVINRARVECQSHRLTVEDPVTVEYITRYIASLKQRYTQSNGRRPFGISALIVGFDFDGTPRLYQTDPSGTYHAWKANAIGRGAKSVREFLEKNYTDEAIETDDLTIKLVIKALLEVVQSGGKNIELAVMRRDQSLKILNPEEIEKYVAEIEKEKEENEKKKQ",
+   "TQNPMVTGTSVLGVKFEGGVVIAADMLGSYGSLARFRNISRIMRVNNSTMLGASGDYADFQYLKQVLGQMVIDEELLGDGHSYSPRAIHSWLTRAMYSRRSKMNPLWNTMVIGGYADGESFLGYVDMLGVAYEAPSLATGYGAYLAQPLLREVLEKQPVLSQTEARDLVERCMRVLYYRDARSYNRFQTATVTEKGVEIEGPLSTETNWDIAHMISG",
+   "TTIAGVVYKDGIVLGADTRATEGMVVADKNCSKIHFISPNIYCCGAGTAADTDMTTQLISSNLELHSLSTGRLPRVVTANRMLKQMLFRYRGYIGAALVLGGVDVTGPHLYSIYPHGSTDKLPYVTMGSGSLAAMAVFEDKFRPDMEEEEAKNLVSEAIAAGIFNDLGSGSNIDLCVISKNKLDFLRPYTVPNKKGTRLGRYRCEKGTTAVLTEKITPLE",
+   "TTIMAVQFDGGVVLGADSRTTTGSYIANRVTDKLTPIHDRIFCCRSGSAADTQAVADAVTYQLGFHSIELNEPPLVHTAASLFKEMCYRYREDLMAGIIIAGWDPQEGGQVYSVPMGGMMVRQSFAIGGSGSSYIYGYVDATYREGMTKEECLQFTANALALAMERDGSSGGVIRLAAIAESGVERQVLLGDQIPKFAVATL",
+   "TTTLAFKFRHGVIVAADSRATAGAYIASQTVKKVIEINPYLLGTMAGGAADCSFWERLLARQCRIYELRNKERISVAAASKLLANMVYQYKGMGLSMGTMICGWDKRGPGLYYVDSEGNRISGATFSVGSGSVYAYGVMDRGYSYDLEVEQAYDLARRAIYQATYRDAYSGGAVNLYHVREDGWIRVSSDNVADLHEKYSG",
+   "YDRGVNTFSPEGRLFQVEYDIEAIKLGSTAIGIQTSEGVCLAVEKRITSPLMEPSSIEKIVEIDAHIGCAMSGLIADAKTLIDKARVETQNHWFTYNETMTVESVTQAVSNLALQFGEEDADPGAMSRPFGVALLFGGVDEKGPQLFHMDPSGTFVQCDARAIGSASEGAQSSLQELYHKSMTLKEAIKSSLIILKQVMEEKLNATNIELATVQPGQNFHMFTKEELEEVIKDI"
+  ]
+ },
+ "4R3O": {
+  "species": "Homo sapiens",
+  "domain": "eukaryote",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z",
+   "1",
+   "2"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 885
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 847
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 180
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 308
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 878
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "atom_pairs": 62
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 171
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 177
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 876
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 43
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "atom_pairs": 65
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 21
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 184
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 250
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 855
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 232
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 132
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 673
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 316
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 198
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 928
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 158
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 285
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 145
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 147
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 206
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 329
+   },
+   {
+    "a": "H",
+    "b": "V",
+    "atom_pairs": 387
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 722
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 329
+   },
+   {
+    "a": "J",
+    "b": "Z",
+    "atom_pairs": 434
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 212
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "atom_pairs": 526
+   },
+   {
+    "a": "K",
+    "b": "Z",
+    "atom_pairs": 394
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 257
+   },
+   {
+    "a": "L",
+    "b": "X",
+    "atom_pairs": 438
+   },
+   {
+    "a": "L",
+    "b": "Y",
+    "atom_pairs": 395
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 477
+   },
+   {
+    "a": "M",
+    "b": "W",
+    "atom_pairs": 649
+   },
+   {
+    "a": "M",
+    "b": "X",
+    "atom_pairs": 370
+   },
+   {
+    "a": "N",
+    "b": "V",
+    "atom_pairs": 520
+   },
+   {
+    "a": "N",
+    "b": "W",
+    "atom_pairs": 290
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "atom_pairs": 877
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "atom_pairs": 810
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 177
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "atom_pairs": 304
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 863
+   },
+   {
+    "a": "P",
+    "b": "U",
+    "atom_pairs": 57
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "atom_pairs": 170
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 186
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 899
+   },
+   {
+    "a": "Q",
+    "b": "S",
+    "atom_pairs": 39
+   },
+   {
+    "a": "Q",
+    "b": "T",
+    "atom_pairs": 62
+   },
+   {
+    "a": "Q",
+    "b": "U",
+    "atom_pairs": 20
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 184
+   },
+   {
+    "a": "Q",
+    "b": "Y",
+    "atom_pairs": 254
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 791
+   },
+   {
+    "a": "R",
+    "b": "Y",
+    "atom_pairs": 234
+   },
+   {
+    "a": "R",
+    "b": "Z",
+    "atom_pairs": 146
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 606
+   },
+   {
+    "a": "S",
+    "b": "Z",
+    "atom_pairs": 314
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 942
+   },
+   {
+    "a": "U",
+    "b": "V",
+    "atom_pairs": 152
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 204
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 722
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 328
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 209
+   },
+   {
+    "a": "1",
+    "b": "I",
+    "atom_pairs": 649
+   },
+   {
+    "a": "1",
+    "b": "J",
+    "atom_pairs": 372
+   },
+   {
+    "a": "1",
+    "b": "S",
+    "atom_pairs": 192
+   },
+   {
+    "a": "1",
+    "b": "T",
+    "atom_pairs": 155
+   },
+   {
+    "a": "1",
+    "b": "Z",
+    "atom_pairs": 256
+   },
+   {
+    "a": "1",
+    "b": "2",
+    "atom_pairs": 485
+   },
+   {
+    "a": "2",
+    "b": "H",
+    "atom_pairs": 519
+   },
+   {
+    "a": "2",
+    "b": "I",
+    "atom_pairs": 291
+   },
+   {
+    "a": "2",
+    "b": "T",
+    "atom_pairs": 283
+   },
+   {
+    "a": "2",
+    "b": "U",
+    "atom_pairs": 147
+   },
+   {
+    "a": "2",
+    "b": "V",
+    "atom_pairs": 326
+   }
+  ],
+  "sequences": [
+   "AERGYSFSLTTFSPSGKLVQIEYALAAVAGGAPSVGIKAANGVVLATEKKQKSILYDERSVHKVEPITKHIGLVYSGMGPDYRVLVHRARKLAQQYYLVYQEPIPTAQLVQRVASVMQEYTQSGGVRPFGVSLLICGWNEGRPYLFQSDPSGAYFAWKATAMGKNYVNGKTFLEKRYNEDLELEDAIHTAILTLKESFEGQMTEDNIEVGICNEAGFRRLTPTEVKDYLAAIA",
+   "MEYLIGIQGPDYVLVASDRVAASNIVQMKDDHDKMFKMSEKILLLCVGEAGDTVQFAEYIQKNVQLYKMRNGYELSPTAAANFTRRNLADCLRSRTPYHVNLLLAGYDEHEGPALYYMDYLAALAKAPFAAHGYGAFLTLSILDRYYTPTISRERAVELLRKCLEELQKRFILNLPTFSVRIIDKNGIHDLDNISFPKQ",
+   "NQYDNDVTVWSPQGRIHQIEYAMEAVKQGSATVGLKSKTHAVLVALKRAQSELAAHQKKILHVDNHIGISIAGLTADARLLCNFMRQECLDSRFVFDRPLPVSRLVSLIGSKTQIPTQRYGRRPYGVGLLIAGYDDMGPHIFQTCPSANYFDCRAMSIGARSQSARTYLERHMSEFMECNLNELVKHGLRALRETLPAEQDLTTKNVSIGIVGKDLEFTIYDDDDVSPFLEGLEERPQ",
+   "RFSPYVFNGGTILAIAGEDFAIVASDTRLSEGFSIHTRDSPKCYKLTDKTVIGCSGFHGDCLTLTKIIEARLKMYKHSNNKAMTTGAIAAMLSTILYSRRFFPYYVYNIIGGLDEEGKGAVYSFDPVGSYQRDSFKAGGSASAMLQPLLDNQVGFKNMQNVEHVPLSLDRAMRLVKDVFISAAERDVYTGDALRICIVTKEGIREETVSLRKD",
+   "SIMSYNGGAVMAMKGKNCVAIAADRRFGIQAQMVTTDFQKIFPMGDRLYIGLAGLATDVQTVAQRLKFRLNLYELKEGRQIKPYTLMSMVANLLYEKRFGPYYTEPVIAGLDPKTFKPFICSLDLIGCPMVTDDFVVSGTCAEQMYGMCESLWEPNMDPDHLFETISQAMLNAVDRDAVSGMGVIVHIIEKDKITTRTLKARMD",
+   "SRGSSAGFDRHITIFSPEGRLYQVEYAFKAINQGGLTSVAVRGKDCAVIVTQKKVPDKLLDSSTVTHLFKITENIGCVMTGMTADSRSQVQRARYEAANWKYKYGYEIPVDMLCKRIADISQVYTQNAEMRPLGCCMILIGIDEEQGPQVYKCDPAGYYCGFKATAAGVKQTESTSFLEKKVKKKFDWTFEQTVETAITCLSTVLSIDFKPSEIEVGVVTVENPKFRILTEAEIDAHLVALAER",
+   "SRRYDSRTTIFSPEGRLYQVEYAMEAIGHAGTCLGILANDGVLLAAERRNIHKLLDEVFFSEKIYKLNEDMACSVAGITSDANVLTNELRLIAQRYLLQYQEPIPCEQLVTALCDIKQAYTQFGGKRPFGVSLLYIGWDKHYGFQLYQSDPSGNYGGWKATCIGNNSAAAVSMLKQDYKEGEMTLKSALALAIKVLNKTMDVSKLSAEKVEIATLTRENGKTVIRVLKQKEVEQLIKKHEEEEAKAEREK",
+   "SSIGTGYDLSASTFSPDGRVFQVEYAMKAVENSSTAIGIRCKDGVVFGVEKLVLSKLYEEGSNKRLFNVDRHVGMAVAGLLADARSLADIAREEASNFRSNFGYNIPLKHLADRVAMYVHAYTLYSAVRPFGCSFMLGSYSVNDGAQLYMIDPSGVSYGYWGCAIGKARQAAKTEIEKLQMKEMTCRDIVKEVAKIIYIVHDEVKDKAFELELSWVGELTNGRHEIVPKDIREEAEKYAKESLKE",
+   "SYDRAITVFSPDGHLFQVEYAQEAVKKGSTAVGVRGRDIVVLGVEKKSVAKLQDERTVRKICALDDNVCMAFAGLTADARIVINRARVECQSHRLTVEDPVTVEYITRYIASLKQRYTQSNGRRPFGISALIVGFDFDGTPRLYQTDPSGTYHAWKANAIGRGAKSVREFLEKNYTDEAIETDDLTIKLVIKALLEVVQSGGKNIELAVMRRDQSLKILNPEEIEKYVAEIEKEKEENEKKKQ",
+   "TQNPMVTGTSVLGVKFEGGVVIAADMLGSYGSLARFRNISRIMRVNNSTMLGASGDYADFQYLKQVLGQMVIDEELLGDGHSYSPRAIHSWLTRAMYSRRSKMNPLWNTMVIGGYADGESFLGYVDMLGVAYEAPSLATGYGAYLAQPLLREVLEKQPVLSQTEARDLVERCMRVLYYRDARSYNRFQIATVTEKGVEIEGPLSTETNWDIAHMISG",
+   "TTIAGVVYKDGIVLGADTRATEGMVVADKNCSKIHFISPNIYCCGAGTAADTDMTTQLISSNLELHSLSTGRLPRVVTANRMLKQMLFRYQGYIGAALVLGGVDVTGPHLYSIYPHGSTDKLPYVTMGSGSLAAMAVFEDKFRPDMEEEEAKNLVSEAIAAGIFNDLGSGSNIDLCVISKNKLDFLRPYTVPNKKGTRLGRYRCEKGTTAVLTEKITPLE",
+   "TTIMAVQFDGGVVLGADSRTTTGSYIANRVTDKLTPIHDRIFCCRSGSAADTQAVADAVTYQLGFHSIELNEPPLVHTAASLFKEMCYRYREDLMAGIIIAGWDPQEGGQVYSVPMGGMMVRQSFAIGGSGSSYIYGYVDATYREGMTKEECLQFTANALALAMERDGSSGGVIRLAAIAESGVERQVLLGDQIPKFAVATL",
+   "TTTLAFKFRHGVIVAADSRATAGAYIASQTVKKVIEINPYLLGTMAGGAADCSFWERLLARQCRIYELRNKERISVAAASKLLANMVYQYKGMGLSMGTMICGWDKRGPGLYYVDSEGNRISGATFSVGSGSVYAYGVMDRGYSYDLEVEQAYDLARRAIYQATYRDAYSGGAVNLYHVREDGWIRVSSDNVADLHEKYSG",
+   "YDRGVNTFSPEGRLFQVEYAIEAIKLGSTAIGIQTSEGVCLAVEKRITSPLMEPSSIEKIVEIDAHIGCAMSGLIADAKTLIDKARVETQNHWFTYNETMTVESVTQAVSNLALQFGEEDADPGAMSRPFGVALLFGGVDEKGPQLFHMDPSGTFVQCDARAIGSASEGAQSSLQEVYHKSMTLKEAIKSSLIILKQVMEEKLNATNIELATVQPGQNFHMFTKEELEEVIKDI"
+  ]
+ }
+}

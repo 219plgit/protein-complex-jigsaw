@@ -1,0 +1,14 @@
+(1) position relative to the centre (1 = as the contacts on average)
+                                              median  nearer centre / further  sign test p   with closing step:  Spearman  neg/pos   beyond size  Spearman  neg/pos      p
+hydrogen bonds                                  1.04           68 / 97               0.029                           0.26    6/13                     0.26    6/13    0.17
+carbon-carbon contacts                          0.98          114 / 78               0.011                          -0.10   12/6                     -0.29   14/6     0.12
+contacts of a polar and a carbon atom           1.01           73 / 119             0.0011                           0.00    7/11                     0.08    6/12    0.24
+Trp, Tyr and Arg residues                       1.03           71 / 96               0.063                          -0.30   13/7                     -0.29   13/7     0.26
+apolar residues                                 0.94          149 / 42               3e-15                          -0.18   14/8                     -0.29   15/8     0.21
+charged residues                                1.13           37 / 143            6.6e-16                          -0.18   13/9                     -0.14   12/9     0.66
+contacts a residue makes against its distance from the centre: median correlation -0.22; negative (central residues make more) in 165 interfaces, positive in 27; sign test p = 2.3e-25
+share of the contacts within the root-mean-square radius: median 0.59 (0.50 for an even disc); with closing step 0.30, 4/16; beyond size 0.09, 6/14 (p 0.12)
+
+(2) share of the residues of an interface that also touch a third chain: median 0.19; none in 46 of 195 interfaces, more than a quarter in 72
+    with closing step: Spearman 0.19, closes early/late in 5/12 complexes (p 0.14); beyond size -0.09, 13/7 (p 0.26)
+    277 connected triples of chains: the three bury together a median of +0.0% against the sum of their pairs (range -6% to +13%); more than 5% less in 3, more than 5% more in 5

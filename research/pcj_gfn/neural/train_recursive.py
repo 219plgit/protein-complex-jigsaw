@@ -4,18 +4,22 @@ The policy has no head of its own: a split of S into A and B is scored by log w(
   --mode flow     trained on 7ARC from the weights alone: at each visited state, (log F(S) - logsumexp over its splits)^2
   --mode distill  log F(S) regressed on exact log Z(S) on synthetic networks of 6-14 subunits, then applied to 7ARC
 The exact calculation on 7ARC is used only afterwards, to evaluate."""
-import argparse, json, random, time, math
+import argparse, json, random, time, math, os
 import numpy as np, torch
 from torch import nn
 from common_v2 import *
 ap = argparse.ArgumentParser(); ap.add_argument("--mode", required=True); ap.add_argument("--seed", type=int, required=True)
 ap.add_argument("--steps", type=int, default=600); ap.add_argument("--batch", type=int, default=4); ap.add_argument("--graphs", type=int, default=96)
 ap.add_argument("--minutes", type=float, default=0); ap.add_argument("--beta", type=float, default=1.0, help="multiplies the 7ARC interface scores (stronger weights)"); ap.add_argument("--ablate", default="none", help="none | scalars (no graph encoder: four numbers describing S) | wl (no learned encoder: the four numbers and fixed Weisfeiler-Lehman features of S) | size (log F depends on the size of S only)"); ap.add_argument("--smoke", action="store_true")
+ap.add_argument("--join-weight", default="interfaces", help="interfaces (the weighting of the manuscript) | time (crossing scores divided by the time of the join)")
+ap.add_argument("--scores", default=None, help="JSON file with a score for each interface of 7ARC, in place of the atom pairs (flow mode)")
+ap.add_argument("--outdir", default="results"); ap.add_argument("--equal", action="store_true", help="no weights: every score is set to zero, so that every assembly tree has the same weight (flow mode)")
 a = ap.parse_args(); random.seed(a.seed); np.random.seed(a.seed); torch.manual_seed(a.seed); t0 = time.time()
 
 def arc(beta):
-    P = arc_problem()
-    if beta != 1.0: P = Problem(P.adj, beta * P.W); P.reach = P.exact_reach()
+    P = arc_problem(scores=a.scores, join_weight=a.join_weight)
+    if beta != 1.0: P = Problem(P.adj, beta * P.W, a.join_weight); P.reach = P.exact_reach()
+    if a.equal: P = Problem(P.adj, 0.0 * P.W, a.join_weight); P.reach = P.exact_reach()
     return P
 
 class Recursive(Encoder):
@@ -68,9 +72,9 @@ class Table(nn.Module):
         with torch.no_grad(): self.t[ms] = model.log_flow(P, ms)
     def forward(self, P, m, a_idx, b_idx): return torch.from_numpy(P.states[m][2]) + self.t[a_idx] + self.t[b_idx]
 
-Recursive.ablate = a.ablate; model = Recursive(); abl = ("" if a.ablate == "none" else a.ablate + "_") + ("" if a.beta == 1.0 else f"beta{a.beta:g}_"); opt = torch.optim.Adam(model.parameters(), lr=1e-3); hist = []; desc = {}
+Recursive.ablate = a.ablate; model = Recursive(); abl = ("" if a.ablate == "none" else a.ablate + "_") + ("" if a.beta == 1.0 else f"beta{a.beta:g}_") + ("" if a.join_weight == "interfaces" else a.join_weight + "_") + ("" if not a.scores else os.path.splitext(os.path.basename(a.scores))[0] + "_") + ("equal_" if a.equal else ""); os.makedirs(a.outdir, exist_ok=True); opt = torch.optim.Adam(model.parameters(), lr=1e-3); hist = []; desc = {}
 if a.mode == "flow":
-    P = arc(a.beta); steps = 5 if a.smoke else a.steps; done = 0; start = 0; ck = f"results/recursive_flow_{abl}{a.seed}.ckpt"; import os
+    P = arc(a.beta); steps = 5 if a.smoke else a.steps; done = 0; start = 0; ck = f"{a.outdir}/recursive_flow_{abl}{a.seed}.ckpt"
     if os.path.exists(ck):                              # resume an interrupted run (the random stream restarts at the checkpoint)
         c = torch.load(ck); model.load_state_dict(c["model"]); opt.load_state_dict(c["opt"]); start = c["step"]; hist = c["hist"]; t0 -= c["elapsed"]; print("resumed at step", start, flush=True)
     for step in range(start, steps):
@@ -132,6 +136,7 @@ with torch.no_grad():
 lw = np.array(lw); mx = lw.max(); w = np.exp(lw - mx)
 out["importance"] = dict(samples=len(lw), ESS=float(w.sum() ** 2 / (w ** 2).sum()), logZ_estimate=float(mx + math.log(w.mean()))); out["history"] = hist; out["seconds"] = round(time.time() - t0, 1)
 tag = f"recursive_{a.mode}_{abl}{a.seed}" + ("_smoke" if a.smoke else "")
-json.dump(out, open(f"results/{tag}.json", "w"), indent=1); torch.save(model.state_dict(), f"results/{tag}.pt")
+out["join_weight"] = a.join_weight; out["scores"] = "none (all trees equal)" if a.equal else (a.scores or "atom pairs"); out["uniform_tv"] = uniform_baseline(P, P.reach)["mean_tv"]
+json.dump(out, open(f"{a.outdir}/{tag}.json", "w"), indent=1); torch.save(model.state_dict(), f"{a.outdir}/{tag}.pt")
 print(tag, "params", out["parameters"], "logZ err", round(out["logZ_error"], 2), "| mean TV", round(r["mean_tv"], 3), "full", round(r.get("tv_full_complex", -1), 3), "KL", round(r["kl_trees_nats"], 2), "single-chain", round(r.get("mass_on_single_chain_splits", -1), 3),
       "ESS", round(out["importance"]["ESS"], 1), "bench", out.get("benchmark_tv"), "| eval s", out["eval_seconds"], "| s", out["seconds"], flush=True)

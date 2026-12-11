@@ -1,0 +1,200 @@
+{
+ "buried surface": {
+  "alone": {
+   "mean": 0.23772915707416775,
+   "higher": 23,
+   "lower": 2,
+   "p": 5.245208740234375e-06
+  }
+ },
+ "size, standardised": {
+  "alone": {
+   "mean": 0.20764018926729982,
+   "higher": 22,
+   "lower": 3,
+   "p": 2.664327621459961e-05
+  }
+ },
+ "apolar fraction": {
+  "alone": {
+   "mean": 0.0493487198013663,
+   "higher": 14,
+   "lower": 11,
+   "p": 0.3665854334831238
+  },
+  "beside_size": {
+   "mean": 0.051066021523901044,
+   "higher": 15,
+   "lower": 10,
+   "p": 0.2996123433113098
+  }
+ },
+ "hot-spot fraction": {
+  "alone": {
+   "mean": -0.1298133184641856,
+   "higher": 7,
+   "lower": 18,
+   "p": 0.01381285231671872
+  },
+  "beside_size": {
+   "mean": -0.10547027360092692,
+   "higher": 9,
+   "lower": 16,
+   "p": 0.06670159101486206
+  }
+ },
+ "uncharged fraction": {
+  "alone": {
+   "mean": 0.0074581401230837145,
+   "higher": 12,
+   "lower": 13,
+   "p": 0.8400645050868245
+  },
+  "beside_size": {
+   "mean": -0.01214562653057988,
+   "higher": 13,
+   "lower": 12,
+   "p": 0.7509929537773132
+  }
+ },
+ "hydrogen-bond density": {
+  "alone": {
+   "mean": -0.028499313886343112,
+   "higher": 10,
+   "lower": 15,
+   "p": 0.5601714849472046
+  },
+  "beside_size": {
+   "mean": -0.11333032493015781,
+   "higher": 7,
+   "lower": 18,
+   "p": 0.014722049236297607
+  }
+ },
+ "least compact chain": {
+  "alone": {
+   "mean": -0.08186350504187455,
+   "higher": 10,
+   "lower": 15,
+   "p": 0.12664812803268433
+  },
+  "beside_size": {
+   "mean": -0.15578895825358952,
+   "higher": 6,
+   "lower": 19,
+   "p": 0.0006313323974609375
+  }
+ },
+ "atom pairs within 12 A": {
+  "alone": {
+   "mean": 0.21549330657327068,
+   "higher": 22,
+   "lower": 3,
+   "p": 2.664327621459961e-05
+  },
+  "beside_size": {
+   "mean": 0.01019359674528184,
+   "higher": 15,
+   "lower": 10,
+   "p": 0.7509929537773132
+  }
+ },
+ "polar share at 5-10 A": {
+  "alone": {
+   "mean": -0.2032112582641542,
+   "higher": 4,
+   "lower": 21,
+   "p": 0.00028705596923828125
+  },
+  "beside_size": {
+   "mean": -0.16189360121147792,
+   "higher": 7,
+   "lower": 18,
+   "p": 0.002025127410888672
+  }
+ },
+ "effective number of residues": {
+  "alone": {
+   "mean": 0.2177795000659739,
+   "higher": 21,
+   "lower": 4,
+   "p": 3.814697265625e-05
+  },
+  "beside_size": {
+   "mean": 0.03715412246478012,
+   "higher": 14,
+   "lower": 11,
+   "p": 0.33878785371780396
+  }
+ },
+ "interlocked pair": {
+  "alone": {
+   "mean": 0.10569005954864069,
+   "higher": 18,
+   "lower": 7,
+   "p": 0.023649930953979492
+  },
+  "beside_size": {
+   "mean": -0.07820424573672048,
+   "higher": 10,
+   "lower": 15,
+   "p": 0.14091521501541138
+  }
+ },
+ "disorder in both chains": {
+  "alone": {
+   "mean": -0.00854568149625789,
+   "higher": 8,
+   "lower": 9,
+   "p": 0.7466583251953125
+  },
+  "beside_size": {
+   "mean": 0.005954701638825717,
+   "higher": 13,
+   "lower": 12,
+   "p": 0.9158032536506653
+  }
+ },
+ "interface residues predicted unfolded": {
+  "alone": {
+   "mean": -0.219427499466213,
+   "higher": 4,
+   "lower": 20,
+   "p": 0.002245783805847168
+  },
+  "beside_size": {
+   "mean": -0.14951663047534644,
+   "higher": 6,
+   "lower": 19,
+   "p": 0.00806879997253418
+  }
+ },
+ "ensemble, fixed importances": {
+  "alone": {
+   "mean": 0.24981684563243822,
+   "higher": 22,
+   "lower": 3,
+   "p": 4.172325134277344e-06
+  },
+  "against_buried_surface": {
+   "mean": 0.012087688558270486,
+   "higher": 15,
+   "lower": 10,
+   "p": 0.6720751523971558
+  }
+ },
+ "ensemble, learned with each complex left out": {
+  "alone": {
+   "mean": 0.3128376319656257,
+   "higher": 21,
+   "lower": 4,
+   "p": 0.0004928681833502385
+  },
+  "against_buried_surface": {
+   "mean": 0.07510847489145794,
+   "higher": 15,
+   "lower": 10,
+   "p": 0.13364005088806152
+  }
+ }
+}

@@ -1,0 +1,918 @@
+{
+ "buried surface": {
+  "early": 22,
+  "late": 2,
+  "sign_test_two_sided_p": 3.5881996154785156e-05,
+  "median_spearman": -0.7559289460184544,
+  "spearman_with_buried_surface": 1.0,
+  "recovered_21": {
+   "pairwise size rule": 35.0,
+   "subcomplex size rule": 36.666666666666664,
+   "PCJ with time": 33.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 7.0,
+   "subcomplex size rule": 8.6,
+   "PCJ with time": 7.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.1875
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.375
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    1.0,
+    0.717687074829932
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  }
+ },
+ "pairs within 4 A": {
+  "early": 22,
+  "late": 1,
+  "sign_test_two_sided_p": 5.7220458984375e-06,
+  "median_spearman": -0.706151418453558,
+  "spearman_with_buried_surface": 0.9586917531517609,
+  "recovered_21": {
+   "pairwise size rule": 29.5,
+   "subcomplex size rule": 31.0,
+   "PCJ with time": 31.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 7.0,
+   "subcomplex size rule": 7.0,
+   "PCJ with time": 7.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.171875
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.5625
+   ],
+   "PCJ with time": [
+    1.0,
+    0.5
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    2.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    2.0,
+    1.0
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  }
+ },
+ "pairs within 5 A": {
+  "early": 21,
+  "late": 2,
+  "sign_test_two_sided_p": 6.604194641113281e-05,
+  "median_spearman": -0.7071067811865475,
+  "spearman_with_buried_surface": 0.9731783223673294,
+  "recovered_21": {
+   "pairwise size rule": 30.833333333333336,
+   "subcomplex size rule": 30.333333333333336,
+   "PCJ with time": 31.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 7.0,
+   "subcomplex size rule": 8.0,
+   "PCJ with time": 7.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.21875
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.5625
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.5,
+    1.0
+   ],
+   "subcomplex size rule": [
+    2.0,
+    1.0
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  }
+ },
+ "pairs within 6 A": {
+  "early": 23,
+  "late": 1,
+  "sign_test_two_sided_p": 2.9802322387695312e-06,
+  "median_spearman": -0.7563787698880865,
+  "spearman_with_buried_surface": 0.9828568797082946,
+  "recovered_21": {
+   "pairwise size rule": 33.333333333333336,
+   "subcomplex size rule": 32.7,
+   "PCJ with time": 32.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 7.0,
+   "subcomplex size rule": 8.0,
+   "PCJ with time": 7.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.1875
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.375
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    2.0,
+    1.0
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  }
+ },
+ "pairs within 8 A": {
+  "early": 23,
+  "late": 1,
+  "sign_test_two_sided_p": 2.9802322387695312e-06,
+  "median_spearman": -0.7559289460184544,
+  "spearman_with_buried_surface": 0.9913129611154492,
+  "recovered_21": {
+   "pairwise size rule": 36.5,
+   "subcomplex size rule": 35.5,
+   "PCJ with time": 32.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 7.0,
+   "subcomplex size rule": 8.0,
+   "PCJ with time": 7.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.140625
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.1875
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    1.5,
+    1.0
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  }
+ },
+ "pairs within 10 A": {
+  "early": 23,
+  "late": 2,
+  "sign_test_two_sided_p": 1.9431114196777344e-05,
+  "median_spearman": -0.7563787698880865,
+  "spearman_with_buried_surface": 0.990368649013892,
+  "recovered_21": {
+   "pairwise size rule": 38.8,
+   "subcomplex size rule": 36.5,
+   "PCJ with time": 36.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 7.0,
+   "subcomplex size rule": 8.0,
+   "PCJ with time": 7.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.09375
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.1875
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    1.0,
+    1.0
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  }
+ },
+ "pairs within 12 A": {
+  "early": 23,
+  "late": 2,
+  "sign_test_two_sided_p": 1.9431114196777344e-05,
+  "median_spearman": -0.8215838362577491,
+  "spearman_with_buried_surface": 0.9855982549026496,
+  "recovered_21": {
+   "pairwise size rule": 37.8,
+   "subcomplex size rule": 35.5,
+   "PCJ with time": 38.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 7.0,
+   "subcomplex size rule": 8.0,
+   "PCJ with time": 7.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.09375
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.1875
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    1.3,
+    0.9537414965986395
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.7857142857142857
+  }
+ },
+ "pairs within 14 A": {
+  "early": 22,
+  "late": 3,
+  "sign_test_two_sided_p": 0.00015652179718017578,
+  "median_spearman": -0.7563787698880865,
+  "spearman_with_buried_surface": 0.9785702380171802,
+  "recovered_21": {
+   "pairwise size rule": 36.333333333333336,
+   "subcomplex size rule": 33.96153846153846,
+   "PCJ with time": 37.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 7.0,
+   "subcomplex size rule": 8.0,
+   "PCJ with time": 8.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.078125
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.375
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    1.1428571428571428,
+    0.8872691933916423
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.7428571428571429
+  }
+ },
+ "pairs within 16 A": {
+  "early": 22,
+  "late": 3,
+  "sign_test_two_sided_p": 0.00015652179718017578,
+  "median_spearman": -0.7559289460184544,
+  "spearman_with_buried_surface": 0.971181297466482,
+  "recovered_21": {
+   "pairwise size rule": 32.833333333333336,
+   "subcomplex size rule": 32.03846153846154,
+   "PCJ with time": 37.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 7.2,
+   "subcomplex size rule": 7.583333333333334,
+   "PCJ with time": 8.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.078125
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.46875
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    1.2857142857142858,
+    0.9533527696793003
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.35714285714285715
+  }
+ },
+ "pairs within 20 A": {
+  "early": 22,
+  "late": 3,
+  "sign_test_two_sided_p": 0.00015652179718017578,
+  "median_spearman": -0.7559289460184544,
+  "spearman_with_buried_surface": 0.9500579198587766,
+  "recovered_21": {
+   "pairwise size rule": 33.833333333333336,
+   "subcomplex size rule": 32.416666666666664,
+   "PCJ with time": 35.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 10.0,
+   "subcomplex size rule": 7.6,
+   "PCJ with time": 8.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.0625
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.5625
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    2.0,
+    1.0
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.35714285714285715
+  }
+ },
+ "pairs within 24 A": {
+  "early": 22,
+  "late": 3,
+  "sign_test_two_sided_p": 0.00015652179718017578,
+  "median_spearman": -0.7559289460184544,
+  "spearman_with_buried_surface": 0.9197106400606906,
+  "recovered_21": {
+   "pairwise size rule": 34.333333333333336,
+   "subcomplex size rule": 30.517543859649123,
+   "PCJ with time": 35.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 9.865,
+   "subcomplex size rule": 9.297,
+   "PCJ with time": 8.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.0625
+   ],
+   "subcomplex size rule": [
+    1.0,
+    0.53125
+   ],
+   "PCJ with time": [
+    1.0,
+    0.4375
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    2.0,
+    1.0
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.35714285714285715
+  }
+ },
+ "pairs between 4 and 6 A": {
+  "early": 23,
+  "late": 1,
+  "sign_test_two_sided_p": 2.9802322387695312e-06,
+  "median_spearman": -0.7563787698880865,
+  "spearman_with_buried_surface": 0.9839870268110403,
+  "recovered_21": {
+   "pairwise size rule": 33.833333333333336,
+   "subcomplex size rule": 33.2,
+   "PCJ with time": 32.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 7.0,
+   "subcomplex size rule": 8.0,
+   "PCJ with time": 7.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.1875
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.375
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    2.0,
+    1.0
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  }
+ },
+ "pairs between 6 and 8 A": {
+  "early": 23,
+  "late": 2,
+  "sign_test_two_sided_p": 1.9431114196777344e-05,
+  "median_spearman": -0.7563787698880865,
+  "spearman_with_buried_surface": 0.9906166185091142,
+  "recovered_21": {
+   "pairwise size rule": 36.76,
+   "subcomplex size rule": 36.083333333333336,
+   "PCJ with time": 33.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 7.0,
+   "subcomplex size rule": 8.0,
+   "PCJ with time": 7.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.140625
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.1875
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    1.0,
+    1.0
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  }
+ },
+ "pairs between 8 and 10 A": {
+  "early": 23,
+  "late": 2,
+  "sign_test_two_sided_p": 1.9431114196777344e-05,
+  "median_spearman": -0.7563787698880865,
+  "spearman_with_buried_surface": 0.9867793749220081,
+  "recovered_21": {
+   "pairwise size rule": 38.35,
+   "subcomplex size rule": 36.18181818181818,
+   "PCJ with time": 37.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 7.0,
+   "subcomplex size rule": 8.0,
+   "PCJ with time": 7.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.09375
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.1875
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    0.6666666666666666,
+    0.8956916099773243
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.625
+  }
+ },
+ "pairs between 10 and 12 A": {
+  "early": 22,
+  "late": 3,
+  "sign_test_two_sided_p": 0.00015652179718017578,
+  "median_spearman": -0.7563787698880865,
+  "spearman_with_buried_surface": 0.9774292014182375,
+  "recovered_21": {
+   "pairwise size rule": 35.833333333333336,
+   "subcomplex size rule": 33.96153846153846,
+   "PCJ with time": 36.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 7.0,
+   "subcomplex size rule": 8.0,
+   "PCJ with time": 8.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.09375
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.3375
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    1.4,
+    0.8503401360544217
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 1.0
+  }
+ },
+ "pairs between 12 and 16 A": {
+  "early": 22,
+  "late": 3,
+  "sign_test_two_sided_p": 0.00015652179718017578,
+  "median_spearman": -0.7559289460184544,
+  "spearman_with_buried_surface": 0.9589284639185969,
+  "recovered_21": {
+   "pairwise size rule": 33.833333333333336,
+   "subcomplex size rule": 33.208333333333336,
+   "PCJ with time": 37.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 7.666666666666666,
+   "subcomplex size rule": 7.666666666666666,
+   "PCJ with time": 8.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.0625
+   ],
+   "subcomplex size rule": [
+    2.0,
+    0.5625
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    1.3076923076923077,
+    0.9748822605965463
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.35714285714285715
+  }
+ },
+ "pairs between 16 and 20 A": {
+  "early": 22,
+  "late": 3,
+  "sign_test_two_sided_p": 0.00015652179718017578,
+  "median_spearman": -0.7559289460184544,
+  "spearman_with_buried_surface": 0.9189641695734858,
+  "recovered_21": {
+   "pairwise size rule": 34.833333333333336,
+   "subcomplex size rule": 33.0,
+   "PCJ with time": 35.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 10.334,
+   "subcomplex size rule": 9.333,
+   "PCJ with time": 8.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.0625
+   ],
+   "subcomplex size rule": [
+    1.0,
+    0.5625
+   ],
+   "PCJ with time": [
+    1.0,
+    0.25
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    2.0,
+    1.0
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.35714285714285715
+  }
+ },
+ "pairs between 20 and 24 A": {
+  "early": 22,
+  "late": 3,
+  "sign_test_two_sided_p": 0.00015652179718017578,
+  "median_spearman": -0.7559289460184544,
+  "spearman_with_buried_surface": 0.8587864911810384,
+  "recovered_21": {
+   "pairwise size rule": 34.333333333333336,
+   "subcomplex size rule": 29.666666666666668,
+   "PCJ with time": 33.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 9.0,
+   "subcomplex size rule": 8.309,
+   "PCJ with time": 8.0
+  },
+  "polymerase_II": {
+   "pairwise size rule": [
+    2.0,
+    0.078125
+   ],
+   "subcomplex size rule": [
+    1.0,
+    0.5
+   ],
+   "PCJ with time": [
+    2.0,
+    0.4375
+   ]
+  },
+  "yeast_half_proteasome": {
+   "pairwise size rule": [
+    1.0,
+    1.0
+   ],
+   "subcomplex size rule": [
+    2.0,
+    1.0
+   ],
+   "PCJ with time": [
+    0.0,
+    0.42857142857142855
+   ]
+  },
+  "complex_I_known_order": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  }
+ },
+ "far share (8-12 over 12)": {
+  "early": 12,
+  "late": 12,
+  "sign_test_two_sided_p": 1.0,
+  "median_spearman": 0.0,
+  "spearman_with_buried_surface": -0.26701182598234385,
+  "recovered_21": {
+   "pairwise size rule": 16.51076611506165,
+   "subcomplex size rule": 19.423611111111114,
+   "PCJ with time": 15.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 3.812222222222222,
+   "subcomplex size rule": 5.981490196078431,
+   "PCJ with time": 2.0
+  }
+ },
+ "slope of the profile": {
+  "early": 9,
+  "late": 13,
+  "sign_test_two_sided_p": 0.5234670639038086,
+  "median_spearman": 0.06172133998483677,
+  "spearman_with_buried_surface": -0.32325427835208226,
+  "recovered_21": {
+   "pairwise size rule": 16.81818181818182,
+   "subcomplex size rule": 19.099999999999998,
+   "PCJ with time": 15.0
+  },
+  "recovered_4": {
+   "pairwise size rule": 3.372,
+   "subcomplex size rule": 6.0,
+   "PCJ with time": 2.0
+  }
+ }
+}

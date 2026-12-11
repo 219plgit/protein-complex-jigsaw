@@ -1,0 +1,56 @@
+{
+ "interfaces": {
+  "log_Z": 30.945786161299782,
+  "assembly_trees": 12053980388669,
+  "effective_share_of_trees": 0.7319336993572881,
+  "supports": {
+   "N core": {
+    "equal_trees": 0.005308259579063849,
+    "with_scores": 0.007867053865670411
+   },
+   "V1+V2+S1": {
+    "equal_trees": 0.014829718083748961,
+    "with_scores": 0.02207613941947695
+   },
+   "Q core": {
+    "equal_trees": 0.002329116205995425,
+    "with_scores": 0.004354347884563551
+   },
+   "Q module": {
+    "equal_trees": 0.0014827441918522594,
+    "with_scores": 0.0021640035943736066
+   },
+   "N core + Q module": {
+    "equal_trees": 0.00011190263502236728,
+    "with_scores": 0.0002154913693099456
+   }
+  }
+ },
+ "time": {
+  "log_Z": 30.9490749062231,
+  "assembly_trees": 12053980388669,
+  "effective_share_of_trees": 0.4448160678625954,
+  "supports": {
+   "N core": {
+    "equal_trees": 0.005308259579063849,
+    "with_scores": 0.018601474871266916
+   },
+   "V1+V2+S1": {
+    "equal_trees": 0.014829718083748961,
+    "with_scores": 0.045514977699705986
+   },
+   "Q core": {
+    "equal_trees": 0.002329116205995425,
+    "with_scores": 0.008435641003236403
+   },
+   "Q module": {
+    "equal_trees": 0.0014827441918522594,
+    "with_scores": 0.00397778106492746
+   },
+   "N core + Q module": {
+    "equal_trees": 0.00011190263502236728,
+    "with_scores": 0.00024213997202187997
+   }
+  }
+ }
+}

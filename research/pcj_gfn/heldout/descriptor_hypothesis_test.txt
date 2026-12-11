@@ -1,0 +1,20 @@
+mean log support of the reported subcomplexes: no weights -1.78; buried surface -1.54; size standardised -1.57; ensemble with fixed importances -1.53
+
+hypothesis: more of it closes first      | alone, against no weights  | beside size, against size alone
+                                         |   mean  up/down       p    |   mean  up/down       p
+size (buried surface)                    |  +0.24   23/2     0.000    |
+size, standardised                       |  +0.21   22/3     0.000    |
+apolar fraction                          |  +0.05   14/11    0.367    |  +0.05   15/10    0.300
+hot-spot fraction                        |  -0.13    7/18    0.014    |  -0.11    9/16    0.067
+uncharged fraction                       |  +0.01   12/13    0.840    |  -0.01   13/12    0.751
+hydrogen-bond density                    |  -0.03   10/15    0.560    |  -0.11    7/18    0.015
+least compact chain                      |  -0.08   10/15    0.127    |  -0.16    6/19    0.001
+atom pairs within 12 A                   |  +0.22   22/3     0.000    |  +0.01   15/10    0.751
+polar share at 5-10 A                    |  -0.20    4/21    0.000    |  -0.16    7/18    0.002
+effective number of residues             |  +0.22   21/4     0.000    |  +0.04   14/11    0.339
+interlocked pair                         |  +0.11   18/7     0.024    |  -0.08   10/15    0.141
+disorder in both chains                  |  -0.01    8/9     0.747    |  +0.01   13/12    0.916
+interface residues predicted unfolded    |  -0.22    4/20    0.002    |  -0.15    6/19    0.008
+ensembles (second column: against buried surface)
+ensemble, fixed importances              |  +0.25   22/3     0.000    |  +0.01   15/10    0.672
+ensemble, learned, each complex left out |  +0.31   21/4     0.000    |  +0.08   15/10    0.134

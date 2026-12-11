@@ -1,0 +1,31 @@
+25 complexes, 195 interfaces, 5000 shuffles of the closing steps within each complex
+
+(1) each descriptor beyond size: mean correlation with the closing step (negative = goes with closing early)
+descriptor                       mean  neg/pos       p
+apolar fraction                 -0.23   14/6    0.0196
+hot-spot fraction                0.18    8/14   0.0748
+uncharged fraction              -0.06   16/7    0.5369
+hydrogen-bond density            0.18    7/14   0.0814
+least compact chain              0.35    5/17   0.0004
+roughness                        0.10   11/12   0.3393
+atom pairs within 8 A            0.01   11/11   0.9486
+carbon pairs within 4.5 A       -0.09   10/12   0.3727
+N/O pairs within 3.5 A           0.18    7/14   0.0814
+N/O pairs at 5-7 A               0.28    6/17   0.0048
+charged groups within 12 A       0.16    8/13   0.1262
+polar share at 5-10 A            0.35    4/18   0.0006
+smallest p times twelve: 0.005;  descriptors with p < 0.05: 4 of 12
+
+(2) the whole set: sum of squared means 0.520; under shuffling mean 0.128, 95th percentile 0.254;  p = 0.0006
+(3) the composite, directions from the other complexes: mean correlation -0.28, negative in 15 complexes and positive in 6;  under shuffling mean -0.00;  p = 0.0182
+    21 complexes: mean -0.30, negative 15 of 21;  4 complexes: mean -0.19, negative 2 of 4
+
+(4) the descriptor with the strongest correlation in its general direction, by complex: apolar fraction 7, least compact chain 6, hydrogen-bond density 3, hot-spot fraction 2, N/O pairs at 5-7 A 2, carbon pairs within 4.5 A 2, roughness 2, charged groups within 12 A 1
+    share of the descriptors that lean in their general direction within a complex: median 0.67, range 0.17-0.92
+
+(5) reported subcomplexes recovered of 66 (21 complexes + 4 complexes), each complex left out
+                                                      pairwise size rule      subcomplex size rule             PCJ with time
+buried surface alone                                42.0 (35.0 + 7.0)        45.3 (36.7 + 8.6)        40.0 (33.0 + 7.0)  
+with the five earlier descriptors                   48.3 (37.5 + 10.8)        48.5 (37.0 + 11.5)        45.0 (38.0 + 7.0)  
+with the six distance descriptors                   40.7 (33.3 + 7.3)        43.5 (32.5 + 11.0)        42.0 (31.0 + 11.0)  
+with all twelve descriptors                         40.0 (30.0 + 10.0)        44.0 (33.0 + 11.0)        37.0 (30.0 + 7.0)  

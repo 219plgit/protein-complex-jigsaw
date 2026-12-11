@@ -1,0 +1,16 @@
+
+1RYP half-proteasome (chains O P Q R S T U V W X Y Z 1 2; 32 interfaces, buried surface 44350 A^2): recovered of 3 (share of triples with two alpha first)
+  buried surface   pairwise size rule: 1.00 (1.00)   subcomplex size rule: 1.00 (0.72)   PCJ with time: 0.00 (0.43)
+  weighted score   pairwise size rule: 1.00 (1.00)   subcomplex size rule: 1.00 (1.00)   PCJ with time: 0.00 (0.43)
+
+1RYP second half-proteasome (chains A B C D E F G H I J K L M N; 31 interfaces, buried surface 44018 A^2): recovered of 3 (share of triples with two alpha first)
+  buried surface   pairwise size rule: 1.00 (1.00)   subcomplex size rule: 0.67 (0.68)   PCJ with time: 0.00 (0.43)
+  weighted score   pairwise size rule: 1.00 (1.00)   subcomplex size rule: 1.00 (1.00)   PCJ with time: 1.00 (1.00)
+
+1PMA half-proteasome (chains A B C D E F G H P Q R S T U; 28 interfaces, buried surface 38251 A^2): recovered of 1 (share of triples with two alpha first)
+  buried surface   pairwise size rule: 1.00 (1.00)   subcomplex size rule: 1.00 (1.00)   PCJ with time: 1.00 (1.00)
+  weighted score   pairwise size rule: 1.00 (1.00)   subcomplex size rule: 1.00 (1.00)   PCJ with time: 1.00 (1.00)
+
+1PMA second half-proteasome (chains I J K L M N O V W X Y Z 1 2; 28 interfaces, buried surface 38353 A^2): recovered of 1 (share of triples with two alpha first)
+  buried surface   pairwise size rule: 1.00 (1.00)   subcomplex size rule: 1.00 (1.00)   PCJ with time: 1.00 (1.00)
+  weighted score   pairwise size rule: 1.00 (1.00)   subcomplex size rule: 1.00 (1.00)   PCJ with time: 1.00 (1.00)

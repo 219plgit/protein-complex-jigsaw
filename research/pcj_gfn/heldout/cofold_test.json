@@ -1,0 +1,93 @@
+{
+ "pair_free against the closing step": {
+  "as_it_is": {
+   "median": 0.3633761873336319,
+   "as_predicted": 18,
+   "opposite": 5,
+   "sign_test_two_sided_p": 0.010622024536132812
+  },
+  "beyond_size": {
+   "median": -0.15649215928719032,
+   "as_predicted": 11,
+   "opposite": 13,
+   "sign_test_two_sided_p": 0.8388197422027588
+  }
+ },
+ "interlocked": {
+  "interlocked": 25,
+  "interfaces": 195,
+  "reported_pairs_interlocked": 9,
+  "reported_pairs_others": 42,
+  "others": 170
+ },
+ "joined first": {
+  "pairwise size rule": [
+   [
+    35.0,
+    7.0
+   ],
+   [
+    35.5,
+    6.0
+   ]
+  ],
+  "subcomplex size rule": [
+   [
+    36.666666666666664,
+    8.6
+   ],
+   [
+    38.33333333333333,
+    7.0
+   ]
+  ],
+  "PCJ with time": [
+   [
+    33.0,
+    7.0
+   ],
+   [
+    30.0,
+    7.0
+   ]
+  ]
+ },
+ "position, mean of the two chains": {
+  "as_it_is": {
+   "median": 0.2519763153394848,
+   "as_predicted": 13,
+   "opposite": 11,
+   "sign_test_two_sided_p": 0.8388197422027588
+  },
+  "beyond_size": {
+   "median": 0.0,
+   "as_predicted": 10,
+   "opposite": 12,
+   "sign_test_two_sided_p": 0.8318119049072266
+  }
+ },
+ "position, the chain where it lies nearer the N-terminus": {
+  "as_it_is": {
+   "median": 0.0,
+   "as_predicted": 10,
+   "opposite": 12,
+   "sign_test_two_sided_p": 0.8318119049072266
+  },
+  "beyond_size": {
+   "median": 0.0,
+   "as_predicted": 10,
+   "opposite": 12,
+   "sign_test_two_sided_p": 0.8318119049072266
+  }
+ },
+ "position, chain by chain": {
+  "chains": 70,
+  "as_predicted": 39,
+  "opposite": 26,
+  "median": 0.30245145030582543,
+  "complexes_as_predicted": 9,
+  "complexes_opposite": 9,
+  "sign_test_over_complexes": 1.0
+ },
+ "position overall": 0.5003537699189873
+}

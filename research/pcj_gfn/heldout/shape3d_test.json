@@ -1,0 +1,221 @@
+{
+ "single interfaces": {
+  "planarity": {
+   "negative": 19,
+   "positive": 6,
+   "sign_test_two_sided_p": 0.01463329792022705,
+   "median_spearman": -0.5270462766947299,
+   "spearman_with_buried_surface": 0.8733624136205184
+  },
+  "planarity, beyond size": {
+   "negative": 13,
+   "positive": 11,
+   "sign_test_two_sided_p": 0.8388197422027588,
+   "median_spearman": -0.04413674147523748,
+   "spearman_with_buried_surface": -0.09725841169140138
+  },
+  "rugosity": {
+   "negative": 21,
+   "positive": 3,
+   "sign_test_two_sided_p": 0.0002771615982055664,
+   "median_spearman": -0.7071067811865475,
+   "spearman_with_buried_surface": 0.8719561734289275
+  },
+  "rugosity, beyond size": {
+   "negative": 12,
+   "positive": 13,
+   "sign_test_two_sided_p": 1.0,
+   "median_spearman": 0.13241022442571243,
+   "spearman_with_buried_surface": -0.034541746912880936
+  },
+  "box_dimension": {
+   "negative": 18,
+   "positive": 6,
+   "sign_test_two_sided_p": 0.022655844688415527,
+   "median_spearman": -0.36893018569362623,
+   "spearman_with_buried_surface": 0.7025122090882606
+  },
+  "box_dimension, beyond size": {
+   "negative": 7,
+   "positive": 15,
+   "sign_test_two_sided_p": 0.13380050659179688,
+   "median_spearman": 0.28968272975116055,
+   "spearman_with_buried_surface": -0.035831620514978395
+  },
+  "interdigitation": {
+   "negative": 18,
+   "positive": 4,
+   "sign_test_two_sided_p": 0.004343509674072266,
+   "median_spearman": -0.629940788348712,
+   "spearman_with_buried_surface": 0.6155628276284221
+  },
+  "interdigitation, beyond size": {
+   "negative": 13,
+   "positive": 9,
+   "sign_test_two_sided_p": 0.5234670639038086,
+   "median_spearman": -0.21081851067789195,
+   "spearman_with_buried_surface": -0.03850523555972746
+  },
+  "packing": {
+   "negative": 17,
+   "positive": 8,
+   "sign_test_two_sided_p": 0.10775214433670044,
+   "median_spearman": -0.31890575373516844,
+   "spearman_with_buried_surface": 0.6183018782269399
+  },
+  "packing, beyond size": {
+   "negative": 6,
+   "positive": 16,
+   "sign_test_two_sided_p": 0.052478790283203125,
+   "median_spearman": 0.3273268353539886,
+   "spearman_with_buried_surface": -0.07180727961287608
+  },
+  "gap": {
+   "negative": 9,
+   "positive": 13,
+   "sign_test_two_sided_p": 0.5234670639038086,
+   "median_spearman": 0.060952196667862356,
+   "spearman_with_buried_surface": -0.3419267991864451
+  },
+  "gap, beyond size": {
+   "negative": 16,
+   "positive": 8,
+   "sign_test_two_sided_p": 0.15158963203430176,
+   "median_spearman": -0.35309393180189985,
+   "spearman_with_buried_surface": 0.1379905808477237
+  }
+ },
+ "size beyond shape": {
+  "rugosity": {
+   "negative": 17,
+   "positive": 8,
+   "sign_test_two_sided_p": 0.10775214433670044,
+   "median_spearman": -0.3379631847096873
+  },
+  "interdigitation": {
+   "negative": 17,
+   "positive": 5,
+   "sign_test_two_sided_p": 0.01690053939819336,
+   "median_spearman": -0.3972306732771373
+  },
+  "planarity": {
+   "negative": 15,
+   "positive": 8,
+   "sign_test_two_sided_p": 0.21003961563110352,
+   "median_spearman": -0.3530939318018998
+  }
+ },
+ "alone as the score": {
+  "buried surface": {
+   "pairwise size rule": 42.0,
+   "subcomplex size rule": 45.266666666666666,
+   "PCJ with time": 40.0
+  },
+  "rugosity": {
+   "pairwise size rule": 37.56666666666666,
+   "subcomplex size rule": 37.22222222222222,
+   "PCJ with time": 35.0
+  },
+  "interdigitation": {
+   "pairwise size rule": 31.333333333333336,
+   "subcomplex size rule": 31.9,
+   "PCJ with time": 32.0
+  },
+  "planarity": {
+   "pairwise size rule": 36.0,
+   "subcomplex size rule": 35.08333333333333,
+   "PCJ with time": 34.0
+  }
+ },
+ "weighted, left out": {
+  "size and the five earlier descriptors": {
+   "recovered": {
+    "pairwise size rule": 48.333333333333336,
+    "subcomplex size rule": 48.5,
+    "PCJ with time": 45.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "apolar fraction": 0.08128970193249391,
+    "hot-spot fraction": -0.2135183103293083,
+    "uncharged fraction": 0.14712247158412492,
+    "hydrogen-bond density": -0.13241022442571243,
+    "least compact chain": -0.4526019054848143
+   }
+  },
+  "size and the shape measures": {
+   "recovered": {
+    "pairwise size rule": 43.0,
+    "subcomplex size rule": 43.5,
+    "PCJ with time": 45.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "planarity": 0.04413674147523748,
+    "rugosity": -0.13241022442571243,
+    "box_dimension": -0.28968272975116055,
+    "interdigitation": 0.21081851067789195,
+    "packing": -0.3273268353539886,
+    "gap": 0.35309393180189985
+   }
+  },
+  "size, the five earlier and the shape measures": {
+   "recovered": {
+    "pairwise size rule": 42.0,
+    "subcomplex size rule": 44.0,
+    "PCJ with time": 43.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "apolar fraction": 0.08128970193249391,
+    "hot-spot fraction": -0.2135183103293083,
+    "uncharged fraction": 0.14712247158412492,
+    "hydrogen-bond density": -0.13241022442571243,
+    "least compact chain": -0.4526019054848143,
+    "planarity": 0.04413674147523748,
+    "rugosity": -0.13241022442571243,
+    "box_dimension": -0.28968272975116055,
+    "interdigitation": 0.21081851067789195,
+    "packing": -0.3273268353539886,
+    "gap": 0.35309393180189985
+   }
+  },
+  "the same without box dimension": {
+   "recovered": {
+    "pairwise size rule": 49.0,
+    "subcomplex size rule": 50.0,
+    "PCJ with time": 46.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "apolar fraction": 0.08128970193249391,
+    "hot-spot fraction": -0.2135183103293083,
+    "uncharged fraction": 0.14712247158412492,
+    "hydrogen-bond density": -0.13241022442571243,
+    "least compact chain": -0.4526019054848143,
+    "planarity": 0.04413674147523748,
+    "rugosity": -0.13241022442571243,
+    "interdigitation": 0.21081851067789195,
+    "packing": -0.3273268353539886,
+    "gap": 0.35309393180189985
+   }
+  },
+  "size, the five earlier, rugosity and interdigitation": {
+   "recovered": {
+    "pairwise size rule": 44.55555555555556,
+    "subcomplex size rule": 47.0,
+    "PCJ with time": 45.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "apolar fraction": 0.08128970193249391,
+    "hot-spot fraction": -0.2135183103293083,
+    "uncharged fraction": 0.14712247158412492,
+    "hydrogen-bond density": -0.13241022442571243,
+    "least compact chain": -0.4526019054848143,
+    "rugosity": -0.13241022442571243,
+    "interdigitation": 0.21081851067789195
+   }
+  }
+ }
+}

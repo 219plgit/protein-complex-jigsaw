@@ -1,0 +1,32 @@
+21 complexes, atom pairs      one clock, standardised : 27.00/52 (perfect 7.00)   | subcomplex size rule 31.00, PCJ with time 31.00, PCJ 23.20
+21 complexes, atom pairs      one clock, relative size: 30.00/52 (perfect 9.00)   | subcomplex size rule 31.00, PCJ with time 31.00, PCJ 23.20
+21 complexes, buried surface  one clock, standardised : 36.00/52 (perfect 11.00)   | subcomplex size rule 36.78, PCJ with time 33.00, PCJ 25.55
+21 complexes, buried surface  one clock, relative size: 35.00/52 (perfect 13.00)   | subcomplex size rule 36.78, PCJ with time 33.00, PCJ 25.55
+4 complexes,  atom_pairs      one clock, standardised :  7.00/14   {'1BXR': 2.0, '1KRA': 1.0, '2NS1': 2.0, '1D09': 2.0}   | subcomplex size rule 8.00, PCJ with time 7.00, PCJ 5.01
+4 complexes,  atom_pairs      one clock, relative size:  8.00/14   {'1BXR': 2.0, '1KRA': 1.0, '2NS1': 2.0, '1D09': 3.0}   | subcomplex size rule 8.00, PCJ with time 7.00, PCJ 5.01
+4 complexes,  buried_surface  one clock, standardised :  8.00/14   {'1BXR': 2.0, '1KRA': 2.0, '2NS1': 2.0, '1D09': 2.0}   | subcomplex size rule 8.60, PCJ with time 7.00, PCJ 5.17
+4 complexes,  buried_surface  one clock, relative size: 11.00/14   {'1BXR': 2.0, '1KRA': 4.0, '2NS1': 2.0, '1D09': 3.0}   | subcomplex size rule 8.60, PCJ with time 7.00, PCJ 5.17
+1WCM complete (12 chains), atom_pairs      one clock, standardised : recovered 1.00/6  Rpb3 with Rpb2 subassembly first: 0.312
+1WCM complete (12 chains), atom_pairs      one clock, relative size: recovered 2.00/6  Rpb3 with Rpb2 subassembly first: 0.562
+1WCM complete (12 chains), buried_surface  one clock, standardised : recovered 1.00/6  Rpb3 with Rpb2 subassembly first: 0.312
+1WCM complete (12 chains), buried_surface  one clock, relative size: recovered 2.00/6  Rpb3 with Rpb2 subassembly first: 0.562
+1RYP complete (28 chains), atom_pairs      one clock, standardised : recovered 0.00/8  two alpha before the beta: 0.429  two of one half before the other half: 0.342
+1RYP half-proteasome (14 chains), atom_pairs      one clock, standardised : recovered 0.00/3  two alpha before the beta: 0.374
+1RYP complete (28 chains), atom_pairs      one clock, relative size: recovered 1.00/8  two alpha before the beta: 0.677  two of one half before the other half: 0.405
+1RYP half-proteasome (14 chains), atom_pairs      one clock, relative size: recovered 1.00/3  two alpha before the beta: 1.000
+1RYP complete (28 chains), buried_surface  one clock, standardised : recovered 0.00/8  two alpha before the beta: 0.398  two of one half before the other half: 0.338
+1RYP half-proteasome (14 chains), buried_surface  one clock, standardised : recovered 0.00/3  two alpha before the beta: 0.524
+1RYP complete (28 chains), buried_surface  one clock, relative size: recovered 0.00/8  two alpha before the beta: 0.197  two of one half before the other half: 0.379
+1RYP half-proteasome (14 chains), buried_surface  one clock, relative size: recovered 0.00/3  two alpha before the beta: 0.728
+1PMA complete (28 chains), atom_pairs      one clock, standardised : recovered 2.00/4  two alpha before the beta: 1.000  two of one half before the other half: 0.399
+1PMA half-proteasome (14 chains), atom_pairs      one clock, standardised : recovered 1.00/1  two alpha before the beta: 1.000
+1PMA complete (28 chains), atom_pairs      one clock, relative size: recovered 2.00/4  two alpha before the beta: 1.000  two of one half before the other half: 0.464
+1PMA half-proteasome (14 chains), atom_pairs      one clock, relative size: recovered 1.00/1  two alpha before the beta: 1.000
+1PMA complete (28 chains), buried_surface  one clock, standardised : recovered 2.00/4  two alpha before the beta: 1.000  two of one half before the other half: 0.447
+1PMA half-proteasome (14 chains), buried_surface  one clock, standardised : recovered 1.00/1  two alpha before the beta: 1.000
+1PMA complete (28 chains), buried_surface  one clock, relative size: recovered 2.00/4  two alpha before the beta: 0.524  two of one half before the other half: 0.507
+1PMA half-proteasome (14 chains), buried_surface  one clock, relative size: recovered 1.00/1  two alpha before the beta: 1.000
+complex I (51 chains), atom pairs      one clock, standardised : {"trees": 3, "order_of_three": {"QP_then_N": 0.42857142857142855, "NQ_then_P": 0.25, "NP_then_Q": 0.32142857142857145}, "N_core": 0.0, "Q_core": 0.0, "V1_V2_S1": 1.0}
+complex I (51 chains), atom pairs      one clock, relative size: {"trees": 1, "order_of_three": {"QP_then_N": 0.25, "NQ_then_P": 0.75, "NP_then_Q": 0.0}, "N_core": 0.0, "Q_core": 1.0, "V1_V2_S1": 0.0}
+complex I (51 chains), buried surface  one clock, standardised : {"trees": 2, "order_of_three": {"QP_then_N": 0.75, "NQ_then_P": 0.25, "NP_then_Q": 0.0}, "N_core": 0.0, "Q_core": 0.0, "V1_V2_S1": 0.0}
+complex I (51 chains), buried surface  one clock, relative size: {"trees": 1, "order_of_three": {"QP_then_N": 0.25, "NQ_then_P": 0.75, "NP_then_Q": 0.0}, "N_core": 0.0, "Q_core": 0.0, "V1_V2_S1": 0.0}

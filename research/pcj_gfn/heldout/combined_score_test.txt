@@ -1,0 +1,28 @@
+21 complexes of Peterson et al., reported subcomplexes recovered of 52
+  pairwise size rule     buried surface 35.00 | fitted on all 21: 37.50 (g = all, weights apolar 4, uncharged 0, hot-spot 0) | each complex left out in turn: 34.50 | best with g = all 37.50, g = small 36.50
+  subcomplex size rule   buried surface 36.67 | fitted on all 21: 36.67 (g = all, weights apolar 0, uncharged 0, hot-spot 0) | each complex left out in turn: 31.83 | best with g = all 36.67, g = small 36.00
+  PCJ with time          buried surface 33.00 | fitted on all 21: 36.00 (g = all, weights apolar 0, uncharged 2, hot-spot 0) | each complex left out in turn: 31.00 | best with g = all 36.00, g = small 34.00
+
+4 complexes of Marsh et al., of 14: buried surface -> chosen weights
+  pairwise size rule      7.00 ->  7.42
+  subcomplex size rule    8.60 ->  8.60
+  PCJ with time           7.00 ->  7.00
+
+1WCM polymerase: reported recovered of 6, and share of triples in the known order: buried surface -> chosen weights
+  pairwise size rule     2.00 (0.188) -> 1.00 (0.031)
+  subcomplex size rule   2.00 (0.375) -> 2.00 (0.375)
+  PCJ with time          1.00 (0.250) -> 1.00 (0.250)
+
+1RYP half-proteasome: reported recovered of 3, and share of triples in the known order: buried surface -> chosen weights
+  pairwise size rule     1.00 (1.000) -> 2.00 (1.000)
+  subcomplex size rule   1.00 (0.718) -> 1.00 (0.718)
+  PCJ with time          0.00 (0.429) -> 0.00 (0.429)
+
+1PMA half-proteasome: reported recovered of 1, and share of triples in the known order: buried surface -> chosen weights
+  pairwise size rule     1.00 (1.000) -> 1.00 (1.000)
+  subcomplex size rule   1.00 (1.000) -> 1.00 (1.000)
+  PCJ with time          1.00 (1.000) -> 1.00 (1.000)
+
+complex I: share of triples in the known order: buried surface -> chosen weights
+  pairwise size rule     0.000 -> 0.000
+  subcomplex size rule   0.250 -> 0.250

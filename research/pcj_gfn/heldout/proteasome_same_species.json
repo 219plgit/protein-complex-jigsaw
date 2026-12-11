@@ -1,0 +1,882 @@
+{
+ "5LE5": {
+  "species": "Homo sapiens",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z",
+   "a",
+   "b"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 931
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 932
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 152
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 195
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 974
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 36
+   },
+   {
+    "a": "B",
+    "b": "E",
+    "atom_pairs": 64
+   },
+   {
+    "a": "B",
+    "b": "F",
+    "atom_pairs": 30
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 195
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 259
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 1011
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 207
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 128
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 649
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 336
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 188
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 944
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 155
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 278
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 872
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 140
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 169
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 303
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 151
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 852
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 215
+   },
+   {
+    "a": "H",
+    "b": "Z",
+    "atom_pairs": 706
+   },
+   {
+    "a": "H",
+    "b": "a",
+    "atom_pairs": 322
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 307
+   },
+   {
+    "a": "I",
+    "b": "Y",
+    "atom_pairs": 455
+   },
+   {
+    "a": "I",
+    "b": "Z",
+    "atom_pairs": 387
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 254
+   },
+   {
+    "a": "J",
+    "b": "X",
+    "atom_pairs": 458
+   },
+   {
+    "a": "J",
+    "b": "Y",
+    "atom_pairs": 401
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 270
+   },
+   {
+    "a": "K",
+    "b": "W",
+    "atom_pairs": 457
+   },
+   {
+    "a": "K",
+    "b": "X",
+    "atom_pairs": 396
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 478
+   },
+   {
+    "a": "L",
+    "b": "V",
+    "atom_pairs": 694
+   },
+   {
+    "a": "L",
+    "b": "W",
+    "atom_pairs": 401
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 349
+   },
+   {
+    "a": "M",
+    "b": "V",
+    "atom_pairs": 304
+   },
+   {
+    "a": "M",
+    "b": "b",
+    "atom_pairs": 634
+   },
+   {
+    "a": "N",
+    "b": "a",
+    "atom_pairs": 639
+   },
+   {
+    "a": "N",
+    "b": "b",
+    "atom_pairs": 454
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "atom_pairs": 928
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "atom_pairs": 902
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 151
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "atom_pairs": 211
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 1017
+   },
+   {
+    "a": "P",
+    "b": "R",
+    "atom_pairs": 44
+   },
+   {
+    "a": "P",
+    "b": "S",
+    "atom_pairs": 63
+   },
+   {
+    "a": "P",
+    "b": "T",
+    "atom_pairs": 30
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "atom_pairs": 199
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 270
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 950
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 207
+   },
+   {
+    "a": "Q",
+    "b": "Y",
+    "atom_pairs": 130
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 630
+   },
+   {
+    "a": "R",
+    "b": "Y",
+    "atom_pairs": 331
+   },
+   {
+    "a": "R",
+    "b": "Z",
+    "atom_pairs": 201
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 962
+   },
+   {
+    "a": "S",
+    "b": "Z",
+    "atom_pairs": 145
+   },
+   {
+    "a": "S",
+    "b": "a",
+    "atom_pairs": 280
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 897
+   },
+   {
+    "a": "T",
+    "b": "a",
+    "atom_pairs": 150
+   },
+   {
+    "a": "T",
+    "b": "b",
+    "atom_pairs": 178
+   },
+   {
+    "a": "U",
+    "b": "V",
+    "atom_pairs": 294
+   },
+   {
+    "a": "U",
+    "b": "b",
+    "atom_pairs": 155
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 791
+   },
+   {
+    "a": "V",
+    "b": "b",
+    "atom_pairs": 213
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 303
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 246
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 271
+   },
+   {
+    "a": "Z",
+    "b": "a",
+    "atom_pairs": 477
+   },
+   {
+    "a": "a",
+    "b": "b",
+    "atom_pairs": 350
+   }
+  ],
+  "sequences": [
+   "DRGVNTFSPEGRLFQVEYAIEAIKLGSTAIGIQTSEGVCLAVEKRITSPLMEPSSIEKIVEIDAHIGCAMSGLIADAKTLIDKARVETQNHWFTYNETMTVESVTQAVSNLALQFGEEDADPGAMSRPFGVALLFGGVDEKGPQLFHMDPSGTFVQCDARAIGSASEGAQSSLQEVYHKSMTLKEAIKSSLIILKQVMEEKLNATNIELATVQPGQNFHMFTKEELEEVIKDI",
+   "FRNQYDNDVTVWSPQGRIHQIEYAMEAVKQGSATVGLKSKTHAVLVALKRAQSELAAHQKKILHVDNHIGISIAGLTADARLLCNFMRQECLDSRFVFDRPLPVSRLVSLIGSKTQIPTQRYGRRPYGVGLLIAGYDDMGPHIFQTPSANYFDCRAMSIGARSQSARTYLERHMSEFMECNLNELVKHGLRALRETLPAEQDLTTKNVSIGIVGKDLEFTIYDDDDVSPFLEGLEER",
+   "GYDLSASTFSPDGRVFQVEYAMKAVENSSTAIGIRCKDGVVFGVEKLVLSKLYEEGSNKRLFNVDRHVGMAVAGLLADARSLADIAREEASNFRSNFGYNIPLKHLADRVAMYVHAYTLYSAVRPFGCSFMLGSYSVNDGAQLYMIDPSGVSYGYWGCAIGKARQAAKTEIEKLQMKEMTCRDIVKEVAKIIYIVHDEVKDKAFELELSWVGELTNGRHEIVPKDIREEAEKYAKESLK",
+   "MEYLIGIQGPDYVLVASDRVAASNIVQMKDDHDKMFKMSEKILLLCVGEAGDTVQFAEYIQKNVQLYKMRNGYELSPTAAANFTRRNLADLRSRTPYHVNLLLAGYDEHEGPALYYMDYLAALAKAPFAAHGYGAFLTLSILDRYYTPTISRERAVELLRKCLEELQKRFILNLPTFSVRIIDKNGIHDLDNISF",
+   "NQYDNDVTVWSPQGRIHQIEYAMEAVKQGSATVGLKSKTHAVLVALKRAQSELAAHQKKILHVDNHIGISIAGLTADARLLCNFMRQECLDSRFVFDRPLPVSRLVSLIGSKTQIPTQRYGRRPYGVGLLIAGYDDMGPHIFQTPSANYFDCRAMSIGARSQSARTYLERHMSEFMECNLNELVKHGLRALRETLPAEQDLTTKNVSIGIVGKDLEFTIYDDDDVSPFLEGLE",
+   "RFSPYVFNGGTILAIAGEDFAIVASDTRLSEGFSIHTRDSPKCYKLTDKTVIGCSGFHGDCLTLTKIIEARLKMYKHSNNKAMTTGAIAAMLSTILYSRRFFPYYVYNIIGGLDEEGKGAVYSFDPVGSYQRDSFKAGGSASAMLQPLLDNQVGFKNMQNVEHVPLSLDRAMRLVKDVFISAAERDVYTGDALRICIVTKEGIREETVSLRKD",
+   "RGYSFSLTTFSPSGKLVQIEYALAAVAGGAPSVGIKAANGVVLATEKKQKSILYDERSVHKVEPITKHIGLVYSGMGPDYRVLVHRARKLAQQYYLVYQEPIPTAQLVQRVASVMQEYTQSGGVRPFGVSLLICGWNEGRPYLFQSDPSGAYFAWKATAMGKNYVNGKTFLEKRYNEDLELEDAIHTAILTLKESFEGQMTEDNIEVGICNEAGFRRLTPTEVKDYLAAI",
+   "SIMSYNGGAVMAMKGKNCVAIAADRRFGIQAQMVTTDFQKIFPMGDRLYIGLAGLATDVQTVAQRLKFRLNLYELKEGRQIKPYTLMSMVANLLYEKRFGPYYTEPVIAGLDPKTFKPFICSLDLIGCPMVTDDFVVSGTCAEQMYGMCESLWEPNMDPDHLFETISQAMLNAVDRDAVSGMGVIVHIIEKDKITTRTLKARMD",
+   "SRGSSAGFDRHITIFSPEGRLYQVEYAFKAINQGGLTSVAVRGKDAVIVTQKKVPDKLLDSSTVTHLFKITENIGCVMTGMTADSRSQVQRARYEAANWKYKYGYEIPVDMLCKRIADISQVYTQNAEMRPLGCMILIGIDEEQGPQVYKCDPAGYYGFKATAAGVKQTESTSFLEKKVKKKFDWTFEQTVETAITCLSTVLSIDFKPSEIEVGVVTVENPKFRILTEAEIDAHLVALAER",
+   "SRGSSAGFDRHITIFSPEGRLYQVEYAFKAINQGGLTSVAVRGKDAVIVTQKKVPDKLLDSSTVTHLFKITENIGCVMTGMTADSRSQVQRARYEAANWKYKYGYEIPVDMLCKRIADISQVYTQNAEMRPLGCMILIGIDEEQGPQVYKCDPAGYYGFKATAAGVKQTESTSFLEKKVKTVETAITCLSTVLSIDFKPSEIEVGVVTVENPKFRILTEAEIDAHLVALAER",
+   "SRRYDSRTTIFSPEGRLYQVEYAMEAIGHAGTCLGILANDGVLLAAERRNIHKLLDEVFFSEKIYKLNEDMACSVAGITSDANVLTNELRLIAQRYLLQYQEPIPCEQLVTALCDIKQAYTQFGGKRPFGVSLLYIGWDKHYGFQLYQSDPSGNYGGWKATCIGNNSAAAVSMLKQDYKEGEMTLKSALALAIKVLNKTMDVSKLSAEKVEIATLTRENGKTVIRVLKQKEVEQLIKKHEEEEAKAE",
+   "SRRYDSRTTIFSPEGRLYQVEYAMEAIGHAGTCLGILANDGVLLAAERRNIHKLLDEVFFSEKIYKLNEDMACSVAGITSDANVLTNELRLIAQRYLLQYQEPIPCEQLVTALCDIKQAYTQFGGKRPFGVSLLYIGWDKHYGFQLYQSDPSGNYGGWKATCIGNNSAAAVSMLKQDYKEGEMTLKSALALAIKVLNKTMDVSKLSAEKVEIATLTRENGKTVIRVLKQKEVEQLIKKHEEEEAKAER",
+   "SYDRAITVFSPDGHLFQVEYAQEAVKKGSTAVGVRGRDIVVLGVEKKSVAKLQDERTVRKIALDDNVCMAFAGLTADARIVINRARVECQSHRLTVEDPVTVEYITRYIASLKQRYTQSNGRRPFGISALIVGFDFDGTPRLYQTDPSGTYHAWKANAIGRGAKSVREFLEKNYTDEAIETDDLTIKLVIKALLEVVNIELAVMRRDQSLKILNPEEIEKYVAEIEKEKEENE",
+   "SYDRAITVFSPDGHLFQVEYAQEAVKKGSTAVGVRGRDIVVLGVEKKSVAKLQDERTVRKIALDDNVCMAFAGLTADARIVINRARVECQSHRLTVEDPVTVEYITRYIASLKQRYTQSNGRRPFGISALIVGFDFDGTPRLYQTDPSGTYHAWKANAIGRGAKSVREFLEKNYTDEAIETDDLTIKLVIKALLEVVQSGGKNIELAVMRRDQSLKILNPEEIEKYVAEIEKEKEE",
+   "TGYDLSASTFSPDGRVFQVEYAMKAVENSSTAIGIRCKDGVVFGVEKLVLSKLYEEGSNKRLFNVDRHVGMAVAGLLADARSLADIAREEASNFRSNFGYNIPLKHLADRVAMYVHAYTLYSAVRPFGCSFMLGSYSVNDGAQLYMIDPSGVSYGYWGCAIGKARQAAKTEIEKLQMKEMTCRDIVKEVAKIIYIVHDEVKDKAFELELSWVGELTNGRHEIVPKDIREEAEKYAKESLK",
+   "TQNPMVTGTSVLGVKFEGGVVIAADMLGSYGSLARFRNISRIMRVNNSTMLGASGDYADFQYLKQVLGQMVIDEELLGDGHSYSPRAIHSWLTRAMYSRRSKMNPLWNTMVIGGYADGESFLGYVDMLGVAYEAPSLATGYGAYLAQPLLREVLEKQPVLSQTEARDLVERCMRVLYYRDARSYNRFQIATVTEKGVEIEGPLSTETNWDIAHMIS",
+   "TTIAGVVYKDGIVLGADTRATEGMVVADKNCSKIHFISPNIYCCGAGTAADTDMTTQLISSNLELHSLSTGRLPRVVTANRMLKQMLFRYQGYIGAALVLGGVDVTGPHLYSIYPHGSTDKLPYVTMGSGSLAAMAVFEDKFRPDMEEEEAKNLVSEAIAAGIFNDLGSGSNIDLCVISKNKLDFLRPYTVPNKKGTRLGRYRCEKGTTAVLTEKITPLE",
+   "TTIMAVQFDGGVVLGADSRTTTGSYIANRVTDKLTPIHDRIFCCRSGSAADTQAVADAVTYQLGFHSIELNEPPLVHTAASLFKEMCYRYREDLMAGIIIAGWDPQEGGQVYSVPMGGMMVRQSFAIGGSGSSYIYGYVDATYREGMTKEECLQFTANALALAMERDGSSGGVIRLAAIAESGVERQVLLGDQIPKFAVATL",
+   "TTIMAVQFDGGVVLGADSRTTTGSYIANRVTDKLTPIHDRIFCCRSGSAADTQAVADAVTYQLGFHSIELNEPPLVHTAASLFKEMCYRYREDLMAGIIIAGWDPQEGGQVYSVPMGGMMVRQSFAIGGSGSSYIYGYVDATYREGMTKEECLQFTANALALAMERDGSSGGVIRLAAIAESGVERQVLLGDQIPKFAVATLP",
+   "TTTLAFKFRHGVIVAADSRATAGAYIASQTVKKVIEINPYLLGTMAGGAADCSFWERLLARQCRIYELRNKERISVAAASKLLANMVYQYKGMGLSMGTMICGWDKRGPGLYYVDSEGNRISGATFSVGSGSVYAYGVMDRGYSYDLEVEQAYDLARRAIYQATYRDAYSGGAVNLYHVREDGWIRVSSDNVADLHEKY",
+   "TTTLAFKFRHGVIVAADSRATAGAYIASQTVKKVIEINPYLLGTMAGGAADCSFWERLLARQCRIYELRNKERISVAAASKLLANMVYQYKGMGLSMGTMICGWDKRGPGLYYVDSEGNRISGATFSVGSGSVYAYGVMDRGYSYDLEVEQAYDLARRAIYQATYRDAYSGGAVNLYHVREDGWIRVSSDNVADLHEKYSG"
+  ]
+ },
+ "5CZ4": {
+  "species": "Saccharomyces cerevisiae",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z",
+   "a",
+   "b"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 894
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "atom_pairs": 54
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 913
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 362
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 256
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 1184
+   },
+   {
+    "a": "B",
+    "b": "E",
+    "atom_pairs": 86
+   },
+   {
+    "a": "B",
+    "b": "F",
+    "atom_pairs": 65
+   },
+   {
+    "a": "B",
+    "b": "H",
+    "atom_pairs": 158
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 239
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 307
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 935
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 172
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 122
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 599
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 179
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 285
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 946
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 157
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 275
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 980
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 213
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 205
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 395
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 169
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 689
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 208
+   },
+   {
+    "a": "H",
+    "b": "Z",
+    "atom_pairs": 778
+   },
+   {
+    "a": "H",
+    "b": "a",
+    "atom_pairs": 382
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 250
+   },
+   {
+    "a": "I",
+    "b": "Y",
+    "atom_pairs": 521
+   },
+   {
+    "a": "I",
+    "b": "Z",
+    "atom_pairs": 375
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 347
+   },
+   {
+    "a": "J",
+    "b": "X",
+    "atom_pairs": 347
+   },
+   {
+    "a": "J",
+    "b": "Y",
+    "atom_pairs": 424
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 386
+   },
+   {
+    "a": "K",
+    "b": "W",
+    "atom_pairs": 536
+   },
+   {
+    "a": "K",
+    "b": "X",
+    "atom_pairs": 428
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 498
+   },
+   {
+    "a": "L",
+    "b": "V",
+    "atom_pairs": 767
+   },
+   {
+    "a": "L",
+    "b": "W",
+    "atom_pairs": 375
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 349
+   },
+   {
+    "a": "M",
+    "b": "V",
+    "atom_pairs": 376
+   },
+   {
+    "a": "M",
+    "b": "b",
+    "atom_pairs": 758
+   },
+   {
+    "a": "N",
+    "b": "a",
+    "atom_pairs": 823
+   },
+   {
+    "a": "N",
+    "b": "b",
+    "atom_pairs": 426
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "atom_pairs": 920
+   },
+   {
+    "a": "O",
+    "b": "T",
+    "atom_pairs": 57
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "atom_pairs": 968
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 401
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "atom_pairs": 253
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 1012
+   },
+   {
+    "a": "P",
+    "b": "S",
+    "atom_pairs": 79
+   },
+   {
+    "a": "P",
+    "b": "T",
+    "atom_pairs": 63
+   },
+   {
+    "a": "P",
+    "b": "V",
+    "atom_pairs": 172
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "atom_pairs": 234
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 299
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 920
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 161
+   },
+   {
+    "a": "Q",
+    "b": "Y",
+    "atom_pairs": 121
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 673
+   },
+   {
+    "a": "R",
+    "b": "Y",
+    "atom_pairs": 170
+   },
+   {
+    "a": "R",
+    "b": "Z",
+    "atom_pairs": 293
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 947
+   },
+   {
+    "a": "S",
+    "b": "Z",
+    "atom_pairs": 158
+   },
+   {
+    "a": "S",
+    "b": "a",
+    "atom_pairs": 295
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 960
+   },
+   {
+    "a": "T",
+    "b": "a",
+    "atom_pairs": 201
+   },
+   {
+    "a": "T",
+    "b": "b",
+    "atom_pairs": 217
+   },
+   {
+    "a": "U",
+    "b": "V",
+    "atom_pairs": 376
+   },
+   {
+    "a": "U",
+    "b": "b",
+    "atom_pairs": 176
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 675
+   },
+   {
+    "a": "V",
+    "b": "b",
+    "atom_pairs": 210
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 244
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 361
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 396
+   },
+   {
+    "a": "Z",
+    "b": "a",
+    "atom_pairs": 514
+   },
+   {
+    "a": "a",
+    "b": "b",
+    "atom_pairs": 355
+   }
+  ],
+  "sequences": [
+   "DRGVSTFSPEGRLFQVEYSLEAIKLGSTAIGIATKEGVVLGVEKRATSPLLESDSIEKIVEIDRHIGCAMSGLTADARSMIEHARTAAVTHNLYYDEDINVESLTQSVCDLALRFGELMSRPFGVALLIAGHDADDGYQLFHAEPSGTFYRYNAKAIGSGSEGAQAELLNEWHSSLTLKEAELLVLKILKQVMEEKLDENNAQLSCITKQDGFKIYDNEKTAELIKELKEKEAAE",
+   "GSRRYDSRTTIFSPEGRLYQVEYALESISHAGTAIGIMASDGIVLAAERKVTSTLLEQDTSTEKLYKLNDKIAVAVAGLTADAEILINTARIHAQNYLKTYNEDIPVEILVRRLSDIKQGYTQHGGLRPFGVSFIYAGYDDRYGYQLYTSNPSGNYTGWKAISVGANTSAAQTLLQMDYKDDMKVDDAIELALKTLSKTTDSSALTYDRLEFATIRKGANDGEVYQKIFKPQEIKDILVKTGIT",
+   "GYDRALSIFSPDGHIFQVEYALEAVKRGTCAVGVKGKNCVVLGCERRSTLKLQDTRITPSKVSKIDSHVVLSFSGLNADSRILIEKARVEAQSHRLTLEDPVTVEYLTRYVAGVQQRYTQSGGVRPFGVSTLIAGFDPRDDEPKLYQTEPSGIYSSWSAQTIGRNSKTVREFLEKNYDRKEPPATVEECVKLTVRSLLEVVQTGAKNIEITVVKPDSDIVALSSEEINQYVTQIEQEKQE",
+   "GYDRHITIFSPEGRLYQVEYAFKATNQTNINSLAVRGKDCTVVISQKKVPDKLLDPTTVSYIFCISRTIGMVVNGPIPDARNAALRAKAEAAEFRYKYGYDMPCDVLAKRMANLSQIYTQRAYMRPLGVILTFVSVDEELGPSIYKTDPAGYYVGYKATATGPKQQEITTNLENHFKKSKIDHINEESWEKVVEFAITHMIDALGTEFSKNDLEVGVATKDKFFTLSAENIEERLVAIAEQ",
+   "MDIILGIRVQDSVILASSKAVTRGISVLKDSDDKTRQLSPHTLMSFAGEAGDTVQFAEYIQANIQLYSIREDYELSPQAVSSFVRQELAKSIRSRRPYQVNVLIGGYDKKKNKPELYQIDYLGTKVELPYGAHGYSGFYTFSLLDHHYRPDMTTEEGLDLLKLCVQELEKRMPMDFKGVIVKIVDKDGIRQVDDF",
+   "MTDRYSFSLTTFSPSGKLGQIDYALTAVKQGVTSLGIKATNGVVIATEKKSSSPLAMSETLSKVSLLTPDIGAVYSGMGPDYRVLVDKSRKVAHTSYKRIYGEYPPTKLLVSEVAKIMQEATQSGGVRPFGVSLLIAGHDEFNGFSLYQVDPSGSYFPWKATAIGKGSVAAKTFLEKRWNDELELEDAIHIALLTLKESVEGEFNGDTIELAIIGDENPDLLGYTGIPTDKGPRFRKLTSQEINDRLEAL",
+   "NNYDGDTVTFSPTGRLFQVEYALEAIKQGSVTVGLRSNTHAVLVALKRNADELSSYQKKIIKCDEHMGLSLAGLAPDARVLSNYLRQQCNYSSLVFNRKLAVERAGHLLCDKAQKNTQSYGGRPYGVGLLIIGYDKSGAHLLEFQPSGNVTELYGTAIGARSQGAKTYLERTLDTFIKIDGNPDELIKAGVEAISQSLRDESLTVDNLSIAIVGKDTPFTIYDGEAVAKYI",
+   "QFNPYGDNGGTILGIAGEDFAVLAGDTRNITDYSINSRYEPKVFDCGDNIVMSANGFAADGDALVKRFKNSVKWYHFDHNDKKLSINSAARNIQHLLYGKRFFPYYVHTIIAGLDEDGKGAVYSFDPVGSYEREQCRAGGAAASLIMPFLDNQVNFKNQYEPGTNGKVKKPLKYLSVEEVIKLVRDSFTSATERHIQVGDGLEILIVTKDGVRKEFYELKRD",
+   "SDPSSINGGIVVAMTGKDCVAIACDLRLGSQSLGVSNKFEKIFHYGHVFLGITGLATDVTTLNEMFRYKTNLYKLKEERAIEPETFTQLVSSSLYERRFGPYFVGPVVAGINSKSGKPFIAGFDLIGCIDEAKDFIVSGTASDQLFGMCESLYEPNLEPEDLFETISQALLNAADRDALSGWGAVVYIIKKDEVVKRYLKMRQD",
+   "TGYDLSNSVFSPDGRNFQVEYAVKAVENGTTSIGIKCNDGVVFAVEKLITSKLLVPQKNVKIQVVDRHIGCVYSGLIPDGRHLVNRGREEAASFKKLYKTPIPIPAFADRLGQYVQAHTLYNSVRPFGVSTIFGGVDKNGAHLYMLEPSGSYWGYKGAATGKGRQSAKAELEKLVDHHPEGLSAREAVKQAAKIIYLAHEDNKEKDFELEISWCSLSETNGLHKFVKGDLLQEAIDFAQKEIN",
+   "TQQPIVTGTSVISMKYDNGVIIAADNLGSYGSLLRFNGVERLIPVGDNTVVGISGDISDMQHIERLLKDLVTENAYDNPLADAEEALEPSYIFEYLATVMYQRRSKMNPLWNAIIVAGVQSNGDQFLRYVNLLGVTYSSPTLATGFGAHMANPLLRKVVDRESDIPKTTVQVAEEAIVNAMRVLYYRDARSSRNFSLAIIDKNTGLTFKKNLQVENMKWDFAKDIKGYG",
+   "TQQPIVTGTSVISMKYDNGVIIAADNLGSYGSLLRFNGVERLIPVGDNTVVGISGDISDMQHIERLLKDLVTENAYDNPLADAEEALEPSYIFEYLATVMYQRRSKMNPLWNAIIVAGVQSNGDQFLRYVNLLGVTYSSPTLATGFGAHMANPLLRKVVDRESDIPKTTVQVAEEAIVNAMRVLYYRDARSSRNFSLAIIDKNTGLTFKKNLQVENMKWDFAKDIKGYGTQK",
+   "TSIMAVTFKDGVILGADSRTTTGAYIANRVTDKLTRVHDKIWCCRSGSAADTQAIADIVQYHLELYTSQYGTPSTETAASVFKELCYENKDNLTAGIIVAGYDDKNKGEVYTIPLGGSVHKLPYAIAGSGSTFIYGYCDKNFRENMSKEETVDFIKHSLSQAIKWDGSSGGVIRMVVLTAAGVERLIFYPDEYEQL",
+   "TTIVGVKFNNGVVIAADTRSTQGPIVADKNCAKLHRISPKIWCAGAGTAADTEAVTQLIGSNIELHSLYTSREPRVVSALQMLKQHLFKYQGHIGAYLIVAGVDPTGSHLFSIHAHGSTDVGYYLSLGSGSLAAMAVLESHWKQDLTKEEAIKLASDAIQAGIWNDLGSGSNVDVCVMEIGKDAEYLRNYLTPNVREEKQKSYKFPRGTTAVLKESIVNICDIQEE",
+   "TTTLAFRFQGGIIVAVDSRATAGNWVASQTVKKVIEINPFLLGTMAGGAADCQFWETWLGSQCRLHELREKERISVAAASKILSNLVYQYKGAGLSMGTMICGYTRKEGPTIYYVDSDGTRLKGDIFCVGSGQTFAYGVLDSNYKWDLSVEDALYLGKRSILAAAHRDAYSGGSVNLYHVTEDGWIYHGNHDVGELFWKVKEEEGSFNNVIG"
+  ]
+ }
+}

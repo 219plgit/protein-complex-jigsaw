@@ -1,0 +1,65 @@
+(1) depth = atom pairs within r per A^2 of buried surface; early = closing step below the largest of the complex
+ r (A)  early deeper  late deeper  sign test p  median early/late
+     4            15           10       0.4244               1.06
+     5            16            9       0.2295               1.06
+     6            17            8       0.1078               1.08
+     8            18            7       0.0433               1.06
+    10            16            9       0.2295               1.03
+    12            18            7       0.0433               1.02
+    14            14           11       0.6900               1.02
+    16            13           12       1.0000               1.04
+    20            12           13       1.0000               1.00
+    24            12           13       1.0000               0.97
+
+(2) pairs of interfaces with different closing steps that buried surface and the pair count put in opposite order
+ r (A)  pairs  count right  surface right  sign test p    21 complexes   4 complexes
+     4     58           25             33       0.3581      7 /  15       18 /  18
+     5     36           23             13       0.1325      5 /  13       18 /   0
+     6     35           26              9       0.0060      8 /   9       18 /   0
+     8     12            8              4       0.3877      8 /   4        0 /   0
+    10     11           11              0       0.0010     11 /   0        0 /   0
+    12     17           17              0       0.0000     17 /   0        0 /   0
+    14     20           17              3       0.0026     17 /   3        0 /   0
+    16     27           18              9       0.1221     18 /   9        0 /   0
+    20     28           19              9       0.0872     19 /   9        0 /   0
+    24     31           19             12       0.2810     19 /  12        0 /   0
+
+(3) the same at 12 A, by the buried surface of the smaller interface of the pair
+  below 500 A^2        pairs   1   count right   1   surface right   0   p 1.0000
+  500 A^2 and above    pairs  16   count right  16   surface right   0   p 0.0000
+
+(4) pairs where the 12 A count is right and buried surface is not, by complex: 1RLB 8, 4GWP 5, 2E9X 1, 2BQ1 1, 4IGC 1, 3UKU 1
+    early interface has the less compact chain in 4 of 17, the more compact in 13
+    early interface has more pairs within 4 A per A^2 in 2 of 17
+    median difference of buried surface within these pairs: 7% of the larger
+
+(5) by complex (each complex counted once, for the measure right in more of its pairs)
+     4 A   count  2   surface  5   p 0.4531
+     5 A   count  3   surface  5   p 0.7266
+     6 A   count  5   surface  2   p 0.4531
+     8 A   count  6   surface  1   p 0.1250
+    10 A   count  6   surface  0   p 0.0312
+    12 A   count  6   surface  0   p 0.0312
+    14 A   count  5   surface  2   p 0.4531
+    16 A   count  5   surface  3   p 0.7266
+    20 A   count  5   surface  3   p 0.7266
+    24 A   count  5   surface  3   p 0.7266
+
+pairs at 12 A (complex: early interface, surface, pairs, step | late interface, surface, pairs, step)
+  2E9X: A-D 3342 38488 step 3 | A-C 3466 34999 step 4
+  2BQ1: E-F 2371 29328 step 2 | E-I 2390 22783 step 4
+  4IGC: B-C 556 6321 step 3 | A-X 569 5874 step 6
+  3UKU: F-G 1778 21737 step 5 | A-E 1797 21289 step 7
+  4GWP: A-D 585 14140 step 3 | A-E 601 5223 step 7
+  4GWP: A-D 585 14140 step 3 | B-E 685 7363 step 7
+  4GWP: A-D 585 14140 step 3 | B-G 816 8360 step 5
+  4GWP: A-D 585 14140 step 3 | C-G 984 12727 step 5
+  4GWP: C-D 321 7030 step 5 | A-E 601 5223 step 7
+  1RLB: A-C 664 8243 step 2 | A-F 714 7551 step 5
+  1RLB: A-C 664 8243 step 2 | B-E 705 7380 step 5
+  1RLB: A-D 652 8011 step 2 | A-F 714 7551 step 5
+  1RLB: A-D 652 8011 step 2 | B-E 705 7380 step 5
+  1RLB: B-C 658 8096 step 2 | A-F 714 7551 step 5
+  1RLB: B-D 643 8064 step 2 | A-F 714 7551 step 5
+  1RLB: B-C 658 8096 step 2 | B-E 705 7380 step 5
+  1RLB: B-D 643 8064 step 2 | B-E 705 7380 step 5

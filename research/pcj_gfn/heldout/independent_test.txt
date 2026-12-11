@@ -1,0 +1,15 @@
+== interface size and score: atom_pairs
+                pairwise size rule        subcomplex size rule          PCJ, most probable  PCJ with time, most probab               PCJ, expected     PCJ with time, expected           uniform, expected
+1BXR                       2.00/3                      2.00/3                      1.05/3                      3.00/3                      1.02/3                      1.62/3                      1.04/3    loops 1 trees 2210
+1KRA                       1.00/6                      1.00/6                      0.55/6                      0.00/6                      0.84/6                      0.93/6                      0.84/6    loops 13 trees 367086
+2NS1                       2.00/2                      2.00/2                      2.00/2                      2.00/2                      0.22/2                      0.35/2                      0.14/2    loops 7 trees 672
+1D09                       2.00/3                      3.00/3                      1.42/3                      2.00/3                      0.66/3                      0.84/3                      0.63/3    loops 7 trees 34754922
+total                      7.00/14                     8.00/14                     5.01/14                     7.00/14                     2.74/14                     3.74/14                     2.64/14
+
+== interface size and score: buried_surface
+                pairwise size rule        subcomplex size rule          PCJ, most probable  PCJ with time, most probab               PCJ, expected     PCJ with time, expected           uniform, expected
+1BXR                       2.00/3                      2.00/3                      1.05/3                      3.00/3                      1.03/3                      1.57/3                      1.03/3    loops 1 trees 2210
+1KRA                       1.00/6                      1.60/6                      0.55/6                      0.00/6                      0.86/6                      0.99/6                      0.84/6    loops 13 trees 367086
+2NS1                       2.00/2                      2.00/2                      2.00/2                      2.00/2                      0.21/2                      0.34/2                      0.14/2    loops 7 trees 672
+1D09                       2.00/3                      3.00/3                      1.58/3                      2.00/3                      0.67/3                      0.82/3                      0.63/3    loops 7 trees 34754922
+total                      7.00/14                     8.60/14                     5.17/14                     7.00/14                     2.76/14                     3.72/14                     2.62/14

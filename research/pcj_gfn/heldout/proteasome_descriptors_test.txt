@@ -1,0 +1,56 @@
+
+polar share at 5-10 A, beyond size
+entry  species                        domain      Spearman   median at step 1, 2, 3
+1PMA   Thermoplasma acidophilum       archaeon        0.36   0.138  0.143  0.153
+1J2Q   Archaeoglobus fulgidus         archaeon        0.85   0.131  0.141  0.175
+3H4P   Methanocaldococcus jannaschii  archaeon        0.50   0.137  0.146  0.159
+2FHG   Mycobacterium tuberculosis     bacterium       0.04   nan  0.162  0.164
+1RYP   Saccharomyces cerevisiae       eukaryote       0.01   0.139  0.141  0.141
+6QM7   Leishmania tarentolae          eukaryote       0.13   0.140  0.143  0.134
+5FMG   Plasmodium falciparum          eukaryote       0.18   0.127  0.136  0.143
+3UNE   Mus musculus                   eukaryote      -0.08   0.138  0.135  0.147
+1IRU   Bos taurus                     eukaryote      -0.12   0.139  0.135  0.142
+4R3O   Homo sapiens                   eukaryote      -0.09   0.136  0.135  0.143
+as predicted in 7 species, opposite in 3;  sign test p = 0.3438;  median correlation 0.09
+
+polar share at 5-10 A, as it is
+entry  species                        domain      Spearman   median at step 1, 2, 3
+1PMA   Thermoplasma acidophilum       archaeon        0.55   0.138  0.143  0.153
+1J2Q   Archaeoglobus fulgidus         archaeon        0.88   0.131  0.141  0.175
+3H4P   Methanocaldococcus jannaschii  archaeon        0.69   0.137  0.146  0.159
+2FHG   Mycobacterium tuberculosis     bacterium       0.01   nan  0.162  0.164
+1RYP   Saccharomyces cerevisiae       eukaryote       0.06   0.139  0.141  0.141
+6QM7   Leishmania tarentolae          eukaryote       0.11   0.140  0.143  0.134
+5FMG   Plasmodium falciparum          eukaryote       0.27   0.127  0.136  0.143
+3UNE   Mus musculus                   eukaryote      -0.02   0.138  0.135  0.147
+1IRU   Bos taurus                     eukaryote      -0.06   0.139  0.135  0.142
+4R3O   Homo sapiens                   eukaryote      -0.01   0.136  0.135  0.143
+as predicted in 7 species, opposite in 3;  sign test p = 0.3438;  median correlation 0.08
+
+least compact chain, beyond size
+entry  species                        domain      Spearman   median at step 1, 2, 3
+1PMA   Thermoplasma acidophilum       archaeon       -0.27   1.192  1.188  1.121
+1J2Q   Archaeoglobus fulgidus         archaeon       -0.33   1.203  1.199  1.093
+3H4P   Methanocaldococcus jannaschii  archaeon       -0.26   1.206  1.200  1.096
+2FHG   Mycobacterium tuberculosis     bacterium      -0.60   nan  1.115  1.093
+1RYP   Saccharomyces cerevisiae       eukaryote      -0.20   1.240  1.227  1.199
+6QM7   Leishmania tarentolae          eukaryote      -0.37   1.293  1.174  1.153
+5FMG   Plasmodium falciparum          eukaryote      -0.57   1.144  1.082  1.048
+3UNE   Mus musculus                   eukaryote      -0.43   1.266  1.240  1.173
+1IRU   Bos taurus                     eukaryote      -0.37   1.229  1.166  1.130
+4R3O   Homo sapiens                   eukaryote      -0.38   1.203  1.177  1.146
+as predicted in 0 species, opposite in 10;  sign test p = 0.0020;  median correlation -0.37
+
+least compact chain, as it is
+entry  species                        domain      Spearman   median at step 1, 2, 3
+1PMA   Thermoplasma acidophilum       archaeon       -0.64   1.192  1.188  1.121
+1J2Q   Archaeoglobus fulgidus         archaeon       -0.65   1.203  1.199  1.093
+3H4P   Methanocaldococcus jannaschii  archaeon       -0.65   1.206  1.200  1.096
+2FHG   Mycobacterium tuberculosis     bacterium      -0.51   nan  1.115  1.093
+1RYP   Saccharomyces cerevisiae       eukaryote      -0.23   1.240  1.227  1.199
+6QM7   Leishmania tarentolae          eukaryote      -0.33   1.293  1.174  1.153
+5FMG   Plasmodium falciparum          eukaryote      -0.64   1.144  1.082  1.048
+3UNE   Mus musculus                   eukaryote      -0.46   1.266  1.240  1.173
+1IRU   Bos taurus                     eukaryote      -0.40   1.229  1.166  1.130
+4R3O   Homo sapiens                   eukaryote      -0.44   1.203  1.177  1.146
+as predicted in 0 species, opposite in 10;  sign test p = 0.0020;  median correlation -0.48

@@ -1,0 +1,1377 @@
+{
+ "check": 8.881784197001252e-15,
+ "folds": {
+  "trained on the 21, read on the 4": {
+   "uniform": {
+    "mean_log_support": -2.8432038648669575,
+    "mean_support": 0.07631017201639131,
+    "recovered": 3.115428571428571,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -2.379112794067907,
+    "mean_support": 0.1346626668895351,
+    "recovered": 7.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -2.367171511793196,
+    "mean_support": 0.13817326166107,
+    "recovered": 9.0,
+    "theta": [
+     0.7559289460184544,
+     0.04377137796365057,
+     -0.7071067811865475
+    ]
+   },
+   "learned": {
+    "mean_log_support": -2.296310572956609,
+    "mean_support": 0.15554719546620654,
+    "recovered": 8.0,
+    "theta": [
+     1.878196979782864,
+     0.6926796031379908,
+     -0.570535670077324
+    ]
+   },
+   "context": {
+    "mean_log_support": -2.4360957420233116,
+    "mean_support": 0.13547949088783925,
+    "recovered": 6.0,
+    "theta": [
+     1.3035484063923477,
+     0.7533372188127887,
+     -0.6276335419220106
+    ]
+   }
+  },
+  "trained on the 4, read on the 21": {
+   "uniform": {
+    "mean_log_support": -1.5726632781026422,
+    "mean_support": 0.24125024945614912,
+    "recovered": 15.457664187663095,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.3780506760236904,
+    "mean_support": 0.29713521312722324,
+    "recovered": 33.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.3900106888968748,
+    "mean_support": 0.29638547656224223,
+    "recovered": 36.0,
+    "theta": [
+     0.8002372746339149,
+     0.29319844369168074,
+     0.11174569389108098
+    ]
+   },
+   "learned": {
+    "mean_log_support": -1.2930289393120833,
+    "mean_support": 0.34514862178160943,
+    "recovered": 34.0,
+    "theta": [
+     3.158478101099557,
+     0.9762394394076725,
+     -0.23813543760055475
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.3994446869906814,
+    "mean_support": 0.3135399106194112,
+    "recovered": 25.0,
+    "theta": [
+     1.2578515912007546,
+     0.055355499575994026,
+     -0.06181919563261462
+    ]
+   }
+  },
+  "left out: 1A0R": {
+   "uniform": {
+    "mean_log_support": -0.6931471805599453,
+    "mean_support": 0.5,
+    "recovered": 0.5,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -0.6512297330265724,
+    "mean_support": 0.5214041943963144,
+    "recovered": 1.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -0.6146903080446614,
+    "mean_support": 0.5408083533741903,
+    "recovered": 1.0,
+    "theta": [
+     0.7436776530164013,
+     0.0627132217038657,
+     -0.4791962402333374
+    ]
+   },
+   "learned": {
+    "mean_log_support": -0.3816801181123739,
+    "mean_support": 0.6827134059329844,
+    "recovered": 1.0,
+    "theta": [
+     1.7633765222423035,
+     0.28691592425722745,
+     -0.5177530201028627
+    ]
+   },
+   "context": {
+    "mean_log_support": -0.3132616875182228,
+    "mean_support": 0.7310585786300049,
+    "recovered": 1.0,
+    "theta": [
+     1.5361774926715215,
+     0.5539041889044809,
+     -0.3226808747707936
+    ]
+   }
+  },
+  "left out: 1IKN": {
+   "uniform": {
+    "mean_log_support": -1.0986122886681098,
+    "mean_support": 0.3333333333333333,
+    "recovered": 0.3333333333333333,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.1824169845886305,
+    "mean_support": 0.30653694743554327,
+    "recovered": 0.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.3002519167666988,
+    "mean_support": 0.27246314635287683,
+    "recovered": 0.0,
+    "theta": [
+     0.7561538579532705,
+     0.0627132217038657,
+     -0.47184011665413117
+    ]
+   },
+   "learned": {
+    "mean_log_support": -1.5574682240464182,
+    "mean_support": 0.21066876269602908,
+    "recovered": 0.0,
+    "theta": [
+     2.5883167427710605,
+     0.7172843007032236,
+     -0.2004520479454467
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.6506978299602502,
+    "mean_support": 0.19191593719073075,
+    "recovered": 0.0,
+    "theta": [
+     1.618956640228043,
+     0.3623463693336922,
+     -0.3528766574164066
+    ]
+   }
+  },
+  "left out: 1VCB": {
+   "uniform": {
+    "mean_log_support": -0.6931471805599453,
+    "mean_support": 0.5,
+    "recovered": 0.5,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -0.6908109961466746,
+    "mean_support": 0.5011694577091867,
+    "recovered": 1.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -0.46849880215188144,
+    "mean_support": 0.6259412249464419,
+    "recovered": 1.0,
+    "theta": [
+     0.7436776530164013,
+     0.14731119513500607,
+     -0.43332062054511344
+    ]
+   },
+   "learned": {
+    "mean_log_support": -0.31774941490041536,
+    "mean_support": 0.7277851376778384,
+    "recovered": 1.0,
+    "theta": [
+     2.227114495492,
+     0.7986115771967222,
+     -0.5383254309290162
+    ]
+   },
+   "context": {
+    "mean_log_support": -0.48334658903622263,
+    "mean_support": 0.6167160393103936,
+    "recovered": 1.0,
+    "theta": [
+     1.4612674790797475,
+     0.8450313958492913,
+     -0.2931258076770248
+    ]
+   }
+  },
+  "left out: 2AZE": {
+   "uniform": {
+    "mean_log_support": -1.0986122886681098,
+    "mean_support": 0.3333333333333333,
+    "recovered": 0.3333333333333333,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -0.6738563005186613,
+    "mean_support": 0.5097390756693525,
+    "recovered": 1.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -0.8296258461126208,
+    "mean_support": 0.4362124663824251,
+    "recovered": 1.0,
+    "theta": [
+     0.7436776530164013,
+     0.14731119513500607,
+     -0.4791962402333374
+    ]
+   },
+   "learned": {
+    "mean_log_support": -0.5263985613875867,
+    "mean_support": 0.5907286161394241,
+    "recovered": 1.0,
+    "theta": [
+     2.3334123788296033,
+     0.8309477784745297,
+     -0.47572143746928564
+    ]
+   },
+   "context": {
+    "mean_log_support": -0.6146594218239959,
+    "mean_support": 0.5408250571582874,
+    "recovered": 1.0,
+    "theta": [
+     1.5604671953445284,
+     0.767415169669129,
+     -0.3204139802073347
+    ]
+   }
+  },
+  "left out: 2E9X": {
+   "uniform": {
+    "mean_log_support": -1.6094379124341003,
+    "mean_support": 0.2,
+    "recovered": 0.4,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.4587214773875161,
+    "mean_support": 0.24149180940951512,
+    "recovered": 1.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.6996621247223578,
+    "mean_support": 0.185017323325536,
+    "recovered": 0.0,
+    "theta": [
+     0.7561538579532705,
+     0.12873471490637786,
+     -0.5607524639761112
+    ]
+   },
+   "learned": {
+    "mean_log_support": -1.9572044665856647,
+    "mean_support": 0.1468961799631494,
+    "recovered": 0.0,
+    "theta": [
+     2.4524757882796506,
+     1.3162607109314868,
+     -0.8517972692350338
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.6294827892476291,
+    "mean_support": 0.1978383512619737,
+    "recovered": 1.0,
+    "theta": [
+     1.462477892750576,
+     0.8529479368704538,
+     -0.5606620592504978
+    ]
+   }
+  },
+  "left out: 1KF6": {
+   "uniform": {
+    "mean_log_support": -1.3862943611198906,
+    "mean_support": 0.25,
+    "recovered": 0.5,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.0969633752218115,
+    "mean_support": 0.3410810782298291,
+    "recovered": 1.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.3695367777946057,
+    "mean_support": 0.25715213923144703,
+    "recovered": 1.0,
+    "theta": [
+     0.7561538579532705,
+     0.04395405971944402,
+     -0.491121401593832
+    ]
+   },
+   "learned": {
+    "mean_log_support": -1.1817394939940138,
+    "mean_support": 0.3420790497183345,
+    "recovered": 1.0,
+    "theta": [
+     1.9915720344205707,
+     0.5659002864099114,
+     -0.5728052524200842
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.032139482828618,
+    "mean_support": 0.39374475650429464,
+    "recovered": 1.0,
+    "theta": [
+     1.4792216507843658,
+     0.8532455217886425,
+     -0.43054247749966484
+    ]
+   }
+  },
+  "left out: 2BQ1": {
+   "uniform": {
+    "mean_log_support": -0.916290731874155,
+    "mean_support": 0.4,
+    "recovered": 0.8,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -0.8761097049064099,
+    "mean_support": 0.4168803543364685,
+    "recovered": 1.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -0.7494969499973816,
+    "mean_support": 0.48832572224894033,
+    "recovered": 1.0,
+    "theta": [
+     0.7561538579532705,
+     0.0627132217038657,
+     -0.5607524639761112
+    ]
+   },
+   "learned": {
+    "mean_log_support": -0.689194690556002,
+    "mean_support": 0.5235716191354541,
+    "recovered": 1.0,
+    "theta": [
+     2.3076708272202504,
+     0.8786188081875369,
+     -0.5428198589919899
+    ]
+   },
+   "context": {
+    "mean_log_support": -0.6937197169507157,
+    "mean_support": 0.521612377786806,
+    "recovered": 1.0,
+    "theta": [
+     1.5312000351082966,
+     0.685598534019502,
+     -0.49768012071631645
+    ]
+   }
+  },
+  "left out: 2QSP": {
+   "uniform": {
+    "mean_log_support": -1.6094379124341003,
+    "mean_support": 0.2,
+    "recovered": 0.4,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.0605903471789806,
+    "mean_support": 0.34625238309945905,
+    "recovered": 2.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.1811113203255785,
+    "mean_support": 0.3083010559269246,
+    "recovered": 2.0,
+    "theta": [
+     0.7436776530164013,
+     0.21099445036021935,
+     -0.3568476265267361
+    ]
+   },
+   "learned": {
+    "mean_log_support": -0.7857649017350723,
+    "mean_support": 0.4571681458913384,
+    "recovered": 2.0,
+    "theta": [
+     2.109770835666742,
+     0.6978388496317207,
+     -0.564298329702708
+    ]
+   },
+   "context": {
+    "mean_log_support": -0.7444172070564972,
+    "mean_support": 0.4752898862102216,
+    "recovered": 2.0,
+    "theta": [
+     1.5224750108963858,
+     0.7549895725634218,
+     -0.24680627541935837
+    ]
+   }
+  },
+  "left out: 3FH6": {
+   "uniform": {
+    "mean_log_support": -1.4538718791379182,
+    "mean_support": 0.23611111111111108,
+    "recovered": 0.9166666666666666,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.2959435688931493,
+    "mean_support": 0.3042529754986001,
+    "recovered": 2.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.234949637565208,
+    "mean_support": 0.3046516784331599,
+    "recovered": 2.0,
+    "theta": [
+     0.7436776530164013,
+     0.14731119513500607,
+     -0.47184011665413117
+    ]
+   },
+   "learned": {
+    "mean_log_support": -1.473756816691294,
+    "mean_support": 0.2599110763929555,
+    "recovered": 1.0,
+    "theta": [
+     2.7097938375928363,
+     0.977718800041732,
+     -0.2783636732451077
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.2985769019500495,
+    "mean_support": 0.310662081892095,
+    "recovered": 2.0,
+    "theta": [
+     1.5416303338266786,
+     0.9148443523820204,
+     -0.25730083885811816
+    ]
+   }
+  },
+  "left out: 1S5B": {
+   "uniform": {
+    "mean_log_support": -2.4439330037122464,
+    "mean_support": 0.09977011494252874,
+    "recovered": 2.32183908045977,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -2.5300897770778055,
+    "mean_support": 0.10584402461218234,
+    "recovered": 2.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -2.490717043555172,
+    "mean_support": 0.1042760250883577,
+    "recovered": 2.0,
+    "theta": [
+     0.7436776530164013,
+     0.04395405971944402,
+     -0.47184011665413117
+    ]
+   },
+   "learned": {
+    "mean_log_support": -2.6330733553420576,
+    "mean_support": 0.1090017179619239,
+    "recovered": 2.0,
+    "theta": [
+     2.2474293182674523,
+     0.8099512794676339,
+     -0.5373099634345059
+    ]
+   },
+   "context": {
+    "mean_log_support": -2.627134319809118,
+    "mean_support": 0.10857570787075016,
+    "recovered": 2.0,
+    "theta": [
+     1.4836411393660776,
+     0.7054473841341906,
+     -0.36230599574169925
+    ]
+   }
+  },
+  "left out: 3VYT": {
+   "uniform": {
+    "mean_log_support": -1.7465249492280934,
+    "mean_support": 0.188034188034188,
+    "recovered": 1.2991452991452992,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.5985283871093081,
+    "mean_support": 0.23290446415646754,
+    "recovered": 2.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.571751655287771,
+    "mean_support": 0.24083555554692337,
+    "recovered": 4.0,
+    "theta": [
+     0.7436776530164013,
+     0.14731119513500607,
+     -0.47184011665413117
+    ]
+   },
+   "learned": {
+    "mean_log_support": -1.5753091063352331,
+    "mean_support": 0.2409263435328547,
+    "recovered": 4.0,
+    "theta": [
+     2.2617906948883726,
+     0.7900922557183366,
+     -0.5075859721748015
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.5371333524599604,
+    "mean_support": 0.2534029640916496,
+    "recovered": 3.0,
+    "theta": [
+     1.5059235142870069,
+     0.6826070802820933,
+     -0.3713974276599141
+    ]
+   }
+  },
+  "left out: 4HI0": {
+   "uniform": {
+    "mean_log_support": -1.5961642956565179,
+    "mean_support": 0.220952380952381,
+    "recovered": 0.7771428571428571,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.3606940943803416,
+    "mean_support": 0.2691610882865341,
+    "recovered": 4.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.286847278856935,
+    "mean_support": 0.28338855965134085,
+    "recovered": 2.0,
+    "theta": [
+     0.7436776530164013,
+     0.14731119513500607,
+     -0.47184011665413117
+    ]
+   },
+   "learned": {
+    "mean_log_support": -1.3228960687769538,
+    "mean_support": 0.27355472236091133,
+    "recovered": 2.0,
+    "theta": [
+     2.5144000188304148,
+     1.0856688650658297,
+     -0.5361060675247099
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.2883983856094599,
+    "mean_support": 0.28012742485198083,
+    "recovered": 2.0,
+    "theta": [
+     1.6228304374198534,
+     0.5755036258200071,
+     -0.39145173218728907
+    ]
+   }
+  },
+  "left out: 4IGC": {
+   "uniform": {
+    "mean_log_support": -2.003439300245033,
+    "mean_support": 0.14062500000000003,
+    "recovered": 0.5625,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.9750567739002003,
+    "mean_support": 0.15165841982649256,
+    "recovered": 1.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -2.0066817322810864,
+    "mean_support": 0.14224715987045644,
+    "recovered": 1.0,
+    "theta": [
+     0.7561538579532705,
+     0.12873471490637786,
+     0.061637474604118093
+    ]
+   },
+   "learned": {
+    "mean_log_support": -2.083068449675345,
+    "mean_support": 0.13537053466297536,
+    "recovered": 1.0,
+    "theta": [
+     2.678944544462854,
+     0.48314812711103344,
+     0.18767245238711025
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.7388686009861125,
+    "mean_support": 0.20491522891362926,
+    "recovered": 1.0,
+    "theta": [
+     1.4476922015645155,
+     0.9552961790845955,
+     0.056676703766288555
+    ]
+   }
+  },
+  "left out: 3UKU": {
+   "uniform": {
+    "mean_log_support": -2.3053026287047733,
+    "mean_support": 0.11229611041405273,
+    "recovered": 0.3368883312421581,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -2.021997549592491,
+    "mean_support": 0.15105478811999812,
+    "recovered": 1.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -2.105358635921934,
+    "mean_support": 0.1415714652590167,
+    "recovered": 2.0,
+    "theta": [
+     0.7561538579532705,
+     0.04395405971944402,
+     -0.47184011665413117
+    ]
+   },
+   "learned": {
+    "mean_log_support": -1.9910134183562356,
+    "mean_support": 0.16528769117177303,
+    "recovered": 1.0,
+    "theta": [
+     2.6432636436188597,
+     0.7506966034702247,
+     -0.10976639878853778
+    ]
+   },
+   "context": {
+    "mean_log_support": -2.046560799522711,
+    "mean_support": 0.19147834696424915,
+    "recovered": 1.0,
+    "theta": [
+     1.5709345021130823,
+     0.43568678561342056,
+     -0.2727215764130886
+    ]
+   }
+  },
+  "left out: 4GWP": {
+   "uniform": {
+    "mean_log_support": -2.3002625365555143,
+    "mean_support": 0.12649999999999997,
+    "recovered": 0.3795,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.941653987991585,
+    "mean_support": 0.21337888699616336,
+    "recovered": 1.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.9906003182718255,
+    "mean_support": 0.2106735685929176,
+    "recovered": 1.0,
+    "theta": [
+     0.7561538579532705,
+     0.21700819785685282,
+     -0.7506223192635324
+    ]
+   },
+   "learned": {
+    "mean_log_support": -2.088522499150312,
+    "mean_support": 0.19666972687318804,
+    "recovered": 1.0,
+    "theta": [
+     2.694530141115094,
+     1.3661769840433389,
+     -0.6372574256039264
+    ]
+   },
+   "context": {
+    "mean_log_support": -2.151417593766578,
+    "mean_support": 0.19996447818151022,
+    "recovered": 1.0,
+    "theta": [
+     1.368689438079858,
+     0.95956872440154,
+     -0.36692401946122266
+    ]
+   }
+  },
+  "left out: 1ES7": {
+   "uniform": {
+    "mean_log_support": -1.5214493971559453,
+    "mean_support": 0.2222222222222222,
+    "recovered": 0.6666666666666666,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.3528497156214065,
+    "mean_support": 0.259557704620795,
+    "recovered": 0.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.1659796486970437,
+    "mean_support": 0.3118107506341139,
+    "recovered": 2.0,
+    "theta": [
+     0.7561538579532705,
+     0.0627132217038657,
+     -0.43332062054511344
+    ]
+   },
+   "learned": {
+    "mean_log_support": -1.0501221468971493,
+    "mean_support": 0.35058017239310946,
+    "recovered": 2.0,
+    "theta": [
+     2.273705952955653,
+     0.8134001520707131,
+     -0.5140904388260309
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.0939000699167323,
+    "mean_support": 0.3356662593571311,
+    "recovered": 2.0,
+    "theta": [
+     1.6112104873086364,
+     0.5344978282990543,
+     -0.38177874189793803
+    ]
+   }
+  },
+  "left out: 1GPQ": {
+   "uniform": {
+    "mean_log_support": -1.5214493971559453,
+    "mean_support": 0.2222222222222222,
+    "recovered": 0.6666666666666666,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.3438779044609988,
+    "mean_support": 0.2613365735053184,
+    "recovered": 0.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.461035804214908,
+    "mean_support": 0.23472982680098223,
+    "recovered": 0.0,
+    "theta": [
+     0.7561538579532705,
+     0.12873471490637786,
+     -0.4791962402333374
+    ]
+   },
+   "learned": {
+    "mean_log_support": -1.3369839441853546,
+    "mean_support": 0.2641968662786401,
+    "recovered": 0.0,
+    "theta": [
+     2.057269812688004,
+     0.6003807417868682,
+     -0.5358389137942589
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.3783538035351592,
+    "mean_support": 0.25385638549246775,
+    "recovered": 0.0,
+    "theta": [
+     1.4566976854709872,
+     0.8876040734136574,
+     -0.4184822972828769
+    ]
+   }
+  },
+  "left out: 1HEZ": {
+   "uniform": {
+    "mean_log_support": -1.1040006009525616,
+    "mean_support": 0.3333333333333333,
+    "recovered": 1.2857142857142858,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -0.8287911720411923,
+    "mean_support": 0.442381375975331,
+    "recovered": 3.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -0.7687752586776915,
+    "mean_support": 0.4707671422878945,
+    "recovered": 3.0,
+    "theta": [
+     0.7436776530164013,
+     0.0627132217038657,
+     -0.47184011665413117
+    ]
+   },
+   "learned": {
+    "mean_log_support": -0.625964937717666,
+    "mean_support": 0.5464558498664337,
+    "recovered": 3.0,
+    "theta": [
+     2.2917788970000785,
+     0.8562777239993393,
+     -0.5427877536717671
+    ]
+   },
+   "context": {
+    "mean_log_support": -0.6225732915670843,
+    "mean_support": 0.5480940004748335,
+    "recovered": 3.0,
+    "theta": [
+     1.5366107792355927,
+     0.754635742335696,
+     -0.3879026593048518
+    ]
+   }
+  },
+  "left out: 1W88": {
+   "uniform": {
+    "mean_log_support": -1.5686159179138452,
+    "mean_support": 0.20833333333333331,
+    "recovered": 0.20833333333333334,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -0.9757327865076978,
+    "mean_support": 0.3769160533425598,
+    "recovered": 1.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.391742327749497,
+    "mean_support": 0.2486417116569184,
+    "recovered": 1.0,
+    "theta": [
+     0.7439025649512174,
+     0.14731119513500607,
+     -0.5259369327849717
+    ]
+   },
+   "learned": {
+    "mean_log_support": -1.1046024870636009,
+    "mean_support": 0.33134256902421405,
+    "recovered": 1.0,
+    "theta": [
+     2.163633525989074,
+     0.7449820487150665,
+     -0.5548306774868653
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.3932980420322405,
+    "mean_support": 0.24825519692600664,
+    "recovered": 0.0,
+    "theta": [
+     1.3898032475497288,
+     0.7693631451180265,
+     -0.5095589800642635
+    ]
+   }
+  },
+  "left out: 1DU3": {
+   "uniform": {
+    "mean_log_support": -2.1809706463309366,
+    "mean_support": 0.1221153846153846,
+    "recovered": 1.2211538461538463,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.9983976691212297,
+    "mean_support": 0.14298685531445268,
+    "recovered": 4.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.695404043411172,
+    "mean_support": 0.18840673567645105,
+    "recovered": 4.0,
+    "theta": [
+     0.7436776530164013,
+     0.0627132217038657,
+     -0.47184011665413117
+    ]
+   },
+   "learned": {
+    "mean_log_support": -1.5272735218211273,
+    "mean_support": 0.22135168519877196,
+    "recovered": 4.0,
+    "theta": [
+     2.2964016041656334,
+     0.8534966713297114,
+     -0.5344415467325915
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.5907137071391588,
+    "mean_support": 0.20918159188448548,
+    "recovered": 4.0,
+    "theta": [
+     1.543685937819691,
+     0.725395348305064,
+     -0.40512110536383844
+    ]
+   }
+  },
+  "left out: 1RLB": {
+   "uniform": {
+    "mean_log_support": -2.1749644310878007,
+    "mean_support": 0.1170731707317073,
+    "recovered": 1.048780487804878,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -2.0247518908248328,
+    "mean_support": 0.1438509651311252,
+    "recovered": 4.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.9735471485762843,
+    "mean_support": 0.14800482025914455,
+    "recovered": 4.0,
+    "theta": [
+     0.7561538579532705,
+     0.19493982711923408,
+     -0.2916907218988113
+    ]
+   },
+   "learned": {
+    "mean_log_support": -2.0485680637732395,
+    "mean_support": 0.16495961630602846,
+    "recovered": 4.0,
+    "theta": [
+     2.643655190858618,
+     0.5907922162852602,
+     0.010426135927598596
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.8100797681741274,
+    "mean_support": 0.16933057792725859,
+    "recovered": 3.0,
+    "theta": [
+     1.4888833485507498,
+     0.6800450457291456,
+     -0.2085684124262388
+    ]
+   }
+  },
+  "left out: 1BXR": {
+   "uniform": {
+    "mean_log_support": -2.4375505998497045,
+    "mean_support": 0.10935143288084459,
+    "recovered": 0.933,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.8567525158632865,
+    "mean_support": 0.20011257801228136,
+    "recovered": 3.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -2.00338719539715,
+    "mean_support": 0.17228378667273517,
+    "recovered": 3.0,
+    "theta": [
+     0.7436776530164013,
+     0.12873471490637786,
+     -0.47184011665413117
+    ]
+   },
+   "learned": {
+    "mean_log_support": -1.8480171879554739,
+    "mean_support": 0.2019094982205687,
+    "recovered": 3.0,
+    "theta": [
+     1.9406557628850705,
+     0.8451003542135505,
+     -0.4043088513669019
+    ]
+   },
+   "context": {
+    "mean_log_support": -2.6820389702877585,
+    "mean_support": 0.09083236561145201,
+    "recovered": 1.0,
+    "theta": [
+     1.4856569044018446,
+     0.8674412288415592,
+     -0.3884137502299585
+    ]
+   }
+  },
+  "left out: 1KRA": {
+   "uniform": {
+    "mean_log_support": -3.6388131533725576,
+    "mean_support": 0.04176173975580656,
+    "recovered": 1.511,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -3.584371835993187,
+    "mean_support": 0.04976320211576716,
+    "recovered": 0.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -3.498669909112013,
+    "mean_support": 0.05812163438210831,
+    "recovered": 1.0,
+    "theta": [
+     0.7561538579532705,
+     0.12855203315058442,
+     -0.56057305839598
+    ]
+   },
+   "learned": {
+    "mean_log_support": -3.6646442685625913,
+    "mean_support": 0.05783600293031892,
+    "recovered": 1.0,
+    "theta": [
+     2.444276361438896,
+     0.9975976822359416,
+     -0.5273650761698437
+    ]
+   },
+   "context": {
+    "mean_log_support": -3.769179538999871,
+    "mean_support": 0.05357881492820955,
+    "recovered": 1.0,
+    "theta": [
+     1.4430427493336575,
+     0.7715983051604536,
+     -0.5535352709979462
+    ]
+   }
+  },
+  "left out: 2NS1": {
+   "uniform": {
+    "mean_log_support": -2.70359585075283,
+    "mean_support": 0.0669642857142857,
+    "recovered": 0.13392857142857142,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -1.7794718476911613,
+    "mean_support": 0.17103614708170117,
+    "recovered": 2.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -1.7953270626088065,
+    "mean_support": 0.1806853822975935,
+    "recovered": 2.0,
+    "theta": [
+     0.7436776530164013,
+     0.21099445036021935,
+     -0.47184011665413117
+    ]
+   },
+   "learned": {
+    "mean_log_support": -1.7075850217633204,
+    "mean_support": 0.20255627908450763,
+    "recovered": 1.0,
+    "theta": [
+     2.4743682634964492,
+     1.135391866625622,
+     -0.6201746833023676
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.376976659151726,
+    "mean_support": 0.2575490314992892,
+    "recovered": 2.0,
+    "theta": [
+     1.3820419778740733,
+     0.7940554153959791,
+     -0.301811995483189
+    ]
+   }
+  },
+  "left out: 1D09": {
+   "uniform": {
+    "mean_log_support": -2.592855855492738,
+    "mean_support": 0.08716322971462842,
+    "recovered": 0.5375,
+    "theta": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "surface": {
+    "mean_log_support": -2.2958549767239935,
+    "mean_support": 0.11773874034839071,
+    "recovered": 2.0,
+    "theta": null
+   },
+   "fixed": {
+    "mean_log_support": -2.390697783206285,
+    "mean_support": 0.0995288572919296,
+    "recovered": 1.0,
+    "theta": [
+     0.7561538579532705,
+     0.04395405971944402,
+     -0.4791962402333374
+    ]
+   },
+   "learned": {
+    "mean_log_support": -2.197583685960158,
+    "mean_support": 0.12389705754944338,
+    "recovered": 2.0,
+    "theta": [
+     1.8159197881597455,
+     0.24518528094746797,
+     -0.41677802463470487
+    ]
+   },
+   "context": {
+    "mean_log_support": -1.8494934260036153,
+    "mean_support": 0.18425108582398397,
+    "recovered": 3.0,
+    "theta": [
+     1.5364622222712898,
+     0.5199207351810355,
+     -0.3479329695955894
+    ]
+   }
+  }
+ },
+ "left out, totals": {
+  "uniform": {
+   "mean_log_support": -1.7759497719849329,
+   "mean_support": 0.21485983706578782,
+   "recovered": 18.57309275909167
+  },
+  "surface": {
+   "mean_log_support": -1.5382206149107651,
+   "mean_support": 0.2711396057291932,
+   "recovered": 40.0
+  },
+  "fixed": {
+   "mean_log_support": -1.561773861172263,
+   "mean_support": 0.26619384368763305,
+   "recovered": 42.0
+  },
+  "learned": {
+   "mean_log_support": -1.5070473940537863,
+   "mean_support": 0.3010967330785268,
+   "recovered": 40.0
+  },
+  "context": {
+   "mean_log_support": -1.4966568782133447,
+   "mean_support": 0.3027489010697478,
+   "recovered": 39.0
+  }
+ },
+ "learned from all 25": {
+  "size": 2.2701243335842607,
+  "apolar fraction": 0.8168792173217452,
+  "least compact chain": -0.5339845718862974
+ },
+ "large": {
+  "1WCM, polymerase": {
+   "buried surface": [
+    1.0,
+    0.25
+   ],
+   "fixed": [
+    2.0,
+    0.5
+   ],
+   "learned": [
+    1.0,
+    0.0625
+   ]
+  },
+  "1RYP, half-proteasome": {
+   "buried surface": [
+    0.0,
+    0.42857142857142855
+   ],
+   "fixed": [
+    0.0,
+    0.5238095238095238
+   ],
+   "learned": [
+    1.0,
+    1.0
+   ]
+  },
+  "1PMA, half-proteasome": {
+   "buried surface": [
+    1.0,
+    1.0
+   ],
+   "fixed": [
+    1.0,
+    1.0
+   ],
+   "learned": [
+    1.0,
+    1.0
+   ]
+  }
+ }
+}

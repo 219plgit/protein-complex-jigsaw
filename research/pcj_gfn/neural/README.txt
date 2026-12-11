@@ -13,6 +13,16 @@ Python 3, NumPy, PyTorch (CPU is enough; all runs were made on two CPU cores).
                   --ablate wl             without the learned encoder: the four numbers and 90 fixed Weisfeiler-Lehman features of the subcomplex
                                           (18 min; results_wl/: seeds 22-24, weights tripled, and two further seeds of --ablate scalars)
                   --beta 3                multiplies the 7ARC weights
+                  --join-weight time      the weighting in which early joins count more (pcjigsaw-analyse --join-weight time), in the
+                                          exact teacher and in training; --scores FILE.json gives each interface of 7ARC a score in
+                                          place of its atom pairs; --outdir DIR
+                                          results_learned/: PCJ-WLGFN (--ablate wl --steps 1500) with the weighting with time and the
+                                          score learned in ../heldout/learned_join_weight.py (learned_7arc.json, written by
+                                          learned_scores_7arc.py STRUCTURES_DIR), seeds 22-24: mean total variation 0.042-0.048 from
+                                          the exact split probabilities (0.564 by chance), log Z from 2,000 sampled trees 30.517-30.525
+                                          (exact 30.519); and one run with the weighting with time and atom pairs (0.042)
+                  --equal                 no weights: every assembly tree counts the same; results_learned/: seeds 22 and 23,
+                                          mean total variation 0.027, log Z from sampled trees 30.114 and 30.117 (exact 30.120)
                   flow runs checkpoint every 50 steps and resume; several of the reported runs were resumed after interruptions
   aggregate.py    ranges over seeds -> results/summary_neural.json
   run_all.sh      the first set of runs (seeds 19, 20, 21) -> results/

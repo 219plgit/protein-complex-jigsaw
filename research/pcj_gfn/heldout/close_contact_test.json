@@ -1,0 +1,393 @@
+{
+ "single interfaces": [
+  {
+   "measure": "close contacts",
+   "early": 22,
+   "late": 1,
+   "p": 5.7220458984375e-06,
+   "median": -0.706151418453558,
+   "with_size": 0.9586917531517609,
+   "mean": 129.52307692307693
+  },
+  {
+   "measure": "salt bridges",
+   "early": 15,
+   "late": 7,
+   "p": 0.13380050659179688,
+   "median": -0.22473328748774735,
+   "with_size": 0.6044620933283252,
+   "mean": 4.343589743589743
+  },
+  {
+   "measure": "main-chain contacts",
+   "early": 15,
+   "late": 8,
+   "p": 0.21003961563110352,
+   "median": -0.31311214554257477,
+   "with_size": 0.5432161327913831,
+   "mean": 12.430769230769231
+  },
+  {
+   "measure": "share ALA",
+   "early": 15,
+   "late": 8,
+   "p": 0.21003961563110352,
+   "median": -0.29354838709677417,
+   "with_size": 0.3692811686242954,
+   "mean": 0.08548980857016496,
+   "p_corrected": 0.45508583386739093
+  },
+  {
+   "measure": "share ARG",
+   "early": 7,
+   "late": 14,
+   "p": 0.18924713134765625,
+   "median": 0.2059714602177749,
+   "with_size": 0.14096010553418253,
+   "mean": 0.22887005818080974,
+   "p_corrected": 0.4473114013671875
+  },
+  {
+   "measure": "share ASN",
+   "early": 14,
+   "late": 7,
+   "p": 0.18924713134765625,
+   "median": -0.07824607964359516,
+   "with_size": 0.2652646583934515,
+   "mean": 0.09993007768790038,
+   "p_corrected": 0.4473114013671875
+  },
+  {
+   "measure": "share ASP",
+   "early": 10,
+   "late": 10,
+   "p": 1.0,
+   "median": 0.0,
+   "with_size": 0.3088430257543043,
+   "mean": 0.10988180845868233,
+   "p_corrected": 1.0
+  },
+  {
+   "measure": "share CYS",
+   "early": 7,
+   "late": 8,
+   "p": 1.0,
+   "median": 0.0,
+   "with_size": 0.21792675544859938,
+   "mean": 0.021439879090017756,
+   "p_corrected": 1.0
+  },
+  {
+   "measure": "share GLN",
+   "early": 15,
+   "late": 7,
+   "p": 0.13380050659179688,
+   "median": -0.1636634176769943,
+   "with_size": 0.46400557089795735,
+   "mean": 0.08524868442676871,
+   "p_corrected": 0.4473114013671875
+  },
+  {
+   "measure": "share GLU",
+   "early": 10,
+   "late": 14,
+   "p": 0.5412561893463135,
+   "median": 0.09128709291752768,
+   "with_size": 0.20272085856802916,
+   "mean": 0.17452482341428963,
+   "p_corrected": 0.8278035837061265
+  },
+  {
+   "measure": "share GLY",
+   "early": 11,
+   "late": 12,
+   "p": 1.0,
+   "median": 0.0,
+   "with_size": 0.15520026912982385,
+   "mean": 0.0753133655671131,
+   "p_corrected": 1.0
+  },
+  {
+   "measure": "share HIS",
+   "early": 16,
+   "late": 6,
+   "p": 0.052478790283203125,
+   "median": -0.3227486121839514,
+   "with_size": 0.3365773145997698,
+   "mean": 0.055439503694817475,
+   "p_corrected": 0.4473114013671875
+  },
+  {
+   "measure": "share ILE",
+   "early": 12,
+   "late": 7,
+   "p": 0.359283447265625,
+   "median": 0.0,
+   "with_size": 0.2607784619333053,
+   "mean": 0.08158557061077365,
+   "p_corrected": 0.7017796834309896
+  },
+  {
+   "measure": "share LEU",
+   "early": 14,
+   "late": 7,
+   "p": 0.18924713134765625,
+   "median": -0.17407765595569782,
+   "with_size": 0.20491042396032,
+   "mean": 0.12188758879241987,
+   "p_corrected": 0.4473114013671875
+  },
+  {
+   "measure": "share LYS",
+   "early": 12,
+   "late": 11,
+   "p": 1.0,
+   "median": 0.0,
+   "with_size": 0.2465927600200936,
+   "mean": 0.088801228722324,
+   "p_corrected": 1.0
+  },
+  {
+   "measure": "share MET",
+   "early": 10,
+   "late": 8,
+   "p": 0.8145294189453125,
+   "median": 0.0,
+   "with_size": 0.2931015543771182,
+   "mean": 0.055275265633205985,
+   "p_corrected": 1.0
+  },
+  {
+   "measure": "share PHE",
+   "early": 15,
+   "late": 6,
+   "p": 0.0783538818359375,
+   "median": -0.19422464901683897,
+   "with_size": 0.29885528911502196,
+   "mean": 0.12606387564404578,
+   "p_corrected": 0.4473114013671875
+  },
+  {
+   "measure": "share PRO",
+   "early": 10,
+   "late": 12,
+   "p": 0.8318119049072266,
+   "median": 0.0,
+   "with_size": 0.12526969625768372,
+   "mean": 0.08935641521377743,
+   "p_corrected": 1.0
+  },
+  {
+   "measure": "share SER",
+   "early": 10,
+   "late": 11,
+   "p": 1.0,
+   "median": 0.0,
+   "with_size": 0.010827429701854227,
+   "mean": 0.11827776146354688,
+   "p_corrected": 1.0
+  },
+  {
+   "measure": "share THR",
+   "early": 11,
+   "late": 11,
+   "p": 1.0,
+   "median": 0.0,
+   "with_size": 0.31048377827477747,
+   "mean": 0.08736344603849935,
+   "p_corrected": 1.0
+  },
+  {
+   "measure": "share TRP",
+   "early": 11,
+   "late": 7,
+   "p": 0.480682373046875,
+   "median": -0.30562665039721165,
+   "with_size": 0.3889546606866126,
+   "mean": 0.038795312708261274,
+   "p_corrected": 0.7811088562011719
+  },
+  {
+   "measure": "share TYR",
+   "early": 14,
+   "late": 9,
+   "p": 0.4048728942871094,
+   "median": -0.0445435403187374,
+   "with_size": 0.21736766910245237,
+   "mean": 0.11413048229215207,
+   "p_corrected": 0.7017796834309896
+  },
+  {
+   "measure": "share VAL",
+   "early": 16,
+   "late": 7,
+   "p": 0.0931396484375,
+   "median": -0.41403933560541256,
+   "with_size": 0.23423769963832325,
+   "mean": 0.08166103883844315,
+   "p_corrected": 0.4473114013671875
+  },
+  {
+   "measure": "share main_main",
+   "early": 13,
+   "late": 6,
+   "p": 0.1670684814453125,
+   "median": -0.022473328748774734,
+   "with_size": 0.17123695668207897,
+   "mean": 0.09631646678961647,
+   "p_corrected": 0.4473114013671875
+  },
+  {
+   "measure": "share side_side",
+   "early": 14,
+   "late": 9,
+   "p": 0.4048728942871094,
+   "median": -0.2376160518026745,
+   "with_size": 0.024065664095977456,
+   "mean": 0.5081092135975841,
+   "p_corrected": 0.7017796834309896
+  },
+  {
+   "measure": "share apolar_apolar",
+   "early": 14,
+   "late": 7,
+   "p": 0.18924713134765625,
+   "median": -0.3081180112566604,
+   "with_size": 0.23175226312064814,
+   "mean": 0.18935149967760004,
+   "p_corrected": 0.4473114013671875
+  },
+  {
+   "measure": "share polar_polar",
+   "early": 7,
+   "late": 14,
+   "p": 0.18924713134765625,
+   "median": 0.06162360225133207,
+   "with_size": 0.03323218899599056,
+   "mean": 0.3848238829919896,
+   "p_corrected": 0.4473114013671875
+  },
+  {
+   "measure": "share aromatic_aromatic",
+   "early": 15,
+   "late": 4,
+   "p": 0.0192108154296875,
+   "median": -0.07693445860205066,
+   "with_size": 0.4542112582838925,
+   "mean": 0.027449396569326556,
+   "p_corrected": 0.4473114013671875
+  },
+  {
+   "measure": "share salt_bridges",
+   "early": 11,
+   "late": 10,
+   "p": 1.0,
+   "median": 0.0,
+   "with_size": 0.3339153302702326,
+   "mean": 0.030702827251012747,
+   "p_corrected": 1.0
+  }
+ ],
+ "pass_the_correction": [],
+ "used_as_descriptors": [
+  "share aromatic_aromatic",
+  "share HIS",
+  "share PHE"
+ ],
+ "weighted, left out": {
+  "size and the five earlier descriptors": {
+   "recovered": {
+    "pairwise size rule": 48.333333333333336,
+    "subcomplex size rule": 48.5,
+    "PCJ with time": 45.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "apolar fraction": 0.08128970193249391,
+    "hot-spot fraction": -0.2135183103293083,
+    "uncharged fraction": 0.14712247158412492,
+    "hydrogen-bond density": -0.13241022442571243,
+    "least compact chain": -0.4526019054848143
+   }
+  },
+  "size and the chosen shares": {
+   "recovered": {
+    "pairwise size rule": 38.5,
+    "subcomplex size rule": 41.0,
+    "PCJ with time": 36.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "share aromatic_aromatic": -0.0,
+    "share HIS": 0.41403933560541256,
+    "share PHE": -0.0
+   }
+  },
+  "size, the five earlier and the chosen shares": {
+   "recovered": {
+    "pairwise size rule": 41.5,
+    "subcomplex size rule": 42.0,
+    "PCJ with time": 39.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "apolar fraction": 0.08128970193249391,
+    "hot-spot fraction": -0.2135183103293083,
+    "uncharged fraction": 0.14712247158412492,
+    "hydrogen-bond density": -0.13241022442571243,
+    "least compact chain": -0.4526019054848143,
+    "share aromatic_aromatic": -0.0,
+    "share HIS": 0.41403933560541256,
+    "share PHE": -0.0
+   }
+  },
+  "size, the five earlier and share aromatic_aromatic": {
+   "recovered": {
+    "pairwise size rule": 48.333333333333336,
+    "subcomplex size rule": 48.5,
+    "PCJ with time": 45.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "apolar fraction": 0.08128970193249391,
+    "hot-spot fraction": -0.2135183103293083,
+    "uncharged fraction": 0.14712247158412492,
+    "hydrogen-bond density": -0.13241022442571243,
+    "least compact chain": -0.4526019054848143,
+    "share aromatic_aromatic": -0.0
+   }
+  },
+  "size, the five earlier and share HIS": {
+   "recovered": {
+    "pairwise size rule": 42.5,
+    "subcomplex size rule": 42.0,
+    "PCJ with time": 41.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "apolar fraction": 0.08128970193249391,
+    "hot-spot fraction": -0.2135183103293083,
+    "uncharged fraction": 0.14712247158412492,
+    "hydrogen-bond density": -0.13241022442571243,
+    "least compact chain": -0.4526019054848143,
+    "share HIS": 0.41403933560541256
+   }
+  },
+  "size, the five earlier and share PHE": {
+   "recovered": {
+    "pairwise size rule": 48.833333333333336,
+    "subcomplex size rule": 48.5,
+    "PCJ with time": 44.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "apolar fraction": 0.08128970193249391,
+    "hot-spot fraction": -0.2135183103293083,
+    "uncharged fraction": 0.14712247158412492,
+    "hydrogen-bond density": -0.13241022442571243,
+    "least compact chain": -0.4526019054848143,
+    "share PHE": -0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,419 @@
+{
+ "1BXR": {
+  "file": "1BXR.cif",
+  "chains": [
+   "A",
+   "B",
+   "E",
+   "G",
+   "C",
+   "D",
+   "F",
+   "H"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 1383,
+    "buried_surface": 4713.5
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 263,
+    "buried_surface": 1013.2
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 289,
+    "buried_surface": 1127.3
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 1380,
+    "buried_surface": 4691.6
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 310,
+    "buried_surface": 1095.0
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 278,
+    "buried_surface": 974.4
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 1333,
+    "buried_surface": 4699.2
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 1363,
+    "buried_surface": 4665.5
+   }
+  ]
+ },
+ "1KRA": {
+  "file": "1KRA-assembly1.cif",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "A-2",
+   "C-2",
+   "A-3",
+   "C-3",
+   "B-2",
+   "B-3"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 62,
+    "buried_surface": 283.1
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 461,
+    "buried_surface": 1802.7
+   },
+   {
+    "a": "A",
+    "b": "A-2",
+    "atom_pairs": 289,
+    "buried_surface": 1282.9
+   },
+   {
+    "a": "A",
+    "b": "C-2",
+    "atom_pairs": 865,
+    "buried_surface": 2965.9
+   },
+   {
+    "a": "A",
+    "b": "A-3",
+    "atom_pairs": 289,
+    "buried_surface": 1324.5
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 1172,
+    "buried_surface": 3376.8
+   },
+   {
+    "a": "B",
+    "b": "C-2",
+    "atom_pairs": 560,
+    "buried_surface": 1660.9
+   },
+   {
+    "a": "C",
+    "b": "C-2",
+    "atom_pairs": 1408,
+    "buried_surface": 4577.2
+   },
+   {
+    "a": "C",
+    "b": "C-3",
+    "atom_pairs": 1408,
+    "buried_surface": 4575.4
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "atom_pairs": 62,
+    "buried_surface": 293.3
+   },
+   {
+    "a": "A-2",
+    "b": "C-2",
+    "atom_pairs": 461,
+    "buried_surface": 1778.3
+   },
+   {
+    "a": "A-2",
+    "b": "A-3",
+    "atom_pairs": 289,
+    "buried_surface": 1297.3
+   },
+   {
+    "a": "A-2",
+    "b": "C-3",
+    "atom_pairs": 865,
+    "buried_surface": 2952.9
+   },
+   {
+    "a": "B-2",
+    "b": "C-2",
+    "atom_pairs": 1172,
+    "buried_surface": 3367.0
+   },
+   {
+    "a": "B-2",
+    "b": "C-3",
+    "atom_pairs": 560,
+    "buried_surface": 1668.6
+   },
+   {
+    "a": "C-2",
+    "b": "C-3",
+    "atom_pairs": 1408,
+    "buried_surface": 4595.6
+   },
+   {
+    "a": "A-3",
+    "b": "C",
+    "atom_pairs": 865,
+    "buried_surface": 2980.4
+   },
+   {
+    "a": "A-3",
+    "b": "B-3",
+    "atom_pairs": 62,
+    "buried_surface": 290.6
+   },
+   {
+    "a": "A-3",
+    "b": "C-3",
+    "atom_pairs": 461,
+    "buried_surface": 1821.2
+   },
+   {
+    "a": "B-3",
+    "b": "C",
+    "atom_pairs": 560,
+    "buried_surface": 1702.9
+   },
+   {
+    "a": "B-3",
+    "b": "C-3",
+    "atom_pairs": 1172,
+    "buried_surface": 3387.4
+   }
+  ]
+ },
+ "2NS1": {
+  "file": "2NS1-assembly1.cif",
+  "chains": [
+   "A",
+   "B",
+   "A-2",
+   "B-2",
+   "A-3",
+   "B-3"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 243,
+    "buried_surface": 996.3
+   },
+   {
+    "a": "A",
+    "b": "A-2",
+    "atom_pairs": 1005,
+    "buried_surface": 3978.8
+   },
+   {
+    "a": "A",
+    "b": "B-2",
+    "atom_pairs": 214,
+    "buried_surface": 830.0
+   },
+   {
+    "a": "A",
+    "b": "A-3",
+    "atom_pairs": 1005,
+    "buried_surface": 3957.0
+   },
+   {
+    "a": "B",
+    "b": "B-2",
+    "atom_pairs": 610,
+    "buried_surface": 2222.9
+   },
+   {
+    "a": "B",
+    "b": "B-3",
+    "atom_pairs": 610,
+    "buried_surface": 2222.8
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "atom_pairs": 243,
+    "buried_surface": 984.3
+   },
+   {
+    "a": "A-2",
+    "b": "A-3",
+    "atom_pairs": 1005,
+    "buried_surface": 3874.0
+   },
+   {
+    "a": "A-2",
+    "b": "B-3",
+    "atom_pairs": 214,
+    "buried_surface": 827.9
+   },
+   {
+    "a": "B-2",
+    "b": "B-3",
+    "atom_pairs": 610,
+    "buried_surface": 2244.2
+   },
+   {
+    "a": "A-3",
+    "b": "B",
+    "atom_pairs": 214,
+    "buried_surface": 823.8
+   },
+   {
+    "a": "A-3",
+    "b": "B-3",
+    "atom_pairs": 243,
+    "buried_surface": 1017.1
+   }
+  ]
+ },
+ "1D09": {
+  "file": "1D09-assembly1.cif",
+  "chains": [
+   "A",
+   "B",
+   "A-2",
+   "C-2",
+   "A-3",
+   "D",
+   "C",
+   "C-3",
+   "B-2",
+   "D-2",
+   "B-3",
+   "D-3"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 499,
+    "buried_surface": 1640.9
+   },
+   {
+    "a": "A",
+    "b": "A-2",
+    "atom_pairs": 531,
+    "buried_surface": 2110.2
+   },
+   {
+    "a": "A",
+    "b": "C-2",
+    "atom_pairs": 65,
+    "buried_surface": 285.4
+   },
+   {
+    "a": "A",
+    "b": "A-3",
+    "atom_pairs": 531,
+    "buried_surface": 2105.4
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 628,
+    "buried_surface": 1943.7
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 404,
+    "buried_surface": 1445.0
+   },
+   {
+    "a": "C",
+    "b": "C-2",
+    "atom_pairs": 515,
+    "buried_surface": 2191.5
+   },
+   {
+    "a": "C",
+    "b": "C-3",
+    "atom_pairs": 515,
+    "buried_surface": 2179.9
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "atom_pairs": 499,
+    "buried_surface": 1579.6
+   },
+   {
+    "a": "A-2",
+    "b": "A-3",
+    "atom_pairs": 531,
+    "buried_surface": 2122.7
+   },
+   {
+    "a": "A-2",
+    "b": "C-3",
+    "atom_pairs": 65,
+    "buried_surface": 271.3
+   },
+   {
+    "a": "B-2",
+    "b": "D-2",
+    "atom_pairs": 628,
+    "buried_surface": 1935.6
+   },
+   {
+    "a": "C-2",
+    "b": "D-2",
+    "atom_pairs": 404,
+    "buried_surface": 1450.0
+   },
+   {
+    "a": "C-2",
+    "b": "C-3",
+    "atom_pairs": 515,
+    "buried_surface": 2162.8
+   },
+   {
+    "a": "A-3",
+    "b": "C",
+    "atom_pairs": 65,
+    "buried_surface": 275.2
+   },
+   {
+    "a": "A-3",
+    "b": "B-3",
+    "atom_pairs": 499,
+    "buried_surface": 1605.1
+   },
+   {
+    "a": "B-3",
+    "b": "D-3",
+    "atom_pairs": 628,
+    "buried_surface": 1931.4
+   },
+   {
+    "a": "C-3",
+    "b": "D-3",
+    "atom_pairs": 404,
+    "buried_surface": 1454.6
+   }
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "25 complexes": {
+  "free_directions": {
+   "per_complex": {
+    "1A0R": 0.0,
+    "1IKN": -0.8660254037844387,
+    "1VCB": 0.8660254037844387,
+    "2AZE": 1.0,
+    "1KF6": 0.816496580927726,
+    "4IGC": -0.30983866769659335,
+    "3UKU": 0.09890707100936806,
+    "4GWP": -0.5400617248673217,
+    "1ES7": 0.9428090415820635,
+    "1GPQ": 0.9428090415820635,
+    "1HEZ": -0.3952847075210474,
+    "1W88": 1.0,
+    "1DU3": 0.9332565252573828,
+    "1RLB": 0.8401680504168059,
+    "1D09": -0.935143800239036
+   },
+   "as_predicted": 9,
+   "opposite": 5,
+   "sign_test_two_sided_p": 0.4239501953125,
+   "median": 0.816496580927726
+  },
+  "buried_fraction": {
+   "per_complex": {
+    "1A0R": -0.8660254037844387,
+    "1IKN": 0.0,
+    "1VCB": -0.8660254037844387,
+    "2AZE": -0.8660254037844387,
+    "2E9X": -0.31622776601683794,
+    "1KF6": -0.6324555320336759,
+    "1S5B": -0.6546536707079772,
+    "4IGC": -0.8451542547285166,
+    "3UKU": -0.5776938278449569,
+    "4GWP": -0.37796447300922725,
+    "1ES7": -0.8944271909999159,
+    "1GPQ": -0.8944271909999159,
+    "1HEZ": 0.7071067811865475,
+    "1W88": -0.7071067811865475,
+    "1DU3": -0.8783100656536799,
+    "1RLB": -0.8280786712108251,
+    "1KRA": -0.4743416490252569,
+    "1D09": 0.8690481892534816
+   },
+   "as_predicted": 15,
+   "opposite": 2,
+   "sign_test_two_sided_p": 0.002349853515625,
+   "median": -0.6808802259472624
+  },
+  "buried surface (A^2)": {
+   "as_predicted": 15,
+   "opposite": 3,
+   "sign_test_two_sided_p": 0.007537841796875,
+   "median": -0.7675927261986863
+  },
+  "fraction beyond surface": {
+   "as_predicted": 12,
+   "opposite": 4,
+   "sign_test_two_sided_p": 0.076812744140625,
+   "median": -0.5977761968671139
+  }
+ },
+ "locked chains": {
+  "chains": 80,
+  "arriving_with_the_last_step": 3
+ },
+ "proteasome": {
+  "1PMA": {
+   "half_alpha": 0.0,
+   "half_beta": 0.015,
+   "complete_alpha": 0.0,
+   "complete_beta": 0.0,
+   "buried_alpha": 0.27876974488319234,
+   "buried_beta": 0.32043619222872927,
+   "buried_half_alpha": 0.27876974488319234,
+   "buried_half_beta": 0.21692450196438967
+  },
+  "1J2Q": {
+   "half_alpha": 0.0,
+   "half_beta": 0.015,
+   "complete_alpha": 0.0,
+   "complete_beta": 0.0,
+   "buried_alpha": 0.27277356167232136,
+   "buried_beta": 0.3096047990039185,
+   "buried_half_alpha": 0.27277356167232136,
+   "buried_half_beta": 0.2004539108740368
+  },
+  "3H4P": {
+   "half_alpha": 0.0,
+   "half_beta": 0.015,
+   "complete_alpha": 0.0,
+   "complete_beta": 0.0,
+   "buried_alpha": 0.2647673805586276,
+   "buried_beta": 0.3308974448318345,
+   "buried_half_alpha": 0.2647673805586276,
+   "buried_half_beta": 0.2239813417311537
+  },
+  "2FHG": {
+   "half_alpha": 0.005,
+   "half_beta": 0.005,
+   "complete_alpha": 0.005,
+   "complete_beta": 0.0,
+   "buried_alpha": 0.2184405088182968,
+   "buried_beta": 0.27175824649933894,
+   "buried_half_alpha": 0.2184405088182968,
+   "buried_half_beta": 0.1671544957086477
+  },
+  "1RYP": {
+   "half_alpha": 0.0,
+   "half_beta": 0.0,
+   "complete_alpha": 0.0,
+   "complete_beta": 0.0,
+   "buried_alpha": 0.29194614226333465,
+   "buried_beta": 0.3697006287620191,
+   "buried_half_alpha": 0.2872621461407379,
+   "buried_half_beta": 0.2021264455443672
+  },
+  "6QM7": {
+   "half_alpha": 0.0,
+   "half_beta": 0.0,
+   "complete_alpha": 0.0,
+   "complete_beta": 0.0,
+   "buried_alpha": 0.3046312998176473,
+   "buried_beta": 0.41268519136601606,
+   "buried_half_alpha": 0.3046312998176473,
+   "buried_half_beta": 0.2165835812336374
+  },
+  "5FMG": {
+   "half_alpha": 0.0,
+   "half_beta": 0.035,
+   "complete_alpha": 0.0,
+   "complete_beta": 0.0,
+   "buried_alpha": 0.20057866263503304,
+   "buried_beta": 0.22988562410095953,
+   "buried_half_alpha": 0.20057866263503304,
+   "buried_half_beta": 0.12980457741489076
+  },
+  "3UNE": {
+   "half_alpha": 0.0,
+   "half_beta": 0.0075,
+   "complete_alpha": 0.0,
+   "complete_beta": 0.0,
+   "buried_alpha": 0.28670643426069137,
+   "buried_beta": 0.3617372874666979,
+   "buried_half_alpha": 0.28670643426069137,
+   "buried_half_beta": 0.2082142121850593
+  },
+  "1IRU": {
+   "half_alpha": 0.0,
+   "half_beta": 0.005,
+   "complete_alpha": 0.0,
+   "complete_beta": 0.0,
+   "buried_alpha": 0.28584140943695313,
+   "buried_beta": 0.3625324721010792,
+   "buried_half_alpha": 0.28584140943695313,
+   "buried_half_beta": 0.2071257496995968
+  },
+  "4R3O": {
+   "half_alpha": 0.0,
+   "half_beta": 0.01,
+   "complete_alpha": 0.0,
+   "complete_beta": 0.0,
+   "buried_alpha": 0.2853950354063815,
+   "buried_beta": 0.35634526487001833,
+   "buried_half_alpha": 0.2853950354063815,
+   "buried_half_beta": 0.20469293613339357
+  }
+ },
+ "proteasome summary": {
+  "species": 10,
+  "alpha_more_enclosed_in_half": 10,
+  "beta_more_enclosed_in_complete": 10
+ }
+}

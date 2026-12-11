@@ -64,6 +64,8 @@ Intermediate Tif34 + Tif35
 | `--unavailable A` | subunit removed: what can still form, and which subunits can no longer be incorporated |
 | `--remove-each-interface` | recompute with each interface removed in turn |
 | `--score-column COL` | interface score (for example `atom_pairs` or `n_interface_res`) for the join weighting of the manuscript |
+| `--join-weight time` (with `--score-column`) | early joins count more: the scores of the interfaces that a join closes are summed and divided by the time of the join (a subcomplex of k subunits is complete after k - 1 joins). Without it the join weighting of the manuscript is used |
+| `--size-rule pairwise` or `subcomplex` (with `--score-column`) | the single assembly order that the size of the interfaces predicts (Levy et al. 2008; Marsh et al. 2013; Peterson et al. 2018), step by step, and beside each of its subcomplexes the share of all assembly trees that contain it. `pairwise` takes the interfaces in descending order of size; `subcomplex` joins at each step the two subcomplexes with the largest total interface between them. Sizes within `--size-tolerance` (default 0.02) count as equal |
 | `--proteins FILE --abundance-column COL` | abundances for nucleated assembly (the next subunit is drawn in proportion to its abundance) |
 | `--columns A B`, `--json` | other column names; machine-readable output |
 
@@ -72,7 +74,29 @@ From a structure of the complex (mmCIF or PDB format) to an analysis:
 ```bash
 pcjigsaw-contacts 7ARC.cif --out interactions.csv       # 16 chains, 46 interfaces
 pcjigsaw-analyse interactions.csv --score-column atom_pairs
+
+pcjigsaw-contacts 7ARC.cif --out interactions.csv --buried-surface      # adds the surface each pair of chains buries
+pcjigsaw-analyse interactions.csv --score-column buried_surface --size-rule subcomplex --join-weight time
+
+pcjigsaw-contacts 7ARC.cif --out interactions.csv --descriptors         # buried surface, five descriptors, assembly_score, atom_pairs_12
+pcjigsaw-analyse interactions.csv --score-column assembly_score --join-weight time --size-rule pairwise
 ```
+
+`--descriptors` describes every interface by its buried surface, the shares of apolar, hot-spot (Trp, Tyr, Arg) and uncharged
+residues among the residues in contact, the density of hydrogen bonds and the compactness of the less compact of its two chains,
+and writes `assembly_score`: these descriptors combined, each weighted by how consistently it goes with early binding in 25
+complexes of known assembly order (`research/pcj_gfn/heldout/importance_weighted_test.py`). With it, the most probable tree of
+PCJ recovered 45 of 66 reported subcomplexes of those complexes against 40 with buried surface alone, each complex being scored
+with weights from the others. On five further complexes read afterwards it was not better than buried surface (three tetramers that
+every method solves, and one 24-chain urease), so treat it as a score to try beside buried surface, not as a replacement. The descriptors are tendencies that vary
+between complexes: taken together they are associated with the order of assembly (p = 0.0006 by permutation,
+`joint_descriptors_test.py`), but in the 20S proteasome of ten species the less compact alpha subunits assemble first, against the
+negative weight that the score gives to the least compact chain (`proteasome_descriptors_test.py`).
+
+`atom_pairs_12` is the number of pairs of heavy atoms of the two chains within 12 A: the same size as buried surface (rank
+correlation 0.99) measured more smoothly, since it also counts the atoms behind those in contact. As the score, the most
+probable tree of PCJ with `--join-weight time` recovered 38 of 52 reported subcomplexes of 21 complexes against 33 with buried
+surface; other complexes were unchanged (`research/pcj_gfn/heldout/distance_test.py`).
 
 `pcjigsaw-contacts` lists the pairs of chains in contact (heavy atoms within 5 Å; at least three residues in contact
 on each chain, the rule of the manuscript). Give it the biological assembly when that differs from the asymmetric
@@ -112,7 +136,7 @@ when a documented rule for it is accepted (`pcjigsaw.misassembly`).
 
 ```bash
 python reproduce_all.py     # counts and supports for eIF3, VAMP2/SNARE and the proteasome
-python verify_paper.py      # 142 numerical checks
+python verify_paper.py      # 167 numerical checks
 python -m pytest -q
 ```
 
@@ -128,7 +152,10 @@ python -m pytest -q
 
 They use interfaces only and are research code for the networks analysed, not a general command.
 `research/pcj_gfn/heldout/` holds the tests on deposited structures: ten complexes with intermediates reported from
-experiment, and the Weisfeiler-Lehman distance for one complex in several species. `research/hgtflow/` is the earlier
+experiment, and the Weisfeiler-Lehman distance for one complex in several species. It also holds the comparison with existing
+methods of predicting the assembly order (the size rule and Path-LZerD) on 21 complexes of three to seven chains and on four
+further complexes, and on RNA polymerase II and the 20S proteasome; the complete complex I under the size rule is in
+`research/pcj_gfn/joinflow/`. `research/hgtflow/` is the earlier
 prototype.
 
 ## The browser view

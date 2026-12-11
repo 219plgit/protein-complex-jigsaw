@@ -1,0 +1,126 @@
+{
+ "atom pairs": {
+  "pairwise size rule": {
+   "trees": 2,
+   "module_is_a_subcomplex": {
+    "N_core": false,
+    "Q_module": false,
+    "Q_core": false,
+    "V1_V2_S1": false,
+    "peripheral_arm": false,
+    "membrane_arm": false,
+    "N_core_plus_Q": false
+   },
+   "largest_subcomplex_within_the_module_as_share": {
+    "N_core": 0.5,
+    "Q_module": 0.4,
+    "Q_core": 0.5,
+    "V1_V2_S1": 0.6666666666666666,
+    "peripheral_arm": 0.75,
+    "membrane_arm": 0.6,
+    "N_core_plus_Q": 0.2222222222222222
+   },
+   "order_of_three": {
+    "QP_then_N": 0.0,
+    "NQ_then_P": 1.0,
+    "NP_then_Q": 0.0
+   },
+   "last_join_sizes": [
+    1,
+    50
+   ]
+  },
+  "subcomplex size rule": {
+   "trees": 1,
+   "module_is_a_subcomplex": {
+    "N_core": false,
+    "Q_module": false,
+    "Q_core": false,
+    "V1_V2_S1": false,
+    "peripheral_arm": false,
+    "membrane_arm": false,
+    "N_core_plus_Q": false
+   },
+   "largest_subcomplex_within_the_module_as_share": {
+    "N_core": 0.5,
+    "Q_module": 0.6,
+    "Q_core": 0.5,
+    "V1_V2_S1": 0.6666666666666666,
+    "peripheral_arm": 0.6875,
+    "membrane_arm": 0.6285714285714286,
+    "N_core_plus_Q": 0.3333333333333333
+   },
+   "order_of_three": {
+    "QP_then_N": 0.25,
+    "NQ_then_P": 0.75,
+    "NP_then_Q": 0.0
+   },
+   "last_join_sizes": [
+    1,
+    50
+   ]
+  }
+ },
+ "buried surface": {
+  "pairwise size rule": {
+   "trees": 1,
+   "module_is_a_subcomplex": {
+    "N_core": false,
+    "Q_module": false,
+    "Q_core": false,
+    "V1_V2_S1": false,
+    "peripheral_arm": false,
+    "membrane_arm": false,
+    "N_core_plus_Q": false
+   },
+   "largest_subcomplex_within_the_module_as_share": {
+    "N_core": 0.5,
+    "Q_module": 0.4,
+    "Q_core": 0.5,
+    "V1_V2_S1": 0.6666666666666666,
+    "peripheral_arm": 0.75,
+    "membrane_arm": 0.5714285714285714,
+    "N_core_plus_Q": 0.2222222222222222
+   },
+   "order_of_three": {
+    "QP_then_N": 0.0,
+    "NQ_then_P": 1.0,
+    "NP_then_Q": 0.0
+   },
+   "last_join_sizes": [
+    1,
+    50
+   ]
+  },
+  "subcomplex size rule": {
+   "trees": 1,
+   "module_is_a_subcomplex": {
+    "N_core": false,
+    "Q_module": false,
+    "Q_core": false,
+    "V1_V2_S1": false,
+    "peripheral_arm": false,
+    "membrane_arm": false,
+    "N_core_plus_Q": false
+   },
+   "largest_subcomplex_within_the_module_as_share": {
+    "N_core": 0.5,
+    "Q_module": 0.4,
+    "Q_core": 0.5,
+    "V1_V2_S1": 0.6666666666666666,
+    "peripheral_arm": 0.5,
+    "membrane_arm": 0.5428571428571428,
+    "N_core_plus_Q": 0.2222222222222222
+   },
+   "order_of_three": {
+    "QP_then_N": 0.25,
+    "NQ_then_P": 0.75,
+    "NP_then_Q": 0.0
+   },
+   "last_join_sizes": [
+    1,
+    50
+   ]
+  }
+ }
+}

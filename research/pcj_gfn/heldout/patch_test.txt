@@ -1,0 +1,29 @@
+(1) hydrogen bonds: median 4 patches; the largest holds 50% of the bonds; 9 of the 165 interfaces with three or more bonds have them in one patch
+    contacts: median 1 patch(es), the largest holding 100%; 39 residues in contact, the top residue makes 9% of the contacts, the top three 24%; effective number of residues 28
+
+(2) early against late (25 complexes)
+measure                                        | early/late  up/down  Wilcoxon |  Spearman  neg/pos | beyond size  Spearman  neg/pos  sign p  as predicted
+patches of hydrogen bonds                      |       1.30   17/3       0.002 |     -0.38   16/3   |                  0.29    5/14    0.064      5/14 
+share of the bonds in the largest patch        |       0.90    7/16      0.035 |      0.09    7/14  |                 -0.29   12/6     0.238      6/12 
+patches of contacts                            |       1.00    5/7       0.386 |      0.19    6/11  |                  0.38    4/16    0.012      4/16 
+share of the contacts in the largest patch     |       1.00    9/7       0.501 |     -0.14   13/6   |                  0.25    5/16    0.027     16/5  
+share of the contacts made by the top residue  |       0.59    2/21      0.000 |      0.76    0/21  |                 -0.17   14/8     0.286      8/14 
+share made by the top three residues           |       0.63    2/21      0.000 |      0.76    1/22  |                 -0.18   14/8     0.286      8/14 
+effective number of residues                   |       1.94   20/3       0.000 |     -0.76   21/2   |                  0.00   10/9     1.000     10/9  
+
+(3) 20S proteasome of ten species, beyond size: species as predicted / opposite, median correlation with the closing step
+patches of hydrogen bonds                        9 / 1    -0.29
+share of the bonds in the largest patch          7 / 3     0.09
+patches of contacts                              6 / 4    -0.20
+share of the contacts in the largest patch       6 / 4     0.14
+share of the contacts made by the top residue    0 / 10   -0.48
+share made by the top three residues             0 / 10   -0.58
+effective number of residues                     8 / 2    -0.17
+
+(4) as the size of an interface: reported subcomplexes recovered of 66 (21 complexes + 4 complexes)
+                                          pairwise size rule      subcomplex size rule             PCJ with time
+buried surface                            42.0 (35.0 + 7.0)        45.3 (36.7 + 8.6)        40.0 (33.0 + 7.0)
+effective number of residues              43.5 (36.5 + 7.0)        42.1 (33.5 + 8.6)        41.0 (34.0 + 7.0)
+one over the share of the top residue        41.0 (35.0 + 6.0)        38.8 (33.5 + 5.2)        36.0 (30.0 + 6.0)
+patches of hydrogen bonds                 36.2 (26.5 + 9.7)        35.9 (27.0 + 8.9)        32.0 (26.0 + 6.0)
+residues in contact                       41.3 (34.3 + 7.0)        41.2 (33.2 + 8.0)        40.0 (33.0 + 7.0)

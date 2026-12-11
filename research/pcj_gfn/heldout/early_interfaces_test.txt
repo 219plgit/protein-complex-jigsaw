@@ -1,0 +1,17 @@
+25 complexes, 195 interfaces.  Correlation with the closing step, per complex: negative = goes with closing early
+property                            negative  positive  sign test p   median    with size
+buried surface                            22         2       0.0000    -0.76         1.00
+roughness                                 20         4       0.0015    -0.64         0.80
+apolar fraction                           16         5       0.0266    -0.22         0.10
+hot-spot fraction                          6        17       0.0347     0.29        -0.07
+uncharged fraction                        16         7       0.0931    -0.27         0.13
+hydrogen bonds                            20         2       0.0001    -0.50         0.83
+hydrogen-bond density                      9        12       0.6636     0.00         0.28
+least compact chain                       11        13       0.8388     0.01         0.04
+roughness, beyond size                    11        12       1.0000     0.00        -0.06
+apolar fraction, beyond size              14         6       0.1153    -0.08         0.02
+hot-spot fraction, beyond size             8        14       0.2863     0.21         0.02
+uncharged fraction, beyond size           16         7       0.0931    -0.15         0.05
+hydrogen bonds, beyond size                9        14       0.4049     0.22        -0.04
+hydrogen-bond density, beyond size         7        14       0.1892     0.13        -0.01
+least compact chain, beyond size           5        17       0.0169     0.45        -0.05

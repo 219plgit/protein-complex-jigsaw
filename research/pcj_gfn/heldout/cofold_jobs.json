@@ -1,0 +1,59 @@
+{
+ "jobs": 82,
+ "per_complex": {
+  "1S5B": {
+   "chains": 6,
+   "pairs": 2,
+   "triples": 2,
+   "reported_further": 1
+  },
+  "3VYT": {
+   "chains": 6,
+   "pairs": 4,
+   "triples": 3,
+   "reported_further": 1
+  },
+  "4HI0": {
+   "chains": 6,
+   "pairs": 4,
+   "triples": 3,
+   "reported_further": 1
+  },
+  "4IGC": {
+   "chains": 6,
+   "pairs": 10,
+   "triples": 3,
+   "reported_further": 1
+  },
+  "3UKU": {
+   "chains": 7,
+   "pairs": 11,
+   "triples": 3,
+   "reported_further": 0
+  },
+  "4GWP": {
+   "chains": 7,
+   "pairs": 12,
+   "triples": 3,
+   "reported_further": 0
+  },
+  "1DU3": {
+   "chains": 6,
+   "pairs": 2,
+   "triples": 3,
+   "reported_further": 1
+  },
+  "1RLB": {
+   "chains": 6,
+   "pairs": 2,
+   "triples": 3,
+   "reported_further": 1
+  },
+  "2NS1": {
+   "chains": 6,
+   "pairs": 3,
+   "triples": 3,
+   "reported_further": 0
+  }
+ }
+}

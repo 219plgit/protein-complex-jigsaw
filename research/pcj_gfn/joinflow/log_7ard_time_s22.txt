@@ -1,0 +1,24 @@
+7ARD_s22_time baseline uniform {'samples': 5000, 'logZ_importance': 127.573, 'ess': 0.001, 'mean_log_ratio': 110.273}
+7ARD_s22_time baseline weight {'samples': 5000, 'logZ_importance': 127.704, 'ess': 0.001, 'mean_log_ratio': 112.153}
+7ARD_s22_time network started from 7ARD_s22_equal.pt
+/tmp/claude-0/-home-claude/ca1f4ce1-7f4b-5853-a573-535b93d31426/scratchpad/sw/protein-complex-jigsaw/research/pcj_gfn/joinflow/joinflow.py:134: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  if steps % 50 == 0: hist.append((steps, float(loss), float(net.logZ)))
+7ARD_s22_time step 209 loss 48.278 logZ 137.266
+7ARD_s22_time step 426 loss 4.759 logZ 144.905
+7ARD_s22_time step 635 loss 2.297 logZ 145.758
+7ARD_s22_time step 839 loss 3.291 logZ 145.778
+7ARD_s22_time step 1050 loss 2.758 logZ 145.86
+7ARD_s22_time step 1265 loss 3.087 logZ 145.92
+7ARD_s22_time step 1489 loss 1.359 logZ 145.992
+7ARD_s22_time step 1689 loss 2.014 logZ 145.913
+7ARD_s22_time step 1881 loss 3.906 logZ 146.023
+7ARD_s22_time step 2072 loss 2.101 logZ 145.994
+7ARD_s22_time step 2276 loss 1.345 logZ 146.103
+7ARD_s22_time step 2500 loss 2.452 logZ 146.127
+7ARD_s22_time step 2730 loss 2.318 logZ 145.964
+7ARD_s22_time step 2954 loss 1.31 logZ 146.234
+7ARD_s22_time step 3167 loss 2.02 logZ 146.17
+7ARD_s22_time step 3389 loss 1.48 logZ 146.102
+7ARD_s22_time step 3598 loss 3.749 logZ 146.079
+7ARD_s22_time DONE steps 3804 learned logZ 146.274 {'samples': 4000, 'logZ_importance': 146.82, 'ess': 0.268, 'mean_log_ratio': 146.273}

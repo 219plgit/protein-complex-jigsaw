@@ -1,0 +1,65 @@
+all eleven species   pairs  55  Spearman +0.45  permutation p 0.0022
+six eukaryotes       pairs  15  Spearman +0.89  permutation p 0.0068
+five prokaryotes     pairs  10  Spearman +0.76  permutation p 0.0506
+within eukaryotes          pairs  15  distance min 0.002 median 0.016 max 0.027   divergence 0.00 to 0.57
+within prokaryotes         pairs  10  distance min 0.003 median 0.017 max 0.022   divergence 0.31 to 0.72
+prokaryote and eukaryote   pairs  30  distance min 0.010 median 0.019 max 0.028   divergence 0.62 to 0.76
+
+largest distance between two proteasomes 0.028; smallest distance from a proteasome to one of the 23 other complexes 0.344
+
+pairs, by sequence divergence:
+  Bos taurus                       Homo sapiens                     divergence 0.002  distance 0.0025
+  Mus musculus                     Homo sapiens                     divergence 0.017  distance 0.0059
+  Mus musculus                     Bos taurus                       divergence 0.018  distance 0.0059
+  Rhodococcus erythropolis         Mycobacterium tuberculosis       divergence 0.308  distance 0.0055
+  Archaeoglobus fulgidus           Methanocaldococcus jannaschii    divergence 0.437  distance 0.0029
+  Saccharomyces cerevisiae         Homo sapiens                     divergence 0.456  distance 0.0106
+  Saccharomyces cerevisiae         Bos taurus                       divergence 0.456  distance 0.0105
+  Saccharomyces cerevisiae         Mus musculus                     divergence 0.456  distance 0.0102
+  Thermoplasma acidophilum         Archaeoglobus fulgidus           divergence 0.476  distance 0.0027
+  Leishmania tarentolae            Homo sapiens                     divergence 0.498  distance 0.0163
+  Leishmania tarentolae            Mus musculus                     divergence 0.499  distance 0.0165
+  Leishmania tarentolae            Bos taurus                       divergence 0.499  distance 0.0162
+  Thermoplasma acidophilum         Methanocaldococcus jannaschii    divergence 0.512  distance 0.0043
+  Plasmodium falciparum            Homo sapiens                     divergence 0.528  distance 0.0195
+  Plasmodium falciparum            Bos taurus                       divergence 0.529  distance 0.0196
+  Plasmodium falciparum            Mus musculus                     divergence 0.529  distance 0.0227
+  Saccharomyces cerevisiae         Leishmania tarentolae            divergence 0.543  distance 0.0160
+  Saccharomyces cerevisiae         Plasmodium falciparum            divergence 0.560  distance 0.0200
+  Leishmania tarentolae            Plasmodium falciparum            divergence 0.570  distance 0.0268
+  Methanocaldococcus jannaschii    Plasmodium falciparum            divergence 0.623  distance 0.0103
+  Archaeoglobus fulgidus           Plasmodium falciparum            divergence 0.631  distance 0.0105
+  Archaeoglobus fulgidus           Homo sapiens                     divergence 0.632  distance 0.0188
+  Archaeoglobus fulgidus           Bos taurus                       divergence 0.633  distance 0.0189
+  Methanocaldococcus jannaschii    Bos taurus                       divergence 0.633  distance 0.0185
+  Methanocaldococcus jannaschii    Homo sapiens                     divergence 0.634  distance 0.0184
+  Archaeoglobus fulgidus           Mus musculus                     divergence 0.634  distance 0.0225
+  Methanocaldococcus jannaschii    Mus musculus                     divergence 0.634  distance 0.0219
+  Archaeoglobus fulgidus           Leishmania tarentolae            divergence 0.643  distance 0.0272
+  Archaeoglobus fulgidus           Saccharomyces cerevisiae         divergence 0.645  distance 0.0206
+  Methanocaldococcus jannaschii    Leishmania tarentolae            divergence 0.645  distance 0.0263
+  Methanocaldococcus jannaschii    Saccharomyces cerevisiae         divergence 0.646  distance 0.0199
+  Thermoplasma acidophilum         Homo sapiens                     divergence 0.656  distance 0.0192
+  Thermoplasma acidophilum         Mus musculus                     divergence 0.656  distance 0.0229
+  Thermoplasma acidophilum         Bos taurus                       divergence 0.656  distance 0.0193
+  Thermoplasma acidophilum         Plasmodium falciparum            divergence 0.657  distance 0.0104
+  Thermoplasma acidophilum         Leishmania tarentolae            divergence 0.661  distance 0.0281
+  Thermoplasma acidophilum         Saccharomyces cerevisiae         divergence 0.663  distance 0.0212
+  Thermoplasma acidophilum         Mycobacterium tuberculosis       divergence 0.714  distance 0.0183
+  Archaeoglobus fulgidus           Mycobacterium tuberculosis       divergence 0.715  distance 0.0172
+  Thermoplasma acidophilum         Rhodococcus erythropolis         divergence 0.717  distance 0.0218
+  Methanocaldococcus jannaschii    Mycobacterium tuberculosis       divergence 0.719  distance 0.0158
+  Archaeoglobus fulgidus           Rhodococcus erythropolis         divergence 0.721  distance 0.0208
+  Methanocaldococcus jannaschii    Rhodococcus erythropolis         divergence 0.722  distance 0.0194
+  Rhodococcus erythropolis         Leishmania tarentolae            divergence 0.730  distance 0.0239
+  Mycobacterium tuberculosis       Mus musculus                     divergence 0.731  distance 0.0193
+  Rhodococcus erythropolis         Bos taurus                       divergence 0.733  distance 0.0175
+  Mycobacterium tuberculosis       Homo sapiens                     divergence 0.733  distance 0.0170
+  Rhodococcus erythropolis         Homo sapiens                     divergence 0.733  distance 0.0174
+  Mycobacterium tuberculosis       Bos taurus                       divergence 0.733  distance 0.0170
+  Rhodococcus erythropolis         Mus musculus                     divergence 0.734  distance 0.0196
+  Rhodococcus erythropolis         Saccharomyces cerevisiae         divergence 0.737  distance 0.0174
+  Mycobacterium tuberculosis       Leishmania tarentolae            divergence 0.743  distance 0.0232
+  Rhodococcus erythropolis         Plasmodium falciparum            divergence 0.744  distance 0.0195
+  Mycobacterium tuberculosis       Saccharomyces cerevisiae         divergence 0.756  distance 0.0171
+  Mycobacterium tuberculosis       Plasmodium falciparum            divergence 0.756  distance 0.0166

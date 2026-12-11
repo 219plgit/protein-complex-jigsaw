@@ -1,0 +1,204 @@
+{
+ "21 complexes": {
+  "atom pairs, standardised": {
+   "recovered": 29.0,
+   "perfect": 8.0,
+   "per_complex": {
+    "1A0R": 0.0,
+    "1IKN": 0.0,
+    "1VCB": 1.0,
+    "2AZE": 1.0,
+    "2E9X": 1.0,
+    "1KF6": 1.0,
+    "2BQ1": 1.0,
+    "2QSP": 2.0,
+    "3FH6": 2.0,
+    "1S5B": 2.0,
+    "3VYT": 1.0,
+    "4HI0": 4.0,
+    "4IGC": 1.0,
+    "3UKU": 1.0,
+    "4GWP": 1.0,
+    "1ES7": 0.0,
+    "1GPQ": 0.0,
+    "1HEZ": 3.0,
+    "1W88": 1.0,
+    "1DU3": 4.0,
+    "1RLB": 2.0
+   },
+   "modules": {
+    "1A0R": 1,
+    "1IKN": 1,
+    "1VCB": 1,
+    "2AZE": 1,
+    "2E9X": 2,
+    "1KF6": 2,
+    "2BQ1": 2,
+    "2QSP": 2,
+    "3FH6": 2,
+    "1S5B": 2,
+    "3VYT": 3,
+    "4HI0": 3,
+    "4IGC": 2,
+    "3UKU": 2,
+    "4GWP": 2,
+    "1ES7": 2,
+    "1GPQ": 2,
+    "1HEZ": 2,
+    "1W88": 1,
+    "1DU3": 2,
+    "1RLB": 2
+   }
+  },
+  "buried surface, standardised": {
+   "recovered": 36.5,
+   "perfect": 11.5,
+   "per_complex": {
+    "1A0R": 1.0,
+    "1IKN": 0.0,
+    "1VCB": 0.5,
+    "2AZE": 1.0,
+    "2E9X": 1.0,
+    "1KF6": 1.0,
+    "2BQ1": 1.0,
+    "2QSP": 2.0,
+    "3FH6": 2.0,
+    "1S5B": 2.0,
+    "3VYT": 4.0,
+    "4HI0": 4.0,
+    "4IGC": 1.0,
+    "3UKU": 1.0,
+    "4GWP": 1.0,
+    "1ES7": 2.0,
+    "1GPQ": 0.0,
+    "1HEZ": 3.0,
+    "1W88": 1.0,
+    "1DU3": 4.0,
+    "1RLB": 4.0
+   },
+   "modules": {
+    "1A0R": 1,
+    "1IKN": 1,
+    "1VCB": 1,
+    "2AZE": 1,
+    "2E9X": 2,
+    "1KF6": 2,
+    "2BQ1": 2,
+    "2QSP": 2,
+    "3FH6": 2,
+    "1S5B": 2,
+    "3VYT": 3,
+    "4HI0": 3,
+    "4IGC": 2,
+    "3UKU": 2,
+    "4GWP": 2,
+    "1ES7": 1,
+    "1GPQ": 2,
+    "1HEZ": 2,
+    "1W88": 1,
+    "1DU3": 2,
+    "1RLB": 2
+   }
+  }
+ },
+ "4 complexes": {
+  "atom_pairs, standardised": {
+   "recovered": 6.0,
+   "per_complex": {
+    "1BXR": 2.0,
+    "1KRA": 0.0,
+    "2NS1": 2.0,
+    "1D09": 2.0
+   }
+  },
+  "buried_surface, standardised": {
+   "recovered": 6.0,
+   "per_complex": {
+    "1BXR": 2.0,
+    "1KRA": 0.0,
+    "2NS1": 2.0,
+    "1D09": 2.0
+   }
+  }
+ },
+ "large": {
+  "1WCM, atom_pairs, standardised": {
+   "trees": 1,
+   "recovered": 1.0,
+   "Rpb3 with Rpb2 subassembly first": 0.25
+  },
+  "1WCM, buried_surface, standardised": {
+   "trees": 1,
+   "recovered": 1.0,
+   "Rpb3 with Rpb2 subassembly first": 0.25
+  },
+  "1RYP, atom_pairs, standardised": {
+   "trees": 1,
+   "recovered": 0.0,
+   "two alpha before the beta": 0.47619047619047616,
+   "two of one half before the other half": 0.351
+  },
+  "1RYP, half-proteasome, atom_pairs, standardised": {
+   "trees": 1,
+   "recovered": 0.0,
+   "two alpha before the beta": 0.3741496598639456
+  },
+  "1RYP, buried_surface, standardised": {
+   "trees": 1,
+   "recovered": 0.0,
+   "two alpha before the beta": 0.43537414965986393,
+   "two of one half before the other half": 0.3505
+  },
+  "1RYP, half-proteasome, buried_surface, standardised": {
+   "trees": 1,
+   "recovered": 0.0,
+   "two alpha before the beta": 0.4421768707482993
+  },
+  "1PMA, atom_pairs, standardised": {
+   "trees": 1,
+   "recovered": 2.0,
+   "two alpha before the beta": 1.0,
+   "two of one half before the other half": 0.399
+  },
+  "1PMA, half-proteasome, atom_pairs, standardised": {
+   "trees": 1,
+   "recovered": 1.0,
+   "two alpha before the beta": 1.0
+  },
+  "1PMA, buried_surface, standardised": {
+   "trees": 12,
+   "recovered": 2.0,
+   "two alpha before the beta": 1.0,
+   "two of one half before the other half": 0.599
+  },
+  "1PMA, half-proteasome, buried_surface, standardised": {
+   "trees": 2,
+   "recovered": 1.0,
+   "two alpha before the beta": 1.0
+  }
+ },
+ "complex I": {
+  "atom pairs, standardised": {
+   "trees": 3,
+   "order_of_three": {
+    "QP_then_N": 0.42857142857142855,
+    "NQ_then_P": 0.25,
+    "NP_then_Q": 0.32142857142857145
+   },
+   "N_core": 0.0,
+   "Q_core": 0.0,
+   "V1_V2_S1": 1.0
+  },
+  "buried surface, standardised": {
+   "trees": 2,
+   "order_of_three": {
+    "QP_then_N": 0.42857142857142855,
+    "NQ_then_P": 0.25,
+    "NP_then_Q": 0.32142857142857145
+   },
+   "N_core": 0.0,
+   "Q_core": 0.0,
+   "V1_V2_S1": 0.0
+  }
+ }
+}

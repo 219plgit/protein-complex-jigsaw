@@ -1,0 +1,380 @@
+{
+ "shapley": {
+  "size": {
+   "direction": 1,
+   "value": 0.14402208133751626,
+   "interval": [
+    0.09435140563292531,
+    0.19255609885330727
+   ],
+   "share": 0.7434121967149361,
+   "positive_complexes": 23
+  },
+  "least compact chain": {
+   "direction": -1,
+   "value": 0.06488729257983528,
+   "interval": [
+    0.008328065384796622,
+    0.11990369739295081
+   ],
+   "share": 0.3349347840808812,
+   "positive_complexes": 18
+  },
+  "hot-spot fraction": {
+   "direction": -1,
+   "value": 0.026991858767587248,
+   "interval": [
+    -0.03619791206220327,
+    0.09190247671040358
+   ],
+   "share": 0.13932639240788655,
+   "positive_complexes": 13
+  },
+  "polar share at 5-10 A": {
+   "direction": -1,
+   "value": 0.01157565488915106,
+   "interval": [
+    -0.04843448794363416,
+    0.06660089857072456
+   ],
+   "share": 0.05975113642046874,
+   "positive_complexes": 14
+  },
+  "interface residues predicted unfolded": {
+   "direction": -1,
+   "value": 0.011078156600896298,
+   "interval": [
+    -0.05563384202222738,
+    0.07572653565929123
+   ],
+   "share": 0.0571831531508293,
+   "positive_complexes": 15
+  },
+  "hydrogen-bond density": {
+   "direction": -1,
+   "value": -0.013782691472814041,
+   "interval": [
+    -0.0773658960099277,
+    0.0460413413268172
+   ],
+   "share": -0.07114340279833097,
+   "positive_complexes": 15
+  },
+  "apolar fraction": {
+   "direction": 1,
+   "value": -0.014441665684215255,
+   "interval": [
+    -0.0808376833228991,
+    0.05457946131610557
+   ],
+   "share": -0.07454489138623861,
+   "positive_complexes": 12
+  },
+  "uncharged fraction": {
+   "direction": 1,
+   "value": -0.03659956184414955,
+   "interval": [
+    -0.08593305643257848,
+    0.011173439405391061
+   ],
+   "share": -0.18891936859043174,
+   "positive_complexes": 10
+  }
+ },
+ "largest by complex": {
+  "size": 9,
+  "interface residues predicted unfolded": 3,
+  "hot-spot fraction": 4,
+  "polar share at 5-10 A": 2,
+  "apolar fraction": 1,
+  "least compact chain": 3,
+  "hydrogen-bond density": 2,
+  "uncharged fraction": 1
+ },
+ "best ensembles": [
+  {
+   "ensemble": "size, hot-spot fraction, least compact chain, polar share at 5-10 A, interface residues predicted unfolded",
+   "value": -1.4625236219977504
+  },
+  {
+   "ensemble": "size, hot-spot fraction, least compact chain, polar share at 5-10 A",
+   "value": -1.4631163209422529
+  },
+  {
+   "ensemble": "size, apolar fraction, hot-spot fraction, least compact chain",
+   "value": -1.4805043980564399
+  },
+  {
+   "ensemble": "size, least compact chain, polar share at 5-10 A, interface residues predicted unfolded",
+   "value": -1.4820928384371364
+  },
+  {
+   "ensemble": "size, hot-spot fraction, least compact chain, interface residues predicted unfolded",
+   "value": -1.4842905073047976
+  }
+ ],
+ "best ensemble chosen on the other 24": {
+  "value": -1.536752296926289,
+  "size_alone": -1.568309582717633,
+  "higher": 14,
+  "lower": 10,
+  "p": 0.45587432384490967,
+  "picks": {
+   "size, hot-spot fraction, least compact chain, polar share at 5-10 A, interface residues predicted unfolded": 16,
+   "size, hot-spot fraction, least compact chain, polar share at 5-10 A": 8,
+   "size, least compact chain, polar share at 5-10 A, interface residues predicted unfolded": 1
+  }
+ },
+ "per_complex": {
+  "1A0R": {
+   "size": 0.17420148541739003,
+   "apolar fraction": 0.17420148541739003,
+   "uncharged fraction": -0.16370731134840918,
+   "hot-spot fraction": 0.17420148541739003,
+   "hydrogen-bond density": 0.17420148541739003,
+   "least compact chain": -0.16370731134840918,
+   "polar share at 5-10 A": 0.17420148541739003,
+   "interface residues predicted unfolded": -0.16370731134840927
+  },
+  "1IKN": {
+   "size": -0.14707574864426157,
+   "apolar fraction": 0.32084674434044025,
+   "uncharged fraction": -0.14081195312974432,
+   "hot-spot fraction": 0.31420734493843533,
+   "hydrogen-bond density": -0.29078617815883295,
+   "least compact chain": -0.19007893865230466,
+   "polar share at 5-10 A": 0.16256109295784676,
+   "interface residues predicted unfolded": 0.3275323818778388
+  },
+  "1VCB": {
+   "size": 0.23214285714285796,
+   "apolar fraction": -0.23214285714285918,
+   "uncharged fraction": -0.23214285714285918,
+   "hot-spot fraction": 0.23214285714285954,
+   "hydrogen-bond density": -0.23214285714285915,
+   "least compact chain": 0.23214285714285954,
+   "polar share at 5-10 A": -0.23214285714285915,
+   "interface residues predicted unfolded": 0.23214285714285954
+  },
+  "2AZE": {
+   "size": 0.2894453517252853,
+   "apolar fraction": 0.011199645954018175,
+   "uncharged fraction": -0.13548585075230446,
+   "hot-spot fraction": -0.2386145624090516,
+   "hydrogen-bond density": 0.2503371487423716,
+   "least compact chain": 0.05406772273463874,
+   "polar share at 5-10 A": 0.18154211976732226,
+   "interface residues predicted unfolded": 0.1434700605992085
+  },
+  "2E9X": {
+   "size": 0.053432000229960856,
+   "apolar fraction": -0.14199184662350908,
+   "uncharged fraction": -0.1901551150447951,
+   "hot-spot fraction": -0.053371994677275096,
+   "hydrogen-bond density": -0.22454011806395374,
+   "least compact chain": -0.1095361869198341,
+   "polar share at 5-10 A": -0.04704772539006095,
+   "interface residues predicted unfolded": -0.06935157646527045
+  },
+  "1KF6": {
+   "size": 0.0330557358416412,
+   "apolar fraction": 0.1303316819341185,
+   "uncharged fraction": 0.08028874695538034,
+   "hot-spot fraction": 0.09462815487698584,
+   "hydrogen-bond density": 0.08298934841863155,
+   "least compact chain": -0.10943573037124517,
+   "polar share at 5-10 A": 0.14496243385844287,
+   "interface residues predicted unfolded": 0.03160099630662152
+  },
+  "2BQ1": {
+   "size": 0.02523006546878998,
+   "apolar fraction": 0.05028305904106018,
+   "uncharged fraction": 0.018239340429607287,
+   "hot-spot fraction": 0.041092140143120216,
+   "hydrogen-bond density": -0.012502289620264985,
+   "least compact chain": 0.00472004110015493,
+   "polar share at 5-10 A": 0.03401871791881231,
+   "interface residues predicted unfolded": 0.06365254759216936
+  },
+  "2QSP": {
+   "size": 0.3478631680977005,
+   "apolar fraction": 0.39441396662960887,
+   "uncharged fraction": 0.1371472790275607,
+   "hot-spot fraction": 0.19914858441812983,
+   "hydrogen-bond density": -0.3662581228113193,
+   "least compact chain": 0.06930438944617529,
+   "polar share at 5-10 A": 0.1741331664623057,
+   "interface residues predicted unfolded": -0.325659150349265
+  },
+  "3FH6": {
+   "size": 0.09215991413794998,
+   "apolar fraction": -0.10212106761282888,
+   "uncharged fraction": -0.003097567337348005,
+   "hot-spot fraction": -0.12051376438517004,
+   "hydrogen-bond density": 0.052945789259195034,
+   "least compact chain": 0.17389438886339922,
+   "polar share at 5-10 A": -0.09151107410668509,
+   "interface residues predicted unfolded": -0.16246363731211125
+  },
+  "1S5B": {
+   "size": -0.03300968273848791,
+   "apolar fraction": -0.032895711510397066,
+   "uncharged fraction": -0.02192559153369242,
+   "hot-spot fraction": -0.028585975383840865,
+   "hydrogen-bond density": 0.005990818843540926,
+   "least compact chain": -0.02201141179371502,
+   "polar share at 5-10 A": -0.020881483072202743,
+   "interface residues predicted unfolded": -0.03386265690325965
+  },
+  "3VYT": {
+   "size": 0.06933138634790428,
+   "apolar fraction": 0.013741655276504866,
+   "uncharged fraction": 0.14664868068445336,
+   "hot-spot fraction": -0.046091497422635054,
+   "hydrogen-bond density": 0.0856401489129825,
+   "least compact chain": 0.10479616831704751,
+   "polar share at 5-10 A": 0.0873132155460205,
+   "interface residues predicted unfolded": -0.08972630531008735
+  },
+  "4HI0": {
+   "size": 0.1527604456036464,
+   "apolar fraction": -0.08079594402595443,
+   "uncharged fraction": -0.07506224077047018,
+   "hot-spot fraction": -0.14359254245680847,
+   "hydrogen-bond density": -0.12346314327266349,
+   "least compact chain": 0.15048980186105312,
+   "polar share at 5-10 A": -0.09892698983293904,
+   "interface residues predicted unfolded": 0.10270817050796059
+  },
+  "4IGC": {
+   "size": 0.017719547120354846,
+   "apolar fraction": -0.011913144974135625,
+   "uncharged fraction": -0.13292108978903924,
+   "hot-spot fraction": 0.16347532486937608,
+   "hydrogen-bond density": 0.05039154852737022,
+   "least compact chain": 0.1556665255628645,
+   "polar share at 5-10 A": 0.07145910385068183,
+   "interface residues predicted unfolded": 0.07138514019854834
+  },
+  "3UKU": {
+   "size": 0.07927727495475895,
+   "apolar fraction": 0.042617102436655445,
+   "uncharged fraction": -0.0051464572922333245,
+   "hot-spot fraction": 0.18962961149510982,
+   "hydrogen-bond density": 0.10804844199334346,
+   "least compact chain": 0.06747012026015944,
+   "polar share at 5-10 A": -0.03390847652552468,
+   "interface residues predicted unfolded": -0.07953995055439601
+  },
+  "4GWP": {
+   "size": 0.2587047021162719,
+   "apolar fraction": -0.1112732805101132,
+   "uncharged fraction": -0.22818139046538224,
+   "hot-spot fraction": 0.07931182842671936,
+   "hydrogen-bond density": -0.23625485689940143,
+   "least compact chain": 0.2219101149120844,
+   "polar share at 5-10 A": -0.32681106345512434,
+   "interface residues predicted unfolded": 0.004505244613022498
+  },
+  "1ES7": {
+   "size": 0.06569551750018127,
+   "apolar fraction": 0.10295312586899626,
+   "uncharged fraction": 0.07293234230762004,
+   "hot-spot fraction": -0.11837745696827193,
+   "hydrogen-bond density": 0.12957742316395646,
+   "least compact chain": 0.12585614634192988,
+   "polar share at 5-10 A": 0.04817978834605302,
+   "interface residues predicted unfolded": 0.06699149455313302
+  },
+  "1GPQ": {
+   "size": 0.11961532180661937,
+   "apolar fraction": -0.10673134468987895,
+   "uncharged fraction": 0.060994156151932426,
+   "hot-spot fraction": 0.11569874817409337,
+   "hydrogen-bond density": 0.015073698967780278,
+   "least compact chain": 0.0023240544505303707,
+   "polar share at 5-10 A": 0.1850378226627922,
+   "interface residues predicted unfolded": 0.07323158296125483
+  },
+  "1HEZ": {
+   "size": 0.10059846312357713,
+   "apolar fraction": 0.08636844855519414,
+   "uncharged fraction": 0.09106710724616054,
+   "hot-spot fraction": -0.10587166253909858,
+   "hydrogen-bond density": 0.08677580750080495,
+   "least compact chain": 0.09955456767285954,
+   "polar share at 5-10 A": 0.08422522869754841,
+   "interface residues predicted unfolded": 0.041087593903972174
+  },
+  "1W88": {
+   "size": 0.3452064234046852,
+   "apolar fraction": -0.2055562682385168,
+   "uncharged fraction": 0.10084959659897269,
+   "hot-spot fraction": 0.02763604055468719,
+   "hydrogen-bond density": 0.2274933036778192,
+   "least compact chain": -0.21393792950140758,
+   "polar share at 5-10 A": -0.2295595845660288,
+   "interface residues predicted unfolded": 0.3111523373068132
+  },
+  "1DU3": {
+   "size": 0.12313200846907962,
+   "apolar fraction": 0.10718909270264547,
+   "uncharged fraction": 0.06146763058986873,
+   "hot-spot fraction": -0.04417459573526447,
+   "hydrogen-bond density": 0.09567113638413818,
+   "least compact chain": 0.09624805775711744,
+   "polar share at 5-10 A": 0.09876463024290345,
+   "interface residues predicted unfolded": 0.13061039584183368
+  },
+  "1RLB": {
+   "size": 0.13648311828591586,
+   "apolar fraction": -0.1086282749154017,
+   "uncharged fraction": -0.01912411956996699,
+   "hot-spot fraction": -0.05929386635950309,
+   "hydrogen-bond density": -0.09957253192569468,
+   "least compact chain": 0.22653348805232443,
+   "polar share at 5-10 A": -0.10346763324558668,
+   "interface residues predicted unfolded": 0.0953756658181157
+  },
+  "1BXR": {
+   "size": 0.38589354535524445,
+   "apolar fraction": -0.39141745933774313,
+   "uncharged fraction": -0.2849979930826709,
+   "hot-spot fraction": -0.22712040521190346,
+   "hydrogen-bond density": 0.0697864853644536,
+   "least compact chain": 0.37725094457295305,
+   "polar share at 5-10 A": 0.16039472805723332,
+   "interface residues predicted unfolded": -0.3981848936780763
+  },
+  "1KRA": {
+   "size": 0.16849571343376413,
+   "apolar fraction": -0.29906057780281065,
+   "uncharged fraction": 0.052294747842504194,
+   "hot-spot fraction": -0.2627248918245355,
+   "hydrogen-bond density": -0.11842167872647053,
+   "least compact chain": 0.2509448695648641,
+   "polar share at 5-10 A": -0.11625991173602948,
+   "interface residues predicted unfolded": -0.03085960551844779
+  },
+  "2NS1": {
+   "size": 0.22918128779930658,
+   "apolar fraction": 0.086076948557932,
+   "uncharged fraction": -0.02256580631381026,
+   "hot-spot fraction": 0.19702035906077808,
+   "hydrogen-bond density": 0.014090645193498192,
+   "least compact chain": 0.091833196781603,
+   "polar share at 5-10 A": 0.15353410284686447,
+   "interface residues predicted unfolded": 0.03467903811344551
+  },
+  "1D09": {
+   "size": 0.2810121314377703,
+   "apolar fraction": -0.05673682143579686,
+   "uncharged fraction": -0.08159333036507337,
+   "hot-spot fraction": 0.2949372050453547,
+   "hydrogen-bond density": -0.08963874056616697,
+   "least compact chain": -0.07411763231182088,
+   "polar share at 5-10 A": -0.1704194653303997,
+   "interface residues predicted unfolded": -0.0998165048750667
+  }
+ }
+}

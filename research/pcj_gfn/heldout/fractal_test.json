@@ -1,0 +1,345 @@
+{
+ "21 complexes": {
+  "pairwise size rule": {
+   "buried surface": 35.0,
+   "roughness": 27.187858064607617,
+   "smoothness": 8.333333333333334,
+   "surface x roughness above 2": 37.0,
+   "roughness beyond size": 14.338888888888889,
+   "surface x roughness beyond size": 35.33333333333333
+  },
+  "subcomplex size rule": {
+   "buried surface": 36.666666666666664,
+   "roughness": 27.205128205128204,
+   "smoothness": 12.833333333333334,
+   "surface x roughness above 2": 37.5,
+   "roughness beyond size": 19.4,
+   "surface x roughness beyond size": 35.33333333333333
+  },
+  "PCJ with time": {
+   "buried surface": 33.0,
+   "roughness": 23.0,
+   "smoothness": 9.0,
+   "surface x roughness above 2": 32.0,
+   "roughness beyond size": 16.0,
+   "surface x roughness beyond size": 32.5
+  }
+ },
+ "chosen": {
+  "pairwise size rule": "surface x roughness above 2",
+  "subcomplex size rule": "surface x roughness above 2",
+  "PCJ with time": "buried surface"
+ },
+ "4 complexes": {
+  "pairwise size rule": {
+   "buried surface": 7.0,
+   "roughness": 9.83407594936709,
+   "smoothness": 0.0,
+   "surface x roughness above 2": 7.0,
+   "roughness beyond size": 2.8380671140939597,
+   "surface x roughness beyond size": 11.0
+  },
+  "subcomplex size rule": {
+   "buried surface": 8.6,
+   "roughness": 10.017615176151761,
+   "smoothness": 4.0,
+   "surface x roughness above 2": 9.0,
+   "roughness beyond size": 5.194444444444445,
+   "surface x roughness beyond size": 11.0
+  },
+  "PCJ with time": {
+   "buried surface": 7.0,
+   "roughness": 8.0,
+   "smoothness": 0.0,
+   "surface x roughness above 2": 7.0,
+   "roughness beyond size": 4.0,
+   "surface x roughness beyond size": 7.0
+  }
+ },
+ "large": {
+  "1WCM, polymerase": {
+   "buried surface": {
+    "pairwise size rule": [
+     2.0,
+     0.1875
+    ],
+    "subcomplex size rule": [
+     2.0,
+     0.375
+    ],
+    "PCJ with time": [
+     1.0,
+     0.25
+    ]
+   },
+   "roughness": {
+    "pairwise size rule": [
+     2.0,
+     0.086875
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.2916666666666667
+    ],
+    "PCJ with time": [
+     1.0,
+     0.625
+    ]
+   },
+   "smoothness": {
+    "pairwise size rule": [
+     0.0,
+     0.0625
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.125
+    ],
+    "PCJ with time": [
+     0.0,
+     0.3125
+    ]
+   },
+   "surface x roughness above 2": {
+    "pairwise size rule": [
+     2.0,
+     0.1875
+    ],
+    "subcomplex size rule": [
+     2.0,
+     0.1875
+    ],
+    "PCJ with time": [
+     1.0,
+     0.25
+    ]
+   },
+   "roughness beyond size": {
+    "pairwise size rule": [
+     1.8075,
+     0.39984375
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.4166666666666667
+    ],
+    "PCJ with time": [
+     1.0,
+     0.25
+    ]
+   },
+   "surface x roughness beyond size": {
+    "pairwise size rule": [
+     2.0,
+     0.09375
+    ],
+    "subcomplex size rule": [
+     2.0,
+     0.1875
+    ],
+    "PCJ with time": [
+     1.0,
+     0.4375
+    ]
+   }
+  },
+  "1RYP, half-proteasome": {
+   "buried surface": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     0.717687074829932
+    ],
+    "PCJ with time": [
+     0.0,
+     0.42857142857142855
+    ]
+   },
+   "roughness": {
+    "pairwise size rule": [
+     0.2985,
+     0.8027210884353742
+    ],
+    "subcomplex size rule": [
+     0.037037037037037035,
+     0.42897959183673473
+    ],
+    "PCJ with time": [
+     0.0,
+     0.3741496598639456
+    ]
+   },
+   "smoothness": {
+    "pairwise size rule": [
+     0.0,
+     0.6476190476190475
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.5918367346938775
+    ],
+    "PCJ with time": [
+     0.0,
+     0.272108843537415
+    ]
+   },
+   "surface x roughness above 2": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     0.7505668934240363
+    ],
+    "PCJ with time": [
+     0.0,
+     0.42857142857142855
+    ]
+   },
+   "roughness beyond size": {
+    "pairwise size rule": [
+     0.0,
+     0.2706122448979592
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.34133653461384555
+    ],
+    "PCJ with time": [
+     0.0,
+     0.20408163265306123
+    ]
+   },
+   "surface x roughness beyond size": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     0.7074829931972788
+    ],
+    "PCJ with time": [
+     0.0,
+     0.23809523809523808
+    ]
+   }
+  },
+  "1PMA, half-proteasome": {
+   "buried surface": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     1.0
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   },
+   "roughness": {
+    "pairwise size rule": [
+     0.0,
+     0.5192517006802722
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.31785714285714284
+    ],
+    "PCJ with time": [
+     0.0,
+     0.3673469387755102
+    ]
+   },
+   "smoothness": {
+    "pairwise size rule": [
+     0.0,
+     0.19884353741496597
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.23339212228101117
+    ],
+    "PCJ with time": [
+     0.0,
+     0.1360544217687075
+    ]
+   },
+   "surface x roughness above 2": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     1.0
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   },
+   "roughness beyond size": {
+    "pairwise size rule": [
+     0.0,
+     0.24489795918367346
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.3115986394557823
+    ],
+    "PCJ with time": [
+     0.0,
+     0.23809523809523808
+    ]
+   },
+   "surface x roughness beyond size": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     0.2727272727272727,
+     0.7195423623995052
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "complex I": {
+  "buried surface": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  },
+  "roughness": {
+   "pairwise size rule": 0.08035714285714286,
+   "subcomplex size rule": 0.25
+  },
+  "smoothness": {
+   "pairwise size rule": 0.6071428571428571,
+   "subcomplex size rule": 0.9375
+  },
+  "surface x roughness above 2": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  },
+  "roughness beyond size": {
+   "pairwise size rule": 0.3392857142857143,
+   "subcomplex size rule": 0.25
+  },
+  "surface x roughness beyond size": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  }
+ }
+}

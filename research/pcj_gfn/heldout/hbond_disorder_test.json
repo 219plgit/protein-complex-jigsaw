@@ -1,0 +1,345 @@
+{
+ "21 complexes": {
+  "pairwise size rule": {
+   "buried surface": 35.0,
+   "hydrogen bonds": 23.5,
+   "hydrogen-bond density": 16.0,
+   "least compact chain": 15.119314814814816,
+   "surface x least compact chain": 35.0,
+   "hydrogen bonds x least compact chain": 22.5
+  },
+  "subcomplex size rule": {
+   "buried surface": 36.666666666666664,
+   "hydrogen bonds": 27.0,
+   "hydrogen-bond density": 17.5,
+   "least compact chain": 19.16239316239316,
+   "surface x least compact chain": 36.83333333333333,
+   "hydrogen bonds x least compact chain": 25.5
+  },
+  "PCJ with time": {
+   "buried surface": 33.0,
+   "hydrogen bonds": 25.5,
+   "hydrogen-bond density": 14.0,
+   "least compact chain": 12.0,
+   "surface x least compact chain": 32.0,
+   "hydrogen bonds x least compact chain": 24.5
+  }
+ },
+ "chosen": {
+  "pairwise size rule": "buried surface",
+  "subcomplex size rule": "surface x least compact chain",
+  "PCJ with time": "buried surface"
+ },
+ "4 complexes": {
+  "pairwise size rule": {
+   "buried surface": 7.0,
+   "hydrogen bonds": 4.54,
+   "hydrogen-bond density": 6.1,
+   "least compact chain": 2.137,
+   "surface x least compact chain": 7.0,
+   "hydrogen bonds x least compact chain": 4.0
+  },
+  "subcomplex size rule": {
+   "buried surface": 8.6,
+   "hydrogen bonds": 4.0,
+   "hydrogen-bond density": 6.666666666666666,
+   "least compact chain": 5.6305,
+   "surface x least compact chain": 8.0,
+   "hydrogen bonds x least compact chain": 3.0
+  },
+  "PCJ with time": {
+   "buried surface": 7.0,
+   "hydrogen bonds": 5.0,
+   "hydrogen-bond density": 3.0,
+   "least compact chain": 1.3333333333333333,
+   "surface x least compact chain": 7.0,
+   "hydrogen bonds x least compact chain": 5.0
+  }
+ },
+ "large": {
+  "1WCM, polymerase": {
+   "buried surface": {
+    "pairwise size rule": [
+     2.0,
+     0.1875
+    ],
+    "subcomplex size rule": [
+     2.0,
+     0.375
+    ],
+    "PCJ with time": [
+     1.0,
+     0.25
+    ]
+   },
+   "hydrogen bonds": {
+    "pairwise size rule": [
+     2.0,
+     0.28125
+    ],
+    "subcomplex size rule": [
+     2.0,
+     0.75
+    ],
+    "PCJ with time": [
+     1.0,
+     0.625
+    ]
+   },
+   "hydrogen-bond density": {
+    "pairwise size rule": [
+     0.3333333333333333,
+     0.8125
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.25
+    ],
+    "PCJ with time": [
+     0.0,
+     0.59375
+    ]
+   },
+   "least compact chain": {
+    "pairwise size rule": [
+     0.0,
+     0.166875
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.2544642857142857
+    ],
+    "PCJ with time": [
+     0.0,
+     0.4375
+    ]
+   },
+   "surface x least compact chain": {
+    "pairwise size rule": [
+     2.0,
+     0.125
+    ],
+    "subcomplex size rule": [
+     2.0,
+     0.1875
+    ],
+    "PCJ with time": [
+     1.0,
+     0.25
+    ]
+   },
+   "hydrogen bonds x least compact chain": {
+    "pairwise size rule": [
+     2.0,
+     0.1875
+    ],
+    "subcomplex size rule": [
+     2.0,
+     0.71875
+    ],
+    "PCJ with time": [
+     1.0,
+     0.625
+    ]
+   }
+  },
+  "1RYP, half-proteasome": {
+   "buried surface": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     0.717687074829932
+    ],
+    "PCJ with time": [
+     0.0,
+     0.42857142857142855
+    ]
+   },
+   "hydrogen bonds": {
+    "pairwise size rule": [
+     2.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.5918367346938775
+    ],
+    "PCJ with time": [
+     0.0,
+     0.41496598639455784
+    ]
+   },
+   "hydrogen-bond density": {
+    "pairwise size rule": [
+     0.0,
+     0.27465986394557823
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.4013605442176871
+    ],
+    "PCJ with time": [
+     0.0,
+     0.23809523809523808
+    ]
+   },
+   "least compact chain": {
+    "pairwise size rule": [
+     0.36,
+     0.5359183673469388
+    ],
+    "subcomplex size rule": [
+     0.16666666666666666,
+     0.46371882086167804
+    ],
+    "PCJ with time": [
+     0.0,
+     0.3469387755102041
+    ]
+   },
+   "surface x least compact chain": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     0.3333333333333333,
+     0.6802721088435374
+    ],
+    "PCJ with time": [
+     0.0,
+     0.42857142857142855
+    ]
+   },
+   "hydrogen bonds x least compact chain": {
+    "pairwise size rule": [
+     2.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.6099773242630385
+    ],
+    "PCJ with time": [
+     0.0,
+     0.41496598639455784
+    ]
+   }
+  },
+  "1PMA, half-proteasome": {
+   "buried surface": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     1.0
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   },
+   "hydrogen bonds": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     1.0
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   },
+   "hydrogen-bond density": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.21541950113378686
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   },
+   "least compact chain": {
+    "pairwise size rule": [
+     0.0,
+     0.48884353741496595
+    ],
+    "subcomplex size rule": [
+     0.0,
+     0.4250340136054422
+    ],
+    "PCJ with time": [
+     0.0,
+     0.4489795918367347
+    ]
+   },
+   "surface x least compact chain": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     1.0
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   },
+   "hydrogen bonds x least compact chain": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     1.0
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "complex I": {
+  "buried surface": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.25
+  },
+  "hydrogen bonds": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.07142857142857142
+  },
+  "hydrogen-bond density": {
+   "pairwise size rule": 0.17857142857142858,
+   "subcomplex size rule": 0.8857142857142858
+  },
+  "least compact chain": {
+   "pairwise size rule": 0.5982142857142857,
+   "subcomplex size rule": 0.9375
+  },
+  "surface x least compact chain": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.75
+  },
+  "hydrogen bonds x least compact chain": {
+   "pairwise size rule": 0.0,
+   "subcomplex size rule": 0.32142857142857145
+  }
+ }
+}

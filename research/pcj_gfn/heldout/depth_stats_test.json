@@ -1,0 +1,192 @@
+[
+ {
+  "r": "4",
+  "complexes": 25,
+  "median_ratio": 1.0593240071943901,
+  "interval": [
+   0.9299206259835399,
+   1.107902095178905
+  ],
+  "above": 15,
+  "below": 10,
+  "sign_p": 0.42435622215270996,
+  "wilcoxon_p": 0.7711594104766846,
+  "spearman_median": -0.06172133998483677,
+  "spearman_negative": 14,
+  "spearman_positive": 9,
+  "median_21": 1.0621966137959267,
+  "median_4": 0.9946223165889649,
+  "holm": 1.0
+ },
+ {
+  "r": "5",
+  "complexes": 25,
+  "median_ratio": 1.0645954224036664,
+  "interval": [
+   0.9290931650399882,
+   1.13108154999597
+  ],
+  "above": 16,
+  "below": 9,
+  "sign_p": 0.2295229434967041,
+  "wilcoxon_p": 0.39571136236190796,
+  "spearman_median": -0.09656090991705352,
+  "spearman_negative": 14,
+  "spearman_positive": 9,
+  "median_21": 1.0881814590208692,
+  "median_4": 0.9820081818671943,
+  "holm": 1.0
+ },
+ {
+  "r": "6",
+  "complexes": 25,
+  "median_ratio": 1.0823640046906253,
+  "interval": [
+   0.9559112398933078,
+   1.1109137485544704
+  ],
+  "above": 17,
+  "below": 8,
+  "sign_p": 0.10775214433670044,
+  "wilcoxon_p": 0.15633821487426758,
+  "spearman_median": -0.14345114601325779,
+  "spearman_negative": 16,
+  "spearman_positive": 8,
+  "median_21": 1.0823640046906253,
+  "median_4": 1.009057170261265,
+  "holm": 1.0
+ },
+ {
+  "r": "8",
+  "complexes": 25,
+  "median_ratio": 1.0575452014233113,
+  "interval": [
+   1.010527468975843,
+   1.1065597853584352
+  ],
+  "above": 18,
+  "below": 7,
+  "sign_p": 0.043285250663757324,
+  "wilcoxon_p": 0.008822321891784668,
+  "spearman_median": -0.38624363966821407,
+  "spearman_negative": 17,
+  "spearman_positive": 8,
+  "median_21": 1.0575452014233113,
+  "median_4": 1.0182631037293994,
+  "holm": 0.08822321891784668
+ },
+ {
+  "r": "10",
+  "complexes": 25,
+  "median_ratio": 1.0333132724228171,
+  "interval": [
+   0.9891596549714062,
+   1.090164729992266
+  ],
+  "above": 16,
+  "below": 9,
+  "sign_p": 0.2295229434967041,
+  "wilcoxon_p": 0.029578447341918945,
+  "spearman_median": -0.28867513459481287,
+  "spearman_negative": 15,
+  "spearman_positive": 8,
+  "median_21": 1.0583179077610432,
+  "median_4": 1.0092782490073424,
+  "holm": 0.2662060260772705
+ },
+ {
+  "r": "12",
+  "complexes": 25,
+  "median_ratio": 1.0194028334440681,
+  "interval": [
+   1.0031901474024387,
+   1.1228133133411824
+  ],
+  "above": 18,
+  "below": 7,
+  "sign_p": 0.043285250663757324,
+  "wilcoxon_p": 0.055070459842681885,
+  "spearman_median": -0.08827348295047496,
+  "spearman_negative": 13,
+  "spearman_positive": 9,
+  "median_21": 1.0428959464994614,
+  "median_4": 1.01643256374759,
+  "holm": 0.4405636787414551
+ },
+ {
+  "r": "14",
+  "complexes": 25,
+  "median_ratio": 1.0248811895934502,
+  "interval": [
+   0.9669930939242677,
+   1.144100867295367
+  ],
+  "above": 14,
+  "below": 11,
+  "sign_p": 0.6900379657745361,
+  "wilcoxon_p": 0.2634761333465576,
+  "spearman_median": 0.0,
+  "spearman_negative": 11,
+  "spearman_positive": 11,
+  "median_21": 1.0248811895934502,
+  "median_4": 1.0337480845132765,
+  "holm": 1.0
+ },
+ {
+  "r": "16",
+  "complexes": 25,
+  "median_ratio": 1.0350276595968924,
+  "interval": [
+   0.9582875607447108,
+   1.1696008324007845
+  ],
+  "above": 13,
+  "below": 12,
+  "sign_p": 1.0,
+  "wilcoxon_p": 0.457846462726593,
+  "spearman_median": 0.0,
+  "spearman_negative": 10,
+  "spearman_positive": 11,
+  "median_21": 1.0350276595968924,
+  "median_4": 1.0420251761742723,
+  "holm": 1.0
+ },
+ {
+  "r": "20",
+  "complexes": 25,
+  "median_ratio": 0.9974120820476419,
+  "interval": [
+   0.8645953851449489,
+   1.1684381446205456
+  ],
+  "above": 12,
+  "below": 13,
+  "sign_p": 1.0,
+  "wilcoxon_p": 0.936802864074707,
+  "spearman_median": 0.052164053095730106,
+  "spearman_negative": 9,
+  "spearman_positive": 13,
+  "median_21": 0.9974120820476419,
+  "median_4": 1.049826153824665,
+  "holm": 1.0
+ },
+ {
+  "r": "24",
+  "complexes": 25,
+  "median_ratio": 0.9650826581854969,
+  "interval": [
+   0.8650435847201065,
+   1.135205200141961
+  ],
+  "above": 12,
+  "below": 13,
+  "sign_p": 1.0,
+  "wilcoxon_p": 0.5424043536186218,
+  "spearman_median": 0.06172133998483677,
+  "spearman_negative": 8,
+  "spearman_positive": 14,
+  "median_21": 0.9613444020109114,
+  "median_4": 1.0327788468283805,
+  "holm": 1.0
+ }
+]

@@ -1,0 +1,106 @@
+{
+ "1RYP, half-proteasome": {
+  "pairwise size rule, buried surface": [
+   1.0,
+   1.0
+  ],
+  "subcomplex size rule, buried surface": [
+   1.0,
+   0.717687074829932
+  ],
+  "PCJ with time, buried surface": [
+   0.0,
+   0.42857142857142855
+  ],
+  "pairwise size rule, weighted score": [
+   1.0,
+   1.0
+  ],
+  "subcomplex size rule, weighted score": [
+   1.0,
+   1.0
+  ],
+  "PCJ with time, weighted score": [
+   0.0,
+   0.42857142857142855
+  ]
+ },
+ "1RYP, second half-proteasome": {
+  "pairwise size rule, buried surface": [
+   1.0,
+   1.0
+  ],
+  "subcomplex size rule, buried surface": [
+   0.6666666666666666,
+   0.6802721088435374
+  ],
+  "PCJ with time, buried surface": [
+   0.0,
+   0.42857142857142855
+  ],
+  "pairwise size rule, weighted score": [
+   1.0,
+   1.0
+  ],
+  "subcomplex size rule, weighted score": [
+   1.0,
+   1.0
+  ],
+  "PCJ with time, weighted score": [
+   1.0,
+   1.0
+  ]
+ },
+ "1PMA, half-proteasome": {
+  "pairwise size rule, buried surface": [
+   1.0,
+   1.0
+  ],
+  "subcomplex size rule, buried surface": [
+   1.0,
+   1.0
+  ],
+  "PCJ with time, buried surface": [
+   1.0,
+   1.0
+  ],
+  "pairwise size rule, weighted score": [
+   1.0,
+   1.0
+  ],
+  "subcomplex size rule, weighted score": [
+   1.0,
+   1.0
+  ],
+  "PCJ with time, weighted score": [
+   1.0,
+   1.0
+  ]
+ },
+ "1PMA, second half-proteasome": {
+  "pairwise size rule, buried surface": [
+   1.0,
+   1.0
+  ],
+  "subcomplex size rule, buried surface": [
+   1.0,
+   1.0
+  ],
+  "PCJ with time, buried surface": [
+   1.0,
+   1.0
+  ],
+  "pairwise size rule, weighted score": [
+   1.0,
+   1.0
+  ],
+  "subcomplex size rule, weighted score": [
+   1.0,
+   1.0
+  ],
+  "PCJ with time, weighted score": [
+   1.0,
+   1.0
+  ]
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "picture": {
+  "hbond_patches": 4,
+  "largest_hbond_patch": 0.5,
+  "one_patch_only": 9,
+  "with_three_bonds": 165,
+  "contact_patches": 1,
+  "largest_contact_patch": 1.0,
+  "residues": 39,
+  "top_residue": 0.09107806691449814,
+  "top3": 0.24034334763948495,
+  "effective": 27.689730522577957
+ },
+ "early against late": {
+  "patches of hydrogen bonds": {
+   "ratio": 1.3,
+   "up": 17,
+   "down": 3,
+   "wilcoxon_p": 0.002192178473180634,
+   "spearman": -0.37573457465108967,
+   "negative": 16,
+   "positive": 3,
+   "beyond_spearman": 0.28690229202651557,
+   "beyond_negative": 5,
+   "beyond_positive": 14,
+   "as_predicted": 5,
+   "opposite": 14,
+   "sign_test_two_sided_p": 0.063568115234375
+  },
+  "share of the bonds in the largest patch": {
+   "ratio": 0.8974358974358974,
+   "up": 7,
+   "down": 16,
+   "wilcoxon_p": 0.0354313850402832,
+   "spearman": 0.09128709291752768,
+   "negative": 7,
+   "positive": 14,
+   "beyond_spearman": -0.28690229202651557,
+   "beyond_negative": 12,
+   "beyond_positive": 6,
+   "as_predicted": 6,
+   "opposite": 12,
+   "sign_test_two_sided_p": 0.237884521484375
+  },
+  "patches of contacts": {
+   "ratio": 1.0,
+   "up": 5,
+   "down": 7,
+   "wilcoxon_p": 0.3861693776753904,
+   "spearman": 0.18859298328700122,
+   "negative": 6,
+   "positive": 11,
+   "beyond_spearman": 0.3779644730092272,
+   "beyond_negative": 4,
+   "beyond_positive": 16,
+   "as_predicted": 4,
+   "opposite": 16,
+   "sign_test_two_sided_p": 0.01181793212890625
+  },
+  "share of the contacts in the largest patch": {
+   "ratio": 1.0,
+   "up": 9,
+   "down": 7,
+   "wilcoxon_p": 0.5014474714870738,
+   "spearman": -0.13894250359418212,
+   "negative": 13,
+   "positive": 6,
+   "beyond_spearman": 0.2519763153394848,
+   "beyond_negative": 5,
+   "beyond_positive": 16,
+   "as_predicted": 16,
+   "opposite": 5,
+   "sign_test_two_sided_p": 0.02660369873046875
+  },
+  "share of the contacts made by the top residue": {
+   "ratio": 0.5863320519817447,
+   "up": 2,
+   "down": 21,
+   "wilcoxon_p": 1.3113021850585938e-05,
+   "spearman": 0.7559289460184544,
+   "negative": 0,
+   "positive": 21,
+   "beyond_spearman": -0.17407765595569782,
+   "beyond_negative": 14,
+   "beyond_positive": 8,
+   "as_predicted": 8,
+   "opposite": 14,
+   "sign_test_two_sided_p": 0.28627872467041016
+  },
+  "share made by the top three residues": {
+   "ratio": 0.6268792911404139,
+   "up": 2,
+   "down": 21,
+   "wilcoxon_p": 4.935264587402344e-05,
+   "spearman": 0.7559289460184544,
+   "negative": 1,
+   "positive": 22,
+   "beyond_spearman": -0.18285659000358706,
+   "beyond_negative": 14,
+   "beyond_positive": 8,
+   "as_predicted": 8,
+   "opposite": 14,
+   "sign_test_two_sided_p": 0.28627872467041016
+  },
+  "effective number of residues": {
+   "ratio": 1.9419738308097938,
+   "up": 20,
+   "down": 3,
+   "wilcoxon_p": 3.266334533691406e-05,
+   "spearman": -0.7563787698880865,
+   "negative": 21,
+   "positive": 2,
+   "beyond_spearman": 0.0,
+   "beyond_negative": 10,
+   "beyond_positive": 9,
+   "as_predicted": 10,
+   "opposite": 9,
+   "sign_test_two_sided_p": 1.0
+  }
+ },
+ "proteasome": {
+  "patches of hydrogen bonds": {
+   "as_predicted": 9,
+   "opposite": 1,
+   "median": -0.2928036544454241
+  },
+  "share of the bonds in the largest patch": {
+   "as_predicted": 7,
+   "opposite": 3,
+   "median": 0.09120549063478565
+  },
+  "patches of contacts": {
+   "as_predicted": 6,
+   "opposite": 4,
+   "median": -0.20009766208039553
+  },
+  "share of the contacts in the largest patch": {
+   "as_predicted": 6,
+   "opposite": 4,
+   "median": 0.13947216515055227
+  },
+  "share of the contacts made by the top residue": {
+   "as_predicted": 0,
+   "opposite": 10,
+   "median": -0.4824067348340466
+  },
+  "share made by the top three residues": {
+   "as_predicted": 0,
+   "opposite": 10,
+   "median": -0.5832753747155269
+  },
+  "effective number of residues": {
+   "as_predicted": 8,
+   "opposite": 2,
+   "median": -0.17429019534502418
+  }
+ },
+ "as the size": {
+  "buried surface": {
+   "pairwise size rule": [
+    35.0,
+    7.0
+   ],
+   "subcomplex size rule": [
+    36.666666666666664,
+    8.6
+   ],
+   "PCJ with time": [
+    33.0,
+    7.0
+   ]
+  },
+  "effective number of residues": {
+   "pairwise size rule": [
+    36.5,
+    7.0
+   ],
+   "subcomplex size rule": [
+    33.5,
+    8.6
+   ],
+   "PCJ with time": [
+    34.0,
+    7.0
+   ]
+  },
+  "one over the share of the top residue": {
+   "pairwise size rule": [
+    35.0,
+    6.04
+   ],
+   "subcomplex size rule": [
+    33.5,
+    5.25
+   ],
+   "PCJ with time": [
+    30.0,
+    6.0
+   ]
+  },
+  "patches of hydrogen bonds": {
+   "pairwise size rule": [
+    26.496296296296297,
+    9.666666666666666
+   ],
+   "subcomplex size rule": [
+    27.0,
+    8.916666666666666
+   ],
+   "PCJ with time": [
+    26.0,
+    6.0
+   ]
+  },
+  "residues in contact": {
+   "pairwise size rule": [
+    34.333333333333336,
+    7.0
+   ],
+   "subcomplex size rule": [
+    33.166666666666664,
+    8.0
+   ],
+   "PCJ with time": [
+    33.0,
+    7.0
+   ]
+  }
+ }
+}

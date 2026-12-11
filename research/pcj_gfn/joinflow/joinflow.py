@@ -2,10 +2,17 @@
 State: the current partition of the chains into assembled parts. Forward step: join two parts that share an interface (at most one choice
 per interface, whatever the size of the complex). Backward policy: undo the last join of one of the parts with more than one chain, chosen
 uniformly. Trained by trajectory balance; no list of the splits of a subcomplex is ever made.
-Reward of a tree: product over its joins of w(A,B) = exp(mean crossing score * log(1 + number of crossing interfaces)), as in the exact model."""
+Reward of a tree: product over its joins of w(A,B) = exp(mean crossing score * log(1 + number of crossing interfaces)), as in the exact model.
+With --join-weight time the weight of a join is exp(sum of the crossing scores / time of the join), where the time is the number of chains of
+the new part minus one (pcjigsaw-analyse --join-weight time): early joins count more."""
 import sys, os, csv, json, math, time, argparse
 import numpy as np, torch, torch.nn as nn
 HERE = os.path.dirname(os.path.abspath(__file__))
+JOIN_WEIGHT = "interfaces"          # or "time"; set by --join-weight
+def join_logw(size, c, sc_off):
+    """log weight of joining each pair of parts: size B x k, c and sc_off B x k x k (interfaces and summed scores between parts)."""
+    if JOIN_WEIGHT == "time": return sc_off / (size.unsqueeze(2) + size.unsqueeze(1) - 1)
+    return sc_off / c.clamp(min=1) * torch.log1p(c)
 def load(problem):
     """-> names, adjacency (n x n 0/1), standardised scores (n x n)"""
     if problem == "7ARC":
@@ -36,7 +43,7 @@ class Net(nn.Module):
         Only pairs of parts that share an interface are processed. Returns B x k x k logits (-1e30 where no join is possible), log w, mask."""
         B, k = size.shape; eye = torch.eye(k).unsqueeze(0)
         internal = torch.diagonal(cnt, dim1=1, dim2=2) / 2; internal_s = torch.diagonal(sc, dim1=1, dim2=2) / 2
-        c = cnt * (1 - eye); mask = (c > 0).float(); mean = sc * (1 - eye) / c.clamp(min=1); logw = mean * torch.log1p(c)
+        c = cnt * (1 - eye); mask = (c > 0).float(); mean = sc * (1 - eye) / c.clamp(min=1); logw = join_logw(size, c, sc * (1 - eye))
         b, i, j = mask.nonzero(as_tuple=True); ef = torch.stack([torch.log1p(c)[b, i, j], mean[b, i, j], logw[b, i, j]], -1)
         x = torch.stack([torch.log1p(size), size / n, torch.log1p(internal), internal_s / n], -1)
         h = self.inp(x); deg = mask.sum(2).clamp(min=1).unsqueeze(-1)
@@ -58,7 +65,7 @@ def rollout(net, A, W, B, eps=0.0, policy="net", record=False):
         k = n - step; size = M.sum(1); cnt = M.transpose(1, 2) @ At @ M; sc = M.transpose(1, 2) @ AW @ M; tri = torch.triu(torch.ones(k, k), 1).unsqueeze(0)
         if policy == "net": logit, logw, mask = net(size, cnt, sc, n); valid = mask * tri; flat = logit.reshape(B, -1)
         else:
-            eye = torch.eye(k).unsqueeze(0); c = cnt * (1 - eye); mask = (c > 0).float(); logw = sc * (1 - eye) / c.clamp(min=1) * torch.log1p(c)
+            eye = torch.eye(k).unsqueeze(0); c = cnt * (1 - eye); mask = (c > 0).float(); logw = join_logw(size, c, sc * (1 - eye))
             logit = logw if policy == "weight" else torch.zeros_like(logw); valid = mask * tri; flat = logit.masked_fill(valid == 0, -1e30).reshape(B, -1)
         logp = torch.log_softmax(flat, 1)
         with torch.no_grad():
@@ -101,7 +108,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--problem", default="7ARC"); ap.add_argument("--minutes", type=float, default=30); ap.add_argument("--batch", type=int, default=64)
     ap.add_argument("--seed", type=int, default=22); ap.add_argument("--tag", default=""); ap.add_argument("--eps", type=float, default=0.05); ap.add_argument("--lr", type=float, default=1e-3)
     ap.add_argument("--eval", type=int, default=20000); ap.add_argument("--logZ0", type=float, default=None); ap.add_argument("--equal", action="store_true", help="all interface scores zero: every tree has weight 1 (counting)")
-    a = ap.parse_args(); torch.manual_seed(a.seed); np.random.seed(a.seed); torch.set_num_threads(1)
+    ap.add_argument("--join-weight", default="interfaces", choices=("interfaces", "time")); ap.add_argument("--start", default=None, help="checkpoint of another run to start the network from")
+    a = ap.parse_args(); JOIN_WEIGHT = a.join_weight; torch.manual_seed(a.seed); np.random.seed(a.seed); torch.set_num_threads(1)
     names, A, W = load(a.problem); n = len(names)
     if a.equal: W = W * 0
     tag = f"{a.problem}_s{a.seed}{a.tag}"; os.makedirs(os.path.join(HERE, "results"), exist_ok=True)
@@ -109,11 +117,15 @@ if __name__ == "__main__":
     if a.problem == "7ARC":
         exact = 30.9458; rf = next((p for p in (os.path.join(HERE, "ref_reach.json"), os.path.join(HERE, "..", "incomplete", "ref_reach.json")) if os.path.exists(p)), None)
         if rf: reach = {int(k): v for k, v in json.load(open(rf)).items()}
+        if a.join_weight == "time": exact = 30.9491; reach = None      # exact log Z of pcjigsaw-analyse --join-weight time; the reference supports are those of the other weight
     net = Net(); ck = os.path.join(HERE, "results", tag + ".pt"); steps = 0; spent = 0.0; hist = []
     base = {p: evaluate(None, A, W, 5000, policy=p, exact_logZ=exact, reach=reach) for p in ("uniform", "weight")}
     for p, r in base.items(): print(tag, "baseline", p, {k: round(v, 3) for k, v in r.items() if k != "supports"}, flush=True)
     with torch.no_grad(): net.logZ.fill_(a.logZ0 if a.logZ0 is not None else base["weight"]["logZ_importance"])
     opt = torch.optim.Adam([dict(params=[p for k, p in net.named_parameters() if k != "logZ"], lr=a.lr), dict(params=[net.logZ], lr=0.05)])
+    if a.start and not os.path.exists(ck): net.load_state_dict(torch.load(a.start)["net"]); print(tag, "network started from", os.path.basename(a.start), flush=True)
+    with torch.no_grad():
+        if a.start and not os.path.exists(ck): net.logZ.fill_(a.logZ0 if a.logZ0 is not None else base["weight"]["logZ_importance"])
     if os.path.exists(ck):
         s = torch.load(ck); net.load_state_dict(s["net"]); opt.load_state_dict(s["opt"]); steps = s["steps"]; spent = s["spent"]; hist = s["hist"]; print(tag, "resumed at step", steps, flush=True)
     t0 = time.time(); last = t0
@@ -126,7 +138,7 @@ if __name__ == "__main__":
             print(tag, "step", steps, "loss", round(float(loss), 3), "logZ", round(float(net.logZ), 3), flush=True)
     spent += time.time() - t0; torch.save(dict(net=net.state_dict(), opt=opt.state_dict(), steps=steps, spent=spent, hist=hist), ck)
     res = evaluate(net, A, W, a.eval, exact_logZ=exact, reach=reach)
-    out = dict(problem=a.problem, chains=n, interfaces=int(A.sum() / 2), seed=a.seed, steps=steps, batch=a.batch, train_minutes=spent / 60, learned_logZ=float(net.logZ), parameters=sum(p.numel() for p in net.parameters()),
+    out = dict(problem=a.problem, join_weight=a.join_weight, started_from=os.path.basename(a.start) if a.start else None, chains=n, interfaces=int(A.sum() / 2), seed=a.seed, steps=steps, batch=a.batch, train_minutes=spent / 60, learned_logZ=float(net.logZ), parameters=sum(p.numel() for p in net.parameters()),
                baselines=base, result=res, history=hist[-200:], names=names)
     json.dump(out, open(os.path.join(HERE, "results", tag + ".json"), "w"), indent=1)
     print(tag, "DONE steps", steps, "learned logZ", round(float(net.logZ), 3), {k: round(v, 3) for k, v in res.items() if k != "supports"}, flush=True)

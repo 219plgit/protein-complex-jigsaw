@@ -1,0 +1,11 @@
+reported subcomplexes recovered of 66 (21 complexes + 4 complexes)
+size of an interface                  pairwise size rule      subcomplex size rule             PCJ with time
+buried surface                        42.0 (35.0 + 7.0)        45.3 (36.7 + 8.6)        40.0 (33.0 + 7.0)
+footprint                             40.2 (33.2 + 7.0)        39.4 (32.2 + 7.2)        40.0 (33.0 + 7.0)
+buried surface x rugosity             44.3 (34.8 + 9.5)        46.0 (35.0 + 11.0)        40.0 (33.0 + 7.0)
+volume (footprint x depth)            33.5 (27.8 + 5.7)        34.0 (29.3 + 4.7)        33.0 (28.0 + 5.0)
+atoms of the region                   39.2 (32.2 + 7.0)        41.3 (33.3 + 8.0)        39.0 (32.0 + 7.0)
+atom pairs within 12 A                44.8 (37.8 + 7.0)        43.5 (35.5 + 8.0)        45.0 (38.0 + 7.0)
+
+subcomplex size rule with the surface really buried between two subcomplexes: 45.1 (36.8 + 8.3);  with the sum over their interfaces: 45.3 (36.7 + 8.6)
+complexes that change: 4HI0 0.3 -> 0.4, 1KRA 1.6 -> 1.3

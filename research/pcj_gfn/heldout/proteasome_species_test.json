@@ -1,0 +1,374 @@
+{
+ "species": {
+  "1PMA": {
+   "species": "Thermoplasma acidophilum",
+   "domain": "archaeon"
+  },
+  "1J2Q": {
+   "species": "Archaeoglobus fulgidus",
+   "domain": "archaeon"
+  },
+  "3H4P": {
+   "species": "Methanocaldococcus jannaschii",
+   "domain": "archaeon"
+  },
+  "1Q5Q": {
+   "species": "Rhodococcus erythropolis",
+   "domain": "bacterium"
+  },
+  "2FHG": {
+   "species": "Mycobacterium tuberculosis",
+   "domain": "bacterium"
+  },
+  "1RYP": {
+   "species": "Saccharomyces cerevisiae",
+   "domain": "eukaryote"
+  },
+  "6QM7": {
+   "species": "Leishmania tarentolae",
+   "domain": "eukaryote"
+  },
+  "5FMG": {
+   "species": "Plasmodium falciparum",
+   "domain": "eukaryote"
+  },
+  "3UNE": {
+   "species": "Mus musculus",
+   "domain": "eukaryote"
+  },
+  "1IRU": {
+   "species": "Bos taurus",
+   "domain": "eukaryote"
+  },
+  "4R3O": {
+   "species": "Homo sapiens",
+   "domain": "eukaryote"
+  }
+ },
+ "pairs": {
+  "1PMA|1J2Q": {
+   "distance": 0.002672554631774894,
+   "sequence_divergence": 0.4758187357197259
+  },
+  "1PMA|3H4P": {
+   "distance": 0.004255452300032067,
+   "sequence_divergence": 0.5123090363334976
+  },
+  "1PMA|1Q5Q": {
+   "distance": 0.02175685159313764,
+   "sequence_divergence": 0.7168379288054745
+  },
+  "1PMA|2FHG": {
+   "distance": 0.01826976773949824,
+   "sequence_divergence": 0.7143304970891178
+  },
+  "1PMA|1RYP": {
+   "distance": 0.021151930800567948,
+   "sequence_divergence": 0.6634302664076642
+  },
+  "1PMA|6QM7": {
+   "distance": 0.02808641562801043,
+   "sequence_divergence": 0.6612582646315873
+  },
+  "1PMA|5FMG": {
+   "distance": 0.010416245949959588,
+   "sequence_divergence": 0.6571206999749197
+  },
+  "1PMA|3UNE": {
+   "distance": 0.022913246250682265,
+   "sequence_divergence": 0.6560109304555682
+  },
+  "1PMA|1IRU": {
+   "distance": 0.019307833232012735,
+   "sequence_divergence": 0.656160663280547
+  },
+  "1PMA|4R3O": {
+   "distance": 0.019230678557958177,
+   "sequence_divergence": 0.6559990601777674
+  },
+  "1J2Q|3H4P": {
+   "distance": 0.002903078922563761,
+   "sequence_divergence": 0.4365397746671219
+  },
+  "1J2Q|1Q5Q": {
+   "distance": 0.02076514204537826,
+   "sequence_divergence": 0.721099507210995
+  },
+  "1J2Q|2FHG": {
+   "distance": 0.017183148685705137,
+   "sequence_divergence": 0.7147445487792022
+  },
+  "1J2Q|1RYP": {
+   "distance": 0.02062965099998308,
+   "sequence_divergence": 0.6449134284708031
+  },
+  "1J2Q|6QM7": {
+   "distance": 0.027249919087813834,
+   "sequence_divergence": 0.6431199716818965
+  },
+  "1J2Q|5FMG": {
+   "distance": 0.01046263829702217,
+   "sequence_divergence": 0.6307327030648862
+  },
+  "1J2Q|3UNE": {
+   "distance": 0.022490837160239124,
+   "sequence_divergence": 0.6339117997677703
+  },
+  "1J2Q|1IRU": {
+   "distance": 0.018922788083846637,
+   "sequence_divergence": 0.6325150933260513
+  },
+  "1J2Q|4R3O": {
+   "distance": 0.0188206965561793,
+   "sequence_divergence": 0.6323624681734261
+  },
+  "3H4P|1Q5Q": {
+   "distance": 0.01944544799199641,
+   "sequence_divergence": 0.7222750176803394
+  },
+  "3H4P|2FHG": {
+   "distance": 0.015809048801554485,
+   "sequence_divergence": 0.718537292918481
+  },
+  "3H4P|1RYP": {
+   "distance": 0.019863174755708844,
+   "sequence_divergence": 0.646025264291135
+  },
+  "3H4P|6QM7": {
+   "distance": 0.0262689705459353,
+   "sequence_divergence": 0.6450481938993209
+  },
+  "3H4P|5FMG": {
+   "distance": 0.010290196811651543,
+   "sequence_divergence": 0.6225971954482669
+  },
+  "3H4P|3UNE": {
+   "distance": 0.02191419714779342,
+   "sequence_divergence": 0.6339303412897013
+  },
+  "3H4P|1IRU": {
+   "distance": 0.018461850782502107,
+   "sequence_divergence": 0.6334300775386947
+  },
+  "3H4P|4R3O": {
+   "distance": 0.01835398022642918,
+   "sequence_divergence": 0.6338765125417316
+  },
+  "1Q5Q|2FHG": {
+   "distance": 0.005450324205222884,
+   "sequence_divergence": 0.3082500308527706
+  },
+  "1Q5Q|1RYP": {
+   "distance": 0.01743200790611547,
+   "sequence_divergence": 0.7374925110840289
+  },
+  "1Q5Q|6QM7": {
+   "distance": 0.023885761972014356,
+   "sequence_divergence": 0.7303752639462756
+  },
+  "1Q5Q|5FMG": {
+   "distance": 0.019539753856485393,
+   "sequence_divergence": 0.7440498852099341
+  },
+  "1Q5Q|3UNE": {
+   "distance": 0.019554800916079754,
+   "sequence_divergence": 0.7336271315915484
+  },
+  "1Q5Q|1IRU": {
+   "distance": 0.01745674820603549,
+   "sequence_divergence": 0.7332496687488891
+  },
+  "1Q5Q|4R3O": {
+   "distance": 0.01738391567655282,
+   "sequence_divergence": 0.7334239975090358
+  },
+  "2FHG|1RYP": {
+   "distance": 0.01707083775547146,
+   "sequence_divergence": 0.7557453685109947
+  },
+  "2FHG|6QM7": {
+   "distance": 0.02323180265524191,
+   "sequence_divergence": 0.7427990124220083
+  },
+  "2FHG|5FMG": {
+   "distance": 0.01659418008469545,
+   "sequence_divergence": 0.7558076070804899
+  },
+  "2FHG|3UNE": {
+   "distance": 0.019292440271143057,
+   "sequence_divergence": 0.7310142417597765
+  },
+  "2FHG|1IRU": {
+   "distance": 0.016999207632671792,
+   "sequence_divergence": 0.7334267253228689
+  },
+  "2FHG|4R3O": {
+   "distance": 0.017022371939820688,
+   "sequence_divergence": 0.7334162372566746
+  },
+  "1RYP|6QM7": {
+   "distance": 0.015991049774693667,
+   "sequence_divergence": 0.5434155317762066
+  },
+  "1RYP|5FMG": {
+   "distance": 0.0200302107838558,
+   "sequence_divergence": 0.5603593315892508
+  },
+  "1RYP|3UNE": {
+   "distance": 0.010182000279946646,
+   "sequence_divergence": 0.456400639768351
+  },
+  "1RYP|1IRU": {
+   "distance": 0.010538113605989557,
+   "sequence_divergence": 0.455964368187458
+  },
+  "1RYP|4R3O": {
+   "distance": 0.010610500169120006,
+   "sequence_divergence": 0.4556396928627827
+  },
+  "6QM7|5FMG": {
+   "distance": 0.026788797773628237,
+   "sequence_divergence": 0.5700336657536909
+  },
+  "6QM7|3UNE": {
+   "distance": 0.01652950003916301,
+   "sequence_divergence": 0.49868961820283253
+  },
+  "6QM7|1IRU": {
+   "distance": 0.016246466042906714,
+   "sequence_divergence": 0.49904931631945737
+  },
+  "6QM7|4R3O": {
+   "distance": 0.016343614800136148,
+   "sequence_divergence": 0.4984112432999762
+  },
+  "5FMG|3UNE": {
+   "distance": 0.02266987434513051,
+   "sequence_divergence": 0.5292798039633063
+  },
+  "5FMG|1IRU": {
+   "distance": 0.01956008297742867,
+   "sequence_divergence": 0.5285005236060651
+  },
+  "5FMG|4R3O": {
+   "distance": 0.01949896684526047,
+   "sequence_divergence": 0.5277893887122249
+  },
+  "3UNE|1IRU": {
+   "distance": 0.005947228242333261,
+   "sequence_divergence": 0.018235573534885696
+  },
+  "3UNE|4R3O": {
+   "distance": 0.005876320034024019,
+   "sequence_divergence": 0.016616949538705406
+  },
+  "1IRU|4R3O": {
+   "distance": 0.002483586037038088,
+   "sequence_divergence": 0.001614479914832323
+  }
+ },
+ "all eleven species": {
+  "pairs": 55,
+  "spearman": 0.4481962481962482,
+  "permutation_p": 0.0022
+ },
+ "six eukaryotes": {
+  "pairs": 15,
+  "spearman": 0.8928571428571429,
+  "permutation_p": 0.0068
+ },
+ "five prokaryotes": {
+  "pairs": 10,
+  "spearman": 0.7575757575757576,
+  "permutation_p": 0.0506
+ },
+ "ranges": {
+  "within eukaryotes": {
+   "pairs": 15,
+   "distance": [
+    0.002483586037038088,
+    0.016246466042906714,
+    0.026788797773628237
+   ],
+   "sequence_divergence": [
+    0.001614479914832323,
+    0.49868961820283253,
+    0.5700336657536909
+   ]
+  },
+  "within prokaryotes": {
+   "pairs": 10,
+   "distance": [
+    0.002672554631774894,
+    0.017183148685705137,
+    0.02175685159313764
+   ],
+   "sequence_divergence": [
+    0.3082500308527706,
+    0.7147445487792022,
+    0.7222750176803394
+   ]
+  },
+  "prokaryote and eukaryote": {
+   "pairs": 30,
+   "distance": [
+    0.010290196811651543,
+    0.019292440271143057,
+    0.02808641562801043
+   ],
+   "sequence_divergence": [
+    0.6225971954482669,
+    0.6571206999749197,
+    0.7558076070804899
+   ]
+  }
+ },
+ "nearest_other_complex": {
+  "1PMA": {
+   "distance": 0.3540554861153846,
+   "complex": "2WAQ"
+  },
+  "1J2Q": {
+   "distance": 0.35409607898122786,
+   "complex": "2WAQ"
+  },
+  "3H4P": {
+   "distance": 0.3539017443109956,
+   "complex": "2WAQ"
+  },
+  "1Q5Q": {
+   "distance": 0.349969434224345,
+   "complex": "2WAQ"
+  },
+  "2FHG": {
+   "distance": 0.35081179116977207,
+   "complex": "2WAQ"
+  },
+  "1RYP": {
+   "distance": 0.346627710042882,
+   "complex": "2WAQ"
+  },
+  "6QM7": {
+   "distance": 0.3440205827853279,
+   "complex": "2WAQ"
+  },
+  "5FMG": {
+   "distance": 0.3518103837385318,
+   "complex": "2WAQ"
+  },
+  "3UNE": {
+   "distance": 0.3472517255778897,
+   "complex": "2WAQ"
+  },
+  "1IRU": {
+   "distance": 0.348304934976199,
+   "complex": "2WAQ"
+  },
+  "4R3O": {
+   "distance": 0.3482862016775565,
+   "complex": "2WAQ"
+  }
+ },
+ "largest_distance_between_two_proteasomes": 0.02808641562801043,
+ "smallest_distance_to_another_complex": 0.3440205827853279
+}

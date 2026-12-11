@@ -1,0 +1,48 @@
+21 complexes of Peterson et al.: reported subcomplexes recovered, of 52
+                                      pairwise size rule  subcomplex size rule         PCJ with time
+buried surface                                     35.00                 36.67                 33.00
+surface, apolar first                              32.00                 36.00                 33.00
+surface, hot-spot-rich last                        28.00                 27.00                 23.00
+surface, extended chains last                      31.00                 30.00                 32.00
+surface, all three                                 40.00                 39.00                 35.00
+chosen: {"pairwise size rule": "surface, all three", "subcomplex size rule": "surface, all three", "PCJ with time": "surface, all three"}
+
+4 complexes of Marsh et al.: reported subcomplexes recovered, of 14
+                                      pairwise size rule  subcomplex size rule         PCJ with time
+buried surface                                      7.00                  8.60                  7.00
+surface, apolar first                               5.33                  5.50                  4.00
+surface, hot-spot-rich last                         8.00                  6.91                  6.00
+surface, extended chains last                      11.56                 12.00                 10.00
+surface, all three                                  6.00                  7.00                  6.00
+
+1WCM polymerase (12 chains): reported recovered of 6; share of triples in the known order
+                                      pairwise size rule  subcomplex size rule         PCJ with time
+buried surface                              2.00   0.188          2.00   0.375          1.00   0.250
+surface, apolar first                       1.00   0.094          1.00   0.234          1.00   0.062
+surface, hot-spot-rich last                 2.00   0.000          1.00   0.500          2.00   0.250
+surface, extended chains last               1.00   0.750          1.00   0.750          2.00   0.500
+surface, all three                          1.00   0.250          1.00   0.375          2.00   0.250
+
+1RYP half-proteasome (14 chains): reported recovered of 3; share of triples in the known order
+                                      pairwise size rule  subcomplex size rule         PCJ with time
+buried surface                              1.00   1.000          1.00   0.718          0.00   0.429
+surface, apolar first                       2.00   1.000          2.00   1.000          0.00   0.429
+surface, hot-spot-rich last                 0.00   0.664          0.00   0.401          0.00   0.374
+surface, extended chains last               1.00   1.000          1.00   1.000          0.00   0.347
+surface, all three                          1.00   1.000          1.00   1.000          0.00   0.429
+
+1PMA half-proteasome (14 chains): reported recovered of 1; share of triples in the known order
+                                      pairwise size rule  subcomplex size rule         PCJ with time
+buried surface                              1.00   1.000          1.00   1.000          1.00   1.000
+surface, apolar first                       1.00   1.000          1.00   1.000          1.00   1.000
+surface, hot-spot-rich last                 1.00   1.000          0.00   0.048          1.00   1.000
+surface, extended chains last               1.00   1.000          0.00   0.190          1.00   1.000
+surface, all three                          1.00   1.000          1.00   1.000          1.00   1.000
+
+complex I (51 chains): share of triples with the Q module and the membrane arm together first (known order)
+                                      pairwise size rule  subcomplex size rule
+buried surface                                     0.000                 0.250
+surface, apolar first                              1.000                 1.000
+surface, hot-spot-rich last                        0.000                 0.250
+surface, extended chains last                      0.000                 0.107
+surface, all three                                 0.000                 0.000

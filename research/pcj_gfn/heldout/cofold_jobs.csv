@@ -1,0 +1,83 @@
+complex,chains_in_complex,subcomplex,composition,size,listed_as,reported_from_experiment,exact_support,buried_surface_A2
+1S5B,6,D+H,B+B,2,pair in contact,yes,0.2492,2412.0
+1S5B,6,A+G,A+B,2,pair in contact,no,0.1199,1048.0
+1S5B,6,D+E+H,B+B+B,3,best-supported triple,yes,0.105,
+1S5B,6,A+F+G,A+B+B,3,best-supported triple,no,0.0919,
+1S5B,6,A+E+F+G,A+B+B+B,4,reported subcomplex,yes,0.0907,
+3VYT,6,C+C-2,E+E,2,pair in contact,yes,0.5996,6766.0
+3VYT,6,A+B,C+D,2,pair in contact,yes,0.2135,1693.0
+3VYT,6,B+C,D+E,2,pair in contact,no,0.1362,1623.0
+3VYT,6,A-2+C-2,C+E,2,pair in contact,no,0.08,744.0
+3VYT,6,B+C+C-2,D+E+E,3,best-supported triple,no,0.2022,
+3VYT,6,C+A-2+C-2,C+E+E,3,best-supported triple,no,0.1505,
+3VYT,6,A-2+B-2+C-2,C+D+E,3,best-supported triple,no,0.0941,
+3VYT,6,C+A-2+B-2+C-2,C+D+E+E,4,reported subcomplex,yes,0.2295,
+4HI0,6,C+D,F+H,2,pair in contact,yes,0.3218,2636.0
+4HI0,6,A+C,F+F,2,pair in contact,no,0.2327,3327.0
+4HI0,6,E+F,G+G,2,pair in contact,yes,0.1967,2440.0
+4HI0,6,A+E,F+G,2,pair in contact,no,0.1214,1650.0
+4HI0,6,A+C+D,F+F+H,3,best-supported triple,no,0.1326,
+4HI0,6,A+B+E,F+G+H,3,best-supported triple,no,0.096,
+4HI0,6,A+C+E,F+F+G,3,best-supported triple,no,0.0861,
+4HI0,6,A+B+C+D,F+F+H+H,4,reported subcomplex,yes,0.1378,
+4IGC,6,A+B,A+B,2,pair in contact,yes,0.2498,3684.0
+4IGC,6,D+X,D+X,2,pair in contact,no,0.249,6565.0
+4IGC,6,C+D,C+D,2,pair in contact,no,0.2129,15208.0
+4IGC,6,A+C,A+C,2,pair in contact,no,0.1755,3703.0
+4IGC,6,C+X,C+X,2,pair in contact,no,0.1676,4071.0
+4IGC,6,D+E,D+E,2,pair in contact,yes,0.161,2536.0
+4IGC,6,B+D,B+D,2,pair in contact,no,0.1107,1805.0
+4IGC,6,C+E,C+E,2,pair in contact,no,0.0586,453.0
+4IGC,6,A+X,A+X,2,pair in contact,no,0.0544,569.0
+4IGC,6,B+C,B+C,2,pair in contact,no,0.0479,556.0
+4IGC,6,C+D+X,C+D+X,3,best-supported triple,no,0.1694,
+4IGC,6,D+E+X,D+E+X,3,best-supported triple,no,0.101,
+4IGC,6,C+D+E,C+D+E,3,best-supported triple,no,0.0807,
+4IGC,6,A+B+C,A+B+C,3,reported subcomplex,yes,0.0786,
+3UKU,7,A+E,A+E,2,pair in contact,no,0.273,1797.0
+3UKU,7,D+F,D+F,2,pair in contact,yes,0.2517,4193.0
+3UKU,7,A+D,A+D,2,pair in contact,no,0.2272,3299.0
+3UKU,7,C+F,C+F,2,pair in contact,no,0.172,2209.0
+3UKU,7,A+B,A+B,2,pair in contact,no,0.1437,1068.0
+3UKU,7,B+G,B+G,2,pair in contact,no,0.1357,1195.0
+3UKU,7,F+G,F+G,2,pair in contact,no,0.1352,1778.0
+3UKU,7,C+G,C+G,2,pair in contact,yes,0.1311,1251.0
+3UKU,7,B+F,B+F,2,pair in contact,no,0.0827,1598.0
+3UKU,7,A+F,A+F,2,pair in contact,no,0.0709,797.0
+3UKU,7,B+C,B+C,2,pair in contact,no,0.0488,268.0
+3UKU,7,A+D+F,A+D+F,3,best-supported triple,no,0.1186,
+3UKU,7,A+D+E,A+D+E,3,best-supported triple,no,0.1172,
+3UKU,7,A+B+E,A+B+E,3,best-supported triple,no,0.0977,
+4GWP,7,E+F,E+F,2,pair in contact,yes,0.4838,3846.0
+4GWP,7,C+G,C+G,2,pair in contact,no,0.1834,984.0
+4GWP,7,C+E,C+E,2,pair in contact,no,0.1706,1704.0
+4GWP,7,B+D,B+D,2,pair in contact,no,0.1694,1163.0
+4GWP,7,B+G,B+G,2,pair in contact,no,0.1469,816.0
+4GWP,7,A+B,A+B,2,pair in contact,no,0.1343,1071.0
+4GWP,7,A+D,A+D,2,pair in contact,no,0.1181,585.0
+4GWP,7,B+C,B+C,2,pair in contact,no,0.1043,1529.0
+4GWP,7,B+E,B+E,2,pair in contact,no,0.0755,685.0
+4GWP,7,A+E,A+E,2,pair in contact,no,0.0729,601.0
+4GWP,7,C+D,C+D,2,pair in contact,no,0.0637,321.0
+4GWP,7,A+C,A+C,2,pair in contact,no,0.041,229.0
+4GWP,7,C+E+F,C+E+F,3,best-supported triple,no,0.1585,
+4GWP,7,A+E+F,A+E+F,3,best-supported triple,no,0.0994,
+4GWP,7,A+B+D,A+B+D,3,best-supported triple,yes,0.0805,
+1DU3,6,C+F,a+d,2,pair in contact,no,0.1753,1767.0
+1DU3,6,D+E,d+d,2,pair in contact,yes,0.1595,2649.0
+1DU3,6,B+D+E,a+d+d,3,best-supported triple,no,0.1151,
+1DU3,6,D+E+F,d+d+d,3,best-supported triple,yes,0.0852,
+1DU3,6,A+B+D,a+a+d,3,best-supported triple,no,0.0684,
+1DU3,6,B+D+E+F,a+d+d+d,4,reported subcomplex,yes,0.0957,
+1RLB,6,C+D,t+t,2,pair in contact,yes,0.2738,1673.0
+1RLB,6,A+F,r+t,2,pair in contact,no,0.1605,714.0
+1RLB,6,A+B+E,r+t+t,3,best-supported triple,no,0.0821,
+1RLB,6,B+C+D,t+t+t,3,best-supported triple,no,0.075,
+1RLB,6,A+E+F,r+r+t,3,best-supported triple,no,0.0435,
+1RLB,6,A+B+C+D,t+t+t+t,4,reported subcomplex,yes,0.0823,
+2NS1,6,A+A-2,A+A,2,pair in contact,no,0.2197,3979.0
+2NS1,6,B-2+B-3,G+G,2,pair in contact,no,0.1851,2244.0
+2NS1,6,A-3+B-3,A+G,2,pair in contact,no,0.0807,1017.0
+2NS1,6,A+A-2+A-3,A+A+A,3,best-supported triple,yes,0.199,
+2NS1,6,B+B-2+B-3,G+G+G,3,best-supported triple,yes,0.143,
+2NS1,6,A+A-2+B-2,A+A+G,3,best-supported triple,no,0.0463,

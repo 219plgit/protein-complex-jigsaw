@@ -1,0 +1,365 @@
+{
+ "single interfaces": {
+  "pairs_4": {
+   "negative": 22,
+   "positive": 1,
+   "sign_test_two_sided_p": 5.7220458984375e-06,
+   "median_spearman": -0.706151418453558,
+   "spearman_with_buried_surface": 0.9586917531517609
+  },
+  "pairs_4, beyond size": {
+   "negative": 9,
+   "positive": 16,
+   "sign_test_two_sided_p": 0.2295229434967041,
+   "median_spearman": 0.1259881576697424,
+   "spearman_with_buried_surface": -0.04496269562543495
+  },
+  "pairs_12": {
+   "negative": 23,
+   "positive": 2,
+   "sign_test_two_sided_p": 1.9431114196777344e-05,
+   "median_spearman": -0.8215838362577491,
+   "spearman_with_buried_surface": 0.9855982549026496
+  },
+  "pairs_12, beyond size": {
+   "negative": 12,
+   "positive": 11,
+   "sign_test_two_sided_p": 1.0,
+   "median_spearman": 0.0,
+   "spearman_with_buried_surface": -0.08295327647315866
+  },
+  "distance_sum": {
+   "negative": 23,
+   "positive": 2,
+   "sign_test_two_sided_p": 1.9431114196777344e-05,
+   "median_spearman": -0.7563787698880865,
+   "spearman_with_buried_surface": 0.9903804643296531
+  },
+  "distance_sum, beyond size": {
+   "negative": 12,
+   "positive": 10,
+   "sign_test_two_sided_p": 0.8318119049072266,
+   "median_spearman": 0.0,
+   "spearman_with_buried_surface": -0.07160174141028339
+  },
+  "tightness": {
+   "negative": 11,
+   "positive": 10,
+   "sign_test_two_sided_p": 1.0,
+   "median_spearman": 0.0,
+   "spearman_with_buried_surface": 0.22432026404452993
+  },
+  "tightness, beyond size": {
+   "negative": 7,
+   "positive": 15,
+   "sign_test_two_sided_p": 0.13380050659179688,
+   "median_spearman": 0.29424494316824984,
+   "spearman_with_buried_surface": -0.0633753580734435
+  },
+  "cross_exponent": {
+   "negative": 12,
+   "positive": 9,
+   "sign_test_two_sided_p": 0.6636238098144531,
+   "median_spearman": 0.0,
+   "spearman_with_buried_surface": -0.2982748310435559
+  },
+  "cross_exponent, beyond size": {
+   "negative": 18,
+   "positive": 5,
+   "sign_test_two_sided_p": 0.010622024536132812,
+   "median_spearman": -0.5216405309573011,
+   "spearman_with_buried_surface": 0.2611710822314651
+  },
+  "correlation_dimension": {
+   "negative": 21,
+   "positive": 4,
+   "sign_test_two_sided_p": 0.0009105205535888672,
+   "median_spearman": -0.7071067811865475,
+   "spearman_with_buried_surface": 0.8612881391131939
+  },
+  "correlation_dimension, beyond size": {
+   "negative": 7,
+   "positive": 16,
+   "sign_test_two_sided_p": 0.0931396484375,
+   "median_spearman": 0.28867513459481287,
+   "spearman_with_buried_surface": -0.1755474275356455
+  }
+ },
+ "size beyond shape": {
+  "pairs_4": {
+   "negative": 17,
+   "positive": 8,
+   "sign_test_two_sided_p": 0.10775214433670044,
+   "median_spearman": -0.5149286505444373
+  },
+  "distance_sum": {
+   "negative": 17,
+   "positive": 6,
+   "sign_test_two_sided_p": 0.03468966484069824,
+   "median_spearman": -0.28867513459481287
+  },
+  "correlation_dimension": {
+   "negative": 21,
+   "positive": 4,
+   "sign_test_two_sided_p": 0.0009105205535888672,
+   "median_spearman": -0.5222329678670935
+  }
+ },
+ "alone as the score": {
+  "buried surface": {
+   "pairwise size rule": 42.0,
+   "subcomplex size rule": 45.266666666666666,
+   "PCJ with time": 40.0
+  },
+  "pairs within 4 A": {
+   "pairwise size rule": 36.5,
+   "subcomplex size rule": 38.0,
+   "PCJ with time": 38.0
+  },
+  "pairs within 12 A": {
+   "pairwise size rule": 44.8,
+   "subcomplex size rule": 43.5,
+   "PCJ with time": 45.0
+  },
+  "sum of 1/d^2": {
+   "pairwise size rule": 45.8,
+   "subcomplex size rule": 44.5,
+   "PCJ with time": 43.0
+  },
+  "tightness": {
+   "pairwise size rule": 15.8705,
+   "subcomplex size rule": 21.633333333333333,
+   "PCJ with time": 13.0
+  },
+  "correlation dimension": {
+   "pairwise size rule": 40.788,
+   "subcomplex size rule": 38.58205128205128,
+   "PCJ with time": 34.0
+  }
+ },
+ "weighted, left out": {
+  "size and the five earlier descriptors": {
+   "recovered": {
+    "pairwise size rule": 48.333333333333336,
+    "subcomplex size rule": 48.5,
+    "PCJ with time": 45.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "apolar fraction": 0.08128970193249391,
+    "hot-spot fraction": -0.2135183103293083,
+    "uncharged fraction": 0.14712247158412492,
+    "hydrogen-bond density": -0.13241022442571243,
+    "least compact chain": -0.4526019054848143
+   }
+  },
+  "size, tightness and correlation dimension": {
+   "recovered": {
+    "pairwise size rule": 44.0,
+    "subcomplex size rule": 44.0,
+    "PCJ with time": 42.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "tightness": -0.29424494316824984,
+    "correlation_dimension": -0.28867513459481287
+   }
+  },
+  "size, the five earlier, tightness and correlation dimension": {
+   "recovered": {
+    "pairwise size rule": 45.5,
+    "subcomplex size rule": 47.0,
+    "PCJ with time": 45.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "apolar fraction": 0.08128970193249391,
+    "hot-spot fraction": -0.2135183103293083,
+    "uncharged fraction": 0.14712247158412492,
+    "hydrogen-bond density": -0.13241022442571243,
+    "least compact chain": -0.4526019054848143,
+    "tightness": -0.29424494316824984,
+    "correlation_dimension": -0.28867513459481287
+   }
+  },
+  "size, the five earlier and tightness": {
+   "recovered": {
+    "pairwise size rule": 45.0,
+    "subcomplex size rule": 48.0,
+    "PCJ with time": 44.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "apolar fraction": 0.08128970193249391,
+    "hot-spot fraction": -0.2135183103293083,
+    "uncharged fraction": 0.14712247158412492,
+    "hydrogen-bond density": -0.13241022442571243,
+    "least compact chain": -0.4526019054848143,
+    "tightness": -0.29424494316824984
+   }
+  },
+  "size, the five earlier and correlation dimension": {
+   "recovered": {
+    "pairwise size rule": 44.833333333333336,
+    "subcomplex size rule": 47.0,
+    "PCJ with time": 45.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "apolar fraction": 0.08128970193249391,
+    "hot-spot fraction": -0.2135183103293083,
+    "uncharged fraction": 0.14712247158412492,
+    "hydrogen-bond density": -0.13241022442571243,
+    "least compact chain": -0.4526019054848143,
+    "correlation_dimension": -0.28867513459481287
+   }
+  },
+  "size, the five earlier and all distance measures": {
+   "recovered": {
+    "pairwise size rule": 45.0,
+    "subcomplex size rule": 49.0,
+    "PCJ with time": 41.0
+   },
+   "importance": {
+    "size": 0.7559289460184544,
+    "apolar fraction": 0.08128970193249391,
+    "hot-spot fraction": -0.2135183103293083,
+    "uncharged fraction": 0.14712247158412492,
+    "hydrogen-bond density": -0.13241022442571243,
+    "least compact chain": -0.4526019054848143,
+    "pairs_4": -0.1259881576697424,
+    "pairs_12": -0.0,
+    "distance_sum": -0.0,
+    "tightness": -0.29424494316824984,
+    "cross_exponent": 0.5216405309573011,
+    "correlation_dimension": -0.28867513459481287
+   }
+  }
+ },
+ "pairs within 12 A as the size": {
+  "21 complexes": {
+   "s": {
+    "pairwise size rule": 35.0,
+    "subcomplex size rule": 36.666666666666664,
+    "PCJ with time": 33.0
+   },
+   "pairs_12": {
+    "pairwise size rule": 37.8,
+    "subcomplex size rule": 35.5,
+    "PCJ with time": 38.0
+   }
+  },
+  "4 complexes": {
+   "s": {
+    "pairwise size rule": 7.0,
+    "subcomplex size rule": 8.6,
+    "PCJ with time": 7.0
+   },
+   "pairs_12": {
+    "pairwise size rule": 7.0,
+    "subcomplex size rule": 8.0,
+    "PCJ with time": 7.0
+   }
+  },
+  "1WCM, polymerase": {
+   "buried_surface": {
+    "pairwise size rule": [
+     2.0,
+     0.1875
+    ],
+    "subcomplex size rule": [
+     2.0,
+     0.375
+    ],
+    "PCJ with time": [
+     1.0,
+     0.25
+    ]
+   },
+   "pairs_12": {
+    "pairwise size rule": [
+     2.0,
+     0.09375
+    ],
+    "subcomplex size rule": [
+     2.0,
+     0.1875
+    ],
+    "PCJ with time": [
+     1.0,
+     0.25
+    ]
+   }
+  },
+  "1RYP, half-proteasome": {
+   "buried_surface": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     0.717687074829932
+    ],
+    "PCJ with time": [
+     0.0,
+     0.42857142857142855
+    ]
+   },
+   "pairs_12": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.3,
+     0.9537414965986395
+    ],
+    "PCJ with time": [
+     0.0,
+     0.42857142857142855
+    ]
+   }
+  },
+  "1PMA, half-proteasome": {
+   "buried_surface": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     1.0
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   },
+   "pairs_12": {
+    "pairwise size rule": [
+     1.0,
+     1.0
+    ],
+    "subcomplex size rule": [
+     1.0,
+     1.0
+    ],
+    "PCJ with time": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "complex I, known order of the modules": {
+   "s": {
+    "pairwise size rule": 0.0,
+    "subcomplex size rule": 0.25
+   },
+   "pairs_12": {
+    "pairwise size rule": 0.0,
+    "subcomplex size rule": 0.7857142857142857
+   }
+  }
+ }
+}

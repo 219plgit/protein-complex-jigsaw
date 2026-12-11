@@ -1,0 +1,107 @@
+{
+ "power law": {
+  "median_R2": 0.9938018579409923,
+  "lowest_R2": 0.956269299583661,
+  "local_exponent_median": {
+   "4-5": 6.333317669455535,
+   "5-6": 4.72507206787807,
+   "6-8": 4.25949610645149,
+   "8-10": 4.227713697262654,
+   "10-12": 3.9910051977624756,
+   "12-14": 3.86783508237733,
+   "14-16": 3.7563289360285483,
+   "16-20": 3.662596304548055,
+   "20-24": 3.488146176844234
+  }
+ },
+ "single interfaces": {
+  "exponent 4-8 A": {
+   "early": 10,
+   "late": 11,
+   "sign_test_two_sided_p": 1.0,
+   "median_spearman": 0.0,
+   "spearman_with_buried_surface": -0.22144716908079448
+  },
+  "exponent 4-8 A, beyond size": {
+   "early": 18,
+   "late": 6,
+   "sign_test_two_sided_p": 0.022655844688415527,
+   "median_spearman": -0.6276459144608478,
+   "spearman_with_buried_surface": 0.25402741588308597
+  },
+  "exponent 6-16 A": {
+   "early": 9,
+   "late": 13,
+   "sign_test_two_sided_p": 0.5234670639038086,
+   "median_spearman": 0.06172133998483677,
+   "spearman_with_buried_surface": -0.32325427835208226
+  },
+  "exponent 6-16 A, beyond size": {
+   "early": 14,
+   "late": 7,
+   "sign_test_two_sided_p": 0.18924713134765625,
+   "median_spearman": -0.17407765595569782,
+   "spearman_with_buried_surface": 0.1747026169706582
+  },
+  "exponent 12-24 A": {
+   "early": 7,
+   "late": 12,
+   "sign_test_two_sided_p": 0.359283447265625,
+   "median_spearman": 0.0,
+   "spearman_with_buried_surface": -0.28334860056560085
+  },
+  "exponent 12-24 A, beyond size": {
+   "early": 10,
+   "late": 10,
+   "sign_test_two_sided_p": 1.0,
+   "median_spearman": 0.0,
+   "spearman_with_buried_surface": 0.0803897133794041
+  },
+  "correlation dimension": {
+   "early": 21,
+   "late": 4,
+   "sign_test_two_sided_p": 0.0009105205535888672,
+   "median_spearman": -0.7071067811865475,
+   "spearman_with_buried_surface": 0.8612881391131939
+  },
+  "correlation dimension, beyond size": {
+   "early": 7,
+   "late": 16,
+   "sign_test_two_sided_p": 0.0931396484375,
+   "median_spearman": 0.28867513459481287,
+   "spearman_with_buried_surface": -0.1755474275356455
+  }
+ },
+ "weighted, left out": {
+  "size and the five earlier descriptors": {
+   "pairwise size rule": 48.333333333333336,
+   "subcomplex size rule": 48.5,
+   "PCJ with time": 45.0
+  },
+  "with exponent 4-8 A": {
+   "pairwise size rule": 49.0,
+   "subcomplex size rule": 49.0,
+   "PCJ with time": 44.0
+  },
+  "with exponent 6-16 A": {
+   "pairwise size rule": 48.0,
+   "subcomplex size rule": 47.0,
+   "PCJ with time": 45.0
+  },
+  "with exponent 12-24 A": {
+   "pairwise size rule": 48.333333333333336,
+   "subcomplex size rule": 48.5,
+   "PCJ with time": 45.0
+  },
+  "with correlation dimension": {
+   "pairwise size rule": 44.833333333333336,
+   "subcomplex size rule": 47.0,
+   "PCJ with time": 45.0
+  },
+  "with the four exponents": {
+   "pairwise size rule": 46.0,
+   "subcomplex size rule": 47.5,
+   "PCJ with time": 43.0
+  }
+ }
+}

@@ -1,0 +1,1111 @@
+{
+ "1WCM": {
+  "file": "1WCM-assembly1.cif",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 5029,
+    "buried_surface": 18501.2
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 131,
+    "buried_surface": 687.8
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 1096,
+    "buried_surface": 4107.4
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "atom_pairs": 979,
+    "buried_surface": 3892.1
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 213,
+    "buried_surface": 1142.7
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 740,
+    "buried_surface": 2817.9
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 825,
+    "buried_surface": 3058.9
+   },
+   {
+    "a": "A",
+    "b": "K",
+    "atom_pairs": 509,
+    "buried_surface": 1915.1
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 1019,
+    "buried_surface": 3396.5
+   },
+   {
+    "a": "B",
+    "b": "F",
+    "atom_pairs": 29,
+    "buried_surface": 190.5
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "atom_pairs": 21,
+    "buried_surface": 234.3
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 531,
+    "buried_surface": 2763.2
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 781,
+    "buried_surface": 3049.0
+   },
+   {
+    "a": "B",
+    "b": "K",
+    "atom_pairs": 165,
+    "buried_surface": 888.8
+   },
+   {
+    "a": "B",
+    "b": "L",
+    "atom_pairs": 435,
+    "buried_surface": 2024.3
+   },
+   {
+    "a": "C",
+    "b": "H",
+    "atom_pairs": 61,
+    "buried_surface": 369.0
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 472,
+    "buried_surface": 2172.7
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 791,
+    "buried_surface": 4094.2
+   },
+   {
+    "a": "C",
+    "b": "L",
+    "atom_pairs": 313,
+    "buried_surface": 1144.0
+   },
+   {
+    "a": "D",
+    "b": "G",
+    "atom_pairs": 986,
+    "buried_surface": 4297.7
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 44,
+    "buried_surface": 263.9
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 170,
+    "buried_surface": 861.5
+   },
+   {
+    "a": "H",
+    "b": "K",
+    "atom_pairs": 50,
+    "buried_surface": 385.3
+   }
+  ]
+ },
+ "1RYP": {
+  "file": "1RYP-assembly1.cif",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z",
+   "1",
+   "2"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 872,
+    "buried_surface": 2714.3
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "atom_pairs": 833,
+    "buried_surface": 2670.4
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 144,
+    "buried_surface": 796.9
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "atom_pairs": 362,
+    "buried_surface": 1277.9
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 847,
+    "buried_surface": 2676.7
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "atom_pairs": 47,
+    "buried_surface": 294.4
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 372,
+    "buried_surface": 1358.4
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "atom_pairs": 239,
+    "buried_surface": 1014.9
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 1020,
+    "buried_surface": 3150.6
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "atom_pairs": 85,
+    "buried_surface": 332.5
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "atom_pairs": 58,
+    "buried_surface": 298.1
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "atom_pairs": 208,
+    "buried_surface": 910.6
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "atom_pairs": 287,
+    "buried_surface": 1061.3
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 816,
+    "buried_surface": 2621.7
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "atom_pairs": 167,
+    "buried_surface": 790.5
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "atom_pairs": 104,
+    "buried_surface": 592.4
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 672,
+    "buried_surface": 2549.7
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "atom_pairs": 170,
+    "buried_surface": 796.8
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "atom_pairs": 294,
+    "buried_surface": 1066.9
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 876,
+    "buried_surface": 2544.0
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "atom_pairs": 154,
+    "buried_surface": 671.6
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "atom_pairs": 277,
+    "buried_surface": 1115.3
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 176,
+    "buried_surface": 873.2
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "atom_pairs": 181,
+    "buried_surface": 761.7
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "atom_pairs": 255,
+    "buried_surface": 1189.8
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "atom_pairs": 274,
+    "buried_surface": 1146.0
+   },
+   {
+    "a": "H",
+    "b": "V",
+    "atom_pairs": 423,
+    "buried_surface": 1255.0
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 780,
+    "buried_surface": 3137.3
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 201,
+    "buried_surface": 1073.1
+   },
+   {
+    "a": "J",
+    "b": "Z",
+    "atom_pairs": 559,
+    "buried_surface": 1870.9
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 284,
+    "buried_surface": 1295.2
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "atom_pairs": 289,
+    "buried_surface": 1353.2
+   },
+   {
+    "a": "K",
+    "b": "Z",
+    "atom_pairs": 434,
+    "buried_surface": 1551.5
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 387,
+    "buried_surface": 1403.7
+   },
+   {
+    "a": "L",
+    "b": "X",
+    "atom_pairs": 562,
+    "buried_surface": 1916.4
+   },
+   {
+    "a": "L",
+    "b": "Y",
+    "atom_pairs": 448,
+    "buried_surface": 1575.1
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 463,
+    "buried_surface": 1832.4
+   },
+   {
+    "a": "M",
+    "b": "W",
+    "atom_pairs": 795,
+    "buried_surface": 2818.5
+   },
+   {
+    "a": "M",
+    "b": "X",
+    "atom_pairs": 398,
+    "buried_surface": 1458.7
+   },
+   {
+    "a": "N",
+    "b": "V",
+    "atom_pairs": 808,
+    "buried_surface": 2607.5
+   },
+   {
+    "a": "N",
+    "b": "W",
+    "atom_pairs": 384,
+    "buried_surface": 1747.4
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "atom_pairs": 904,
+    "buried_surface": 2750.4
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "atom_pairs": 857,
+    "buried_surface": 2738.6
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 129,
+    "buried_surface": 777.9
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "atom_pairs": 351,
+    "buried_surface": 1238.0
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 865,
+    "buried_surface": 2765.3
+   },
+   {
+    "a": "P",
+    "b": "R",
+    "atom_pairs": 39,
+    "buried_surface": 173.1
+   },
+   {
+    "a": "P",
+    "b": "U",
+    "atom_pairs": 51,
+    "buried_surface": 268.8
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "atom_pairs": 366,
+    "buried_surface": 1368.0
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 235,
+    "buried_surface": 1016.7
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 969,
+    "buried_surface": 3101.6
+   },
+   {
+    "a": "Q",
+    "b": "T",
+    "atom_pairs": 78,
+    "buried_surface": 316.3
+   },
+   {
+    "a": "Q",
+    "b": "U",
+    "atom_pairs": 64,
+    "buried_surface": 290.1
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 209,
+    "buried_surface": 965.6
+   },
+   {
+    "a": "Q",
+    "b": "Y",
+    "atom_pairs": 291,
+    "buried_surface": 1049.7
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 770,
+    "buried_surface": 2574.3
+   },
+   {
+    "a": "R",
+    "b": "Y",
+    "atom_pairs": 158,
+    "buried_surface": 767.5
+   },
+   {
+    "a": "R",
+    "b": "Z",
+    "atom_pairs": 113,
+    "buried_surface": 587.4
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 663,
+    "buried_surface": 2513.3
+   },
+   {
+    "a": "S",
+    "b": "Z",
+    "atom_pairs": 170,
+    "buried_surface": 781.6
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 908,
+    "buried_surface": 2615.2
+   },
+   {
+    "a": "U",
+    "b": "V",
+    "atom_pairs": 180,
+    "buried_surface": 851.4
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 247,
+    "buried_surface": 1173.1
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 804,
+    "buried_surface": 3198.7
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 206,
+    "buried_surface": 1069.3
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 279,
+    "buried_surface": 1320.3
+   },
+   {
+    "a": "1",
+    "b": "I",
+    "atom_pairs": 807,
+    "buried_surface": 2831.4
+   },
+   {
+    "a": "1",
+    "b": "J",
+    "atom_pairs": 401,
+    "buried_surface": 1471.7
+   },
+   {
+    "a": "1",
+    "b": "S",
+    "atom_pairs": 290,
+    "buried_surface": 1049.1
+   },
+   {
+    "a": "1",
+    "b": "T",
+    "atom_pairs": 159,
+    "buried_surface": 673.8
+   },
+   {
+    "a": "1",
+    "b": "Z",
+    "atom_pairs": 361,
+    "buried_surface": 1389.7
+   },
+   {
+    "a": "1",
+    "b": "2",
+    "atom_pairs": 472,
+    "buried_surface": 1877.2
+   },
+   {
+    "a": "2",
+    "b": "H",
+    "atom_pairs": 821,
+    "buried_surface": 2656.7
+   },
+   {
+    "a": "2",
+    "b": "I",
+    "atom_pairs": 374,
+    "buried_surface": 1752.2
+   },
+   {
+    "a": "2",
+    "b": "T",
+    "atom_pairs": 288,
+    "buried_surface": 1170.1
+   },
+   {
+    "a": "2",
+    "b": "U",
+    "atom_pairs": 187,
+    "buried_surface": 770.2
+   },
+   {
+    "a": "2",
+    "b": "V",
+    "atom_pairs": 281,
+    "buried_surface": 1147.3
+   }
+  ]
+ },
+ "1PMA": {
+  "file": "1PMA-assembly1.cif",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "G",
+   "H",
+   "I",
+   "J",
+   "K",
+   "L",
+   "M",
+   "N",
+   "O",
+   "P",
+   "Q",
+   "R",
+   "S",
+   "T",
+   "U",
+   "V",
+   "W",
+   "X",
+   "Y",
+   "Z",
+   "1",
+   "2"
+  ],
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 162,
+    "buried_surface": 866.8
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 757,
+    "buried_surface": 2398.2
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "atom_pairs": 791,
+    "buried_surface": 2394.0
+   },
+   {
+    "a": "A",
+    "b": "P",
+    "atom_pairs": 175,
+    "buried_surface": 855.9
+   },
+   {
+    "a": "B",
+    "b": "H",
+    "atom_pairs": 189,
+    "buried_surface": 868.6
+   },
+   {
+    "a": "B",
+    "b": "P",
+    "atom_pairs": 322,
+    "buried_surface": 1377.9
+   },
+   {
+    "a": "B",
+    "b": "U",
+    "atom_pairs": 284,
+    "buried_surface": 1355.0
+   },
+   {
+    "a": "B",
+    "b": "Y",
+    "atom_pairs": 363,
+    "buried_surface": 1254.6
+   },
+   {
+    "a": "B",
+    "b": "Z",
+    "atom_pairs": 283,
+    "buried_surface": 1109.1
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 746,
+    "buried_surface": 2354.8
+   },
+   {
+    "a": "C",
+    "b": "P",
+    "atom_pairs": 154,
+    "buried_surface": 864.1
+   },
+   {
+    "a": "C",
+    "b": "Q",
+    "atom_pairs": 180,
+    "buried_surface": 846.1
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 753,
+    "buried_surface": 2341.1
+   },
+   {
+    "a": "D",
+    "b": "Q",
+    "atom_pairs": 147,
+    "buried_surface": 854.3
+   },
+   {
+    "a": "D",
+    "b": "R",
+    "atom_pairs": 184,
+    "buried_surface": 872.3
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 807,
+    "buried_surface": 2416.1
+   },
+   {
+    "a": "E",
+    "b": "R",
+    "atom_pairs": 159,
+    "buried_surface": 848.7
+   },
+   {
+    "a": "E",
+    "b": "S",
+    "atom_pairs": 175,
+    "buried_surface": 865.8
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "atom_pairs": 781,
+    "buried_surface": 2380.3
+   },
+   {
+    "a": "F",
+    "b": "S",
+    "atom_pairs": 159,
+    "buried_surface": 850.7
+   },
+   {
+    "a": "F",
+    "b": "T",
+    "atom_pairs": 181,
+    "buried_surface": 857.1
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "atom_pairs": 765,
+    "buried_surface": 2385.5
+   },
+   {
+    "a": "G",
+    "b": "T",
+    "atom_pairs": 152,
+    "buried_surface": 834.1
+   },
+   {
+    "a": "G",
+    "b": "U",
+    "atom_pairs": 183,
+    "buried_surface": 851.3
+   },
+   {
+    "a": "H",
+    "b": "U",
+    "atom_pairs": 162,
+    "buried_surface": 849.2
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "atom_pairs": 805,
+    "buried_surface": 2438.3
+   },
+   {
+    "a": "I",
+    "b": "O",
+    "atom_pairs": 738,
+    "buried_surface": 2362.4
+   },
+   {
+    "a": "I",
+    "b": "V",
+    "atom_pairs": 159,
+    "buried_surface": 833.9
+   },
+   {
+    "a": "I",
+    "b": "W",
+    "atom_pairs": 192,
+    "buried_surface": 891.6
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "atom_pairs": 757,
+    "buried_surface": 2368.6
+   },
+   {
+    "a": "J",
+    "b": "W",
+    "atom_pairs": 149,
+    "buried_surface": 848.6
+   },
+   {
+    "a": "J",
+    "b": "X",
+    "atom_pairs": 176,
+    "buried_surface": 874.4
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "atom_pairs": 758,
+    "buried_surface": 2405.2
+   },
+   {
+    "a": "K",
+    "b": "X",
+    "atom_pairs": 153,
+    "buried_surface": 834.3
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "atom_pairs": 169,
+    "buried_surface": 879.4
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "atom_pairs": 802,
+    "buried_surface": 2413.3
+   },
+   {
+    "a": "L",
+    "b": "Y",
+    "atom_pairs": 164,
+    "buried_surface": 859.8
+   },
+   {
+    "a": "L",
+    "b": "Z",
+    "atom_pairs": 183,
+    "buried_surface": 880.5
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "atom_pairs": 776,
+    "buried_surface": 2419.0
+   },
+   {
+    "a": "M",
+    "b": "Z",
+    "atom_pairs": 167,
+    "buried_surface": 849.8
+   },
+   {
+    "a": "N",
+    "b": "O",
+    "atom_pairs": 734,
+    "buried_surface": 2339.6
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "atom_pairs": 174,
+    "buried_surface": 870.7
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "atom_pairs": 271,
+    "buried_surface": 1370.1
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "atom_pairs": 353,
+    "buried_surface": 1241.2
+   },
+   {
+    "a": "P",
+    "b": "Y",
+    "atom_pairs": 304,
+    "buried_surface": 1104.0
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "atom_pairs": 286,
+    "buried_surface": 1376.6
+   },
+   {
+    "a": "Q",
+    "b": "W",
+    "atom_pairs": 335,
+    "buried_surface": 1221.9
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "atom_pairs": 270,
+    "buried_surface": 1101.9
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "atom_pairs": 301,
+    "buried_surface": 1381.1
+   },
+   {
+    "a": "R",
+    "b": "V",
+    "atom_pairs": 368,
+    "buried_surface": 1238.1
+   },
+   {
+    "a": "R",
+    "b": "W",
+    "atom_pairs": 290,
+    "buried_surface": 1133.4
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "atom_pairs": 271,
+    "buried_surface": 1357.1
+   },
+   {
+    "a": "S",
+    "b": "V",
+    "atom_pairs": 299,
+    "buried_surface": 1117.8
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "atom_pairs": 276,
+    "buried_surface": 1378.1
+   },
+   {
+    "a": "U",
+    "b": "Z",
+    "atom_pairs": 367,
+    "buried_surface": 1258.8
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "atom_pairs": 307,
+    "buried_surface": 1384.5
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "atom_pairs": 272,
+    "buried_surface": 1325.1
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "atom_pairs": 273,
+    "buried_surface": 1330.7
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "atom_pairs": 311,
+    "buried_surface": 1400.2
+   },
+   {
+    "a": "1",
+    "b": "M",
+    "atom_pairs": 179,
+    "buried_surface": 875.3
+   },
+   {
+    "a": "1",
+    "b": "N",
+    "atom_pairs": 170,
+    "buried_surface": 860.6
+   },
+   {
+    "a": "1",
+    "b": "T",
+    "atom_pairs": 355,
+    "buried_surface": 1238.3
+   },
+   {
+    "a": "1",
+    "b": "U",
+    "atom_pairs": 277,
+    "buried_surface": 1104.8
+   },
+   {
+    "a": "1",
+    "b": "Z",
+    "atom_pairs": 289,
+    "buried_surface": 1372.1
+   },
+   {
+    "a": "1",
+    "b": "2",
+    "atom_pairs": 272,
+    "buried_surface": 1345.2
+   },
+   {
+    "a": "2",
+    "b": "N",
+    "atom_pairs": 166,
+    "buried_surface": 843.7
+   },
+   {
+    "a": "2",
+    "b": "O",
+    "atom_pairs": 145,
+    "buried_surface": 839.7
+   },
+   {
+    "a": "2",
+    "b": "S",
+    "atom_pairs": 376,
+    "buried_surface": 1269.9
+   },
+   {
+    "a": "2",
+    "b": "T",
+    "atom_pairs": 292,
+    "buried_surface": 1098.5
+   },
+   {
+    "a": "2",
+    "b": "V",
+    "atom_pairs": 304,
+    "buried_surface": 1406.9
+   }
+  ]
+ }
+}

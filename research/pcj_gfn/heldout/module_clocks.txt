@@ -1,0 +1,22 @@
+21 complexes, atom pairs      module clocks, standardised : 29.00/52 (perfect 8.00)   | subcomplex size rule 31.00, PCJ with time 31.00, PCJ 23.20
+21 complexes, buried surface  module clocks, standardised : 36.50/52 (perfect 11.50)   | subcomplex size rule 36.78, PCJ with time 33.00, PCJ 25.55
+4 complexes,  atom_pairs      module clocks, standardised :  6.00/14   {'1BXR': 2.0, '1KRA': 0.0, '2NS1': 2.0, '1D09': 2.0}   | subcomplex size rule 8.00, PCJ with time 7.00, PCJ 5.01
+4 complexes,  buried_surface  module clocks, standardised :  6.00/14   {'1BXR': 2.0, '1KRA': 0.0, '2NS1': 2.0, '1D09': 2.0}   | subcomplex size rule 8.60, PCJ with time 7.00, PCJ 5.17
+1WCM complete (12 chains), atom_pairs      module clocks, standardised : recovered 1.00/6  Rpb3 with Rpb2 subassembly first: 0.250
+1WCM complete (12 chains), buried_surface  module clocks, standardised : recovered 1.00/6  Rpb3 with Rpb2 subassembly first: 0.250
+1RYP complete (28 chains), atom_pairs      module clocks, standardised : recovered 0.00/8  two alpha before the beta: 0.476  two of one half before the other half: 0.351
+      modules of the half: 12TUVZ | OPWX | QRSY
+1RYP half-proteasome (14 chains), atom_pairs      module clocks, standardised : recovered 0.00/3  two alpha before the beta: 0.374
+1RYP complete (28 chains), buried_surface  module clocks, standardised : recovered 0.00/8  two alpha before the beta: 0.435  two of one half before the other half: 0.350
+      modules of the half: OPUVWX | 12ST | QRYZ
+1RYP half-proteasome (14 chains), buried_surface  module clocks, standardised : recovered 0.00/3  two alpha before the beta: 0.442
+1PMA complete (28 chains), atom_pairs      module clocks, standardised : recovered 2.00/4  two alpha before the beta: 1.000  two of one half before the other half: 0.399
+      modules of the half: QRSTU | ABHP | EFG | CD
+1PMA half-proteasome (14 chains), atom_pairs      module clocks, standardised : recovered 1.00/1  two alpha before the beta: 1.000
+1PMA complete (28 chains), buried_surface  module clocks, standardised : recovered 2.00/4  two alpha before the beta: 1.000  two of one half before the other half: 0.599
+      modules of the half: ABCDPQ | EFRS | GHTU
+1PMA half-proteasome (14 chains), buried_surface  module clocks, standardised : recovered 1.00/1  two alpha before the beta: 1.000
+      modules: ND3,ND1,ND6,ND4L,ND2,C1-FDX,PGIV,B14.7,B16.6,MWFE,B9,B14.5b,15 kDa,MNLL,NUOP5,NUOP8,unknown | PSST,ND9,ND7,24 kDa,51 kDa,75 kDa,TYKY,39 kDa,18 kDa,13 kDa,B8,SDAP2,B13,B14,B17.2,B14.5a | ND5,ND4,SDAP1,KFYI,ESSS,NUOP4,AGGG,B12,ASHI,B15,Complex I-B22,B18,PDSW,NUOP7,unknown | CAL,CA2,CA3
+complex I (51 chains), atom pairs      module clocks, standardised : {"trees": 3, "order_of_three": {"QP_then_N": 0.42857142857142855, "NQ_then_P": 0.25, "NP_then_Q": 0.32142857142857145}, "N_core": 0.0, "Q_core": 0.0, "V1_V2_S1": 1.0}
+      modules: ND3,ND1,ND6,ND4L,ND2,C1-FDX,PGIV,B14.7,B16.6,MWFE,B9,B14.5b,15 kDa,MNLL,NUOP5,NUOP8,unknown | PSST,ND9,ND7,24 kDa,51 kDa,75 kDa,TYKY,39 kDa,18 kDa,13 kDa,B8,SDAP2,B13,B14,B17.2,B14.5a | ND5,ND4,SDAP1,KFYI,ESSS,NUOP4,AGGG,B12,ASHI,B15,Complex I-B22,B18,PDSW,NUOP7,unknown | CAL,CA2,CA3
+complex I (51 chains), buried surface  module clocks, standardised : {"trees": 2, "order_of_three": {"QP_then_N": 0.42857142857142855, "NQ_then_P": 0.25, "NP_then_Q": 0.32142857142857145}, "N_core": 0.0, "Q_core": 0.0, "V1_V2_S1": 0.0}

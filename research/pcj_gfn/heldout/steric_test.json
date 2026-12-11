@@ -1,0 +1,194 @@
+{
+ "picture": {
+  "hydrogen_bonds": 12,
+  "contacts": 219,
+  "bonds_per_100_contacts": 5.084745762711864,
+  "residue_pairs_with_bonds": 10,
+  "interfaces_without_hydrogen_bonds": 16,
+  "spread_of_bonds": 0.9067115492510663,
+  "spread_of_contacts": 0.9050926975101633,
+  "nearest_bond": 2.942944877935217,
+  "strained_33": 7,
+  "strained_30": 0,
+  "interfaces_without_pairs_below_30": 115,
+  "strained_33_per_100_contacts": 2.972972972972973
+ },
+ "early against late": {
+  "hydrogen bonds per 100 contacts": {
+   "as_it_is": {
+    "complexes": 23,
+    "ratio": 1.0373766623766625,
+    "up": 13,
+    "down": 10,
+    "wilcoxon_p": 0.8932116031646729,
+    "spearman": 0.0,
+    "negative": 9,
+    "positive": 8
+   },
+   "beyond_size": {
+    "complexes": 23,
+    "ratio": 1.0373766623766625,
+    "up": 13,
+    "down": 10,
+    "wilcoxon_p": 0.8932116031646729,
+    "spearman": 0.052164053095730106,
+    "negative": 6,
+    "positive": 12
+   }
+  },
+  "strained pairs (< 3.3 A) per 100 contacts": {
+   "as_it_is": {
+    "complexes": 23,
+    "ratio": 0.9068100358422939,
+    "up": 11,
+    "down": 12,
+    "wilcoxon_p": 0.9168474674224854,
+    "spearman": 0.0,
+    "negative": 10,
+    "positive": 11
+   },
+   "beyond_size": {
+    "complexes": 23,
+    "ratio": 0.9068100358422939,
+    "up": 11,
+    "down": 12,
+    "wilcoxon_p": 0.9168474674224854,
+    "spearman": 0.0,
+    "negative": 11,
+    "positive": 9
+   }
+  },
+  "strained pairs (< 3.0 A) per 100 contacts": {
+   "as_it_is": {
+    "complexes": 8,
+    "ratio": 1.0047294199051984,
+    "up": 4,
+    "down": 4,
+    "wilcoxon_p": 0.9453125,
+    "spearman": -0.24468622931507103,
+    "negative": 12,
+    "positive": 8
+   },
+   "beyond_size": {
+    "complexes": 8,
+    "ratio": 1.0047294199051984,
+    "up": 4,
+    "down": 4,
+    "wilcoxon_p": 0.9453125,
+    "spearman": -0.28968272975116055,
+    "negative": 15,
+    "positive": 3
+   }
+  },
+  "strained pairs (< 3.3 A) per hydrogen bond": {
+   "as_it_is": {
+    "complexes": 23,
+    "ratio": 1.1562962962962964,
+    "up": 15,
+    "down": 8,
+    "wilcoxon_p": 0.481952428817749,
+    "spearman": -0.0445435403187374,
+    "negative": 12,
+    "positive": 8
+   },
+   "beyond_size": {
+    "complexes": 23,
+    "ratio": 1.1562962962962964,
+    "up": 15,
+    "down": 8,
+    "wilcoxon_p": 0.481952428817749,
+    "spearman": -0.04413674147523748,
+    "negative": 12,
+    "positive": 8
+   }
+  },
+  "spread of the hydrogen bonds": {
+   "as_it_is": {
+    "complexes": 23,
+    "ratio": 0.9982528442919666,
+    "up": 11,
+    "down": 12,
+    "wilcoxon_p": 0.5399188995361328,
+    "spearman": 0.0,
+    "negative": 10,
+    "positive": 10
+   },
+   "beyond_size": {
+    "complexes": 23,
+    "ratio": 0.9982528442919666,
+    "up": 11,
+    "down": 12,
+    "wilcoxon_p": 0.5399188995361328,
+    "spearman": 0.34641016151377546,
+    "negative": 6,
+    "positive": 14
+   }
+  },
+  "spread of the contacts": {
+   "as_it_is": {
+    "complexes": 23,
+    "ratio": 1.0429550425260505,
+    "up": 19,
+    "down": 4,
+    "wilcoxon_p": 0.0011184215545654297,
+    "spearman": -0.2999433053004481,
+    "negative": 15,
+    "positive": 4
+   },
+   "beyond_size": {
+    "complexes": 23,
+    "ratio": 1.0429550425260505,
+    "up": 19,
+    "down": 4,
+    "wilcoxon_p": 0.0011184215545654297,
+    "spearman": 0.09128709291752768,
+    "negative": 7,
+    "positive": 13
+   }
+  },
+  "distance to the nearest other hydrogen bond (A)": {
+   "as_it_is": {
+    "complexes": 23,
+    "ratio": 0.8390950172134006,
+    "up": 11,
+    "down": 12,
+    "wilcoxon_p": 0.7090141773223877,
+    "spearman": 0.0,
+    "negative": 11,
+    "positive": 10
+   },
+   "beyond_size": {
+    "complexes": 23,
+    "ratio": 0.8390950172134006,
+    "up": 11,
+    "down": 12,
+    "wilcoxon_p": 0.7090141773223877,
+    "spearman": 0.0,
+    "negative": 11,
+    "positive": 10
+   }
+  },
+  "contacts per atom of the region": {
+   "as_it_is": {
+    "complexes": 23,
+    "ratio": 1.0213759730696403,
+    "up": 13,
+    "down": 10,
+    "wilcoxon_p": 0.36039113998413086,
+    "spearman": -0.222717701593687,
+    "negative": 15,
+    "positive": 6
+   },
+   "beyond_size": {
+    "complexes": 23,
+    "ratio": 1.0213759730696403,
+    "up": 13,
+    "down": 10,
+    "wilcoxon_p": 0.36039113998413086,
+    "spearman": 0.28867513459481287,
+    "negative": 6,
+    "positive": 16
+   }
+  }
+ }
+}

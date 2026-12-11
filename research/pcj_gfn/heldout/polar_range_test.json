@@ -1,0 +1,576 @@
+{
+ "0-2.8": {
+  "polar": {
+   "complexes": 19,
+   "ratio": 0.9593743033083015,
+   "up": 9,
+   "down": 10,
+   "wilcoxon_p": 0.8905677795410156,
+   "spearman": -0.17677669529663687,
+   "negative": 14,
+   "positive": 8
+  },
+  "carbon": {
+   "complexes": 0,
+   "ratio": NaN,
+   "up": 0,
+   "down": 0,
+   "wilcoxon_p": NaN,
+   "spearman": 0.41382044088453257,
+   "negative": 0,
+   "positive": 2
+  },
+  "mixed": {
+   "complexes": 0,
+   "ratio": NaN,
+   "up": 0,
+   "down": 0,
+   "wilcoxon_p": NaN,
+   "spearman": -0.29617443887954614,
+   "negative": 6,
+   "positive": 2
+  },
+  "polar share": {
+   "complexes": 19,
+   "ratio": 1.0,
+   "up": 5,
+   "down": 1,
+   "wilcoxon_p": 0.045799589111186666,
+   "spearman": -0.3592106040535498,
+   "negative": 16,
+   "positive": 4
+  }
+ },
+ "2.8-3.2": {
+  "polar": {
+   "complexes": 22,
+   "ratio": 1.0541508706776639,
+   "up": 13,
+   "down": 9,
+   "wilcoxon_p": 0.9492697715759277,
+   "spearman": 0.0,
+   "negative": 11,
+   "positive": 10
+  },
+  "carbon": {
+   "complexes": 2,
+   "ratio": 1.0526386198492925,
+   "up": 1,
+   "down": 1,
+   "wilcoxon_p": NaN,
+   "spearman": -0.23809716403477402,
+   "negative": 9,
+   "positive": 5
+  },
+  "mixed": {
+   "complexes": 23,
+   "ratio": 1.038013824917968,
+   "up": 12,
+   "down": 11,
+   "wilcoxon_p": 0.5202305316925049,
+   "spearman": 0.0,
+   "negative": 11,
+   "positive": 11
+  },
+  "polar share": {
+   "complexes": 22,
+   "ratio": 0.9472185135736538,
+   "up": 10,
+   "down": 12,
+   "wilcoxon_p": 0.898735523223877,
+   "spearman": 0.0,
+   "negative": 10,
+   "positive": 12
+  }
+ },
+ "3.2-3.5": {
+  "polar": {
+   "complexes": 22,
+   "ratio": 0.712660160416817,
+   "up": 7,
+   "down": 15,
+   "wilcoxon_p": 0.27562665939331055,
+   "spearman": 0.0,
+   "negative": 10,
+   "positive": 10
+  },
+  "carbon": {
+   "complexes": 23,
+   "ratio": 1.0550194709525222,
+   "up": 12,
+   "down": 11,
+   "wilcoxon_p": 0.4274179935455322,
+   "spearman": -0.09192771195538434,
+   "negative": 16,
+   "positive": 6
+  },
+  "mixed": {
+   "complexes": 25,
+   "ratio": 0.9894810888436316,
+   "up": 12,
+   "down": 13,
+   "wilcoxon_p": 0.6338268518447876,
+   "spearman": 0.0,
+   "negative": 11,
+   "positive": 10
+  },
+  "polar share": {
+   "complexes": 22,
+   "ratio": 0.8610812264658418,
+   "up": 8,
+   "down": 14,
+   "wilcoxon_p": 0.13748931884765625,
+   "spearman": 0.0,
+   "negative": 11,
+   "positive": 10
+  }
+ },
+ "3.5-4": {
+  "polar": {
+   "complexes": 24,
+   "ratio": 0.8206451412463474,
+   "up": 11,
+   "down": 13,
+   "wilcoxon_p": 0.12084019184112549,
+   "spearman": 0.0,
+   "negative": 12,
+   "positive": 11
+  },
+  "carbon": {
+   "complexes": 25,
+   "ratio": 1.1494431163831977,
+   "up": 19,
+   "down": 6,
+   "wilcoxon_p": 0.014722049236297607,
+   "spearman": -0.22169722565685296,
+   "negative": 15,
+   "positive": 6
+  },
+  "mixed": {
+   "complexes": 25,
+   "ratio": 0.9901902939577663,
+   "up": 12,
+   "down": 13,
+   "wilcoxon_p": 0.457846462726593,
+   "spearman": 0.0,
+   "negative": 9,
+   "positive": 11
+  },
+  "polar share": {
+   "complexes": 24,
+   "ratio": 0.8471423497175332,
+   "up": 7,
+   "down": 16,
+   "wilcoxon_p": 0.010623171407326245,
+   "spearman": 0.20701966780270628,
+   "negative": 10,
+   "positive": 14
+  }
+ },
+ "4-4.5": {
+  "polar": {
+   "complexes": 25,
+   "ratio": 0.8976309412359943,
+   "up": 8,
+   "down": 17,
+   "wilcoxon_p": 0.0626264214515686,
+   "spearman": 0.14484136487558028,
+   "negative": 6,
+   "positive": 16
+  },
+  "carbon": {
+   "complexes": 25,
+   "ratio": 1.1076126537093725,
+   "up": 18,
+   "down": 7,
+   "wilcoxon_p": 0.04512268304824829,
+   "spearman": -0.26888132177671065,
+   "negative": 16,
+   "positive": 6
+  },
+  "mixed": {
+   "complexes": 25,
+   "ratio": 0.9407113039585983,
+   "up": 11,
+   "down": 14,
+   "wilcoxon_p": 0.18172985315322876,
+   "spearman": 0.0,
+   "negative": 12,
+   "positive": 10
+  },
+  "polar share": {
+   "complexes": 25,
+   "ratio": 0.8665907355506925,
+   "up": 9,
+   "down": 16,
+   "wilcoxon_p": 0.04826241731643677,
+   "spearman": 0.17407765595569782,
+   "negative": 5,
+   "positive": 18
+  }
+ },
+ "4.5-5": {
+  "polar": {
+   "complexes": 25,
+   "ratio": 0.9937978820922575,
+   "up": 12,
+   "down": 13,
+   "wilcoxon_p": 0.5782062411308289,
+   "spearman": 0.0,
+   "negative": 10,
+   "positive": 10
+  },
+  "carbon": {
+   "complexes": 25,
+   "ratio": 1.175939989870668,
+   "up": 16,
+   "down": 9,
+   "wilcoxon_p": 0.014722049236297607,
+   "spearman": -0.20701966780270628,
+   "negative": 17,
+   "positive": 6
+  },
+  "mixed": {
+   "complexes": 25,
+   "ratio": 0.9654274875729371,
+   "up": 11,
+   "down": 14,
+   "wilcoxon_p": 0.4107651710510254,
+   "spearman": 0.10540925533894598,
+   "negative": 9,
+   "positive": 14
+  },
+  "polar share": {
+   "complexes": 25,
+   "ratio": 0.9320737741790373,
+   "up": 9,
+   "down": 16,
+   "wilcoxon_p": 0.2002161741256714,
+   "spearman": 0.1313141338909517,
+   "negative": 9,
+   "positive": 13
+  }
+ },
+ "5-6": {
+  "polar": {
+   "complexes": 25,
+   "ratio": 0.8203787082224197,
+   "up": 5,
+   "down": 20,
+   "wilcoxon_p": 0.0010271072387695312,
+   "spearman": 0.42665516759396227,
+   "negative": 4,
+   "positive": 17
+  },
+  "carbon": {
+   "complexes": 25,
+   "ratio": 1.161304620420759,
+   "up": 19,
+   "down": 6,
+   "wilcoxon_p": 0.0005564093589782715,
+   "spearman": -0.7071067811865475,
+   "negative": 20,
+   "positive": 5
+  },
+  "mixed": {
+   "complexes": 25,
+   "ratio": 1.0123593939649465,
+   "up": 13,
+   "down": 12,
+   "wilcoxon_p": 0.5964998602867126,
+   "spearman": 0.0,
+   "negative": 12,
+   "positive": 7
+  },
+  "polar share": {
+   "complexes": 25,
+   "ratio": 0.7600192607662215,
+   "up": 6,
+   "down": 19,
+   "wilcoxon_p": 8.803606033325195e-05,
+   "spearman": 0.7071067811865475,
+   "negative": 4,
+   "positive": 19
+  }
+ },
+ "6-7": {
+  "polar": {
+   "complexes": 25,
+   "ratio": 0.9242858859611999,
+   "up": 6,
+   "down": 19,
+   "wilcoxon_p": 0.0626264214515686,
+   "spearman": 0.28690229202651557,
+   "negative": 4,
+   "positive": 17
+  },
+  "carbon": {
+   "complexes": 25,
+   "ratio": 1.1128836738236352,
+   "up": 22,
+   "down": 3,
+   "wilcoxon_p": 5.3882598876953125e-05,
+   "spearman": -0.5222329678670935,
+   "negative": 21,
+   "positive": 1
+  },
+  "mixed": {
+   "complexes": 25,
+   "ratio": 1.0014289147957853,
+   "up": 13,
+   "down": 12,
+   "wilcoxon_p": 0.7711594104766846,
+   "spearman": 0.04828045495852676,
+   "negative": 11,
+   "positive": 13
+  },
+  "polar share": {
+   "complexes": 25,
+   "ratio": 0.8906896563544009,
+   "up": 4,
+   "down": 21,
+   "wilcoxon_p": 0.0010271072387695312,
+   "spearman": 0.41403933560541256,
+   "negative": 4,
+   "positive": 18
+  }
+ },
+ "7-8": {
+  "polar": {
+   "complexes": 25,
+   "ratio": 0.9775131358368294,
+   "up": 8,
+   "down": 17,
+   "wilcoxon_p": 0.09573346376419067,
+   "spearman": 0.26482044885142486,
+   "negative": 6,
+   "positive": 16
+  },
+  "carbon": {
+   "complexes": 25,
+   "ratio": 1.1180761200338667,
+   "up": 22,
+   "down": 3,
+   "wilcoxon_p": 4.5418739318847656e-05,
+   "spearman": -0.4345240946267408,
+   "negative": 19,
+   "positive": 4
+  },
+  "mixed": {
+   "complexes": 25,
+   "ratio": 1.0299056874528056,
+   "up": 15,
+   "down": 10,
+   "wilcoxon_p": 0.14847958087921143,
+   "spearman": -0.013041013273932527,
+   "negative": 13,
+   "positive": 9
+  },
+  "polar share": {
+   "complexes": 25,
+   "ratio": 0.9240300603177639,
+   "up": 4,
+   "down": 21,
+   "wilcoxon_p": 0.0008081197738647461,
+   "spearman": 0.41403933560541256,
+   "negative": 3,
+   "positive": 19
+  }
+ },
+ "8-10": {
+  "polar": {
+   "complexes": 25,
+   "ratio": 0.926708726806183,
+   "up": 9,
+   "down": 16,
+   "wilcoxon_p": 0.14091521501541138,
+   "spearman": 0.1765469659009499,
+   "negative": 8,
+   "positive": 14
+  },
+  "carbon": {
+   "complexes": 25,
+   "ratio": 1.1133499055918825,
+   "up": 20,
+   "down": 5,
+   "wilcoxon_p": 0.0005564093589782715,
+   "spearman": -0.5270462766947299,
+   "negative": 19,
+   "positive": 6
+  },
+  "mixed": {
+   "complexes": 25,
+   "ratio": 1.0024347587505222,
+   "up": 13,
+   "down": 12,
+   "wilcoxon_p": 0.325391948223114,
+   "spearman": 0.0,
+   "negative": 11,
+   "positive": 10
+  },
+  "polar share": {
+   "complexes": 25,
+   "ratio": 0.9127794377882743,
+   "up": 4,
+   "down": 21,
+   "wilcoxon_p": 0.000429689884185791,
+   "spearman": 0.8215838362577491,
+   "negative": 3,
+   "positive": 20
+  }
+ },
+ "10-12": {
+  "polar": {
+   "complexes": 25,
+   "ratio": 0.9723181160121205,
+   "up": 11,
+   "down": 14,
+   "wilcoxon_p": 0.507703959941864,
+   "spearman": 0.0,
+   "negative": 10,
+   "positive": 12
+  },
+  "carbon": {
+   "complexes": 25,
+   "ratio": 1.1050008591027565,
+   "up": 20,
+   "down": 5,
+   "wilcoxon_p": 0.00963503122329712,
+   "spearman": -0.25396748611609316,
+   "negative": 17,
+   "positive": 5
+  },
+  "mixed": {
+   "complexes": 25,
+   "ratio": 1.0252973733992023,
+   "up": 13,
+   "down": 12,
+   "wilcoxon_p": 0.42614197731018066,
+   "spearman": 0.0,
+   "negative": 11,
+   "positive": 11
+  },
+  "polar share": {
+   "complexes": 25,
+   "ratio": 0.9488352973261921,
+   "up": 4,
+   "down": 21,
+   "wilcoxon_p": 0.0011548399925231934,
+   "spearman": 0.475232103605349,
+   "negative": 3,
+   "positive": 15
+  }
+ },
+ "ranges": {
+  "polar within 3.5 A (hydrogen bonds)": {
+   "complexes": 25,
+   "ratio": 0.9535918725138492,
+   "up": 12,
+   "down": 13,
+   "wilcoxon_p": 0.7509929537773132,
+   "spearman": 0.0,
+   "negative": 9,
+   "positive": 12
+  },
+  "polar 3.5-5 A": {
+   "complexes": 25,
+   "ratio": 0.9068916768891034,
+   "up": 9,
+   "down": 16,
+   "wilcoxon_p": 0.0709836483001709,
+   "spearman": 0.02212681819040718,
+   "negative": 9,
+   "positive": 13
+  },
+  "polar 4-7 A (bridge through one water)": {
+   "complexes": 25,
+   "ratio": 0.8702214336901121,
+   "up": 6,
+   "down": 19,
+   "wilcoxon_p": 0.018744707107543945,
+   "spearman": 0.18516401995451032,
+   "negative": 5,
+   "positive": 17
+  },
+  "polar within 7 A": {
+   "complexes": 25,
+   "ratio": 0.8927855632683689,
+   "up": 8,
+   "down": 17,
+   "wilcoxon_p": 0.014722049236297607,
+   "spearman": 0.18516401995451032,
+   "negative": 5,
+   "positive": 16
+  },
+  "polar 7-12 A": {
+   "complexes": 25,
+   "ratio": 0.9687755494507033,
+   "up": 10,
+   "down": 15,
+   "wilcoxon_p": 0.2996123433113098,
+   "spearman": 0.2182178902359924,
+   "negative": 9,
+   "positive": 14
+  },
+  "opposite charges within 4 A (salt bridges)": {
+   "complexes": 18,
+   "ratio": 1.1562440396504408,
+   "up": 10,
+   "down": 8,
+   "wilcoxon_p": 0.8985748291015625,
+   "spearman": 0.0,
+   "negative": 11,
+   "positive": 10
+  },
+  "opposite charges within 8 A": {
+   "complexes": 24,
+   "ratio": 0.6532642669008341,
+   "up": 8,
+   "down": 16,
+   "wilcoxon_p": 0.06464934349060059,
+   "spearman": 0.0,
+   "negative": 8,
+   "positive": 12
+  },
+  "opposite charges within 12 A": {
+   "complexes": 24,
+   "ratio": 0.670121576286411,
+   "up": 8,
+   "down": 16,
+   "wilcoxon_p": 0.022932052612304688,
+   "spearman": 0.04836508334066744,
+   "negative": 6,
+   "positive": 14
+  },
+  "like charges within 8 A": {
+   "complexes": 21,
+   "ratio": 0.7214955928348025,
+   "up": 8,
+   "down": 13,
+   "wilcoxon_p": 0.35541629791259766,
+   "spearman": 0.33838168464348733,
+   "negative": 7,
+   "positive": 16
+  },
+  "like charges within 12 A": {
+   "complexes": 24,
+   "ratio": 0.6933342925758414,
+   "up": 9,
+   "down": 15,
+   "wilcoxon_p": 0.029131293296813965,
+   "spearman": 0.3530939318018998,
+   "negative": 9,
+   "positive": 13
+  },
+  "opposite minus like within 8 A": {
+   "complexes": 19,
+   "ratio": 0.7438907949532875,
+   "up": 8,
+   "down": 11,
+   "wilcoxon_p": 0.3954620361328125,
+   "spearman": 0.0,
+   "negative": 10,
+   "positive": 11
+  }
+ }
+}

@@ -1,0 +1,28 @@
+5LE5 (Homo sapiens; 76 interfaces, 78 in 4R3O): distance to 4R3O 0.0061
+      Bos taurus                       0.0060
+      Homo sapiens                     0.0061
+      Mus musculus                     0.0092
+      Saccharomyces cerevisiae         0.0119
+      Methanocaldococcus jannaschii    0.0153
+      Archaeoglobus fulgidus           0.0156
+      Thermoplasma acidophilum         0.0159
+      Mycobacterium tuberculosis       0.0164
+      Plasmodium falciparum            0.0171
+      Leishmania tarentolae            0.0175
+      Rhodococcus erythropolis         0.0178
+5CZ4 (Saccharomyces cerevisiae; 78 interfaces, 77 in 1RYP): distance to 1RYP 0.0085
+      Saccharomyces cerevisiae         0.0085
+      Homo sapiens                     0.0096
+      Bos taurus                       0.0099
+      Mus musculus                     0.0105
+      Leishmania tarentolae            0.0153
+      Mycobacterium tuberculosis       0.0187
+      Rhodococcus erythropolis         0.0191
+      Methanocaldococcus jannaschii    0.0204
+      Plasmodium falciparum            0.0206
+      Archaeoglobus fulgidus           0.0210
+      Thermoplasma acidophilum         0.0215
+between species, for comparison: cattle and man 0.0025, mouse and man 0.0059, mouse and cattle 0.0059, yeast and man 0.0106
+floor 0.0085: all eleven species   pairs  55 (7 at the floor)  Spearman +0.45  permutation p 0.0023
+floor 0.0085: six eukaryotes       pairs  15 (3 at the floor)  Spearman +0.89  permutation p 0.0081
+floor 0.0085: five prokaryotes     pairs  10 (4 at the floor)  Spearman +0.81  permutation p 0.0506

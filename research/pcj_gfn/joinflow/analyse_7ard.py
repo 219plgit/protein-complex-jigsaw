@@ -2,6 +2,7 @@
 import sys, json, math, itertools, numpy as np, torch
 seed = sys.argv[1]; N = int(sys.argv[2]); tag = sys.argv[3] if len(sys.argv) > 3 else ""; sys.argv = ["x"]
 import joinflow as J
+if tag.endswith("_time"): J.JOIN_WEIGHT = "time"
 torch.manual_seed(int(seed) + 100); names, A, W = J.load("7ARD"); n = len(names); W = W * 0 if tag == "_equal" else W; net = J.Net(); net.load_state_dict(torch.load(f"{J.HERE}/results/7ARD_s{seed}{tag}.pt")["net"])
 ix = lambda L: [names.index(x) for x in L]; bm = lambda L: sum(1 << i for i in L)
 Ncore = ix(["24 kDa", "51 kDa", "75 kDa", "B8"]); Q = ix(["ND7", "ND9", "PSST", "TYKY", "B13"]); Qcore = ix(["ND7", "ND9", "PSST", "TYKY"])

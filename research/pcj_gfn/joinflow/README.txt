@@ -16,5 +16,12 @@ A GFlowNet that proposes joins, with a fixed backward policy (Supplementary Sect
                     (log Z by importance sampling and effective sample size, 4000 samples); run_pb7ard.sh runs one stage for both seeds; log_pb7ard.txt is the training log
   join_orders.py    python join_orders.py (about four minutes; samples 8000 assemblies per run and stores them in results/samples_*.pkl): the number of orders of joins that build each sampled assembly tree of 7ARC and 7ARD -> results/join_orders.json
   bottlenecks.py    python bottlenecks.py (after join_orders.py, which stores the samples): from the weighted samples of 7ARC and 7ARD, the interfaces and chains every pathway needs, the best-supported subcomplex of each size and the last join -> results/bottlenecks.json
+  --join-weight time   (joinflow.py; analyse_7ard.py SEED SAMPLES _time) the join weight "time" of pcjigsaw-analyse: the scores of the interfaces crossing a join are summed and
+                    divided by the time of the join (number of chains of the new part minus one); --start CHECKPOINT starts from the network of another run.
+                    Runs: 7ARC, seed 22, 25 minutes from results/7ARC_s22.pt (log Z against the exact 30.9491 of exact_7arc_time.py); 7ARD, seeds 22 and 23, 90 and 85 minutes
+                    from the equal-tree networks -> results/*_time.json, results/analysis_7ARD_s<seed>_time.json; logs log_*_time_*.txt
+  exact_7arc_time.py   exact log Z and supports of the known modules on 7ARC under both join weights -> results/exact_7ARC_time.json
+  size_rule_7ard.py [7ARD.cif]   the pairwise and subcomplex size rules on the complete complex, with atom pairs and with buried surface, scored on the order of the
+                    modules as in analyse_7ard.py -> results/size_rule_7ARD.json (buried surfaces kept in results/bsa_7ARD.json)
 The 7ARC models were trained with an earlier version of the code that processed all pairs of parts; the present version processes only pairs that share an interface and gives the same results on them.
 Requirements: Python 3 with numpy and PyTorch. About 1.3 GB of memory per run on 7ARD with --batch 32.

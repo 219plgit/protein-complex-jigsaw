@@ -1,0 +1,10 @@
+135 chains: median share missing from the structure 0.03, predicted unfolded 0.14; chains with more than a fifth predicted unfolded: 51
+195 interfaces: median share of interface residues predicted unfolded 0.09; both chains above a fifth in 29 interfaces
+
+measure                                                |  Spearman  early/late      p | beyond size  Spearman  early/late      p | interlocked / others        p
+predicted unfolded, both chains                        |     -0.17     9/8       1.00 |                 -0.71    17/7       0.06 |      0.06 / 0.11       0.727
+predicted unfolded, either chain                       |      0.63     6/16      0.05 |                  0.00    11/11      1.00 |      0.26 / 0.16       0.091
+missing from the structure, both chains                |     -0.20    10/7       0.63 |                  0.18     6/15      0.08 |      0.00 / 0.01       0.662
+interface residues predicted unfolded, both chains     |     -0.13    11/7       0.48 |                  0.26     7/15      0.13 |      0.00 / 0.00       0.481
+interface residues predicted unfolded, either chain    |      0.68     5/19      0.01 |                  0.57     6/17      0.03 |      0.21 / 0.15       0.436
+interface residues predicted unfolded, all             |      0.56     5/18      0.01 |                  0.48     6/16      0.05 |      0.12 / 0.09       0.382

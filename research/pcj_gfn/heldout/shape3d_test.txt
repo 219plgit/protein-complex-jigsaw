@@ -1,0 +1,35 @@
+25 complexes, 195 interfaces.  Correlation with the closing step per complex: negative = goes with closing early
+measure                         negative  positive  sign test p   median    with size
+planarity                             19         6       0.0146    -0.53         0.87
+planarity, beyond size                13        11       0.8388    -0.04        -0.10
+rugosity                              21         3       0.0003    -0.71         0.87
+rugosity, beyond size                 12        13       1.0000     0.13        -0.03
+box_dimension                         18         6       0.0227    -0.37         0.70
+box_dimension, beyond size             7        15       0.1338     0.29        -0.04
+interdigitation                       18         4       0.0043    -0.63         0.62
+interdigitation, beyond size          13         9       0.5235    -0.21        -0.04
+packing                               17         8       0.1078    -0.32         0.62
+packing, beyond size                   6        16       0.0525     0.33        -0.07
+gap                                    9        13       0.5235     0.06        -0.34
+gap, beyond size                      16         8       0.1516    -0.35         0.14
+
+size beyond each shape measure (the logarithm of buried surface minus its line on the measure):
+size beyond rugosity                  17         8       0.1078    -0.34
+size beyond interdigitation           17         5       0.0169    -0.40
+size beyond planarity                 15         8       0.2100    -0.35
+
+one measure alone as the score: reported subcomplexes recovered of 66
+                                  pairwise size rule  subcomplex size rule         PCJ with time
+buried surface                                  42.0                  45.3                  40.0
+rugosity                                        37.6                  37.2                  35.0
+interdigitation                                 31.3                  31.9                  32.0
+planarity                                       36.0                  35.1                  34.0
+
+score weighted by importance, each complex left out: reported subcomplexes recovered of 66
+descriptors                                             pairwise size rule  subcomplex size rule         PCJ with time
+size and the five earlier descriptors                                 48.3                  48.5                  45.0
+size and the shape measures                                           43.0                  43.5                  45.0
+size, the five earlier and the shape measures                         42.0                  44.0                  43.0
+the same without box dimension                                        49.0                  50.0                  46.0
+size, the five earlier, rugosity and interdigitation                  44.6                  47.0                  45.0
+importances with all descriptors, from the 25 complexes: size +0.76, apolar fraction +0.08, hot-spot fraction -0.21, uncharged fraction +0.15, hydrogen-bond density -0.13, least compact chain -0.45, planarity +0.04, rugosity -0.13, box_dimension -0.29, interdigitation +0.21, packing -0.33, gap +0.35

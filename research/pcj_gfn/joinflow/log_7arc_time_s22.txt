@@ -1,0 +1,11 @@
+7ARC_s22_time baseline uniform {'samples': 5000, 'logZ_importance': 30.635, 'ess': 0.013, 'mean_log_ratio': 26.871, 'exact_logZ': 30.946, 'logZ_error': -0.31, 'kl_trajectories': 4.075, 'pair_corr': 0.617, 'pair_max_err': 0.114, 'pair_corr_weighted': 0.771, 'top20_overlap': 13, 'support_total_variation': 0.351, 'unseen_mass': 0.0}
+7ARC_s22_time baseline weight {'samples': 5000, 'logZ_importance': 30.683, 'ess': 0.005, 'mean_log_ratio': 26.859, 'exact_logZ': 30.946, 'logZ_error': -0.263, 'kl_trajectories': 4.087, 'pair_corr': 0.722, 'pair_max_err': 0.377, 'pair_corr_weighted': 0.518, 'top20_overlap': 16, 'support_total_variation': 0.412, 'unseen_mass': 0.0}
+7ARC_s22_time network started from 7ARC_s22.pt
+/tmp/claude-0/-home-claude/ca1f4ce1-7f4b-5853-a573-535b93d31426/scratchpad/sw/protein-complex-jigsaw/research/pcj_gfn/joinflow/joinflow.py:134: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  if steps % 50 == 0: hist.append((steps, float(loss), float(net.logZ)))
+7ARC_s22_time step 1318 loss 0.101 logZ 30.882
+7ARC_s22_time step 2646 loss 0.047 logZ 30.928
+7ARC_s22_time step 3975 loss 0.028 logZ 30.973
+7ARC_s22_time step 5270 loss 0.022 logZ 30.924
+7ARC_s22_time DONE steps 6629 learned logZ 30.941 {'samples': 20000, 'logZ_importance': 30.95, 'ess': 0.975, 'mean_log_ratio': 30.938, 'exact_logZ': 30.946, 'logZ_error': 0.004, 'kl_trajectories': 0.008, 'pair_corr': 0.84, 'pair_max_err': 0.125, 'pair_corr_weighted': 0.847, 'top20_overlap': 17, 'support_total_variation': 0.18, 'unseen_mass': 0.0}

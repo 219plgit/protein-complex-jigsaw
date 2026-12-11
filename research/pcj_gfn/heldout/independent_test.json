@@ -1,0 +1,206 @@
+{
+ "atom_pairs": {
+  "complexes": {
+   "1BXR": {
+    "chains": 8,
+    "interfaces": 8,
+    "independent_loops": 1,
+    "assembly_trees": 2210,
+    "reported": 3,
+    "recovered": {
+     "pairwise size rule": 2.0,
+     "subcomplex size rule": 2.0,
+     "PCJ, most probable": 1.0476190476190477,
+     "PCJ with time, most probable": 3.0,
+     "PCJ, expected": 1.0201,
+     "PCJ with time, expected": 1.6168,
+     "uniform, expected": 1.0412
+    },
+    "trees_of_the_method": {
+     "pairwise size rule": 1,
+     "subcomplex size rule": 1,
+     "PCJ, most probable": 189,
+     "PCJ with time, most probable": 1
+    }
+   },
+   "1KRA": {
+    "chains": 9,
+    "interfaces": 21,
+    "independent_loops": 13,
+    "assembly_trees": 367086,
+    "reported": 6,
+    "recovered": {
+     "pairwise size rule": 1.0,
+     "subcomplex size rule": 1.0,
+     "PCJ, most probable": 0.5454545454545454,
+     "PCJ with time, most probable": 0.0,
+     "PCJ, expected": 0.84085,
+     "PCJ with time, expected": 0.9311,
+     "uniform, expected": 0.83605
+    },
+    "trees_of_the_method": {
+     "pairwise size rule": 216,
+     "subcomplex size rule": 108,
+     "PCJ, most probable": 165,
+     "PCJ with time, most probable": 3
+    }
+   },
+   "2NS1": {
+    "chains": 6,
+    "interfaces": 12,
+    "independent_loops": 7,
+    "assembly_trees": 672,
+    "reported": 2,
+    "recovered": {
+     "pairwise size rule": 2.0,
+     "subcomplex size rule": 2.0,
+     "PCJ, most probable": 2.0,
+     "PCJ with time, most probable": 2.0,
+     "PCJ, expected": 0.2153,
+     "PCJ with time, expected": 0.3486,
+     "uniform, expected": 0.13655
+    },
+    "trees_of_the_method": {
+     "pairwise size rule": 108,
+     "subcomplex size rule": 9,
+     "PCJ, most probable": 9,
+     "PCJ with time, most probable": 9
+    }
+   },
+   "1D09": {
+    "chains": 12,
+    "interfaces": 18,
+    "independent_loops": 7,
+    "assembly_trees": 34754922,
+    "reported": 3,
+    "recovered": {
+     "pairwise size rule": 2.0,
+     "subcomplex size rule": 3.0,
+     "PCJ, most probable": 1.416,
+     "PCJ with time, most probable": 2.0,
+     "PCJ, expected": 0.66135,
+     "PCJ with time, expected": 0.8435,
+     "uniform, expected": 0.63095
+    },
+    "trees_of_the_method": {
+     "pairwise size rule": 3000,
+     "subcomplex size rule": 324,
+     "PCJ, most probable": 3000,
+     "PCJ with time, most probable": 54
+    }
+   }
+  },
+  "totals": {
+   "pairwise size rule": 7.0,
+   "subcomplex size rule": 8.0,
+   "PCJ, most probable": 5.009073593073593,
+   "PCJ with time, most probable": 7.0,
+   "PCJ, expected": 2.7376,
+   "PCJ with time, expected": 3.74,
+   "uniform, expected": 2.6447499999999997
+  },
+  "reported": 14
+ },
+ "buried_surface": {
+  "complexes": {
+   "1BXR": {
+    "chains": 8,
+    "interfaces": 8,
+    "independent_loops": 1,
+    "assembly_trees": 2210,
+    "reported": 3,
+    "recovered": {
+     "pairwise size rule": 2.0,
+     "subcomplex size rule": 2.0,
+     "PCJ, most probable": 1.0476190476190477,
+     "PCJ with time, most probable": 3.0,
+     "PCJ, expected": 1.02555,
+     "PCJ with time, expected": 1.57305,
+     "uniform, expected": 1.02685
+    },
+    "trees_of_the_method": {
+     "pairwise size rule": 24,
+     "subcomplex size rule": 24,
+     "PCJ, most probable": 189,
+     "PCJ with time, most probable": 1
+    }
+   },
+   "1KRA": {
+    "chains": 9,
+    "interfaces": 21,
+    "independent_loops": 13,
+    "assembly_trees": 367086,
+    "reported": 6,
+    "recovered": {
+     "pairwise size rule": 1.0,
+     "subcomplex size rule": 1.6,
+     "PCJ, most probable": 0.5454545454545454,
+     "PCJ with time, most probable": 0.0,
+     "PCJ, expected": 0.8585,
+     "PCJ with time, expected": 0.99055,
+     "uniform, expected": 0.8371
+    },
+    "trees_of_the_method": {
+     "pairwise size rule": 216,
+     "subcomplex size rule": 180,
+     "PCJ, most probable": 55,
+     "PCJ with time, most probable": 1
+    }
+   },
+   "2NS1": {
+    "chains": 6,
+    "interfaces": 12,
+    "independent_loops": 7,
+    "assembly_trees": 672,
+    "reported": 2,
+    "recovered": {
+     "pairwise size rule": 2.0,
+     "subcomplex size rule": 2.0,
+     "PCJ, most probable": 2.0,
+     "PCJ with time, most probable": 2.0,
+     "PCJ, expected": 0.2084,
+     "PCJ with time, expected": 0.3372,
+     "uniform, expected": 0.1352
+    },
+    "trees_of_the_method": {
+     "pairwise size rule": 12,
+     "subcomplex size rule": 6,
+     "PCJ, most probable": 1,
+     "PCJ with time, most probable": 1
+    }
+   },
+   "1D09": {
+    "chains": 12,
+    "interfaces": 18,
+    "independent_loops": 7,
+    "assembly_trees": 34754922,
+    "reported": 3,
+    "recovered": {
+     "pairwise size rule": 2.0,
+     "subcomplex size rule": 3.0,
+     "PCJ, most probable": 1.5776439089692103,
+     "PCJ with time, most probable": 2.0,
+     "PCJ, expected": 0.6668,
+     "PCJ with time, expected": 0.81845,
+     "uniform, expected": 0.62505
+    },
+    "trees_of_the_method": {
+     "pairwise size rule": 1296,
+     "subcomplex size rule": 108,
+     "PCJ, most probable": 1494,
+     "PCJ with time, most probable": 1
+    }
+   }
+  },
+  "totals": {
+   "pairwise size rule": 7.0,
+   "subcomplex size rule": 8.6,
+   "PCJ, most probable": 5.170717502042804,
+   "PCJ with time, most probable": 7.0,
+   "PCJ, expected": 2.7592499999999998,
+   "PCJ with time, expected": 3.71925,
+   "uniform, expected": 2.6242
+  },
+  "reported": 14
+ }
+}

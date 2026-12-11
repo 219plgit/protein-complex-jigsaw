@@ -1,0 +1,1309 @@
+{
+ "1WBJ": {
+  "file": "1WBJ-assembly1.cif",
+  "chains": {
+   "A": {
+    "name": "TRYPTOPHAN SYNTHASE ALPHA CHAIN",
+    "residues": 267
+   },
+   "B": {
+    "name": "TRYPTOPHAN SYNTHASE BETA CHAIN",
+    "residues": 390
+   },
+   "A-2": {
+    "name": "TRYPTOPHAN SYNTHASE ALPHA CHAIN",
+    "residues": 267
+   },
+   "B-2": {
+    "name": "TRYPTOPHAN SYNTHASE BETA CHAIN",
+    "residues": 390
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "residues_a": 35.0,
+    "residues_b": 38.0,
+    "atom_pairs": 822.0,
+    "buried_surface": 2725.0,
+    "apolar_fraction": 0.5342,
+    "hot_spot_fraction": 0.0959,
+    "uncharged_fraction": 0.8493,
+    "hbond_density": 1.0275,
+    "least_compact_chain": 1.006,
+    "assembly_score": 0.483702
+   },
+   {
+    "a": "B",
+    "b": "B-2",
+    "residues_a": 41.0,
+    "residues_b": 41.0,
+    "atom_pairs": 835.0,
+    "buried_surface": 3175.7,
+    "apolar_fraction": 0.5854,
+    "hot_spot_fraction": 0.122,
+    "uncharged_fraction": 0.8537,
+    "hbond_density": 0.7872,
+    "least_compact_chain": 0.9994,
+    "assembly_score": 6.564458
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "residues_a": 35.0,
+    "residues_b": 38.0,
+    "atom_pairs": 822.0,
+    "buried_surface": 2706.0,
+    "apolar_fraction": 0.5342,
+    "hot_spot_fraction": 0.0959,
+    "uncharged_fraction": 0.8493,
+    "hbond_density": 1.0347,
+    "least_compact_chain": 1.0106,
+    "assembly_score": 0.314937
+   }
+  ]
+ },
+ "2F9Y": {
+  "file": "2F9Y-assembly1.cif",
+  "chains": {
+   "A": {
+    "name": "Acetyl-CoA carboxylase, Carboxyltransferase alpha chain",
+    "residues": 301
+   },
+   "B": {
+    "name": "Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta",
+    "residues": 257
+   },
+   "A-2": {
+    "name": "Acetyl-CoA carboxylase, Carboxyltransferase alpha chain",
+    "residues": 301
+   },
+   "B-2": {
+    "name": "Acetyl-coenzyme A carboxylase carboxyl transferase subunit beta",
+    "residues": 257
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "residues_a": 44.0,
+    "residues_b": 54.0,
+    "atom_pairs": 929.0,
+    "buried_surface": 4032.8,
+    "apolar_fraction": 0.6122,
+    "hot_spot_fraction": 0.1224,
+    "uncharged_fraction": 0.8878,
+    "hbond_density": 0.2976,
+    "least_compact_chain": 1.1998,
+    "assembly_score": 5.518403
+   },
+   {
+    "a": "A",
+    "b": "A-2",
+    "residues_a": 8.0,
+    "residues_b": 8.0,
+    "atom_pairs": 132.0,
+    "buried_surface": 566.0,
+    "apolar_fraction": 0.25,
+    "hot_spot_fraction": 0.5,
+    "uncharged_fraction": 0.75,
+    "hbond_density": 0.7067,
+    "least_compact_chain": 1.1816,
+    "assembly_score": 0.072597
+   },
+   {
+    "a": "A",
+    "b": "B-2",
+    "residues_a": 22.0,
+    "residues_b": 29.0,
+    "atom_pairs": 576.0,
+    "buried_surface": 1821.5,
+    "apolar_fraction": 0.5686,
+    "hot_spot_fraction": 0.1176,
+    "uncharged_fraction": 0.7647,
+    "hbond_density": 1.1529,
+    "least_compact_chain": 1.1976,
+    "assembly_score": 0.668616
+   },
+   {
+    "a": "A-2",
+    "b": "B",
+    "residues_a": 22.0,
+    "residues_b": 29.0,
+    "atom_pairs": 576.0,
+    "buried_surface": 1825.3,
+    "apolar_fraction": 0.5686,
+    "hot_spot_fraction": 0.1176,
+    "uncharged_fraction": 0.7647,
+    "hbond_density": 1.1505,
+    "least_compact_chain": 1.1998,
+    "assembly_score": 0.599574
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "residues_a": 44.0,
+    "residues_b": 54.0,
+    "atom_pairs": 928.0,
+    "buried_surface": 4045.6,
+    "apolar_fraction": 0.6122,
+    "hot_spot_fraction": 0.1224,
+    "uncharged_fraction": 0.8878,
+    "hbond_density": 0.2966,
+    "least_compact_chain": 1.1976,
+    "assembly_score": 6.226546
+   }
+  ]
+ },
+ "1I7Q": {
+  "file": "1I7Q-assembly1.cif",
+  "chains": {
+   "A": {
+    "name": "ANTHRANILATE SYNTHASE",
+    "residues": 517
+   },
+   "B": {
+    "name": "TRPG",
+    "residues": 192
+   },
+   "C": {
+    "name": "ANTHRANILATE SYNTHASE",
+    "residues": 517
+   },
+   "D": {
+    "name": "TRPG",
+    "residues": 192
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "residues_a": 44.0,
+    "residues_b": 37.0,
+    "atom_pairs": 896.0,
+    "buried_surface": 3081.8,
+    "apolar_fraction": 0.4691,
+    "hot_spot_fraction": 0.1605,
+    "uncharged_fraction": 0.8395,
+    "hbond_density": 0.941,
+    "least_compact_chain": 1.087,
+    "assembly_score": 3.265149
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "residues_a": 18.0,
+    "residues_b": 19.0,
+    "atom_pairs": 270.0,
+    "buried_surface": 1391.0,
+    "apolar_fraction": 0.3784,
+    "hot_spot_fraction": 0.2703,
+    "uncharged_fraction": 0.8378,
+    "hbond_density": 0.5751,
+    "least_compact_chain": 1.0913,
+    "assembly_score": 0.717068
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "residues_a": 6.0,
+    "residues_b": 11.0,
+    "atom_pairs": 175.0,
+    "buried_surface": 573.9,
+    "apolar_fraction": 0.4706,
+    "hot_spot_fraction": 0.0588,
+    "uncharged_fraction": 0.8824,
+    "hbond_density": 0.697,
+    "least_compact_chain": 1.087,
+    "assembly_score": 0.399385
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "residues_a": 11.0,
+    "residues_b": 6.0,
+    "atom_pairs": 161.0,
+    "buried_surface": 610.9,
+    "apolar_fraction": 0.4706,
+    "hot_spot_fraction": 0.0588,
+    "uncharged_fraction": 0.8824,
+    "hbond_density": 0.6548,
+    "least_compact_chain": 1.0913,
+    "assembly_score": 0.409667
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "residues_a": 45.0,
+    "residues_b": 36.0,
+    "atom_pairs": 899.0,
+    "buried_surface": 3058.3,
+    "apolar_fraction": 0.4691,
+    "hot_spot_fraction": 0.1481,
+    "uncharged_fraction": 0.8272,
+    "hbond_density": 0.9809,
+    "least_compact_chain": 1.0913,
+    "assembly_score": 2.610443
+   }
+  ]
+ },
+ "3QGA": {
+  "file": "3QGA-assembly1.cif",
+  "chains": {
+   "A": {
+    "name": "Fusion of urease beta and gamma subunits",
+    "residues": 224
+   },
+   "C": {
+    "name": "Urease subunit beta 2",
+    "residues": 563
+   },
+   "D": {
+    "name": "Fusion of urease beta and gamma subunits",
+    "residues": 224
+   },
+   "F": {
+    "name": "Urease subunit beta 2",
+    "residues": 563
+   },
+   "G": {
+    "name": "Fusion of urease beta and gamma subunits",
+    "residues": 224
+   },
+   "I": {
+    "name": "Urease subunit beta 2",
+    "residues": 563
+   },
+   "J": {
+    "name": "Fusion of urease beta and gamma subunits",
+    "residues": 224
+   },
+   "L": {
+    "name": "Urease subunit beta 2",
+    "residues": 563
+   },
+   "M": {
+    "name": "Fusion of urease beta and gamma subunits",
+    "residues": 224
+   },
+   "O": {
+    "name": "Urease subunit beta 2",
+    "residues": 563
+   },
+   "P": {
+    "name": "Fusion of urease beta and gamma subunits",
+    "residues": 224
+   },
+   "R": {
+    "name": "Urease subunit beta 2",
+    "residues": 563
+   },
+   "A-2": {
+    "name": "Fusion of urease beta and gamma subunits",
+    "residues": 224
+   },
+   "C-2": {
+    "name": "Urease subunit beta 2",
+    "residues": 563
+   },
+   "D-2": {
+    "name": "Fusion of urease beta and gamma subunits",
+    "residues": 224
+   },
+   "F-2": {
+    "name": "Urease subunit beta 2",
+    "residues": 563
+   },
+   "G-2": {
+    "name": "Fusion of urease beta and gamma subunits",
+    "residues": 224
+   },
+   "I-2": {
+    "name": "Urease subunit beta 2",
+    "residues": 563
+   },
+   "J-2": {
+    "name": "Fusion of urease beta and gamma subunits",
+    "residues": 224
+   },
+   "L-2": {
+    "name": "Urease subunit beta 2",
+    "residues": 563
+   },
+   "M-2": {
+    "name": "Fusion of urease beta and gamma subunits",
+    "residues": 224
+   },
+   "O-2": {
+    "name": "Urease subunit beta 2",
+    "residues": 563
+   },
+   "P-2": {
+    "name": "Fusion of urease beta and gamma subunits",
+    "residues": 224
+   },
+   "R-2": {
+    "name": "Urease subunit beta 2",
+    "residues": 563
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "C",
+    "residues_a": 69.0,
+    "residues_b": 66.0,
+    "atom_pairs": 1737.0,
+    "buried_surface": 5253.3,
+    "apolar_fraction": 0.4741,
+    "hot_spot_fraction": 0.0963,
+    "uncharged_fraction": 0.7704,
+    "hbond_density": 0.8376,
+    "least_compact_chain": 1.391,
+    "assembly_score": 2.303445
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "residues_a": 15.0,
+    "residues_b": 13.0,
+    "atom_pairs": 249.0,
+    "buried_surface": 1104.6,
+    "apolar_fraction": 0.3571,
+    "hot_spot_fraction": 0.25,
+    "uncharged_fraction": 0.7143,
+    "hbond_density": 0.9958,
+    "least_compact_chain": 1.391,
+    "assembly_score": 0.208462
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "residues_a": 13.0,
+    "residues_b": 15.0,
+    "atom_pairs": 240.0,
+    "buried_surface": 1098.6,
+    "apolar_fraction": 0.3571,
+    "hot_spot_fraction": 0.25,
+    "uncharged_fraction": 0.7143,
+    "hbond_density": 1.0013,
+    "least_compact_chain": 1.3971,
+    "assembly_score": 0.202193
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "residues_a": 50.0,
+    "residues_b": 55.0,
+    "atom_pairs": 1181.0,
+    "buried_surface": 3947.6,
+    "apolar_fraction": 0.4571,
+    "hot_spot_fraction": 0.0952,
+    "uncharged_fraction": 0.8095,
+    "hbond_density": 0.8613,
+    "least_compact_chain": 1.391,
+    "assembly_score": 1.745206
+   },
+   {
+    "a": "A",
+    "b": "C-2",
+    "residues_a": 11.0,
+    "residues_b": 14.0,
+    "atom_pairs": 127.0,
+    "buried_surface": 867.8,
+    "apolar_fraction": 0.32,
+    "hot_spot_fraction": 0.08,
+    "uncharged_fraction": 0.68,
+    "hbond_density": 0.3457,
+    "least_compact_chain": 1.391,
+    "assembly_score": 0.331617
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "residues_a": 55.0,
+    "residues_b": 50.0,
+    "atom_pairs": 1180.0,
+    "buried_surface": 3958.6,
+    "apolar_fraction": 0.4571,
+    "hot_spot_fraction": 0.0952,
+    "uncharged_fraction": 0.8,
+    "hbond_density": 0.8589,
+    "least_compact_chain": 1.3907,
+    "assembly_score": 1.731346
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "residues_a": 68.0,
+    "residues_b": 54.0,
+    "atom_pairs": 1578.0,
+    "buried_surface": 4424.1,
+    "apolar_fraction": 0.5,
+    "hot_spot_fraction": 0.0656,
+    "uncharged_fraction": 0.8279,
+    "hbond_density": 1.0398,
+    "least_compact_chain": 1.1273,
+    "assembly_score": 5.519564
+   },
+   {
+    "a": "C",
+    "b": "I",
+    "residues_a": 55.0,
+    "residues_b": 68.0,
+    "atom_pairs": 1567.0,
+    "buried_surface": 4448.0,
+    "apolar_fraction": 0.4959,
+    "hot_spot_fraction": 0.065,
+    "uncharged_fraction": 0.8293,
+    "hbond_density": 1.0342,
+    "least_compact_chain": 1.1273,
+    "assembly_score": 5.567667
+   },
+   {
+    "a": "C",
+    "b": "C-2",
+    "residues_a": 18.0,
+    "residues_b": 18.0,
+    "atom_pairs": 256.0,
+    "buried_surface": 1132.2,
+    "apolar_fraction": 0.1667,
+    "hot_spot_fraction": 0.0,
+    "uncharged_fraction": 0.4444,
+    "hbond_density": 1.4132,
+    "least_compact_chain": 1.1273,
+    "assembly_score": 0.575925
+   },
+   {
+    "a": "D",
+    "b": "F",
+    "residues_a": 69.0,
+    "residues_b": 66.0,
+    "atom_pairs": 1765.0,
+    "buried_surface": 5254.9,
+    "apolar_fraction": 0.4741,
+    "hot_spot_fraction": 0.0963,
+    "uncharged_fraction": 0.7704,
+    "hbond_density": 0.8183,
+    "least_compact_chain": 1.3907,
+    "assembly_score": 2.326832
+   },
+   {
+    "a": "D",
+    "b": "G",
+    "residues_a": 15.0,
+    "residues_b": 13.0,
+    "atom_pairs": 243.0,
+    "buried_surface": 1110.2,
+    "apolar_fraction": 0.3571,
+    "hot_spot_fraction": 0.25,
+    "uncharged_fraction": 0.7143,
+    "hbond_density": 1.0809,
+    "least_compact_chain": 1.3971,
+    "assembly_score": 0.197318
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "residues_a": 11.0,
+    "residues_b": 14.0,
+    "atom_pairs": 136.0,
+    "buried_surface": 881.1,
+    "apolar_fraction": 0.32,
+    "hot_spot_fraction": 0.08,
+    "uncharged_fraction": 0.68,
+    "hbond_density": 0.454,
+    "least_compact_chain": 1.3907,
+    "assembly_score": 0.321456
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "residues_a": 55.0,
+    "residues_b": 51.0,
+    "atom_pairs": 1160.0,
+    "buried_surface": 3942.8,
+    "apolar_fraction": 0.4528,
+    "hot_spot_fraction": 0.0943,
+    "uncharged_fraction": 0.8019,
+    "hbond_density": 0.8116,
+    "least_compact_chain": 1.3971,
+    "assembly_score": 1.723471
+   },
+   {
+    "a": "F",
+    "b": "I",
+    "residues_a": 68.0,
+    "residues_b": 54.0,
+    "atom_pairs": 1584.0,
+    "buried_surface": 4379.1,
+    "apolar_fraction": 0.5,
+    "hot_spot_fraction": 0.0656,
+    "uncharged_fraction": 0.8279,
+    "hbond_density": 1.0504,
+    "least_compact_chain": 1.1198,
+    "assembly_score": 5.582659
+   },
+   {
+    "a": "F",
+    "b": "J",
+    "residues_a": 13.0,
+    "residues_b": 11.0,
+    "atom_pairs": 141.0,
+    "buried_surface": 885.0,
+    "apolar_fraction": 0.2917,
+    "hot_spot_fraction": 0.0833,
+    "uncharged_fraction": 0.6667,
+    "hbond_density": 0.452,
+    "least_compact_chain": 1.3863,
+    "assembly_score": 0.311824
+   },
+   {
+    "a": "F",
+    "b": "L",
+    "residues_a": 19.0,
+    "residues_b": 19.0,
+    "atom_pairs": 259.0,
+    "buried_surface": 1159.9,
+    "apolar_fraction": 0.1579,
+    "hot_spot_fraction": 0.0,
+    "uncharged_fraction": 0.4211,
+    "hbond_density": 1.5519,
+    "least_compact_chain": 1.1201,
+    "assembly_score": 0.548014
+   },
+   {
+    "a": "G",
+    "b": "I",
+    "residues_a": 70.0,
+    "residues_b": 66.0,
+    "atom_pairs": 1778.0,
+    "buried_surface": 5255.6,
+    "apolar_fraction": 0.4779,
+    "hot_spot_fraction": 0.0956,
+    "uncharged_fraction": 0.7721,
+    "hbond_density": 0.9133,
+    "least_compact_chain": 1.3971,
+    "assembly_score": 2.195327
+   },
+   {
+    "a": "G",
+    "b": "O-2",
+    "residues_a": 11.0,
+    "residues_b": 13.0,
+    "atom_pairs": 134.0,
+    "buried_surface": 878.1,
+    "apolar_fraction": 0.2917,
+    "hot_spot_fraction": 0.0833,
+    "uncharged_fraction": 0.6667,
+    "hbond_density": 0.3416,
+    "least_compact_chain": 1.3971,
+    "assembly_score": 0.312434
+   },
+   {
+    "a": "I",
+    "b": "M-2",
+    "residues_a": 13.0,
+    "residues_b": 11.0,
+    "atom_pairs": 121.0,
+    "buried_surface": 844.2,
+    "apolar_fraction": 0.2917,
+    "hot_spot_fraction": 0.0833,
+    "uncharged_fraction": 0.6667,
+    "hbond_density": 0.4738,
+    "least_compact_chain": 1.4052,
+    "assembly_score": 0.273907
+   },
+   {
+    "a": "I",
+    "b": "O-2",
+    "residues_a": 18.0,
+    "residues_b": 19.0,
+    "atom_pairs": 254.0,
+    "buried_surface": 1141.2,
+    "apolar_fraction": 0.1351,
+    "hot_spot_fraction": 0.0,
+    "uncharged_fraction": 0.4054,
+    "hbond_density": 1.402,
+    "least_compact_chain": 1.1217,
+    "assembly_score": 0.549727
+   },
+   {
+    "a": "J",
+    "b": "L",
+    "residues_a": 68.0,
+    "residues_b": 66.0,
+    "atom_pairs": 1746.0,
+    "buried_surface": 5272.0,
+    "apolar_fraction": 0.4701,
+    "hot_spot_fraction": 0.097,
+    "uncharged_fraction": 0.7687,
+    "hbond_density": 0.8725,
+    "least_compact_chain": 1.3863,
+    "assembly_score": 2.297474
+   },
+   {
+    "a": "J",
+    "b": "M",
+    "residues_a": 15.0,
+    "residues_b": 13.0,
+    "atom_pairs": 240.0,
+    "buried_surface": 1084.5,
+    "apolar_fraction": 0.3571,
+    "hot_spot_fraction": 0.25,
+    "uncharged_fraction": 0.7143,
+    "hbond_density": 1.1065,
+    "least_compact_chain": 1.3965,
+    "assembly_score": 0.190578
+   },
+   {
+    "a": "J",
+    "b": "P",
+    "residues_a": 13.0,
+    "residues_b": 15.0,
+    "atom_pairs": 243.0,
+    "buried_surface": 1096.2,
+    "apolar_fraction": 0.3571,
+    "hot_spot_fraction": 0.25,
+    "uncharged_fraction": 0.7143,
+    "hbond_density": 1.1859,
+    "least_compact_chain": 1.3981,
+    "assembly_score": 0.184967
+   },
+   {
+    "a": "J",
+    "b": "R",
+    "residues_a": 50.0,
+    "residues_b": 54.0,
+    "atom_pairs": 1179.0,
+    "buried_surface": 3918.5,
+    "apolar_fraction": 0.4519,
+    "hot_spot_fraction": 0.0962,
+    "uncharged_fraction": 0.8077,
+    "hbond_density": 0.8422,
+    "least_compact_chain": 1.3863,
+    "assembly_score": 1.758803
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "residues_a": 55.0,
+    "residues_b": 50.0,
+    "atom_pairs": 1161.0,
+    "buried_surface": 3953.6,
+    "apolar_fraction": 0.4571,
+    "hot_spot_fraction": 0.0952,
+    "uncharged_fraction": 0.8095,
+    "hbond_density": 0.86,
+    "least_compact_chain": 1.3965,
+    "assembly_score": 1.714527
+   },
+   {
+    "a": "L",
+    "b": "O",
+    "residues_a": 68.0,
+    "residues_b": 55.0,
+    "atom_pairs": 1573.0,
+    "buried_surface": 4385.5,
+    "apolar_fraction": 0.4959,
+    "hot_spot_fraction": 0.065,
+    "uncharged_fraction": 0.8211,
+    "hbond_density": 1.0261,
+    "least_compact_chain": 1.1223,
+    "assembly_score": 5.540335
+   },
+   {
+    "a": "L",
+    "b": "R",
+    "residues_a": 55.0,
+    "residues_b": 68.0,
+    "atom_pairs": 1592.0,
+    "buried_surface": 4463.3,
+    "apolar_fraction": 0.4959,
+    "hot_spot_fraction": 0.065,
+    "uncharged_fraction": 0.8211,
+    "hbond_density": 1.0082,
+    "least_compact_chain": 1.1215,
+    "assembly_score": 5.709294
+   },
+   {
+    "a": "M",
+    "b": "O",
+    "residues_a": 70.0,
+    "residues_b": 66.0,
+    "atom_pairs": 1773.0,
+    "buried_surface": 5307.9,
+    "apolar_fraction": 0.4779,
+    "hot_spot_fraction": 0.0956,
+    "uncharged_fraction": 0.7721,
+    "hbond_density": 0.8855,
+    "least_compact_chain": 1.3965,
+    "assembly_score": 2.25187
+   },
+   {
+    "a": "M",
+    "b": "P",
+    "residues_a": 15.0,
+    "residues_b": 13.0,
+    "atom_pairs": 252.0,
+    "buried_surface": 1116.8,
+    "apolar_fraction": 0.3571,
+    "hot_spot_fraction": 0.25,
+    "uncharged_fraction": 0.7143,
+    "hbond_density": 1.0745,
+    "least_compact_chain": 1.3981,
+    "assembly_score": 0.198442
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "residues_a": 55.0,
+    "residues_b": 50.0,
+    "atom_pairs": 1175.0,
+    "buried_surface": 3947.6,
+    "apolar_fraction": 0.4571,
+    "hot_spot_fraction": 0.0952,
+    "uncharged_fraction": 0.8095,
+    "hbond_density": 0.836,
+    "least_compact_chain": 1.3981,
+    "assembly_score": 1.720261
+   },
+   {
+    "a": "O",
+    "b": "R",
+    "residues_a": 67.0,
+    "residues_b": 54.0,
+    "atom_pairs": 1573.0,
+    "buried_surface": 4423.6,
+    "apolar_fraction": 0.4959,
+    "hot_spot_fraction": 0.0661,
+    "uncharged_fraction": 0.8264,
+    "hbond_density": 0.9947,
+    "least_compact_chain": 1.1223,
+    "assembly_score": 5.695041
+   },
+   {
+    "a": "P",
+    "b": "R",
+    "residues_a": 70.0,
+    "residues_b": 66.0,
+    "atom_pairs": 1776.0,
+    "buried_surface": 5290.2,
+    "apolar_fraction": 0.4779,
+    "hot_spot_fraction": 0.0956,
+    "uncharged_fraction": 0.7721,
+    "hbond_density": 0.8884,
+    "least_compact_chain": 1.3981,
+    "assembly_score": 2.227818
+   },
+   {
+    "a": "P",
+    "b": "R-2",
+    "residues_a": 11.0,
+    "residues_b": 13.0,
+    "atom_pairs": 124.0,
+    "buried_surface": 873.2,
+    "apolar_fraction": 0.2917,
+    "hot_spot_fraction": 0.0833,
+    "uncharged_fraction": 0.6667,
+    "hbond_density": 0.3436,
+    "least_compact_chain": 1.3981,
+    "assembly_score": 0.309139
+   },
+   {
+    "a": "R",
+    "b": "R-2",
+    "residues_a": 17.0,
+    "residues_b": 17.0,
+    "atom_pairs": 250.0,
+    "buried_surface": 1126.8,
+    "apolar_fraction": 0.1176,
+    "hot_spot_fraction": 0.0,
+    "uncharged_fraction": 0.4118,
+    "hbond_density": 1.42,
+    "least_compact_chain": 1.1215,
+    "assembly_score": 0.535108
+   },
+   {
+    "a": "A-2",
+    "b": "C",
+    "residues_a": 11.0,
+    "residues_b": 14.0,
+    "atom_pairs": 127.0,
+    "buried_surface": 879.5,
+    "apolar_fraction": 0.32,
+    "hot_spot_fraction": 0.08,
+    "uncharged_fraction": 0.68,
+    "hbond_density": 0.3411,
+    "least_compact_chain": 1.3945,
+    "assembly_score": 0.332912
+   },
+   {
+    "a": "A-2",
+    "b": "C-2",
+    "residues_a": 69.0,
+    "residues_b": 66.0,
+    "atom_pairs": 1737.0,
+    "buried_surface": 5234.0,
+    "apolar_fraction": 0.4741,
+    "hot_spot_fraction": 0.0963,
+    "uncharged_fraction": 0.7704,
+    "hbond_density": 0.8407,
+    "least_compact_chain": 1.3945,
+    "assembly_score": 2.262137
+   },
+   {
+    "a": "A-2",
+    "b": "D-2",
+    "residues_a": 15.0,
+    "residues_b": 13.0,
+    "atom_pairs": 249.0,
+    "buried_surface": 1111.7,
+    "apolar_fraction": 0.3571,
+    "hot_spot_fraction": 0.25,
+    "uncharged_fraction": 0.7143,
+    "hbond_density": 0.9895,
+    "least_compact_chain": 1.3945,
+    "assembly_score": 0.207854
+   },
+   {
+    "a": "A-2",
+    "b": "G-2",
+    "residues_a": 13.0,
+    "residues_b": 15.0,
+    "atom_pairs": 240.0,
+    "buried_surface": 1107.8,
+    "apolar_fraction": 0.3571,
+    "hot_spot_fraction": 0.25,
+    "uncharged_fraction": 0.7143,
+    "hbond_density": 0.993,
+    "least_compact_chain": 1.3945,
+    "assembly_score": 0.206737
+   },
+   {
+    "a": "A-2",
+    "b": "I-2",
+    "residues_a": 50.0,
+    "residues_b": 55.0,
+    "atom_pairs": 1181.0,
+    "buried_surface": 3993.4,
+    "apolar_fraction": 0.4571,
+    "hot_spot_fraction": 0.0952,
+    "uncharged_fraction": 0.8095,
+    "hbond_density": 0.8514,
+    "least_compact_chain": 1.3945,
+    "assembly_score": 1.752665
+   },
+   {
+    "a": "C-2",
+    "b": "D-2",
+    "residues_a": 55.0,
+    "residues_b": 50.0,
+    "atom_pairs": 1180.0,
+    "buried_surface": 3924.4,
+    "apolar_fraction": 0.4571,
+    "hot_spot_fraction": 0.0952,
+    "uncharged_fraction": 0.8,
+    "hbond_density": 0.8664,
+    "least_compact_chain": 1.3901,
+    "assembly_score": 1.71307
+   },
+   {
+    "a": "C-2",
+    "b": "F-2",
+    "residues_a": 68.0,
+    "residues_b": 54.0,
+    "atom_pairs": 1578.0,
+    "buried_surface": 4435.9,
+    "apolar_fraction": 0.5,
+    "hot_spot_fraction": 0.0656,
+    "uncharged_fraction": 0.8279,
+    "hbond_density": 1.037,
+    "least_compact_chain": 1.1236,
+    "assembly_score": 5.617477
+   },
+   {
+    "a": "C-2",
+    "b": "I-2",
+    "residues_a": 55.0,
+    "residues_b": 68.0,
+    "atom_pairs": 1567.0,
+    "buried_surface": 4399.0,
+    "apolar_fraction": 0.4959,
+    "hot_spot_fraction": 0.065,
+    "uncharged_fraction": 0.8293,
+    "hbond_density": 1.0457,
+    "least_compact_chain": 1.1219,
+    "assembly_score": 5.581106
+   },
+   {
+    "a": "D-2",
+    "b": "F-2",
+    "residues_a": 69.0,
+    "residues_b": 66.0,
+    "atom_pairs": 1765.0,
+    "buried_surface": 5310.1,
+    "apolar_fraction": 0.4741,
+    "hot_spot_fraction": 0.0963,
+    "uncharged_fraction": 0.7704,
+    "hbond_density": 0.8098,
+    "least_compact_chain": 1.3901,
+    "assembly_score": 2.367537
+   },
+   {
+    "a": "D-2",
+    "b": "G-2",
+    "residues_a": 15.0,
+    "residues_b": 13.0,
+    "atom_pairs": 243.0,
+    "buried_surface": 1102.2,
+    "apolar_fraction": 0.3571,
+    "hot_spot_fraction": 0.25,
+    "uncharged_fraction": 0.7143,
+    "hbond_density": 1.0887,
+    "least_compact_chain": 1.3931,
+    "assembly_score": 0.197943
+   },
+   {
+    "a": "D-2",
+    "b": "L-2",
+    "residues_a": 11.0,
+    "residues_b": 14.0,
+    "atom_pairs": 136.0,
+    "buried_surface": 897.3,
+    "apolar_fraction": 0.32,
+    "hot_spot_fraction": 0.08,
+    "uncharged_fraction": 0.68,
+    "hbond_density": 0.4458,
+    "least_compact_chain": 1.3901,
+    "assembly_score": 0.329804
+   },
+   {
+    "a": "F-2",
+    "b": "G-2",
+    "residues_a": 55.0,
+    "residues_b": 51.0,
+    "atom_pairs": 1160.0,
+    "buried_surface": 3936.5,
+    "apolar_fraction": 0.4528,
+    "hot_spot_fraction": 0.0943,
+    "uncharged_fraction": 0.8019,
+    "hbond_density": 0.8129,
+    "least_compact_chain": 1.3931,
+    "assembly_score": 1.74463
+   },
+   {
+    "a": "F-2",
+    "b": "I-2",
+    "residues_a": 68.0,
+    "residues_b": 54.0,
+    "atom_pairs": 1584.0,
+    "buried_surface": 4451.2,
+    "apolar_fraction": 0.5,
+    "hot_spot_fraction": 0.0656,
+    "uncharged_fraction": 0.8279,
+    "hbond_density": 1.0334,
+    "least_compact_chain": 1.1236,
+    "assembly_score": 5.647645
+   },
+   {
+    "a": "F-2",
+    "b": "J-2",
+    "residues_a": 13.0,
+    "residues_b": 11.0,
+    "atom_pairs": 141.0,
+    "buried_surface": 912.5,
+    "apolar_fraction": 0.2917,
+    "hot_spot_fraction": 0.0833,
+    "uncharged_fraction": 0.6667,
+    "hbond_density": 0.4384,
+    "least_compact_chain": 1.3963,
+    "assembly_score": 0.312767
+   },
+   {
+    "a": "F-2",
+    "b": "L-2",
+    "residues_a": 19.0,
+    "residues_b": 19.0,
+    "atom_pairs": 259.0,
+    "buried_surface": 1170.3,
+    "apolar_fraction": 0.1579,
+    "hot_spot_fraction": 0.0,
+    "uncharged_fraction": 0.4211,
+    "hbond_density": 1.5381,
+    "least_compact_chain": 1.1236,
+    "assembly_score": 0.549764
+   },
+   {
+    "a": "G-2",
+    "b": "O",
+    "residues_a": 11.0,
+    "residues_b": 13.0,
+    "atom_pairs": 134.0,
+    "buried_surface": 883.4,
+    "apolar_fraction": 0.2917,
+    "hot_spot_fraction": 0.0833,
+    "uncharged_fraction": 0.6667,
+    "hbond_density": 0.3396,
+    "least_compact_chain": 1.3931,
+    "assembly_score": 0.319369
+   },
+   {
+    "a": "G-2",
+    "b": "I-2",
+    "residues_a": 70.0,
+    "residues_b": 66.0,
+    "atom_pairs": 1778.0,
+    "buried_surface": 5275.4,
+    "apolar_fraction": 0.4779,
+    "hot_spot_fraction": 0.0956,
+    "uncharged_fraction": 0.7721,
+    "hbond_density": 0.9099,
+    "least_compact_chain": 1.3931,
+    "assembly_score": 2.239974
+   },
+   {
+    "a": "I-2",
+    "b": "M",
+    "residues_a": 13.0,
+    "residues_b": 11.0,
+    "atom_pairs": 121.0,
+    "buried_surface": 862.5,
+    "apolar_fraction": 0.2917,
+    "hot_spot_fraction": 0.0833,
+    "uncharged_fraction": 0.6667,
+    "hbond_density": 0.4638,
+    "least_compact_chain": 1.3965,
+    "assembly_score": 0.290658
+   },
+   {
+    "a": "I-2",
+    "b": "O",
+    "residues_a": 18.0,
+    "residues_b": 19.0,
+    "atom_pairs": 254.0,
+    "buried_surface": 1134.6,
+    "apolar_fraction": 0.1351,
+    "hot_spot_fraction": 0.0,
+    "uncharged_fraction": 0.4054,
+    "hbond_density": 1.4102,
+    "least_compact_chain": 1.1223,
+    "assembly_score": 0.543082
+   },
+   {
+    "a": "J-2",
+    "b": "L-2",
+    "residues_a": 68.0,
+    "residues_b": 66.0,
+    "atom_pairs": 1746.0,
+    "buried_surface": 5300.5,
+    "apolar_fraction": 0.4701,
+    "hot_spot_fraction": 0.097,
+    "uncharged_fraction": 0.7687,
+    "hbond_density": 0.8678,
+    "least_compact_chain": 1.3963,
+    "assembly_score": 2.233274
+   },
+   {
+    "a": "J-2",
+    "b": "M-2",
+    "residues_a": 15.0,
+    "residues_b": 13.0,
+    "atom_pairs": 240.0,
+    "buried_surface": 1087.0,
+    "apolar_fraction": 0.3571,
+    "hot_spot_fraction": 0.25,
+    "uncharged_fraction": 0.7143,
+    "hbond_density": 1.104,
+    "least_compact_chain": 1.4052,
+    "assembly_score": 0.185322
+   },
+   {
+    "a": "J-2",
+    "b": "P-2",
+    "residues_a": 13.0,
+    "residues_b": 15.0,
+    "atom_pairs": 243.0,
+    "buried_surface": 1105.1,
+    "apolar_fraction": 0.3571,
+    "hot_spot_fraction": 0.25,
+    "uncharged_fraction": 0.7143,
+    "hbond_density": 1.1764,
+    "least_compact_chain": 1.3963,
+    "assembly_score": 0.188626
+   },
+   {
+    "a": "J-2",
+    "b": "R-2",
+    "residues_a": 50.0,
+    "residues_b": 54.0,
+    "atom_pairs": 1179.0,
+    "buried_surface": 3985.1,
+    "apolar_fraction": 0.4519,
+    "hot_spot_fraction": 0.0962,
+    "uncharged_fraction": 0.8077,
+    "hbond_density": 0.8281,
+    "least_compact_chain": 1.3963,
+    "assembly_score": 1.738391
+   },
+   {
+    "a": "L-2",
+    "b": "M-2",
+    "residues_a": 55.0,
+    "residues_b": 50.0,
+    "atom_pairs": 1161.0,
+    "buried_surface": 3940.5,
+    "apolar_fraction": 0.4571,
+    "hot_spot_fraction": 0.0952,
+    "uncharged_fraction": 0.8095,
+    "hbond_density": 0.8628,
+    "least_compact_chain": 1.4052,
+    "assembly_score": 1.65316
+   },
+   {
+    "a": "L-2",
+    "b": "O-2",
+    "residues_a": 68.0,
+    "residues_b": 55.0,
+    "atom_pairs": 1573.0,
+    "buried_surface": 4471.0,
+    "apolar_fraction": 0.4959,
+    "hot_spot_fraction": 0.065,
+    "uncharged_fraction": 0.8211,
+    "hbond_density": 1.0065,
+    "least_compact_chain": 1.1217,
+    "assembly_score": 5.720205
+   },
+   {
+    "a": "L-2",
+    "b": "R-2",
+    "residues_a": 55.0,
+    "residues_b": 68.0,
+    "atom_pairs": 1592.0,
+    "buried_surface": 4426.0,
+    "apolar_fraction": 0.4959,
+    "hot_spot_fraction": 0.065,
+    "uncharged_fraction": 0.8211,
+    "hbond_density": 1.0167,
+    "least_compact_chain": 1.1208,
+    "assembly_score": 5.650283
+   },
+   {
+    "a": "M-2",
+    "b": "O-2",
+    "residues_a": 70.0,
+    "residues_b": 66.0,
+    "atom_pairs": 1773.0,
+    "buried_surface": 5252.3,
+    "apolar_fraction": 0.4779,
+    "hot_spot_fraction": 0.0956,
+    "uncharged_fraction": 0.7721,
+    "hbond_density": 0.8948,
+    "least_compact_chain": 1.4052,
+    "assembly_score": 2.148055
+   },
+   {
+    "a": "M-2",
+    "b": "P-2",
+    "residues_a": 15.0,
+    "residues_b": 13.0,
+    "atom_pairs": 252.0,
+    "buried_surface": 1119.1,
+    "apolar_fraction": 0.3571,
+    "hot_spot_fraction": 0.25,
+    "uncharged_fraction": 0.7143,
+    "hbond_density": 1.0723,
+    "least_compact_chain": 1.4052,
+    "assembly_score": 0.194016
+   },
+   {
+    "a": "O-2",
+    "b": "P-2",
+    "residues_a": 55.0,
+    "residues_b": 50.0,
+    "atom_pairs": 1175.0,
+    "buried_surface": 3936.7,
+    "apolar_fraction": 0.4571,
+    "hot_spot_fraction": 0.0952,
+    "uncharged_fraction": 0.8095,
+    "hbond_density": 0.8383,
+    "least_compact_chain": 1.3929,
+    "assembly_score": 1.745987
+   },
+   {
+    "a": "O-2",
+    "b": "R-2",
+    "residues_a": 67.0,
+    "residues_b": 54.0,
+    "atom_pairs": 1573.0,
+    "buried_surface": 4357.5,
+    "apolar_fraction": 0.4959,
+    "hot_spot_fraction": 0.0661,
+    "uncharged_fraction": 0.8264,
+    "hbond_density": 1.0098,
+    "least_compact_chain": 1.1217,
+    "assembly_score": 5.576954
+   },
+   {
+    "a": "P-2",
+    "b": "R",
+    "residues_a": 11.0,
+    "residues_b": 13.0,
+    "atom_pairs": 124.0,
+    "buried_surface": 861.4,
+    "apolar_fraction": 0.2917,
+    "hot_spot_fraction": 0.0833,
+    "uncharged_fraction": 0.6667,
+    "hbond_density": 0.3483,
+    "least_compact_chain": 1.3929,
+    "assembly_score": 0.309758
+   },
+   {
+    "a": "P-2",
+    "b": "R-2",
+    "residues_a": 70.0,
+    "residues_b": 66.0,
+    "atom_pairs": 1776.0,
+    "buried_surface": 5281.5,
+    "apolar_fraction": 0.4779,
+    "hot_spot_fraction": 0.0956,
+    "uncharged_fraction": 0.7721,
+    "hbond_density": 0.8899,
+    "least_compact_chain": 1.3929,
+    "assembly_score": 2.264697
+   }
+  ]
+ },
+ "3QXE": {
+  "file": "3QXE-assembly1.cif",
+  "chains": {
+   "A": {
+    "name": "Co-type Nitrile Hydratase alpha subunit",
+    "residues": 199
+   },
+   "B": {
+    "name": "Co-type Nitrile Hydratase beta subunit",
+    "residues": 219
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "residues_a": 85.0,
+    "residues_b": 96.0,
+    "atom_pairs": 2222.0,
+    "buried_surface": 7476.9,
+    "apolar_fraction": 0.5249,
+    "hot_spot_fraction": 0.1657,
+    "uncharged_fraction": 0.8398,
+    "hbond_density": 0.7757,
+    "least_compact_chain": 1.3828,
+    "assembly_score": 1.0
+   }
+  ]
+ }
+}

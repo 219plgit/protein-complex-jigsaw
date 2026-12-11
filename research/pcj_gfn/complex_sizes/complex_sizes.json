@@ -1,0 +1,455 @@
+{
+ "complexes": 2533,
+ "with_a_stoichiometry_not_known": 709,
+ "other_participants": {},
+ "proteins": {
+  "median": 3,
+  "mean": 3.93,
+  "largest": 52,
+  "share": {
+   "more than 4": 0.1808,
+   "more than 7": 0.0869,
+   "more than 12": 0.034,
+   "more than 16": 0.0186,
+   "more than 20": 0.0142,
+   "more than 50": 0.0004
+  },
+  "count": {
+   "more than 4": 458,
+   "more than 7": 220,
+   "more than 12": 86,
+   "more than 16": 47,
+   "more than 20": 36,
+   "more than 50": 1
+  }
+ },
+ "chains": {
+  "median": 4,
+  "mean": 5.46,
+  "largest": 260,
+  "share": {
+   "more than 4": 0.3028,
+   "more than 7": 0.148,
+   "more than 12": 0.0541,
+   "more than 16": 0.0347,
+   "more than 20": 0.0261,
+   "more than 50": 0.0051
+  },
+  "count": {
+   "more than 4": 767,
+   "more than 7": 375,
+   "more than 12": 137,
+   "more than 16": 88,
+   "more than 20": 66,
+   "more than 50": 13
+  }
+ },
+ "largest_by_chains": [
+  [
+   "Mitochondrial pyruvate dehydrogenase complex, somatic variant",
+   260,
+   5
+  ],
+  [
+   "Mitochondrial pyruvate dehydrogenase complex, testis-specific variant",
+   260,
+   5
+  ],
+  [
+   "Vault ribonucleoprotein complex",
+   80,
+   3
+  ],
+  [
+   "30S proteasome complex",
+   68,
+   33
+  ],
+  [
+   "Major Spliceosomal Pre-B complex",
+   65,
+   44
+  ],
+  [
+   "Mitochondrial 2-oxoisovalerate dehydrogenase complex",
+   60,
+   4
+  ],
+  [
+   "Mitochondrial 2-oxoglutarate dehydrogenase complex",
+   58,
+   4
+  ],
+  [
+   "19S-20S-PA28-alphabeta hybrid proteasome complex",
+   56,
+   35
+  ],
+  [
+   "19S-20S-PA28-gamma hybrid proteasome complex",
+   55,
+   34
+  ],
+  [
+   "Major Spliceosomal B complex",
+   55,
+   40
+  ],
+  [
+   "Major Spliceosomal B-act-III complex",
+   53,
+   42
+  ],
+  [
+   "39S mitochondrial large ribosomal subunit",
+   52,
+   52
+  ]
+ ],
+ "more_than_20_chains": {
+  "entries": 66,
+  "proteasome_forms": 14,
+  "spliceosome_states": 17,
+  "names": [
+   [
+    "19S-20S-PA28-alphabeta hybrid proteasome complex",
+    56,
+    35
+   ],
+   [
+    "19S-20S-PA28-gamma hybrid proteasome complex",
+    55,
+    34
+   ],
+   [
+    "20S immunoproteasome complex",
+    28,
+    14
+   ],
+   [
+    "20S proteasome complex",
+    28,
+    14
+   ],
+   [
+    "20S spermatoproteasome complex",
+    28,
+    14
+   ],
+   [
+    "20S thymoproteasome complex",
+    28,
+    14
+   ],
+   [
+    "26S proteasome complex",
+    33,
+    33
+   ],
+   [
+    "28S mitochondrial small ribosomal subunit",
+    30,
+    30
+   ],
+   [
+    "30S proteasome complex",
+    68,
+    33
+   ],
+   [
+    "39S mitochondrial large ribosomal subunit",
+    52,
+    52
+   ],
+   [
+    "40S cytosolic small ribosomal subunit",
+    33,
+    33
+   ],
+   [
+    "60S cytosolic large ribosomal subunit",
+    47,
+    47
+   ],
+   [
+    "60S cytosolic large ribosomal subunit, striated muscle variant",
+    47,
+    47
+   ],
+   [
+    "60S cytosolic large ribosomal subunit, testis-specific variant",
+    47,
+    47
+   ],
+   [
+    "ALYREF-binding exon junction complex",
+    24,
+    4
+   ],
+   [
+    "Apoptosome",
+    22,
+    4
+   ],
+   [
+    "Autophagic ferritin degradation complex",
+    48,
+    3
+   ],
+   [
+    "Complement C1 complex",
+    26,
+    7
+   ],
+   [
+    "Core mediator complex",
+    26,
+    26
+   ],
+   [
+    "Dynactin complex",
+    23,
+    11
+   ],
+   [
+    "ERLIN1-ERLIN2 complex",
+    26,
+    2
+   ],
+   [
+    "FTH1-FTL, Ferritin complex",
+    46,
+    2
+   ],
+   [
+    "Gamma tubulin ring complex",
+    32,
+    10
+   ],
+   [
+    "Intron Lariat Spliceosome, type 1 complex",
+    38,
+    28
+   ],
+   [
+    "Intron Lariat Spliceosome, type 2 complex",
+    39,
+    29
+   ],
+   [
+    "Major Post-catalytic P Spliceosome complex",
+    47,
+    37
+   ],
+   [
+    "Major Spliceosomal B complex",
+    55,
+    40
+   ],
+   [
+    "Major Spliceosomal B-act-I complex",
+    50,
+    42
+   ],
+   [
+    "Major Spliceosomal B-act-II complex",
+    47,
+    39
+   ],
+   [
+    "Major Spliceosomal B-act-III complex",
+    53,
+    42
+   ],
+   [
+    "Major Spliceosomal B-act-IV complex",
+    48,
+    39
+   ],
+   [
+    "Major Spliceosomal C complex",
+    52,
+    42
+   ],
+   [
+    "Major Spliceosomal C* complex",
+    50,
+    40
+   ],
+   [
+    "Major Spliceosomal Post-B-act complex",
+    46,
+    37
+   ],
+   [
+    "Major Spliceosomal Pre-B complex",
+    65,
+    44
+   ],
+   [
+    "Major Spliceosomal Pre-B-act complex",
+    47,
+    39
+   ],
+   [
+    "Major Spliceosomal Pre-C*-I complex",
+    45,
+    35
+   ],
+   [
+    "Major Spliceosomal Pre-C*-II complex",
+    49,
+    39
+   ],
+   [
+    "Membrane attack complex",
+    25,
+    8
+   ],
+   [
+    "Minor Spliceosomal B-act complex",
+    45,
+    38
+   ],
+   [
+    "Minor Spliceosomal Pre-B complex",
+    49,
+    35
+   ],
+   [
+    "Mitochondrial 2-oxoglutarate dehydrogenase complex",
+    58,
+    4
+   ],
+   [
+    "Mitochondrial 2-oxoisovalerate dehydrogenase complex",
+    60,
+    4
+   ],
+   [
+    "Mitochondrial endopeptidase ClpXP complex",
+    26,
+    2
+   ],
+   [
+    "Mitochondrial proton-transporting ATP synthase complex",
+    25,
+    21
+   ],
+   [
+    "Mitochondrial pyruvate dehydrogenase complex, somatic variant",
+    260,
+    5
+   ],
+   [
+    "Mitochondrial pyruvate dehydrogenase complex, testis-specific variant",
+    260,
+    5
+   ],
+   [
+    "Mitochondrial respiratory chain complex I",
+    44,
+    44
+   ],
+   [
+    "Nuclear Ferritin complex, FTH1",
+    24,
+    1
+   ],
+   [
+    "Nuclear pore complex",
+    32,
+    32
+   ],
+   [
+    "PA200-20S single-capped proteasome",
+    29,
+    15
+   ],
+   [
+    "PA200-20S-PA200 double-capped proteasome complex",
+    30,
+    15
+   ],
+   [
+    "PA28-alphabeta double-capped 20S proteasome complex",
+    44,
+    16
+   ],
+   [
+    "PA28-alphabeta single-capped 20S proteasome complex",
+    36,
+    16
+   ],
+   [
+    "PA28-gamma double-capped 20S proteasome complex",
+    42,
+    15
+   ],
+   [
+    "PA28-gamma single-capped 20S proteasome complex",
+    35,
+    15
+   ],
+   [
+    "Small ribosomal subunit processome",
+    41,
+    41
+   ],
+   [
+    "U11/U12 di-small nuclear ribonucleoprotein complex",
+    28,
+    21
+   ],
+   [
+    "U2 small nuclear ribonucleoprotein complex",
+    24,
+    24
+   ],
+   [
+    "U4/U6.U5 small nuclear ribonucleoprotein complex",
+    36,
+    29
+   ],
+   [
+    "U4atac/U6atac.U5 small nuclear ribonucleoprotein complex",
+    35,
+    28
+   ],
+   [
+    "Vacuolar proton translocating ATPase complex, ATP6V0A1 variant",
+    32,
+    16
+   ],
+   [
+    "Vacuolar proton translocating ATPase complex, ATP6V0A2 variant",
+    32,
+    16
+   ],
+   [
+    "Vacuolar proton translocating ATPase complex, ATP6V0A3 variant",
+    32,
+    16
+   ],
+   [
+    "Vacuolar proton translocating ATPase complex, ATP6V0A4 variant",
+    32,
+    16
+   ],
+   [
+    "Vault ribonucleoprotein complex",
+    80,
+    3
+   ]
+  ]
+ },
+ "chains_where_all_stoichiometries_are_known": {
+  "complexes": 1824,
+  "median": 3,
+  "share": {
+   "more than 7": 0.1184,
+   "more than 12": 0.0466,
+   "more than 20": 0.0269
+  }
+ }
+}

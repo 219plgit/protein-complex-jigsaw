@@ -1,0 +1,14 @@
+(1) interlocked pairs: 25 of 195 interfaces, in 12 of 25 complexes; median pair_free of the others 0.18
+    median buried surface: interlocked 3623 A^2, others 1597 A^2
+    the pair is itself a reported subcomplex: 9 of 25 interlocked pairs (36%), 42 of 170 others (25%)
+    pair_free against the closing step (positive predicted): median +0.36, as predicted 18 / opposite 5 (p 0.01);  beyond size -0.16, 11 / 13 (p 0.84)
+    reported subcomplexes recovered of 66 (21 + 4), buried surface -> interlocked pairs joined first
+      pairwise size rule     42.0 (35.0 + 7.0) -> 41.5 (35.5 + 6.0)
+      subcomplex size rule   45.3 (36.7 + 8.6) -> 45.3 (38.3 + 7.0)
+      PCJ with time          40.0 (33.0 + 7.0) -> 37.0 (30.0 + 7.0)
+
+(2) position of the interface along the chain (0 = N-terminus) against the closing step (positive predicted: early interfaces nearer the N-terminus)
+    mean of the two chains: median +0.25, as predicted 13 / opposite 11 (p 0.84);  beyond size +0.00, 10 / 12 (p 0.83)
+    the chain where it lies nearer the N-terminus: median +0.00, as predicted 10 / opposite 12 (p 0.83);  beyond size +0.00, 10 / 12 (p 0.83)
+    chain by chain (70 chains with three or more interfaces of different steps): as predicted in 39 chains, opposite in 26; median +0.30; by complex (median over its chains) 9 / 9 (p 1.00)
+    median position of an interface along its chain: 0.50

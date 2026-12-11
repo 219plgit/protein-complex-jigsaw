@@ -1,0 +1,331 @@
+{
+ "1ES7": {
+  "file": "1ES7-assembly1.cif",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "names": {
+   "A": "BONE MORPHOGENETIC PROTEIN-2",
+   "B": "BONE MORPHOGENETIC PROTEIN RECEPTOR IA",
+   "C": "BONE MORPHOGENETIC PROTEIN-2",
+   "D": "BONE MORPHOGENETIC PROTEIN RECEPTOR IA"
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 432
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 455
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 190
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 194
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 434
+   }
+  ]
+ },
+ "1GPQ": {
+  "file": "1GPQ-assembly1.cif",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "names": {
+   "A": "INHIBITOR OF VERTEBRATE LYSOZYME",
+   "B": "INHIBITOR OF VERTEBRATE LYSOZYME",
+   "C": "LYSOZYME C",
+   "D": "LYSOZYME C"
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 587
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 58
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 479
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 473
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 68
+   }
+  ]
+ },
+ "1HEZ": {
+  "file": "1HEZ-assembly1.cif",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "names": {
+   "A": "KAPPA LIGHT CHAIN OF IG",
+   "B": "HEAVY CHAIN OF IG",
+   "C": "KAPPA LIGHT CHAIN OF IG",
+   "D": "HEAVY CHAIN OF IG",
+   "E": "PROTEIN L"
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 1076
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 313
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 1059
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 410
+   }
+  ]
+ },
+ "1W88": {
+  "file": "1W88-assembly1.cif",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "I"
+  ],
+  "names": {
+   "A": "PYRUVATE DEHYDROGENASE E1 COMPONENT, ALPHA SUBUNIT",
+   "B": "PYRUVATE DEHYDROGENASE E1 COMPONENT, BETA SUBUNIT",
+   "C": "PYRUVATE DEHYDROGENASE E1 COMPONENT, ALPHA SUBUNIT",
+   "D": "PYRUVATE DEHYDROGENASE E1 COMPONENT, BETA SUBUNIT",
+   "I": "DIHYDROLIPOYLLYSINE-RESIDUE ACETYLTRANSFERASE COMPONENT OF PYRUVATE"
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 947
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 964
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 585
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 580
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 1146
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "atom_pairs": 184
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 950
+   },
+   {
+    "a": "D",
+    "b": "I",
+    "atom_pairs": 115
+   }
+  ]
+ },
+ "1DU3": {
+  "file": "1DU3-assembly1.cif",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "names": {
+   "A": "DEATH RECEPTOR 5",
+   "B": "DEATH RECEPTOR 5",
+   "C": "DEATH RECEPTOR 5",
+   "D": "TNF-RELATED APOPTOSIS INDUCING LIGAND",
+   "E": "TNF-RELATED APOPTOSIS INDUCING LIGAND",
+   "F": "TNF-RELATED APOPTOSIS INDUCING LIGAND"
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 448
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "atom_pairs": 381
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 469
+   },
+   {
+    "a": "B",
+    "b": "E",
+    "atom_pairs": 397
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 372
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "atom_pairs": 494
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "atom_pairs": 844
+   },
+   {
+    "a": "D",
+    "b": "F",
+    "atom_pairs": 824
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "atom_pairs": 810
+   }
+  ]
+ },
+ "1RLB": {
+  "file": "1RLB-assembly1.cif",
+  "chains": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "names": {
+   "A": "TRANSTHYRETIN",
+   "B": "TRANSTHYRETIN",
+   "C": "TRANSTHYRETIN",
+   "D": "TRANSTHYRETIN",
+   "E": "RETINOL BINDING PROTEIN",
+   "F": "RETINOL BINDING PROTEIN"
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "atom_pairs": 557
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "atom_pairs": 108
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "atom_pairs": 177
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "atom_pairs": 77
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "atom_pairs": 197
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "atom_pairs": 196
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "atom_pairs": 83
+   },
+   {
+    "a": "B",
+    "b": "E",
+    "atom_pairs": 192
+   },
+   {
+    "a": "B",
+    "b": "F",
+    "atom_pairs": 55
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "atom_pairs": 397
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "atom_pairs": 101
+   },
+   {
+    "a": "D",
+    "b": "F",
+    "atom_pairs": 98
+   }
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+21 complexes of Peterson et al., reported subcomplexes recovered of 52
+                            pairwise size rule  subcomplex size rule         PCJ with time
+buried surface                           35.00                 36.67                 33.00
+weighted, left out                       37.50                 37.00                 38.00
+  pairwise size rule: complexes better 4, worse 2
+  subcomplex size rule: complexes better 4, worse 4
+  PCJ with time: complexes better 4, worse 2
+
+per complex, PCJ with time (buried surface -> weighted, left out)
+  1A0R    1.00 ->  1.00   of 1
+  1IKN    0.00 ->  0.00   of 1
+  1VCB    1.00 ->  1.00   of 1
+  2AZE    1.00 ->  1.00   of 1
+  2E9X    1.00 ->  0.00   of 2
+  1KF6    1.00 ->  1.00   of 2
+  2BQ1    1.00 ->  1.00   of 2
+  2QSP    2.00 ->  2.00   of 2
+  3FH6    2.00 ->  2.00   of 2
+  1S5B    2.00 ->  2.00   of 4
+  3VYT    2.00 ->  4.00   of 4
+  4HI0    4.00 ->  2.00   of 4
+  4IGC    1.00 ->  1.00   of 4
+  3UKU    1.00 ->  3.00   of 3
+  4GWP    1.00 ->  1.00   of 3
+  1ES7    0.00 ->  2.00   of 2
+  1GPQ    0.00 ->  2.00   of 2
+  1HEZ    3.00 ->  3.00   of 3
+  1W88    1.00 ->  1.00   of 1
+  1DU3    4.00 ->  4.00   of 4
+  1RLB    4.00 ->  4.00   of 4

@@ -1,0 +1,165 @@
+{
+ "21 complexes": {
+  "pairwise size rule": {
+   "buried_surface": 35.0,
+   "fitted_on_all": 37.5,
+   "left_one_out": 34.5,
+   "chosen": {
+    "g": "all",
+    "apolar": 4,
+    "uncharged": 0,
+    "hot_spot": 0
+   },
+   "best_with_g_all": 37.5,
+   "best_with_g_small": 36.5
+  },
+  "subcomplex size rule": {
+   "buried_surface": 36.666666666666664,
+   "fitted_on_all": 36.666666666666664,
+   "left_one_out": 31.833333333333332,
+   "chosen": {
+    "g": "all",
+    "apolar": 0,
+    "uncharged": 0,
+    "hot_spot": 0
+   },
+   "best_with_g_all": 36.666666666666664,
+   "best_with_g_small": 36.0
+  },
+  "PCJ with time": {
+   "buried_surface": 33.0,
+   "fitted_on_all": 36.0,
+   "left_one_out": 31.0,
+   "chosen": {
+    "g": "all",
+    "apolar": 0,
+    "uncharged": 2,
+    "hot_spot": 0
+   },
+   "best_with_g_all": 36.0,
+   "best_with_g_small": 34.0
+  }
+ },
+ "4 complexes": {
+  "pairwise size rule": [
+   7.0,
+   7.425
+  ],
+  "subcomplex size rule": [
+   8.6,
+   8.6
+  ],
+  "PCJ with time": [
+   7.0,
+   7.0
+  ]
+ },
+ "large": {
+  "1WCM, polymerase": {
+   "pairwise size rule": [
+    [
+     2.0,
+     0.1875
+    ],
+    [
+     1.0,
+     0.03125
+    ]
+   ],
+   "subcomplex size rule": [
+    [
+     2.0,
+     0.375
+    ],
+    [
+     2.0,
+     0.375
+    ]
+   ],
+   "PCJ with time": [
+    [
+     1.0,
+     0.25
+    ],
+    [
+     1.0,
+     0.25
+    ]
+   ]
+  },
+  "1RYP, half-proteasome": {
+   "pairwise size rule": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     2.0,
+     1.0
+    ]
+   ],
+   "subcomplex size rule": [
+    [
+     1.0,
+     0.717687074829932
+    ],
+    [
+     1.0,
+     0.717687074829932
+    ]
+   ],
+   "PCJ with time": [
+    [
+     0.0,
+     0.42857142857142855
+    ],
+    [
+     0.0,
+     0.42857142857142855
+    ]
+   ]
+  },
+  "1PMA, half-proteasome": {
+   "pairwise size rule": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "subcomplex size rule": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "PCJ with time": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0
+    ]
+   ]
+  }
+ },
+ "complex I": {
+  "pairwise size rule": [
+   0.0,
+   0.0
+  ],
+  "subcomplex size rule": [
+   0.25,
+   0.25
+  ]
+ }
+}

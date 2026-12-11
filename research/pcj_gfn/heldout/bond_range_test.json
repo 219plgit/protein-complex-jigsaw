@@ -1,0 +1,218 @@
+{
+ "hydrogen-bond range (N/O, 3.5 A)": {
+  "count_spearman_median": -0.5,
+  "count_negative": 20,
+  "count_positive": 2,
+  "density_ratio_median": 0.9535918725138492,
+  "density_up": 12,
+  "density_down": 13,
+  "density_wilcoxon_p": 0.7509929537773132,
+  "density_spearman_median": 0.0,
+  "density_negative": 9,
+  "density_positive": 12,
+  "disagreements_count_right": 26,
+  "disagreements_surface_right": 75,
+  "recovered": {
+   "pairwise size rule": 28.04,
+   "subcomplex size rule": 31.0,
+   "PCJ with time": 30.5
+  }
+ },
+ "van der Waals contact (4.5 A)": {
+  "count_spearman_median": -0.7071067811865475,
+  "count_negative": 21,
+  "count_positive": 2,
+  "density_ratio_median": 1.030637305926434,
+  "density_up": 14,
+  "density_down": 11,
+  "density_wilcoxon_p": 0.4418373703956604,
+  "density_spearman_median": -0.2519763153394848,
+  "density_negative": 14,
+  "density_positive": 9,
+  "disagreements_count_right": 23,
+  "disagreements_surface_right": 31,
+  "recovered": {
+   "pairwise size rule": 35.0,
+   "subcomplex size rule": 38.3,
+   "PCJ with time": 38.0
+  }
+ },
+ "carbon-carbon within 4.5 A": {
+  "count_spearman_median": -0.7715167498104596,
+  "count_negative": 23,
+  "count_positive": 0,
+  "density_ratio_median": 1.1383938991423321,
+  "density_up": 17,
+  "density_down": 8,
+  "density_wilcoxon_p": 0.023649930953979492,
+  "density_spearman_median": -0.13241022442571243,
+  "density_negative": 14,
+  "density_positive": 6,
+  "disagreements_count_right": 25,
+  "disagreements_surface_right": 25,
+  "recovered": {
+   "pairwise size rule": 39.666666666666664,
+   "subcomplex size rule": 41.666666666666664,
+   "PCJ with time": 38.0
+  }
+ },
+ "both (all pairs within 4.5 A)": {
+  "count_spearman_median": -0.7071067811865475,
+  "count_negative": 21,
+  "count_positive": 2,
+  "density_ratio_median": 1.0225992350639483,
+  "density_up": 16,
+  "density_down": 9,
+  "density_wilcoxon_p": 0.5424043536186218,
+  "density_spearman_median": 0.0,
+  "density_negative": 12,
+  "density_positive": 10,
+  "disagreements_count_right": 23,
+  "disagreements_surface_right": 29,
+  "recovered": {
+   "pairwise size rule": 35.0,
+   "subcomplex size rule": 38.57142857142857,
+   "PCJ with time": 38.0
+  }
+ },
+ "shell 0-3.5 A": {
+  "count_spearman_median": -0.5234758469911738,
+  "count_negative": 21,
+  "count_positive": 2,
+  "density_ratio_median": 0.9688412144375119,
+  "density_up": 11,
+  "density_down": 14,
+  "density_wilcoxon_p": 1.0,
+  "density_spearman_median": 0.0,
+  "density_negative": 11,
+  "density_positive": 11,
+  "disagreements_count_right": 28,
+  "disagreements_surface_right": 61,
+  "recovered": {
+   "pairwise size rule": 31.373333333333335,
+   "subcomplex size rule": 30.583333333333336,
+   "PCJ with time": 30.0
+  }
+ },
+ "shell 3.5-4.5 A": {
+  "count_spearman_median": -0.7071067811865475,
+  "count_negative": 21,
+  "count_positive": 2,
+  "density_ratio_median": 1.0356576020005637,
+  "density_up": 15,
+  "density_down": 10,
+  "density_wilcoxon_p": 0.312333345413208,
+  "density_spearman_median": -0.20701966780270628,
+  "density_negative": 16,
+  "density_positive": 6,
+  "disagreements_count_right": 23,
+  "disagreements_surface_right": 20,
+  "recovered": {
+   "pairwise size rule": 35.0,
+   "subcomplex size rule": 39.05,
+   "PCJ with time": 37.0
+  }
+ },
+ "shell 4.5-6 A": {
+  "count_spearman_median": -0.7563787698880865,
+  "count_negative": 23,
+  "count_positive": 1,
+  "density_ratio_median": 1.0951430975834786,
+  "density_up": 17,
+  "density_down": 8,
+  "density_wilcoxon_p": 0.04826241731643677,
+  "density_spearman_median": -0.3439179697143973,
+  "density_negative": 16,
+  "density_positive": 8,
+  "disagreements_count_right": 24,
+  "disagreements_surface_right": 7,
+  "recovered": {
+   "pairwise size rule": 40.833333333333336,
+   "subcomplex size rule": 41.33333333333333,
+   "PCJ with time": 39.0
+  }
+ },
+ "shell 6-8 A": {
+  "count_spearman_median": -0.7563787698880865,
+  "count_negative": 23,
+  "count_positive": 2,
+  "density_ratio_median": 1.037018817739207,
+  "density_up": 17,
+  "density_down": 8,
+  "density_wilcoxon_p": 0.01597297191619873,
+  "density_spearman_median": -0.28867513459481287,
+  "density_negative": 15,
+  "density_positive": 8,
+  "disagreements_count_right": 6,
+  "disagreements_surface_right": 0,
+  "recovered": {
+   "pairwise size rule": 43.76,
+   "subcomplex size rule": 44.083333333333336,
+   "PCJ with time": 40.0
+  }
+ },
+ "shell 8-10 A": {
+  "count_spearman_median": -0.7563787698880865,
+  "count_negative": 23,
+  "count_positive": 2,
+  "density_ratio_median": 1.0229009960269988,
+  "density_up": 17,
+  "density_down": 8,
+  "density_wilcoxon_p": 0.03933870792388916,
+  "density_spearman_median": 0.0,
+  "density_negative": 12,
+  "density_positive": 9,
+  "disagreements_count_right": 14,
+  "disagreements_surface_right": 1,
+  "recovered": {
+   "pairwise size rule": 45.35,
+   "subcomplex size rule": 44.18181818181818,
+   "PCJ with time": 44.0
+  }
+ },
+ "shell 10-12 A": {
+  "count_spearman_median": -0.7563787698880865,
+  "count_negative": 22,
+  "count_positive": 3,
+  "density_ratio_median": 1.0539904937592852,
+  "density_up": 15,
+  "density_down": 10,
+  "density_wilcoxon_p": 0.14091521501541138,
+  "density_spearman_median": -0.08126959555714981,
+  "density_negative": 13,
+  "density_positive": 10,
+  "disagreements_count_right": 17,
+  "disagreements_surface_right": 4,
+  "recovered": {
+   "pairwise size rule": 42.833333333333336,
+   "subcomplex size rule": 41.96153846153846,
+   "PCJ with time": 44.0
+  }
+ },
+ "shell 12-16 A": {
+  "count_spearman_median": -0.7559289460184544,
+  "count_negative": 22,
+  "count_positive": 3,
+  "density_ratio_median": 1.0339037172367576,
+  "density_up": 13,
+  "density_down": 12,
+  "density_wilcoxon_p": 0.6338268518447876,
+  "density_spearman_median": 0.0,
+  "density_negative": 10,
+  "density_positive": 12,
+  "disagreements_count_right": 21,
+  "disagreements_surface_right": 10,
+  "recovered": {
+   "pairwise size rule": 41.5,
+   "subcomplex size rule": 40.875,
+   "PCJ with time": 45.0
+  }
+ },
+ "buried surface": {
+  "recovered": {
+   "pairwise size rule": 42.0,
+   "subcomplex size rule": 45.266666666666666,
+   "PCJ with time": 40.0
+  }
+ }
+}

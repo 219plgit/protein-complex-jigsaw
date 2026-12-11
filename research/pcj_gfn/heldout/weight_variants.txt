@@ -1,0 +1,94 @@
+atom pairs      engine  published      23.20 perfect  5.18
+atom pairs      engine  time k-1       31.00 perfect  9.00
+atom pairs      engine  time depth     27.67 perfect  7.00
+atom pairs      engine  sum            15.46 perfect  3.16
+atom pairs      engine  time (k-1)^2   31.00 perfect  9.00
+atom pairs      engine  time sqrt      31.00 perfect  9.00
+atom pairs      engine  time log       31.00 perfect  9.00
+atom pairs      z       published      22.81 perfect  5.18
+atom pairs      z       time k-1       31.00 perfect  9.00
+atom pairs      z       time depth     27.67 perfect  7.00
+atom pairs      z       sum            15.46 perfect  3.16
+atom pairs      z       time (k-1)^2   31.00 perfect  9.00
+atom pairs      z       time sqrt      31.00 perfect  9.00
+atom pairs      z       time log       31.00 perfect  9.00
+atom pairs      rel     published      26.51 perfect  7.43
+atom pairs      rel     time k-1       31.00 perfect  9.00
+atom pairs      rel     time depth     36.00 perfect 10.00
+atom pairs      rel     sum            15.46 perfect  3.16
+atom pairs      rel     time (k-1)^2   31.00 perfect  9.00
+atom pairs      rel     time sqrt      33.00 perfect  9.00
+atom pairs      rel     time log       32.00 perfect  9.00
+atom pairs      logrel  published      23.32 perfect  5.43
+atom pairs      logrel  time k-1       28.00 perfect  8.00
+atom pairs      logrel  time depth     27.00 perfect  8.00
+atom pairs      logrel  sum            15.46 perfect  3.16
+atom pairs      logrel  time (k-1)^2   30.00 perfect  8.00
+atom pairs      logrel  time sqrt      25.00 perfect  7.00
+atom pairs      logrel  time log       28.00 perfect  8.00
+atom pairs      rank    published      27.41 perfect  8.43
+atom pairs      rank    time k-1       31.00 perfect  9.00
+atom pairs      rank    time depth     33.00 perfect  9.00
+atom pairs      rank    sum            15.46 perfect  3.16
+atom pairs      rank    time (k-1)^2   31.00 perfect  9.00
+atom pairs      rank    time sqrt      29.50 perfect  9.00
+atom pairs      rank    time log       31.00 perfect  9.00
+buried surface  engine  published      25.59 perfect  5.92
+buried surface  engine  time k-1       32.50 perfect  9.50
+buried surface  engine  time depth     30.00 perfect  8.50
+buried surface  engine  sum            15.46 perfect  3.16
+buried surface  engine  time (k-1)^2   36.50 perfect 11.50
+buried surface  engine  time sqrt      30.50 perfect  8.50
+buried surface  engine  time log       32.50 perfect  9.50
+buried surface  z       published      25.59 perfect  5.92
+buried surface  z       time k-1       32.50 perfect  9.50
+buried surface  z       time depth     30.00 perfect  8.50
+buried surface  z       sum            15.46 perfect  3.16
+buried surface  z       time (k-1)^2   36.50 perfect 11.50
+buried surface  z       time sqrt      30.50 perfect  8.50
+buried surface  z       time log       32.50 perfect  9.50
+buried surface  rel     published      31.46 perfect  8.92
+buried surface  rel     time k-1       33.50 perfect  9.50
+buried surface  rel     time depth     33.50 perfect 10.50
+buried surface  rel     sum            15.46 perfect  3.16
+buried surface  rel     time (k-1)^2   32.50 perfect  9.50
+buried surface  rel     time sqrt      33.50 perfect  9.50
+buried surface  rel     time log       33.50 perfect  9.50
+buried surface  logrel  published      25.89 perfect  5.83
+buried surface  logrel  time k-1       28.50 perfect  8.50
+buried surface  logrel  time depth     27.50 perfect  8.50
+buried surface  logrel  sum            15.46 perfect  3.16
+buried surface  logrel  time (k-1)^2   30.50 perfect  8.50
+buried surface  logrel  time sqrt      26.50 perfect  7.50
+buried surface  logrel  time log       28.50 perfect  8.50
+buried surface  rank    published      29.13 perfect  7.92
+buried surface  rank    time k-1       31.50 perfect 10.00
+buried surface  rank    time depth     32.00 perfect  9.50
+buried surface  rank    sum            15.46 perfect  3.16
+buried surface  rank    time (k-1)^2   30.50 perfect  9.50
+buried surface  rank    time sqrt      32.50 perfect 10.50
+buried surface  rank    time log       32.50 perfect 10.50
+atom pairs      engine  one clock 1/t           26.80 perfect  7.00
+atom pairs      engine  one clock 1/sqrt t      26.80 perfect  7.00
+atom pairs      engine  one clock 1/log2(t+1)   26.80 perfect  7.00
+atom pairs      engine  one clock 1/t^2         28.80 perfect  8.00
+atom pairs      rel     one clock 1/t           29.80 perfect  9.00
+atom pairs      rel     one clock 1/sqrt t      29.80 perfect  9.00
+atom pairs      rel     one clock 1/log2(t+1)   29.80 perfect  9.00
+atom pairs      rel     one clock 1/t^2         29.80 perfect  9.00
+atom pairs      rank    one clock 1/t           27.67 perfect  7.83
+atom pairs      rank    one clock 1/sqrt t      27.67 perfect  7.83
+atom pairs      rank    one clock 1/log2(t+1)   27.67 perfect  7.83
+atom pairs      rank    one clock 1/t^2         27.67 perfect  7.83
+buried surface  engine  one clock 1/t           36.00 perfect 11.00
+buried surface  engine  one clock 1/sqrt t      36.00 perfect 11.00
+buried surface  engine  one clock 1/log2(t+1)   36.00 perfect 11.00
+buried surface  engine  one clock 1/t^2         38.00 perfect 12.00
+buried surface  rel     one clock 1/t           35.00 perfect 13.00
+buried surface  rel     one clock 1/sqrt t      35.00 perfect 13.00
+buried surface  rel     one clock 1/log2(t+1)   35.00 perfect 13.00
+buried surface  rel     one clock 1/t^2         35.00 perfect 13.00
+buried surface  rank    one clock 1/t           32.17 perfect 10.33
+buried surface  rank    one clock 1/sqrt t      32.17 perfect 10.33
+buried surface  rank    one clock 1/log2(t+1)   32.17 perfect 10.33
+buried surface  rank    one clock 1/t^2         33.17 perfect 10.33

@@ -1,0 +1,104 @@
+{
+ "predicted unfolded, both chains": {
+  "spearman": -0.16666666666666666,
+  "early_late": [
+   9,
+   8
+  ],
+  "p": 1.0,
+  "beyond_spearman": -0.7071067811865475,
+  "beyond_early_late": [
+   17,
+   7
+  ],
+  "beyond_p": 0.06391465663909912,
+  "interlocked_median": 0.05761316872427984,
+  "others_median": 0.11463187325256291,
+  "mann_whitney_p": 0.7267130308010148
+ },
+ "predicted unfolded, either chain": {
+  "spearman": 0.6254627916220946,
+  "early_late": [
+   6,
+   16
+  ],
+  "p": 0.052478790283203125,
+  "beyond_spearman": 0.0,
+  "beyond_early_late": [
+   11,
+   11
+  ],
+  "beyond_p": 1.0,
+  "interlocked_median": 0.2570093457943925,
+  "others_median": 0.15748031496062992,
+  "mann_whitney_p": 0.0910458515933415
+ },
+ "missing from the structure, both chains": {
+  "spearman": -0.19911923259588316,
+  "early_late": [
+   10,
+   7
+  ],
+  "p": 0.629058837890625,
+  "beyond_spearman": 0.17654696590094993,
+  "beyond_early_late": [
+   6,
+   15
+  ],
+  "beyond_p": 0.0783538818359375,
+  "interlocked_median": 0.0017636684303351524,
+  "others_median": 0.007751937984496138,
+  "mann_whitney_p": 0.6623032303150705
+ },
+ "interface residues predicted unfolded, both chains": {
+  "spearman": -0.12674485010489558,
+  "early_late": [
+   11,
+   7
+  ],
+  "p": 0.480682373046875,
+  "beyond_spearman": 0.26482044885142486,
+  "beyond_early_late": [
+   7,
+   15
+  ],
+  "beyond_p": 0.13380050659179688,
+  "interlocked_median": 0.0,
+  "others_median": 0.0,
+  "mann_whitney_p": 0.4809280666868252
+ },
+ "interface residues predicted unfolded, either chain": {
+  "spearman": 0.6821869250963735,
+  "early_late": [
+   5,
+   19
+  ],
+  "p": 0.006610751152038574,
+  "beyond_spearman": 0.5690279135274574,
+  "beyond_early_late": [
+   6,
+   17
+  ],
+  "beyond_p": 0.03468966484069824,
+  "interlocked_median": 0.20833333333333334,
+  "others_median": 0.15384615384615385,
+  "mann_whitney_p": 0.4357636622244243
+ },
+ "interface residues predicted unfolded, all": {
+  "spearman": 0.5599400128744214,
+  "early_late": [
+   5,
+   18
+  ],
+  "p": 0.010622024536132812,
+  "beyond_spearman": 0.4828045495852676,
+  "beyond_early_late": [
+   6,
+   16
+  ],
+  "beyond_p": 0.052478790283203125,
+  "interlocked_median": 0.11627906976744186,
+  "others_median": 0.0857843137254902,
+  "mann_whitney_p": 0.3821970824888926
+ }
+}

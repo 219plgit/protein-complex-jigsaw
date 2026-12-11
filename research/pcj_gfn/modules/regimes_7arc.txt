@@ -1,0 +1,7 @@
+regime                                                      log Z         N module core: support, rank              Q module: support, rank   Q core without NDUFA5: support, rank
+no weights                                                 30.120        0.005,     2 of   621              0.001,    17 of  1604              0.002,   137 of   621      
+atom pairs, weighting of the manuscript                    30.946        0.008,     1 of   621              0.002,    10 of  1604              0.004,    24 of   621      
+atom pairs, weighting with time                            30.949        0.019,     1 of   621              0.004,     7 of  1604              0.008,     7 of   621      
+buried surface, weighting with time                        30.854        0.019,     1 of   621              0.004,     7 of  1604              0.007,     9 of   621      
+ensemble with fixed importances, weighting with time       30.527        0.021,     1 of   621              0.004,     6 of  1604              0.006,    18 of   621      
+ensemble with learned weights, weighting with time         30.519        0.024,     1 of   621              0.004,     6 of  1604              0.004,    48 of   621      

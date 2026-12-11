@@ -527,3 +527,172 @@ def test_transport_is_exact_and_the_wl_distance_behaves_as_a_distance(capsys):
     assert "by_name" not in compare_complexes(lit, hb) and 0 < compare_complexes(lit, hb)["relative_distance"] < 1
     assert main([os.path.join(EX, "eif3_interactions.csv"), "--compare", os.path.join(EX, "eif3_af3_interactions.csv")]) == 0
     out = capsys.readouterr().out; assert "Weisfeiler-Lehman distance: 1.768; relative: 0.145" in out and "only in the other: Nip1 - Prt1; Prt1 - Tif35; Tif32 - Tif35" in out
+
+
+# ---- join weight with time (--join-weight time)
+from pcjigsaw.analyse import _Engine
+
+def _trees_with_joins(names, edges):
+    import itertools
+    adj = {n: set() for n in names}
+    for a, b in edges: adj[a].add(b); adj[b].add(a)
+    def conn(S):
+        seen = {min(S)}; todo = list(seen)
+        while todo:
+            u = todo.pop()
+            for v in adj[u] & S - seen: seen.add(v); todo.append(v)
+        return seen == S
+    def T(S):
+        if len(S) == 1: return [S]
+        L = sorted(S); out = []
+        for k in range(len(L) - 1):
+            for sub in itertools.combinations(L[1:], k):
+                a = frozenset((L[0],) + sub); b = S - a
+                if conn(set(a)) and conn(set(b)) and any(adj[u] & b for u in a):
+                    out += [(S, ta, tb) for ta in T(a) for tb in T(b)]
+        return out
+    return T(frozenset(names))
+
+
+def _tree_joins(t):
+    if isinstance(t, frozenset): return []
+    top = lambda x: x if isinstance(x, frozenset) else x[0]
+    return _tree_joins(t[1]) + _tree_joins(t[2]) + [(top(t[1]), top(t[2]))]
+
+
+def test_join_weight_time_agrees_with_enumeration():
+    import math
+    names = list("ABCDE"); sc = {("A", "B"): 900, ("B", "C"): 150, ("A", "C"): 400, ("C", "D"): 700, ("D", "E"): 60, ("C", "E"): 300, ("A", "E"): 220}
+    for jw in ("interfaces", "time"):
+        model = Model(names, list(sc), scores={frozenset(e): v for e, v in sc.items()}, join_weight=jw); eng = _Engine(model); md = eng.modular()
+        w = {frozenset((names[i], names[j])): v for (i, j), v in eng.w.items()}; z = 0.0
+        for t in _trees_with_joins(names, list(sc)):
+            lw = 0.0
+            for X, Y in _tree_joins(t):
+                cr = [v for e, v in w.items() if len(e & X) == 1 and len(e & Y) == 1]
+                lw += sum(cr) / (len(X) + len(Y) - 1) if jw == "time" else sum(cr) / len(cr) * math.log1p(len(cr))
+            z += math.exp(lw)
+        assert abs(md["Z"][eng.full] - z) < 1e-9 * z
+
+
+def test_join_weight_time_orders_a_network_without_loops():
+    # a chain A-B-C has two trees; interface scores alone cannot separate them, the time of the joins can
+    sc = {frozenset(("A", "B")): 2000, frozenset(("B", "C")): 200}
+    plain = analyse(Model(list("ABC"), [("A", "B"), ("B", "C")], scores=sc), intermediates=[["A", "B"], ["B", "C"]])
+    timed = analyse(Model(list("ABC"), [("A", "B"), ("B", "C")], scores=sc, join_weight="time"), intermediates=[["A", "B"], ["B", "C"]])
+    key = "support_with_scores"; p = [x["modular"][key] for x in plain["intermediates"]]; q = [x["modular"][key] for x in timed["intermediates"]]
+    assert abs(p[0] - p[1]) < 1e-12 and q[0] > q[1] and abs(q[0] + q[1] - 1) < 1e-12
+
+
+def test_join_weight_time_counts_subunits_in_modules_and_is_checked():
+    sc = {("A", "B"): 900, ("B", "C"): 150, ("A", "C"): 400, ("C", "D"): 700}
+    model = Model(list("ABCD"), list(sc), scores={frozenset(e): v for e, v in sc.items()}, join_weight="time"); eng = _Engine(model)
+    c = eng.coarse([0b0011, 0b0100, 0b1000])
+    assert c.jf(0b011, 2) == 1 / 2 and c.jf(0b111, 1) == 1 / 3 and eng.jf(0b0011, 1) == 1.0
+    assert model.without_interface("A", "C").join_weight == "time" and model.without_subunits(["D"])[0].join_weight == "time"
+    with pytest.raises(ValueError): Model(list("AB"), [("A", "B")], join_weight="order")
+
+
+def test_join_weight_time_on_the_command_line(tmp_path, capsys):
+    f = tmp_path / "i.csv"; f.write_text("protein_a,protein_b,size\nA,B,2000\nB,C,200\n")
+    assert main([str(f), "--score-column", "size", "--intermediate", "A+B", "--join-weight", "time", "--json"]) == 0
+    out = json.loads(capsys.readouterr().out); assert out["intermediates"][0]["modular"]["support_with_scores"] > 0.7 and "join_weight" in out["modular"]
+    assert main([str(f), "--score-column", "size", "--intermediate", "A+B", "--json"]) == 0
+    out = json.loads(capsys.readouterr().out); assert abs(out["intermediates"][0]["modular"]["support_with_scores"] - 0.5) < 1e-12 and "join_weight" not in out["modular"]
+
+
+# ----------------------------------------------------------------------------- size rule
+def _sized(rows):
+    names = []
+    for a, b, _ in rows:
+        for x in (a, b):
+            if x not in names: names.append(x)
+    return Model(names, [(a, b) for a, b, _ in rows], scores={frozenset((a, b)): s for a, b, s in rows})
+
+
+def test_size_rule_pairwise_and_subcomplex_can_differ():
+    from pcjigsaw.analyse import size_rule
+    # A-B is the largest interface; C has two middling interfaces with A and B, D one interface with A just above each of them
+    m = _sized([("A", "B", 1000), ("A", "D", 500), ("A", "C", 400), ("B", "C", 400)])
+    p = size_rule(m, "pairwise"); s = size_rule(m, "subcomplex")
+    assert p["unique"] and [set(j["part_1"]) | set(j["part_2"]) for j in p["joins"]] == [{"A", "B"}, {"A", "B", "D"}, {"A", "B", "C", "D"}]
+    assert s["unique"] and [set(j["part_1"]) | set(j["part_2"]) for j in s["joins"]] == [{"A", "B"}, {"A", "B", "C"}, {"A", "B", "C", "D"}]
+    assert s["joins"][1]["size"] == 800 and p["joins"][1]["size"] == 500
+    # the supports are those of the exact analysis
+    r = analyse(m, None, [["A", "B"]]); ab = [x for x in s["subcomplexes"] if set(x["subunits"]) == {"A", "B"}][0]
+    assert abs(ab["support_with_scores"] - r["intermediates"][0]["modular"]["support_with_scores"]) < 1e-12 and s["assembly_trees"] == r["modular"]["assembly_trees"]
+
+
+def test_size_rule_follows_every_order_of_equal_sizes():
+    from pcjigsaw.analyse import size_rule
+    m = _sized([("A", "B", 1000), ("C", "D", 1010), ("A", "C", 300)])          # the two dimers differ by 1%: one tree, whichever comes first
+    v = size_rule(m, "subcomplex"); assert v["trees"] == 1 and {frozenset(x["subunits"]) for x in v["subcomplexes"]} == {frozenset("AB"), frozenset("CD")}
+    m = _sized([("A", "B", 1000), ("B", "C", 1005), ("C", "A", 990)])          # a ring of three equal interfaces: three trees
+    v = size_rule(m, "pairwise"); assert v["trees"] == 3 and not v["unique"] and all(abs(x["share_of_rule_trees"] - 1 / 3) < 1e-12 for x in v["subcomplexes"])
+    assert size_rule(m, "pairwise", tolerance=0.0)["trees"] == 1
+
+
+def test_size_rule_is_checked():
+    from pcjigsaw.analyse import size_rule
+    with pytest.raises(ValueError, match="size of every interface"): size_rule(Model(["A", "B", "C"], [("A", "B"), ("B", "C")], scores={frozenset("AB"): 5.0}))
+    with pytest.raises(ValueError, match="one of"): size_rule(_sized([("A", "B", 1.0)]), "largest")
+    with pytest.raises(ValueError, match="connected"): size_rule(_sized([("A", "B", 1.0), ("C", "D", 1.0)]))
+    m = _sized([("A", "B", 9.0), ("B", "C", 3.0)]); m.dependencies.append(("C", "A"))
+    assert "note_rules" in size_rule(m)
+
+
+def test_size_rule_on_the_command_line(tmp_path, capsys):
+    f = tmp_path / "i.csv"; f.write_text("protein_a,protein_b,size\nA,B,2000\nB,C,200\nC,D,900\n")
+    assert main([str(f), "--score-column", "size", "--size-rule", "subcomplex"]) == 0
+    out = capsys.readouterr().out; assert "Size rule (subcomplex" in out and "step 1: (A) joins (B), size 2000" in out and "step 2: (C) joins (D), size 900" in out
+    assert main([str(f), "--score-column", "size", "--size-rule", "pairwise", "--json"]) == 0
+    v = json.loads(capsys.readouterr().out)["size_rule"]; assert v["rule"] == "pairwise" and v["unique"] and len(v["joins"]) == 3
+    assert main([str(f), "--size-rule", "pairwise"]) == 2 and "--score-column" in capsys.readouterr().err
+
+
+def test_buried_surface_of_the_interfaces(tmp_path, capsys):
+    from pcjigsaw.contacts import chain_interfaces, main as contacts_main
+    lines = []; n = 0
+    def strand(chain, x0, y0, m=25):
+        nonlocal n
+        for i in range(m):
+            for name, dx in (("N", -1.2), ("CA", 0.0), ("C", 1.2)):
+                n += 1; lines.append(f"ATOM  {n:5d}  {name:<3s} ALA {chain}{i + 1:4d}    {x0 + dx + 3.8 * i:8.3f}{y0:8.3f}{0.0:8.3f}  1.00  0.00           {name[0]}")
+    strand("A", 0, 0, 40); strand("B", 0, 4.0, 40); strand("C", 0, 8.0, 20)     # B lies between A and C; C is half as long
+    pdb = tmp_path / "s.pdb"; pdb.write_text("\n".join(lines) + "\nEND\n")
+    chains, rows = chain_interfaces(str(pdb), buried_surface=True); by = {(r["chain_a"], r["chain_b"]): r for r in rows}
+    assert set(by) == {("A", "B"), ("B", "C")} and by[("A", "B")]["buried_surface"] > by[("B", "C")]["buried_surface"] > 100
+    assert "buried_surface" not in chain_interfaces(str(pdb))[1][0]
+    out = tmp_path / "i.csv"; assert contacts_main([str(pdb), "--out", str(out), "--buried-surface"]) == 0; capsys.readouterr()
+    assert main([str(out), "--score-column", "buried_surface", "--size-rule", "subcomplex", "--json"]) == 0
+    j = json.loads(capsys.readouterr().out)["size_rule"]["joins"]; assert {j[0]["part_1"][0], j[0]["part_2"][0]} == {"A", "B"}
+
+
+def test_descriptors_and_assembly_score_of_the_interfaces(tmp_path, capsys):
+    import csv
+    from pcjigsaw.contacts import chain_interfaces, assembly_scores, main as contacts_main, DESCRIPTORS, IMPORTANCE, SIZE_LINE
+    lines = []; n = 0
+    def strand(chain, y0, m, res):
+        nonlocal n
+        for i in range(m):
+            for name, dx in (("N", -1.2), ("CA", 0.0), ("C", 1.2), ("O", 1.2)):
+                n += 1; lines.append(f"ATOM  {n:5d}  {name:<3s} {res} {chain}{i + 1:4d}    {dx + 3.8 * i:8.3f}{y0 + (1.2 if name == 'O' else 0.0):8.3f}{0.0:8.3f}  1.00  0.00           {name[0]}")
+    strand("A", 0.0, 40, "LEU"); strand("B", 4.0, 40, "LEU"); strand("C", 8.0, 20, "ASP")          # A-B apolar and long; B-C charged on one side and short
+    pdb = tmp_path / "s.pdb"; pdb.write_text("\n".join(lines) + "\nEND\n")
+    chains, rows = chain_interfaces(str(pdb), descriptors=True); by = {(r["chain_a"], r["chain_b"]): r for r in rows}
+    ab, bc = by[("A", "B")], by[("B", "C")]
+    assert ab["apolar_fraction"] == 1.0 and 0 < bc["apolar_fraction"] < 1 and ab["uncharged_fraction"] == 1.0 and bc["uncharged_fraction"] < 1 and ab["hot_spot_fraction"] == 0.0
+    assert all(k in ab for k in DESCRIPTORS) and ab["buried_surface"] > bc["buried_surface"] > 0 and ab["hbond_density"] >= 0 and ab["least_compact_chain"] > 1
+    assert ab["assembly_score"] > bc["assembly_score"] > 0                      # the larger, apolar interface scores higher
+    # the score is the declared combination, and equal interfaces get equal scores
+    r2 = assembly_scores([dict(r) for r in rows]); assert [x["assembly_score"] for x in r2] == [x["assembly_score"] for x in rows]
+    same = assembly_scores([dict(ab), dict(ab)]); assert same[0]["assembly_score"] == same[1]["assembly_score"] == 1.0
+    assert IMPORTANCE["size"] > 0 > IMPORTANCE["least_compact_chain"] and set(SIZE_LINE) == set(DESCRIPTORS)
+    assert "assembly_score" not in chain_interfaces(str(pdb), buried_surface=True)[1][0]
+    out = tmp_path / "i.csv"; assert contacts_main([str(pdb), "--out", str(out), "--descriptors"]) == 0; capsys.readouterr()
+    head = next(csv.reader(open(out))); assert head[-2:] == ["assembly_score", "atom_pairs_12"] and "buried_surface" in head and all(k in head for k in DESCRIPTORS)
+    assert ab["atom_pairs_12"] > bc["atom_pairs_12"] > bc["atom_pairs"] > 0 and isinstance(ab["atom_pairs_12"], int)      # more pairs within 12 A than within 5 A
+    assert main([str(out), "--score-column", "atom_pairs_12", "--size-rule", "pairwise", "--json"]) == 0
+    assert {x[0] for x in (lambda j: (j[0]["part_1"], j[0]["part_2"]))(json.loads(capsys.readouterr().out)["size_rule"]["joins"])} == {"A", "B"}
+    assert main([str(out), "--score-column", "assembly_score", "--size-rule", "pairwise", "--join-weight", "time", "--json"]) == 0
+    j = json.loads(capsys.readouterr().out)["size_rule"]["joins"]; assert {j[0]["part_1"][0], j[0]["part_2"][0]} == {"A", "B"}

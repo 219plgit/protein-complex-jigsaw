@@ -1,0 +1,4216 @@
+{
+ "1A0R": {
+  "chains": {
+   "B": {
+    "residues": 339,
+    "surface_alone": 15784.61003595388,
+    "compactness_ratio": 1.1524732868140304
+   },
+   "G": {
+    "residues": 65,
+    "surface_alone": 6742.182248027477,
+    "compactness_ratio": 1.643677188057896
+   },
+   "P": {
+    "residues": 188,
+    "surface_alone": 12633.938569152702,
+    "compactness_ratio": 1.4185554652071233
+   }
+  },
+  "interfaces": [
+   {
+    "a": "B",
+    "b": "G",
+    "hydrogen_bonds": 23
+   },
+   {
+    "a": "B",
+    "b": "P",
+    "hydrogen_bonds": 44
+   }
+  ]
+ },
+ "1IKN": {
+  "chains": {
+   "A": {
+    "residues": 283,
+    "surface_alone": 16162.55502987888,
+    "compactness_ratio": 1.34632127595341
+   },
+   "C": {
+    "residues": 113,
+    "surface_alone": 6859.194284463235,
+    "compactness_ratio": 1.1167825796926891
+   },
+   "D": {
+    "residues": 216,
+    "surface_alone": 11423.675851212596,
+    "compactness_ratio": 1.159037328995296
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 6
+   }
+  ]
+ },
+ "1VCB": {
+  "chains": {
+   "A": {
+    "residues": 98,
+    "surface_alone": 6058.659525536932,
+    "compactness_ratio": 1.0945215140889772
+   },
+   "B": {
+    "residues": 88,
+    "surface_alone": 5773.940363695783,
+    "compactness_ratio": 1.1283471431539775
+   },
+   "C": {
+    "residues": 142,
+    "surface_alone": 8618.947079814912,
+    "compactness_ratio": 1.1877540313774868
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 10
+   }
+  ]
+ },
+ "2AZE": {
+  "chains": {
+   "A": {
+    "residues": 149,
+    "surface_alone": 11434.821417699814,
+    "compactness_ratio": 1.521409770190027
+   },
+   "B": {
+    "residues": 101,
+    "surface_alone": 9310.459915432297,
+    "compactness_ratio": 1.6453538895156201
+   },
+   "C": {
+    "residues": 44,
+    "surface_alone": 4915.66763055718,
+    "compactness_ratio": 1.5933267491306564
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 42
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 9
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 13
+   }
+  ]
+ },
+ "2E9X": {
+  "chains": {
+   "A": {
+    "residues": 144,
+    "surface_alone": 10364.77163670327,
+    "compactness_ratio": 1.4138323319964303
+   },
+   "B": {
+    "residues": 175,
+    "surface_alone": 11444.055802579405,
+    "compactness_ratio": 1.3539573421177724
+   },
+   "C": {
+    "residues": 186,
+    "surface_alone": 12220.263575960784,
+    "compactness_ratio": 1.3828622279789915
+   },
+   "D": {
+    "residues": 197,
+    "surface_alone": 13433.082255984738,
+    "compactness_ratio": 1.4576663201839375
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 24
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "hydrogen_bonds": 18
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 10
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "hydrogen_bonds": 22
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 0
+   }
+  ]
+ },
+ "1KF6": {
+  "chains": {
+   "A": {
+    "residues": 577,
+    "surface_alone": 22480.39845004472,
+    "compactness_ratio": 1.113239099443484
+   },
+   "B": {
+    "residues": 243,
+    "surface_alone": 13152.419581409758,
+    "compactness_ratio": 1.224491756438935
+   },
+   "C": {
+    "residues": 130,
+    "surface_alone": 11237.33641730085,
+    "compactness_ratio": 1.6516861456180514
+   },
+   "D": {
+    "residues": 119,
+    "surface_alone": 8855.80287120704,
+    "compactness_ratio": 1.3884218805081965
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 40
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 20
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 13
+   }
+  ]
+ },
+ "2BQ1": {
+  "chains": {
+   "E": {
+    "residues": 676,
+    "surface_alone": 27042.848160329446,
+    "compactness_ratio": 1.1929826621734496
+   },
+   "F": {
+    "residues": 685,
+    "surface_alone": 27905.986227745183,
+    "compactness_ratio": 1.2192311468385835
+   },
+   "I": {
+    "residues": 294,
+    "surface_alone": 14275.226391731816,
+    "compactness_ratio": 1.1564643346006918
+   },
+   "J": {
+    "residues": 281,
+    "surface_alone": 13242.29318333578,
+    "compactness_ratio": 1.1087927453212054
+   }
+  },
+  "interfaces": [
+   {
+    "a": "E",
+    "b": "F",
+    "hydrogen_bonds": 13
+   },
+   {
+    "a": "E",
+    "b": "I",
+    "hydrogen_bonds": 10
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "hydrogen_bonds": 12
+   }
+  ]
+ },
+ "2QSP": {
+  "chains": {
+   "A": {
+    "residues": 141,
+    "surface_alone": 7810.414353780136,
+    "compactness_ratio": 1.081899481309374
+   },
+   "B": {
+    "residues": 145,
+    "surface_alone": 7990.858890670314,
+    "compactness_ratio": 1.0845201122484556
+   },
+   "C": {
+    "residues": 141,
+    "surface_alone": 7741.5295313108145,
+    "compactness_ratio": 1.0723575478953578
+   },
+   "D": {
+    "residues": 145,
+    "surface_alone": 8464.420644617736,
+    "compactness_ratio": 1.1487919575625143
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 11
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 12
+   }
+  ]
+ },
+ "3FH6": {
+  "chains": {
+   "F": {
+    "residues": 316,
+    "surface_alone": 19944.94443171113,
+    "compactness_ratio": 1.5328655035852452
+   },
+   "G": {
+    "residues": 254,
+    "surface_alone": 17304.84245412199,
+    "compactness_ratio": 1.5598463715113926
+   },
+   "A": {
+    "residues": 371,
+    "surface_alone": 18458.516945362782,
+    "compactness_ratio": 1.2618177750064967
+   },
+   "B": {
+    "residues": 372,
+    "surface_alone": 18971.266825540122,
+    "compactness_ratio": 1.2943233217604788
+   }
+  },
+  "interfaces": [
+   {
+    "a": "F",
+    "b": "G",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "F",
+    "b": "B",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "G",
+    "b": "A",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "G",
+    "b": "B",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 4
+   }
+  ]
+ },
+ "1S5B": {
+  "chains": {
+   "A": {
+    "residues": 208,
+    "surface_alone": 10774.668148446122,
+    "compactness_ratio": 1.1237260765139125
+   },
+   "D": {
+    "residues": 103,
+    "surface_alone": 6686.3865571900715,
+    "compactness_ratio": 1.164831474401309
+   },
+   "E": {
+    "residues": 103,
+    "surface_alone": 6562.9038954630505,
+    "compactness_ratio": 1.143319632438207
+   },
+   "F": {
+    "residues": 103,
+    "surface_alone": 6598.469777929746,
+    "compactness_ratio": 1.1495155439305682
+   },
+   "G": {
+    "residues": 103,
+    "surface_alone": 6681.363766289142,
+    "compactness_ratio": 1.1639564569489533
+   },
+   "H": {
+    "residues": 103,
+    "surface_alone": 6477.603949785828,
+    "compactness_ratio": 1.1284595790087943
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "D",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "hydrogen_bonds": 13
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "hydrogen_bonds": 22
+   },
+   {
+    "a": "D",
+    "b": "H",
+    "hydrogen_bonds": 27
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "hydrogen_bonds": 27
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "hydrogen_bonds": 23
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "hydrogen_bonds": 25
+   }
+  ]
+ },
+ "3VYT": {
+  "chains": {
+   "A": {
+    "residues": 52,
+    "surface_alone": 3432.389289251163,
+    "compactness_ratio": 0.984820063107096
+   },
+   "B": {
+    "residues": 368,
+    "surface_alone": 15617.156386810151,
+    "compactness_ratio": 1.0739296724273237
+   },
+   "C": {
+    "residues": 336,
+    "surface_alone": 14705.43399113051,
+    "compactness_ratio": 1.0806696729512864
+   },
+   "A-2": {
+    "residues": 52,
+    "surface_alone": 3432.6786802000415,
+    "compactness_ratio": 0.9849030950677858
+   },
+   "B-2": {
+    "residues": 368,
+    "surface_alone": 15642.514028373756,
+    "compactness_ratio": 1.075673416488242
+   },
+   "C-2": {
+    "residues": 336,
+    "surface_alone": 14824.592501897278,
+    "compactness_ratio": 1.0894263671731197
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "C",
+    "b": "C-2",
+    "hydrogen_bonds": 38
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "A-2",
+    "b": "C-2",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "B-2",
+    "b": "C-2",
+    "hydrogen_bonds": 15
+   }
+  ]
+ },
+ "4HI0": {
+  "chains": {
+   "A": {
+    "residues": 227,
+    "surface_alone": 11405.307310825436,
+    "compactness_ratio": 1.1159658536910007
+   },
+   "B": {
+    "residues": 255,
+    "surface_alone": 12079.405091992392,
+    "compactness_ratio": 1.0857104165567484
+   },
+   "C": {
+    "residues": 227,
+    "surface_alone": 11345.707968098624,
+    "compactness_ratio": 1.110134285143749
+   },
+   "D": {
+    "residues": 255,
+    "surface_alone": 12068.855548463413,
+    "compactness_ratio": 1.0847622118055953
+   },
+   "E": {
+    "residues": 196,
+    "surface_alone": 9857.602908972372,
+    "compactness_ratio": 1.0736609998845612
+   },
+   "F": {
+    "residues": 196,
+    "surface_alone": 9812.213542738056,
+    "compactness_ratio": 1.0687173241466286
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 25
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "hydrogen_bonds": 17
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 26
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "hydrogen_bonds": 11
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "hydrogen_bonds": 17
+   }
+  ]
+ },
+ "4IGC": {
+  "chains": {
+   "A": {
+    "residues": 323,
+    "surface_alone": 21290.466033741126,
+    "compactness_ratio": 1.6103123253202543
+   },
+   "B": {
+    "residues": 221,
+    "surface_alone": 13716.75712729509,
+    "compactness_ratio": 1.368635748692659
+   },
+   "C": {
+    "residues": 1335,
+    "surface_alone": 70300.66102024677,
+    "compactness_ratio": 1.8871258993326958
+   },
+   "D": {
+    "residues": 1160,
+    "surface_alone": 63868.249295473055,
+    "compactness_ratio": 1.8996494666691481
+   },
+   "E": {
+    "residues": 90,
+    "surface_alone": 7197.85563517528,
+    "compactness_ratio": 1.3837221417797032
+   },
+   "X": {
+    "residues": 517,
+    "surface_alone": 37401.007309983586,
+    "compactness_ratio": 2.006679403004812
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 12
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 27
+   },
+   {
+    "a": "A",
+    "b": "X",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "hydrogen_bonds": 12
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 94
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "C",
+    "b": "X",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "hydrogen_bonds": 11
+   },
+   {
+    "a": "D",
+    "b": "X",
+    "hydrogen_bonds": 45
+   }
+  ]
+ },
+ "3UKU": {
+  "chains": {
+   "A": {
+    "residues": 399,
+    "surface_alone": 19970.065310285987,
+    "compactness_ratio": 1.2945298280306854
+   },
+   "B": {
+    "residues": 195,
+    "surface_alone": 10660.137643481063,
+    "compactness_ratio": 1.165414283088438
+   },
+   "C": {
+    "residues": 341,
+    "surface_alone": 14790.660323008675,
+    "compactness_ratio": 1.0752752684242775
+   },
+   "D": {
+    "residues": 277,
+    "surface_alone": 15573.204965232497,
+    "compactness_ratio": 1.3176818336193301
+   },
+   "E": {
+    "residues": 173,
+    "surface_alone": 9158.48843700932,
+    "compactness_ratio": 1.0926798554456076
+   },
+   "F": {
+    "residues": 166,
+    "surface_alone": 10933.122001716887,
+    "compactness_ratio": 1.3443367792091823
+   },
+   "G": {
+    "residues": 138,
+    "surface_alone": 8835.290797019592,
+    "compactness_ratio": 1.2432312136594814
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "hydrogen_bonds": 27
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "B",
+    "b": "F",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "D",
+    "b": "F",
+    "hydrogen_bonds": 11
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "hydrogen_bonds": 10
+   }
+  ]
+ },
+ "4GWP": {
+  "chains": {
+   "A": {
+    "residues": 112,
+    "surface_alone": 7087.668105593655,
+    "compactness_ratio": 1.1614940957124709
+   },
+   "B": {
+    "residues": 492,
+    "surface_alone": 30503.059921908367,
+    "compactness_ratio": 1.6968821188573133
+   },
+   "C": {
+    "residues": 184,
+    "surface_alone": 13832.579605955752,
+    "compactness_ratio": 1.5777164649442033
+   },
+   "D": {
+    "residues": 121,
+    "surface_alone": 8150.456886852775,
+    "compactness_ratio": 1.2623838345401746
+   },
+   "E": {
+    "residues": 253,
+    "surface_alone": 14464.90491137773,
+    "compactness_ratio": 1.3076165028269682
+   },
+   "F": {
+    "residues": 209,
+    "surface_alone": 11742.328599375858,
+    "compactness_ratio": 1.2203663698637637
+   },
+   "G": {
+    "residues": 170,
+    "surface_alone": 11610.150310776593,
+    "compactness_ratio": 1.4029846522177274
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "B",
+    "b": "E",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "hydrogen_bonds": 32
+   }
+  ]
+ },
+ "1ES7": {
+  "chains": {
+   "A": {
+    "residues": 104,
+    "surface_alone": 6808.1182208356895,
+    "compactness_ratio": 1.1777023488372982
+   },
+   "B": {
+    "residues": 83,
+    "surface_alone": 6078.866098688373,
+    "compactness_ratio": 1.2397621125861082
+   },
+   "C": {
+    "residues": 104,
+    "surface_alone": 6879.404024340071,
+    "compactness_ratio": 1.1900337237492278
+   },
+   "D": {
+    "residues": 86,
+    "surface_alone": 6380.604512004708,
+    "compactness_ratio": 1.2680043622344928
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 12
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 12
+   }
+  ]
+ },
+ "1GPQ": {
+  "chains": {
+   "A": {
+    "residues": 127,
+    "surface_alone": 7281.941983610421,
+    "compactness_ratio": 1.0887126988476667
+   },
+   "B": {
+    "residues": 128,
+    "surface_alone": 7544.871812788507,
+    "compactness_ratio": 1.121582896831932
+   },
+   "C": {
+    "residues": 127,
+    "surface_alone": 6413.249278790243,
+    "compactness_ratio": 0.9588356988299951
+   },
+   "D": {
+    "residues": 128,
+    "surface_alone": 6612.294947021286,
+    "compactness_ratio": 0.9829506856321678
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 21
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "hydrogen_bonds": 19
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 18
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "hydrogen_bonds": 4
+   }
+  ]
+ },
+ "1HEZ": {
+  "chains": {
+   "A": {
+    "residues": 214,
+    "surface_alone": 11609.952164244747,
+    "compactness_ratio": 1.1859630714950977
+   },
+   "B": {
+    "residues": 207,
+    "surface_alone": 11312.56107427608,
+    "compactness_ratio": 1.1839827502557971
+   },
+   "C": {
+    "residues": 214,
+    "surface_alone": 11602.292622063289,
+    "compactness_ratio": 1.1851806450007196
+   },
+   "D": {
+    "residues": 213,
+    "surface_alone": 11597.106191884217,
+    "compactness_ratio": 1.1887083510717151
+   },
+   "E": {
+    "residues": 61,
+    "surface_alone": 4018.629981418212,
+    "compactness_ratio": 1.0261953226802356
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 29
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "hydrogen_bonds": 9
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 22
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "hydrogen_bonds": 12
+   }
+  ]
+ },
+ "1W88": {
+  "chains": {
+   "A": {
+    "residues": 341,
+    "surface_alone": 16510.93967268564,
+    "compactness_ratio": 1.2003389098771942
+   },
+   "B": {
+    "residues": 324,
+    "surface_alone": 13463.699690199057,
+    "compactness_ratio": 1.0160365917584502
+   },
+   "C": {
+    "residues": 343,
+    "surface_alone": 17023.85331780482,
+    "compactness_ratio": 1.232355340243235
+   },
+   "D": {
+    "residues": 324,
+    "surface_alone": 13789.188229817264,
+    "compactness_ratio": 1.040599548008199
+   },
+   "I": {
+    "residues": 40,
+    "surface_alone": 2958.470838873853,
+    "compactness_ratio": 1.0280311862709615
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 25
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 19
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "hydrogen_bonds": 11
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 11
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "hydrogen_bonds": 39
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 22
+   },
+   {
+    "a": "D",
+    "b": "I",
+    "hydrogen_bonds": 3
+   }
+  ]
+ },
+ "1DU3": {
+  "chains": {
+   "A": {
+    "residues": 90,
+    "surface_alone": 6429.896791889916,
+    "compactness_ratio": 1.236089053636555
+   },
+   "B": {
+    "residues": 110,
+    "surface_alone": 7876.389847823932,
+    "compactness_ratio": 1.3078361391128253
+   },
+   "C": {
+    "residues": 90,
+    "surface_alone": 6460.235767897793,
+    "compactness_ratio": 1.2419214452527285
+   },
+   "D": {
+    "residues": 152,
+    "surface_alone": 9157.203714109562,
+    "compactness_ratio": 1.2007700496562126
+   },
+   "E": {
+    "residues": 152,
+    "surface_alone": 9189.961088142172,
+    "compactness_ratio": 1.2050654737694861
+   },
+   "F": {
+    "residues": 152,
+    "surface_alone": 9091.629966934306,
+    "compactness_ratio": 1.19217146496704
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "D",
+    "hydrogen_bonds": 13
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "hydrogen_bonds": 19
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "hydrogen_bonds": 18
+   },
+   {
+    "a": "B",
+    "b": "E",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "hydrogen_bonds": 18
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "hydrogen_bonds": 17
+   },
+   {
+    "a": "D",
+    "b": "F",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "hydrogen_bonds": 16
+   }
+  ]
+ },
+ "1RLB": {
+  "chains": {
+   "A": {
+    "residues": 123,
+    "surface_alone": 7119.381666617554,
+    "compactness_ratio": 1.0895679878018392
+   },
+   "B": {
+    "residues": 120,
+    "surface_alone": 6801.820232343926,
+    "compactness_ratio": 1.0599018016864332
+   },
+   "C": {
+    "residues": 123,
+    "surface_alone": 7081.72535583279,
+    "compactness_ratio": 1.0838049717575977
+   },
+   "D": {
+    "residues": 120,
+    "surface_alone": 6823.6915731416175,
+    "compactness_ratio": 1.0633099296176214
+   },
+   "E": {
+    "residues": 174,
+    "surface_alone": 9640.197232919814,
+    "compactness_ratio": 1.145322410267305
+   },
+   "F": {
+    "residues": 174,
+    "surface_alone": 9884.79071675225,
+    "compactness_ratio": 1.1743818155543682
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 19
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "A",
+    "b": "D",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "B",
+    "b": "E",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "B",
+    "b": "F",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 17
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "D",
+    "b": "F",
+    "hydrogen_bonds": 0
+   }
+  ]
+ },
+ "1BXR": {
+  "chains": {
+   "A": {
+    "residues": 1073,
+    "surface_alone": 37769.796647340896,
+    "compactness_ratio": 1.1891855953443549
+   },
+   "B": {
+    "residues": 379,
+    "surface_alone": 15539.427566330749,
+    "compactness_ratio": 1.045854293270967
+   },
+   "E": {
+    "residues": 1073,
+    "surface_alone": 37575.63791497807,
+    "compactness_ratio": 1.1830724894176263
+   },
+   "G": {
+    "residues": 1073,
+    "surface_alone": 37558.22208141266,
+    "compactness_ratio": 1.1825241502618644
+   },
+   "C": {
+    "residues": 1073,
+    "surface_alone": 37558.58106492201,
+    "compactness_ratio": 1.1825354528913772
+   },
+   "D": {
+    "residues": 379,
+    "surface_alone": 15506.84530467265,
+    "compactness_ratio": 1.0436614005087244
+   },
+   "F": {
+    "residues": 379,
+    "surface_alone": 15546.115137444298,
+    "compactness_ratio": 1.0463043886770433
+   },
+   "H": {
+    "residues": 379,
+    "surface_alone": 15514.713234978006,
+    "compactness_ratio": 1.0441909379484975
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 42
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 40
+   },
+   {
+    "a": "C",
+    "b": "E",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "hydrogen_bonds": 44
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "hydrogen_bonds": 36
+   }
+  ]
+ },
+ "1KRA": {
+  "chains": {
+   "A": {
+    "residues": 100,
+    "surface_alone": 6431.696911914052,
+    "compactness_ratio": 1.1449021234476944
+   },
+   "B": {
+    "residues": 101,
+    "surface_alone": 6886.53931010587,
+    "compactness_ratio": 1.2169961894582524
+   },
+   "C": {
+    "residues": 566,
+    "surface_alone": 21229.47254015925,
+    "compactness_ratio": 1.0661688742857252
+   },
+   "A-2": {
+    "residues": 100,
+    "surface_alone": 6425.645073489883,
+    "compactness_ratio": 1.143824839683007
+   },
+   "C-2": {
+    "residues": 566,
+    "surface_alone": 21208.581112375694,
+    "compactness_ratio": 1.0651196824134315
+   },
+   "A-3": {
+    "residues": 100,
+    "surface_alone": 6463.827864937906,
+    "compactness_ratio": 1.1506217331944262
+   },
+   "C-3": {
+    "residues": 566,
+    "surface_alone": 21213.864529803162,
+    "compactness_ratio": 1.065385021799531
+   },
+   "B-2": {
+    "residues": 101,
+    "surface_alone": 6953.5001081367955,
+    "compactness_ratio": 1.2288295693864166
+   },
+   "B-3": {
+    "residues": 101,
+    "surface_alone": 6973.686751024445,
+    "compactness_ratio": 1.2323969733270537
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "A",
+    "b": "A-2",
+    "hydrogen_bonds": 13
+   },
+   {
+    "a": "A",
+    "b": "C-2",
+    "hydrogen_bonds": 30
+   },
+   {
+    "a": "A",
+    "b": "A-3",
+    "hydrogen_bonds": 13
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 31
+   },
+   {
+    "a": "B",
+    "b": "C-2",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "C",
+    "b": "C-2",
+    "hydrogen_bonds": 31
+   },
+   {
+    "a": "C",
+    "b": "C-3",
+    "hydrogen_bonds": 31
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "A-2",
+    "b": "C-2",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "A-2",
+    "b": "A-3",
+    "hydrogen_bonds": 13
+   },
+   {
+    "a": "A-2",
+    "b": "C-3",
+    "hydrogen_bonds": 30
+   },
+   {
+    "a": "B-2",
+    "b": "C-2",
+    "hydrogen_bonds": 31
+   },
+   {
+    "a": "B-2",
+    "b": "C-3",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "C-2",
+    "b": "C-3",
+    "hydrogen_bonds": 31
+   },
+   {
+    "a": "A-3",
+    "b": "C",
+    "hydrogen_bonds": 30
+   },
+   {
+    "a": "A-3",
+    "b": "B-3",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "A-3",
+    "b": "C-3",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "B-3",
+    "b": "C",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "B-3",
+    "b": "C-3",
+    "hydrogen_bonds": 31
+   }
+  ]
+ },
+ "2NS1": {
+  "chains": {
+   "A": {
+    "residues": 404,
+    "surface_alone": 15427.812182888067,
+    "compactness_ratio": 0.9910344168249129
+   },
+   "B": {
+    "residues": 113,
+    "surface_alone": 7922.71053291722,
+    "compactness_ratio": 1.2899394214785866
+   },
+   "A-2": {
+    "residues": 404,
+    "surface_alone": 15517.236222905362,
+    "compactness_ratio": 0.9967787375554287
+   },
+   "B-2": {
+    "residues": 113,
+    "surface_alone": 7928.179392275848,
+    "compactness_ratio": 1.2908298360971577
+   },
+   "A-3": {
+    "residues": 404,
+    "surface_alone": 15481.258502774523,
+    "compactness_ratio": 0.9944676413049763
+   },
+   "B-3": {
+    "residues": 113,
+    "surface_alone": 7932.102613181651,
+    "compactness_ratio": 1.2914685969460538
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "A",
+    "b": "A-2",
+    "hydrogen_bonds": 11
+   },
+   {
+    "a": "A",
+    "b": "B-2",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "A",
+    "b": "A-3",
+    "hydrogen_bonds": 11
+   },
+   {
+    "a": "B",
+    "b": "B-2",
+    "hydrogen_bonds": 20
+   },
+   {
+    "a": "B",
+    "b": "B-3",
+    "hydrogen_bonds": 20
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "A-2",
+    "b": "A-3",
+    "hydrogen_bonds": 11
+   },
+   {
+    "a": "A-2",
+    "b": "B-3",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "B-2",
+    "b": "B-3",
+    "hydrogen_bonds": 20
+   },
+   {
+    "a": "A-3",
+    "b": "B",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "A-3",
+    "b": "B-3",
+    "hydrogen_bonds": 7
+   }
+  ]
+ },
+ "1D09": {
+  "chains": {
+   "A": {
+    "residues": 310,
+    "surface_alone": 13215.757142934186,
+    "compactness_ratio": 1.0300084870042223
+   },
+   "B": {
+    "residues": 153,
+    "surface_alone": 9848.456589218047,
+    "compactness_ratio": 1.2852458813495824
+   },
+   "A-2": {
+    "residues": 310,
+    "surface_alone": 13250.671195190745,
+    "compactness_ratio": 1.0327296152567336
+   },
+   "C-2": {
+    "residues": 310,
+    "surface_alone": 13409.75280150555,
+    "compactness_ratio": 1.0451281031268076
+   },
+   "A-3": {
+    "residues": 310,
+    "surface_alone": 13316.094950166347,
+    "compactness_ratio": 1.0378286059651534
+   },
+   "D": {
+    "residues": 153,
+    "surface_alone": 9647.53395760656,
+    "compactness_ratio": 1.2590250230446074
+   },
+   "C": {
+    "residues": 310,
+    "surface_alone": 13406.848348831823,
+    "compactness_ratio": 1.044901736156555
+   },
+   "C-3": {
+    "residues": 310,
+    "surface_alone": 13359.645278326734,
+    "compactness_ratio": 1.0412228275093198
+   },
+   "B-2": {
+    "residues": 153,
+    "surface_alone": 9785.10413654444,
+    "compactness_ratio": 1.2769782428486127
+   },
+   "D-2": {
+    "residues": 153,
+    "surface_alone": 9584.491504729638,
+    "compactness_ratio": 1.2507978402189306
+   },
+   "B-3": {
+    "residues": 153,
+    "surface_alone": 9736.063070974185,
+    "compactness_ratio": 1.2705782727649582
+   },
+   "D-3": {
+    "residues": 153,
+    "surface_alone": 9637.569190134122,
+    "compactness_ratio": 1.257724598329675
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 25
+   },
+   {
+    "a": "A",
+    "b": "A-2",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "A",
+    "b": "C-2",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "A",
+    "b": "A-3",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "hydrogen_bonds": 21
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 19
+   },
+   {
+    "a": "C",
+    "b": "C-2",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "C",
+    "b": "C-3",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "A-2",
+    "b": "B-2",
+    "hydrogen_bonds": 25
+   },
+   {
+    "a": "A-2",
+    "b": "A-3",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "A-2",
+    "b": "C-3",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "B-2",
+    "b": "D-2",
+    "hydrogen_bonds": 21
+   },
+   {
+    "a": "C-2",
+    "b": "D-2",
+    "hydrogen_bonds": 19
+   },
+   {
+    "a": "C-2",
+    "b": "C-3",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "A-3",
+    "b": "C",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "A-3",
+    "b": "B-3",
+    "hydrogen_bonds": 25
+   },
+   {
+    "a": "B-3",
+    "b": "D-3",
+    "hydrogen_bonds": 21
+   },
+   {
+    "a": "C-3",
+    "b": "D-3",
+    "hydrogen_bonds": 19
+   }
+  ]
+ },
+ "1WCM": {
+  "chains": {
+   "A": {
+    "residues": 1416,
+    "surface_alone": 76395.00988027532,
+    "compactness_ratio": 1.964407605197508
+   },
+   "B": {
+    "residues": 1097,
+    "surface_alone": 55952.5098938223,
+    "compactness_ratio": 1.7334508208689685
+   },
+   "C": {
+    "residues": 266,
+    "surface_alone": 17399.704942881028,
+    "compactness_ratio": 1.516425501902225
+   },
+   "D": {
+    "residues": 177,
+    "surface_alone": 13209.879461840363,
+    "compactness_ratio": 1.5499623921439034
+   },
+   "E": {
+    "residues": 214,
+    "surface_alone": 13944.552087952183,
+    "compactness_ratio": 1.4244437522992124
+   },
+   "F": {
+    "residues": 84,
+    "surface_alone": 5936.2686049561435,
+    "compactness_ratio": 1.200141504673311
+   },
+   "G": {
+    "residues": 171,
+    "surface_alone": 10644.854096814244,
+    "compactness_ratio": 1.2808413597437776
+   },
+   "H": {
+    "residues": 133,
+    "surface_alone": 9137.284860579704,
+    "compactness_ratio": 1.3208340525905917
+   },
+   "I": {
+    "residues": 119,
+    "surface_alone": 9880.377470224343,
+    "compactness_ratio": 1.5490557397050466
+   },
+   "J": {
+    "residues": 65,
+    "surface_alone": 5153.940104306888,
+    "compactness_ratio": 1.2564794997264277
+   },
+   "K": {
+    "residues": 115,
+    "surface_alone": 8880.289713552553,
+    "compactness_ratio": 1.4274486739824523
+   },
+   "L": {
+    "residues": 46,
+    "surface_alone": 4660.06939898663,
+    "compactness_ratio": 1.4622511029627419
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 130
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "A",
+    "b": "E",
+    "hydrogen_bonds": 20
+   },
+   {
+    "a": "A",
+    "b": "F",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "hydrogen_bonds": 17
+   },
+   {
+    "a": "A",
+    "b": "K",
+    "hydrogen_bonds": 10
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 29
+   },
+   {
+    "a": "B",
+    "b": "F",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "hydrogen_bonds": 10
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "B",
+    "b": "K",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "B",
+    "b": "L",
+    "hydrogen_bonds": 17
+   },
+   {
+    "a": "C",
+    "b": "H",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "hydrogen_bonds": 12
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "C",
+    "b": "L",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "D",
+    "b": "G",
+    "hydrogen_bonds": 17
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "H",
+    "b": "K",
+    "hydrogen_bonds": 0
+   }
+  ]
+ },
+ "1RYP": {
+  "chains": {
+   "A": {
+    "residues": 243,
+    "surface_alone": 12975.284159459829,
+    "compactness_ratio": 1.2080004285423098
+   },
+   "B": {
+    "residues": 250,
+    "surface_alone": 13558.695294522011,
+    "compactness_ratio": 1.2364156256055396
+   },
+   "C": {
+    "residues": 244,
+    "surface_alone": 13362.353620220654,
+    "compactness_ratio": 1.2403126635570765
+   },
+   "D": {
+    "residues": 241,
+    "surface_alone": 13490.745699052924,
+    "compactness_ratio": 1.2635903635294818
+   },
+   "E": {
+    "residues": 242,
+    "surface_alone": 13176.212672132762,
+    "compactness_ratio": 1.2304052320532117
+   },
+   "F": {
+    "residues": 233,
+    "surface_alone": 12174.904733440688,
+    "compactness_ratio": 1.1687955237011407
+   },
+   "G": {
+    "residues": 244,
+    "surface_alone": 12628.361877767831,
+    "compactness_ratio": 1.1721825063269216
+   },
+   "H": {
+    "residues": 205,
+    "surface_alone": 9989.543680600655,
+    "compactness_ratio": 1.0529509046330667
+   },
+   "I": {
+    "residues": 222,
+    "surface_alone": 13203.40004008967,
+    "compactness_ratio": 1.3130791364851357
+   },
+   "J": {
+    "residues": 204,
+    "surface_alone": 10066.302590896932,
+    "compactness_ratio": 1.0648360585107375
+   },
+   "K": {
+    "residues": 198,
+    "surface_alone": 10630.718538368528,
+    "compactness_ratio": 1.149316975466799
+   },
+   "L": {
+    "residues": 212,
+    "surface_alone": 10492.298432954147,
+    "compactness_ratio": 1.0791659815533923
+   },
+   "M": {
+    "residues": 222,
+    "surface_alone": 12054.498268974578,
+    "compactness_ratio": 1.1988207681147562
+   },
+   "N": {
+    "residues": 233,
+    "surface_alone": 12557.349405390683,
+    "compactness_ratio": 1.2055103588826217
+   },
+   "O": {
+    "residues": 243,
+    "surface_alone": 13006.697032367665,
+    "compactness_ratio": 1.2109249705768477
+   },
+   "P": {
+    "residues": 250,
+    "surface_alone": 13454.917543865135,
+    "compactness_ratio": 1.2269521462872752
+   },
+   "Q": {
+    "residues": 244,
+    "surface_alone": 13392.233559276357,
+    "compactness_ratio": 1.2430861619878484
+   },
+   "R": {
+    "residues": 241,
+    "surface_alone": 13412.917114157211,
+    "compactness_ratio": 1.2563006664233936
+   },
+   "S": {
+    "residues": 242,
+    "surface_alone": 13149.937471886009,
+    "compactness_ratio": 1.2279516329302085
+   },
+   "T": {
+    "residues": 233,
+    "surface_alone": 12191.898362086193,
+    "compactness_ratio": 1.1704269185684657
+   },
+   "U": {
+    "residues": 244,
+    "surface_alone": 12769.757335318945,
+    "compactness_ratio": 1.1853070337533407
+   },
+   "V": {
+    "residues": 205,
+    "surface_alone": 9966.609777769296,
+    "compactness_ratio": 1.0505335495961252
+   },
+   "W": {
+    "residues": 222,
+    "surface_alone": 13130.819900412007,
+    "compactness_ratio": 1.3058610360833798
+   },
+   "X": {
+    "residues": 204,
+    "surface_alone": 10003.509354282034,
+    "compactness_ratio": 1.0581936491479784
+   },
+   "Y": {
+    "residues": 198,
+    "surface_alone": 10487.645759366922,
+    "compactness_ratio": 1.133848973652973
+   },
+   "Z": {
+    "residues": 212,
+    "surface_alone": 10453.488315718683,
+    "compactness_ratio": 1.0751742386070549
+   },
+   "1": {
+    "residues": 222,
+    "surface_alone": 12049.545246563299,
+    "compactness_ratio": 1.1983281896598852
+   },
+   "2": {
+    "residues": 233,
+    "surface_alone": 12606.389754677812,
+    "compactness_ratio": 1.2102182512220254
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "A",
+    "b": "G",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "hydrogen_bonds": 11
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "B",
+    "b": "G",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "hydrogen_bonds": 11
+   },
+   {
+    "a": "B",
+    "b": "J",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 25
+   },
+   {
+    "a": "C",
+    "b": "F",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "C",
+    "b": "J",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "C",
+    "b": "K",
+    "hydrogen_bonds": 11
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "hydrogen_bonds": 19
+   },
+   {
+    "a": "D",
+    "b": "K",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "D",
+    "b": "L",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "hydrogen_bonds": 13
+   },
+   {
+    "a": "E",
+    "b": "L",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "E",
+    "b": "M",
+    "hydrogen_bonds": 9
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "hydrogen_bonds": 19
+   },
+   {
+    "a": "F",
+    "b": "M",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "F",
+    "b": "N",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "G",
+    "b": "N",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "hydrogen_bonds": 12
+   },
+   {
+    "a": "H",
+    "b": "N",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "H",
+    "b": "V",
+    "hydrogen_bonds": 9
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "hydrogen_bonds": 28
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "J",
+    "b": "Z",
+    "hydrogen_bonds": 17
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "hydrogen_bonds": 10
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "hydrogen_bonds": 11
+   },
+   {
+    "a": "K",
+    "b": "Z",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "L",
+    "b": "X",
+    "hydrogen_bonds": 22
+   },
+   {
+    "a": "L",
+    "b": "Y",
+    "hydrogen_bonds": 17
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "M",
+    "b": "W",
+    "hydrogen_bonds": 23
+   },
+   {
+    "a": "M",
+    "b": "X",
+    "hydrogen_bonds": 12
+   },
+   {
+    "a": "N",
+    "b": "V",
+    "hydrogen_bonds": 23
+   },
+   {
+    "a": "N",
+    "b": "W",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "O",
+    "b": "P",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "hydrogen_bonds": 11
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "P",
+    "b": "R",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "P",
+    "b": "U",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "hydrogen_bonds": 10
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "hydrogen_bonds": 22
+   },
+   {
+    "a": "Q",
+    "b": "T",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "Q",
+    "b": "U",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "Q",
+    "b": "Y",
+    "hydrogen_bonds": 12
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "hydrogen_bonds": 17
+   },
+   {
+    "a": "R",
+    "b": "Y",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "R",
+    "b": "Z",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "S",
+    "b": "Z",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "hydrogen_bonds": 18
+   },
+   {
+    "a": "U",
+    "b": "V",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "hydrogen_bonds": 10
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "hydrogen_bonds": 28
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "hydrogen_bonds": 9
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "hydrogen_bonds": 9
+   },
+   {
+    "a": "1",
+    "b": "I",
+    "hydrogen_bonds": 23
+   },
+   {
+    "a": "1",
+    "b": "J",
+    "hydrogen_bonds": 12
+   },
+   {
+    "a": "1",
+    "b": "S",
+    "hydrogen_bonds": 10
+   },
+   {
+    "a": "1",
+    "b": "T",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "1",
+    "b": "Z",
+    "hydrogen_bonds": 12
+   },
+   {
+    "a": "1",
+    "b": "2",
+    "hydrogen_bonds": 18
+   },
+   {
+    "a": "2",
+    "b": "H",
+    "hydrogen_bonds": 24
+   },
+   {
+    "a": "2",
+    "b": "I",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "2",
+    "b": "T",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "2",
+    "b": "U",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "2",
+    "b": "V",
+    "hydrogen_bonds": 8
+   }
+  ]
+ },
+ "1PMA": {
+  "chains": {
+   "A": {
+    "residues": 221,
+    "surface_alone": 11889.96875144096,
+    "compactness_ratio": 1.186361771448068
+   },
+   "B": {
+    "residues": 203,
+    "surface_alone": 10506.479531926969,
+    "compactness_ratio": 1.1153929663072737
+   },
+   "C": {
+    "residues": 221,
+    "surface_alone": 11929.062139802812,
+    "compactness_ratio": 1.1902624462470035
+   },
+   "D": {
+    "residues": 221,
+    "surface_alone": 11947.842115730258,
+    "compactness_ratio": 1.1921362817443708
+   },
+   "E": {
+    "residues": 221,
+    "surface_alone": 11904.465291448943,
+    "compactness_ratio": 1.1878082126661458
+   },
+   "F": {
+    "residues": 221,
+    "surface_alone": 11920.933733767362,
+    "compactness_ratio": 1.1894514070941802
+   },
+   "G": {
+    "residues": 221,
+    "surface_alone": 11945.005546590593,
+    "compactness_ratio": 1.1918532534825041
+   },
+   "H": {
+    "residues": 221,
+    "surface_alone": 11927.208587570825,
+    "compactness_ratio": 1.1900775018156613
+   },
+   "I": {
+    "residues": 221,
+    "surface_alone": 11937.794749503772,
+    "compactness_ratio": 1.1911337718602806
+   },
+   "J": {
+    "residues": 221,
+    "surface_alone": 11949.867689009589,
+    "compactness_ratio": 1.1923383901564364
+   },
+   "K": {
+    "residues": 221,
+    "surface_alone": 11897.483353103751,
+    "compactness_ratio": 1.1871115661974712
+   },
+   "L": {
+    "residues": 221,
+    "surface_alone": 11993.61875237417,
+    "compactness_ratio": 1.1967038002025856
+   },
+   "M": {
+    "residues": 221,
+    "surface_alone": 11927.007714136555,
+    "compactness_ratio": 1.1900574589906296
+   },
+   "N": {
+    "residues": 221,
+    "surface_alone": 11942.958798976779,
+    "compactness_ratio": 1.191649032329733
+   },
+   "O": {
+    "residues": 221,
+    "surface_alone": 11841.34610831305,
+    "compactness_ratio": 1.1815102830850963
+   },
+   "P": {
+    "residues": 203,
+    "surface_alone": 10559.340472571095,
+    "compactness_ratio": 1.1210048100469086
+   },
+   "Q": {
+    "residues": 203,
+    "surface_alone": 10504.632840933336,
+    "compactness_ratio": 1.1151969171797824
+   },
+   "R": {
+    "residues": 203,
+    "surface_alone": 10500.902124258973,
+    "compactness_ratio": 1.1148008553852273
+   },
+   "S": {
+    "residues": 203,
+    "surface_alone": 10527.446760058068,
+    "compactness_ratio": 1.1176188973348193
+   },
+   "T": {
+    "residues": 203,
+    "surface_alone": 10505.029636651856,
+    "compactness_ratio": 1.1152390419611757
+   },
+   "U": {
+    "residues": 203,
+    "surface_alone": 10534.513006183712,
+    "compactness_ratio": 1.1183690669042539
+   },
+   "V": {
+    "residues": 203,
+    "surface_alone": 10585.172959581105,
+    "compactness_ratio": 1.1237472485797806
+   },
+   "W": {
+    "residues": 203,
+    "surface_alone": 10566.050952178273,
+    "compactness_ratio": 1.121717210592843
+   },
+   "X": {
+    "residues": 203,
+    "surface_alone": 10562.484302038654,
+    "compactness_ratio": 1.1213385664935593
+   },
+   "Y": {
+    "residues": 203,
+    "surface_alone": 10513.076926764988,
+    "compactness_ratio": 1.1160933615039632
+   },
+   "Z": {
+    "residues": 203,
+    "surface_alone": 10566.626956908125,
+    "compactness_ratio": 1.1217783606309966
+   },
+   "1": {
+    "residues": 203,
+    "surface_alone": 10455.47417926687,
+    "compactness_ratio": 1.109978116220885
+   },
+   "2": {
+    "residues": 203,
+    "surface_alone": 10446.799487968074,
+    "compactness_ratio": 1.1090571902694126
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "B",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "A",
+    "b": "C",
+    "hydrogen_bonds": 26
+   },
+   {
+    "a": "A",
+    "b": "H",
+    "hydrogen_bonds": 25
+   },
+   {
+    "a": "A",
+    "b": "P",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "B",
+    "b": "H",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "B",
+    "b": "P",
+    "hydrogen_bonds": 17
+   },
+   {
+    "a": "B",
+    "b": "U",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "B",
+    "b": "Y",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "B",
+    "b": "Z",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 22
+   },
+   {
+    "a": "C",
+    "b": "P",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "C",
+    "b": "Q",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "D",
+    "b": "E",
+    "hydrogen_bonds": 24
+   },
+   {
+    "a": "D",
+    "b": "Q",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "D",
+    "b": "R",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "hydrogen_bonds": 25
+   },
+   {
+    "a": "E",
+    "b": "R",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "E",
+    "b": "S",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "hydrogen_bonds": 23
+   },
+   {
+    "a": "F",
+    "b": "S",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "F",
+    "b": "T",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "G",
+    "b": "H",
+    "hydrogen_bonds": 23
+   },
+   {
+    "a": "G",
+    "b": "T",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "G",
+    "b": "U",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "H",
+    "b": "U",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "I",
+    "b": "J",
+    "hydrogen_bonds": 26
+   },
+   {
+    "a": "I",
+    "b": "O",
+    "hydrogen_bonds": 23
+   },
+   {
+    "a": "I",
+    "b": "V",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "I",
+    "b": "W",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "hydrogen_bonds": 24
+   },
+   {
+    "a": "J",
+    "b": "W",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "J",
+    "b": "X",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "K",
+    "b": "L",
+    "hydrogen_bonds": 22
+   },
+   {
+    "a": "K",
+    "b": "X",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "hydrogen_bonds": 25
+   },
+   {
+    "a": "L",
+    "b": "Y",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "L",
+    "b": "Z",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "hydrogen_bonds": 24
+   },
+   {
+    "a": "M",
+    "b": "Z",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "N",
+    "b": "O",
+    "hydrogen_bonds": 20
+   },
+   {
+    "a": "O",
+    "b": "V",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "P",
+    "b": "X",
+    "hydrogen_bonds": 17
+   },
+   {
+    "a": "P",
+    "b": "Y",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "Q",
+    "b": "R",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "Q",
+    "b": "W",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "Q",
+    "b": "X",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "R",
+    "b": "S",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "R",
+    "b": "V",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "R",
+    "b": "W",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "S",
+    "b": "T",
+    "hydrogen_bonds": 13
+   },
+   {
+    "a": "S",
+    "b": "V",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "T",
+    "b": "U",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "U",
+    "b": "Z",
+    "hydrogen_bonds": 18
+   },
+   {
+    "a": "V",
+    "b": "W",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "W",
+    "b": "X",
+    "hydrogen_bonds": 13
+   },
+   {
+    "a": "X",
+    "b": "Y",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "Y",
+    "b": "Z",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "1",
+    "b": "M",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "1",
+    "b": "N",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "1",
+    "b": "T",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "1",
+    "b": "U",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "1",
+    "b": "Z",
+    "hydrogen_bonds": 13
+   },
+   {
+    "a": "1",
+    "b": "2",
+    "hydrogen_bonds": 13
+   },
+   {
+    "a": "2",
+    "b": "N",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "2",
+    "b": "O",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "2",
+    "b": "S",
+    "hydrogen_bonds": 17
+   },
+   {
+    "a": "2",
+    "b": "T",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "2",
+    "b": "V",
+    "hydrogen_bonds": 16
+   }
+  ]
+ },
+ "7ARD": {
+  "chains": {
+   "A": {
+    "residues": 121,
+    "surface_alone": 10753.108566737003,
+    "compactness_ratio": 1.66549564204197
+   },
+   "B": {
+    "residues": 154,
+    "surface_alone": 9043.315413514749,
+    "compactness_ratio": 1.1745738902695553
+   },
+   "C": {
+    "residues": 216,
+    "surface_alone": 14486.488142996346,
+    "compactness_ratio": 1.4697878986121837
+   },
+   "D": {
+    "residues": 395,
+    "surface_alone": 18029.927706003662,
+    "compactness_ratio": 1.1773914993476855
+   },
+   "E": {
+    "residues": 235,
+    "surface_alone": 13812.102780437877,
+    "compactness_ratio": 1.317719741334976
+   },
+   "F": {
+    "residues": 430,
+    "surface_alone": 18018.612795106048,
+    "compactness_ratio": 1.1059415394108054
+   },
+   "G": {
+    "residues": 682,
+    "surface_alone": 28362.120448836158,
+    "compactness_ratio": 1.2431367172207664
+   },
+   "H": {
+    "residues": 293,
+    "surface_alone": 16122.548531329076,
+    "compactness_ratio": 1.30937221352824
+   },
+   "I": {
+    "residues": 199,
+    "surface_alone": 14659.09690692357,
+    "compactness_ratio": 1.579018653256727
+   },
+   "J": {
+    "residues": 145,
+    "surface_alone": 11555.64244673249,
+    "compactness_ratio": 1.5683328682058684
+   },
+   "K": {
+    "residues": 104,
+    "surface_alone": 7975.24140527079,
+    "compactness_ratio": 1.3795971560521711
+   },
+   "L": {
+    "residues": 536,
+    "surface_alone": 23663.158735983874,
+    "compactness_ratio": 1.2365885216799664
+   },
+   "M": {
+    "residues": 438,
+    "surface_alone": 18544.34920249923,
+    "compactness_ratio": 1.1229961994023128
+   },
+   "N": {
+    "residues": 375,
+    "surface_alone": 18078.798497252094,
+    "compactness_ratio": 1.226223201406152
+   },
+   "O": {
+    "residues": 161,
+    "surface_alone": 10162.989754368286,
+    "compactness_ratio": 1.2778544468838053
+   },
+   "P": {
+    "residues": 347,
+    "surface_alone": 16742.5255554987,
+    "compactness_ratio": 1.2017752184942136
+   },
+   "Q": {
+    "residues": 162,
+    "surface_alone": 12954.99545251005,
+    "compactness_ratio": 1.621564001970757
+   },
+   "R": {
+    "residues": 108,
+    "surface_alone": 8228.950873638889,
+    "compactness_ratio": 1.384802753781171
+   },
+   "S": {
+    "residues": 95,
+    "surface_alone": 5195.561394047008,
+    "compactness_ratio": 0.9601454752347606
+   },
+   "T": {
+    "residues": 83,
+    "surface_alone": 5183.9221953893175,
+    "compactness_ratio": 1.0572416348872338
+   },
+   "U": {
+    "residues": 84,
+    "surface_alone": 5198.285933992648,
+    "compactness_ratio": 1.0509427921329944
+   },
+   "V": {
+    "residues": 134,
+    "surface_alone": 10007.420662268494,
+    "compactness_ratio": 1.43872716371387
+   },
+   "W": {
+    "residues": 127,
+    "surface_alone": 10991.938283625233,
+    "compactness_ratio": 1.6433889230739644
+   },
+   "X": {
+    "residues": 99,
+    "surface_alone": 6906.68161883799,
+    "compactness_ratio": 1.2385071977137194
+   },
+   "Y": {
+    "residues": 205,
+    "surface_alone": 15952.682993540595,
+    "compactness_ratio": 1.6814974263532234
+   },
+   "Z": {
+    "residues": 124,
+    "surface_alone": 13090.543815513414,
+    "compactness_ratio": 1.9916024362965723
+   },
+   "a": {
+    "residues": 60,
+    "surface_alone": 5802.4033062346425,
+    "compactness_ratio": 1.4996858352506235
+   },
+   "b": {
+    "residues": 54,
+    "surface_alone": 3427.7046593834652,
+    "compactness_ratio": 0.9567505940387516
+   },
+   "c": {
+    "residues": 97,
+    "surface_alone": 8867.664105067117,
+    "compactness_ratio": 1.6140190586220795
+   },
+   "d": {
+    "residues": 80,
+    "surface_alone": 6379.626898636393,
+    "compactness_ratio": 1.3365412910790035
+   },
+   "e": {
+    "residues": 71,
+    "surface_alone": 6306.659840407517,
+    "compactness_ratio": 1.441529728053894
+   },
+   "f": {
+    "residues": 111,
+    "surface_alone": 8579.05475930851,
+    "compactness_ratio": 1.4151303841366494
+   },
+   "g": {
+    "residues": 147,
+    "surface_alone": 12077.771275316965,
+    "compactness_ratio": 1.6228857125001683
+   },
+   "h": {
+    "residues": 77,
+    "surface_alone": 8174.126927674723,
+    "compactness_ratio": 1.7609455935673495
+   },
+   "i": {
+    "residues": 111,
+    "surface_alone": 10703.97510064362,
+    "compactness_ratio": 1.7656397844444878
+   },
+   "j": {
+    "residues": 87,
+    "surface_alone": 6322.733723821384,
+    "compactness_ratio": 1.2459443018627585
+   },
+   "k": {
+    "residues": 44,
+    "surface_alone": 4734.429803822856,
+    "compactness_ratio": 1.5345817120384369
+   },
+   "l": {
+    "residues": 127,
+    "surface_alone": 11476.196657903303,
+    "compactness_ratio": 1.7157896978654252
+   },
+   "m": {
+    "residues": 111,
+    "surface_alone": 10814.311504017913,
+    "compactness_ratio": 1.7838399709769148
+   },
+   "n": {
+    "residues": 120,
+    "surface_alone": 11253.601045654275,
+    "compactness_ratio": 1.7536058902337344
+   },
+   "o": {
+    "residues": 83,
+    "surface_alone": 6335.638557061871,
+    "compactness_ratio": 1.29212989965017
+   },
+   "p": {
+    "residues": 155,
+    "surface_alone": 11953.944420698816,
+    "compactness_ratio": 1.5452967207341342
+   },
+   "q": {
+    "residues": 28,
+    "surface_alone": 3461.4104802381944,
+    "compactness_ratio": 1.5605242857031223
+   },
+   "r": {
+    "residues": 60,
+    "surface_alone": 7153.941095895376,
+    "compactness_ratio": 1.849003518284181
+   },
+   "s": {
+    "residues": 115,
+    "surface_alone": 12226.134119356098,
+    "compactness_ratio": 1.9652713480701014
+   },
+   "t": {
+    "residues": 82,
+    "surface_alone": 8771.93516505422,
+    "compactness_ratio": 1.8049039326446776
+   },
+   "u": {
+    "residues": 50,
+    "surface_alone": 3297.1667722378293,
+    "compactness_ratio": 0.973499206208593
+   },
+   "w": {
+    "residues": 41,
+    "surface_alone": 2985.439413751994,
+    "compactness_ratio": 1.0188701458132092
+   },
+   "x": {
+    "residues": 250,
+    "surface_alone": 15373.245307167557,
+    "compactness_ratio": 1.4018842005932908
+   },
+   "y": {
+    "residues": 308,
+    "surface_alone": 18527.392229956808,
+    "compactness_ratio": 1.4508251086675503
+   },
+   "z": {
+    "residues": 226,
+    "surface_alone": 13360.700564431818,
+    "compactness_ratio": 1.3115137878113865
+   }
+  },
+  "interfaces": [
+   {
+    "a": "A",
+    "b": "H",
+    "hydrogen_bonds": 9
+   },
+   {
+    "a": "A",
+    "b": "I",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "A",
+    "b": "J",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "A",
+    "b": "K",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "A",
+    "b": "N",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "A",
+    "b": "Z",
+    "hydrogen_bonds": 12
+   },
+   {
+    "a": "A",
+    "b": "a",
+    "hydrogen_bonds": 10
+   },
+   {
+    "a": "A",
+    "b": "b",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "A",
+    "b": "f",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "A",
+    "b": "y",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "B",
+    "b": "C",
+    "hydrogen_bonds": 9
+   },
+   {
+    "a": "B",
+    "b": "D",
+    "hydrogen_bonds": 20
+   },
+   {
+    "a": "B",
+    "b": "H",
+    "hydrogen_bonds": 13
+   },
+   {
+    "a": "B",
+    "b": "I",
+    "hydrogen_bonds": 21
+   },
+   {
+    "a": "B",
+    "b": "P",
+    "hydrogen_bonds": 12
+   },
+   {
+    "a": "C",
+    "b": "D",
+    "hydrogen_bonds": 45
+   },
+   {
+    "a": "C",
+    "b": "G",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "C",
+    "b": "I",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "C",
+    "b": "P",
+    "hydrogen_bonds": 10
+   },
+   {
+    "a": "C",
+    "b": "Q",
+    "hydrogen_bonds": 29
+   },
+   {
+    "a": "C",
+    "b": "V",
+    "hydrogen_bonds": 33
+   },
+   {
+    "a": "C",
+    "b": "W",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "C",
+    "b": "r",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "C",
+    "b": "x",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "D",
+    "b": "G",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "D",
+    "b": "H",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "D",
+    "b": "I",
+    "hydrogen_bonds": 31
+   },
+   {
+    "a": "D",
+    "b": "Q",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "D",
+    "b": "R",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "D",
+    "b": "V",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "D",
+    "b": "Z",
+    "hydrogen_bonds": 26
+   },
+   {
+    "a": "D",
+    "b": "r",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "E",
+    "b": "F",
+    "hydrogen_bonds": 33
+   },
+   {
+    "a": "E",
+    "b": "G",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "E",
+    "b": "Q",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "E",
+    "b": "R",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "F",
+    "b": "G",
+    "hydrogen_bonds": 20
+   },
+   {
+    "a": "F",
+    "b": "Q",
+    "hydrogen_bonds": 9
+   },
+   {
+    "a": "F",
+    "b": "r",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "G",
+    "b": "I",
+    "hydrogen_bonds": 9
+   },
+   {
+    "a": "G",
+    "b": "P",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "G",
+    "b": "Q",
+    "hydrogen_bonds": 27
+   },
+   {
+    "a": "G",
+    "b": "R",
+    "hydrogen_bonds": 10
+   },
+   {
+    "a": "G",
+    "b": "S",
+    "hydrogen_bonds": 21
+   },
+   {
+    "a": "G",
+    "b": "W",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "G",
+    "b": "q",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "G",
+    "b": "r",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "H",
+    "b": "I",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "H",
+    "b": "J",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "H",
+    "b": "Z",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "H",
+    "b": "a",
+    "hydrogen_bonds": 12
+   },
+   {
+    "a": "H",
+    "b": "b",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "H",
+    "b": "f",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "I",
+    "b": "P",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "I",
+    "b": "Q",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "I",
+    "b": "R",
+    "hydrogen_bonds": 18
+   },
+   {
+    "a": "I",
+    "b": "V",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "I",
+    "b": "Z",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "I",
+    "b": "q",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "I",
+    "b": "y",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "J",
+    "b": "K",
+    "hydrogen_bonds": 21
+   },
+   {
+    "a": "J",
+    "b": "N",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "J",
+    "b": "Y",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "J",
+    "b": "Z",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "J",
+    "b": "e",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "J",
+    "b": "f",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "J",
+    "b": "i",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "J",
+    "b": "u",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "K",
+    "b": "N",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "K",
+    "b": "O",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "K",
+    "b": "Y",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "K",
+    "b": "e",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "K",
+    "b": "t",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "K",
+    "b": "u",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "L",
+    "b": "M",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "L",
+    "b": "T",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "L",
+    "b": "c",
+    "hydrogen_bonds": 22
+   },
+   {
+    "a": "L",
+    "b": "g",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "L",
+    "b": "h",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "L",
+    "b": "j",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "L",
+    "b": "k",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "L",
+    "b": "l",
+    "hydrogen_bonds": 27
+   },
+   {
+    "a": "L",
+    "b": "m",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "L",
+    "b": "n",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "L",
+    "b": "o",
+    "hydrogen_bonds": 10
+   },
+   {
+    "a": "L",
+    "b": "p",
+    "hydrogen_bonds": 10
+   },
+   {
+    "a": "L",
+    "b": "s",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "L",
+    "b": "w",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "M",
+    "b": "N",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "M",
+    "b": "Y",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "M",
+    "b": "c",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "M",
+    "b": "d",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "M",
+    "b": "g",
+    "hydrogen_bonds": 12
+   },
+   {
+    "a": "M",
+    "b": "h",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "M",
+    "b": "i",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "M",
+    "b": "l",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "M",
+    "b": "m",
+    "hydrogen_bonds": 21
+   },
+   {
+    "a": "M",
+    "b": "n",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "M",
+    "b": "p",
+    "hydrogen_bonds": 12
+   },
+   {
+    "a": "M",
+    "b": "x",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "N",
+    "b": "O",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "N",
+    "b": "Y",
+    "hydrogen_bonds": 9
+   },
+   {
+    "a": "N",
+    "b": "d",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "N",
+    "b": "e",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "N",
+    "b": "f",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "N",
+    "b": "i",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "N",
+    "b": "t",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "N",
+    "b": "x",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "N",
+    "b": "y",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "O",
+    "b": "U",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "O",
+    "b": "W",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "O",
+    "b": "t",
+    "hydrogen_bonds": 9
+   },
+   {
+    "a": "O",
+    "b": "x",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "P",
+    "b": "Q",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "P",
+    "b": "W",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "P",
+    "b": "q",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "Q",
+    "b": "W",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "Q",
+    "b": "q",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "Q",
+    "b": "r",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "R",
+    "b": "q",
+    "hydrogen_bonds": 9
+   },
+   {
+    "a": "T",
+    "b": "h",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "T",
+    "b": "k",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "T",
+    "b": "n",
+    "hydrogen_bonds": 14
+   },
+   {
+    "a": "U",
+    "b": "W",
+    "hydrogen_bonds": 10
+   },
+   {
+    "a": "V",
+    "b": "r",
+    "hydrogen_bonds": 26
+   },
+   {
+    "a": "V",
+    "b": "x",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "W",
+    "b": "x",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "W",
+    "b": "y",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "X",
+    "b": "Z",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "X",
+    "b": "a",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "X",
+    "b": "b",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "X",
+    "b": "i",
+    "hydrogen_bonds": 15
+   },
+   {
+    "a": "Y",
+    "b": "d",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "Y",
+    "b": "e",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "Y",
+    "b": "i",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "Y",
+    "b": "m",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "Y",
+    "b": "p",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "Y",
+    "b": "s",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "Y",
+    "b": "t",
+    "hydrogen_bonds": 18
+   },
+   {
+    "a": "Z",
+    "b": "a",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "Z",
+    "b": "b",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "Z",
+    "b": "e",
+    "hydrogen_bonds": 19
+   },
+   {
+    "a": "Z",
+    "b": "f",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "Z",
+    "b": "i",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "a",
+    "b": "f",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "c",
+    "b": "g",
+    "hydrogen_bonds": 21
+   },
+   {
+    "a": "c",
+    "b": "l",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "c",
+    "b": "n",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "c",
+    "b": "o",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "c",
+    "b": "p",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "d",
+    "b": "i",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "d",
+    "b": "x",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "d",
+    "b": "z",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "e",
+    "b": "i",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "e",
+    "b": "u",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "f",
+    "b": "i",
+    "hydrogen_bonds": 9
+   },
+   {
+    "a": "f",
+    "b": "y",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "g",
+    "b": "m",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "g",
+    "b": "n",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "g",
+    "b": "p",
+    "hydrogen_bonds": 22
+   },
+   {
+    "a": "h",
+    "b": "l",
+    "hydrogen_bonds": 8
+   },
+   {
+    "a": "h",
+    "b": "m",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "h",
+    "b": "n",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "h",
+    "b": "p",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "h",
+    "b": "s",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "i",
+    "b": "p",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "j",
+    "b": "k",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "j",
+    "b": "o",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "k",
+    "b": "n",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "l",
+    "b": "m",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "l",
+    "b": "n",
+    "hydrogen_bonds": 5
+   },
+   {
+    "a": "l",
+    "b": "o",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "l",
+    "b": "p",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "l",
+    "b": "s",
+    "hydrogen_bonds": 18
+   },
+   {
+    "a": "m",
+    "b": "n",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "m",
+    "b": "p",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "m",
+    "b": "s",
+    "hydrogen_bonds": 2
+   },
+   {
+    "a": "m",
+    "b": "t",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "m",
+    "b": "x",
+    "hydrogen_bonds": 7
+   },
+   {
+    "a": "m",
+    "b": "z",
+    "hydrogen_bonds": 3
+   },
+   {
+    "a": "n",
+    "b": "s",
+    "hydrogen_bonds": 16
+   },
+   {
+    "a": "n",
+    "b": "x",
+    "hydrogen_bonds": 0
+   },
+   {
+    "a": "o",
+    "b": "p",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "o",
+    "b": "s",
+    "hydrogen_bonds": 4
+   },
+   {
+    "a": "s",
+    "b": "t",
+    "hydrogen_bonds": 6
+   },
+   {
+    "a": "s",
+    "b": "w",
+    "hydrogen_bonds": 1
+   },
+   {
+    "a": "x",
+    "b": "y",
+    "hydrogen_bonds": 45
+   },
+   {
+    "a": "x",
+    "b": "z",
+    "hydrogen_bonds": 32
+   },
+   {
+    "a": "y",
+    "b": "z",
+    "hydrogen_bonds": 25
+   }
+  ]
+ }
+}

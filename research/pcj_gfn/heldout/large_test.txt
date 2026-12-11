@@ -1,0 +1,81 @@
+== 1WCM: 12 chains, 23 interfaces, 6 reported subcomplexes
+  pairwise size rule     atom_pairs      trees     1  recovered 2.00/6  Rpb3 with Rpb2 subassembly first: 0.219
+  subcomplex size rule   atom_pairs      trees     1  recovered 2.00/6  Rpb3 with Rpb2 subassembly first: 0.562
+  exact, polymerase (12 chains, 23 interfaces, 94242336 trees), atom_pairs: 6 reported
+    PCJ, most probable           recovered 0.11  Rpb3 with Rpb2 subassembly first: 0.451
+    PCJ, expected                recovered 0.32  Rpb3 with Rpb2 subassembly first: 0.343
+    PCJ, support of each reported            0.008 0.084 0.013 0.005 0.033 0.174
+    PCJ with time, most probable recovered 1.00  Rpb3 with Rpb2 subassembly first: 0.250
+    PCJ with time, expected      recovered 0.54  Rpb3 with Rpb2 subassembly first: 0.399
+    PCJ with time, support of each reported  0.009 0.107 0.014 0.010 0.064 0.335
+    uniform, expected            recovered 0.31  Rpb3 with Rpb2 subassembly first: 0.366
+    uniform, support of each reported        0.004 0.092 0.009 0.004 0.030 0.173
+    pairwise size rule           recovered 2.00  Rpb3 with Rpb2 subassembly first: 0.219
+    subcomplex size rule         recovered 2.00  Rpb3 with Rpb2 subassembly first: 0.562
+  pairwise size rule     buried_surface  trees     4  recovered 2.00/6  Rpb3 with Rpb2 subassembly first: 0.188
+  subcomplex size rule   buried_surface  trees     8  recovered 2.00/6  Rpb3 with Rpb2 subassembly first: 0.375
+  exact, polymerase (12 chains, 23 interfaces, 94242336 trees), buried_surface: 6 reported
+    PCJ, most probable           recovered 0.11  Rpb3 with Rpb2 subassembly first: 0.451
+    PCJ, expected                recovered 0.31  Rpb3 with Rpb2 subassembly first: 0.337
+    PCJ, support of each reported            0.007 0.086 0.010 0.004 0.033 0.175
+    PCJ with time, most probable recovered 1.00  Rpb3 with Rpb2 subassembly first: 0.250
+    PCJ with time, expected      recovered 0.57  Rpb3 with Rpb2 subassembly first: 0.387
+    PCJ with time, support of each reported  0.011 0.118 0.012 0.009 0.058 0.363
+    uniform, expected            recovered 0.30  Rpb3 with Rpb2 subassembly first: 0.351
+    uniform, support of each reported        0.005 0.090 0.006 0.005 0.029 0.163
+    pairwise size rule           recovered 2.00  Rpb3 with Rpb2 subassembly first: 0.188
+    subcomplex size rule         recovered 2.00  Rpb3 with Rpb2 subassembly first: 0.375
+== 1RYP: 28 chains, 77 interfaces, 8 reported subcomplexes
+  pairwise size rule     atom_pairs      trees     1  recovered 2.00/8  two alpha before the beta: 1.000  two of one half before the other half: 0.519
+  subcomplex size rule   atom_pairs      trees     2  recovered 2.00/8  two alpha before the beta: 1.000  two of one half before the other half: 0.478
+  exact, half-proteasome (14 chains, 32 interfaces, 29535796359 trees), atom_pairs: 3 reported
+    PCJ, most probable           recovered 0.00  two alpha before the beta: 0.373
+    PCJ, expected                recovered 0.07  two alpha before the beta: 0.392
+    PCJ, support of each reported            0.003 0.003 0.059
+    PCJ with time, most probable recovered 0.00  two alpha before the beta: 0.429
+    PCJ with time, expected      recovered 0.07  two alpha before the beta: 0.423
+    PCJ with time, support of each reported  0.005 0.005 0.058
+    uniform, expected            recovered 0.06  two alpha before the beta: 0.407
+    uniform, support of each reported        0.002 0.003 0.055
+    pairwise size rule           recovered 2.00  two alpha before the beta: 1.000
+    subcomplex size rule         recovered 2.00  two alpha before the beta: 1.000
+  pairwise size rule     buried_surface  trees  2000  recovered 2.00/8  two alpha before the beta: 1.000  two of one half before the other half: 0.531
+  subcomplex size rule   buried_surface  trees    42  recovered 0.00/8  two alpha before the beta: 0.048  two of one half before the other half: 0.350
+  exact, half-proteasome (14 chains, 32 interfaces, 29535796359 trees), buried_surface: 3 reported
+    PCJ, most probable           recovered 0.00  two alpha before the beta: 0.373
+    PCJ, expected                recovered 0.06  two alpha before the beta: 0.404
+    PCJ, support of each reported            0.003 0.004 0.053
+    PCJ with time, most probable recovered 0.00  two alpha before the beta: 0.429
+    PCJ with time, expected      recovered 0.07  two alpha before the beta: 0.419
+    PCJ with time, support of each reported  0.004 0.004 0.061
+    uniform, expected            recovered 0.07  two alpha before the beta: 0.398
+    uniform, support of each reported        0.001 0.003 0.061
+    pairwise size rule           recovered 1.00  two alpha before the beta: 1.000
+    subcomplex size rule         recovered 1.00  two alpha before the beta: 0.718
+== 1PMA: 28 chains, 70 interfaces, 4 reported subcomplexes
+  pairwise size rule     atom_pairs      trees     2  recovered 2.00/4  two alpha before the beta: 1.000  two of one half before the other half: 0.512
+  subcomplex size rule   atom_pairs      trees     2  recovered 2.00/4  two alpha before the beta: 1.000  two of one half before the other half: 0.456
+  exact, half-proteasome (14 chains, 28 interfaces, 7718355393 trees), atom_pairs: 1 reported
+    PCJ, most probable           recovered 1.00  two alpha before the beta: 1.000
+    PCJ, expected                recovered 0.01  two alpha before the beta: 0.429
+    PCJ, support of each reported            0.006
+    PCJ with time, most probable recovered 1.00  two alpha before the beta: 1.000
+    PCJ with time, expected      recovered 0.01  two alpha before the beta: 0.437
+    PCJ with time, support of each reported  0.007
+    uniform, expected            recovered 0.00  two alpha before the beta: 0.343
+    uniform, support of each reported        0.001
+    pairwise size rule           recovered 1.00  two alpha before the beta: 1.000
+    subcomplex size rule         recovered 1.00  two alpha before the beta: 1.000
+  pairwise size rule     buried_surface  trees  2000  recovered 2.00/4  two alpha before the beta: 1.000  two of one half before the other half: 0.599
+  subcomplex size rule   buried_surface  trees  2000  recovered 3.00/4  two alpha before the beta: 1.000  two of one half before the other half: 0.615
+  exact, half-proteasome (14 chains, 28 interfaces, 7718355393 trees), buried_surface: 1 reported
+    PCJ, most probable           recovered 1.00  two alpha before the beta: 1.000
+    PCJ, expected                recovered 0.00  two alpha before the beta: 0.394
+    PCJ, support of each reported            0.002
+    PCJ with time, most probable recovered 1.00  two alpha before the beta: 1.000
+    PCJ with time, expected      recovered 0.00  two alpha before the beta: 0.407
+    PCJ with time, support of each reported  0.004
+    uniform, expected            recovered 0.00  two alpha before the beta: 0.348
+    uniform, support of each reported        0.001
+    pairwise size rule           recovered 1.00  two alpha before the beta: 1.000
+    subcomplex size rule         recovered 1.00  two alpha before the beta: 1.000

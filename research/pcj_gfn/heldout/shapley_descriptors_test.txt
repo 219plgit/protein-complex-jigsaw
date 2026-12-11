@@ -1,0 +1,24 @@
+value without weights -1.776; with all 8 descriptors -1.582; gain +0.194 = the sum of the Shapley values (+0.194)
+
+descriptor (direction)                          Shapley value       95% interval  share of the gain  positive in
+size (+)                                               +0.144    +0.094 to +0.193                74%        23/25
+least compact chain (-)                                +0.065    +0.008 to +0.120                33%        18/25
+hot-spot fraction (-)                                  +0.027    -0.036 to +0.092                14%        13/25
+polar share at 5-10 A (-)                              +0.012    -0.048 to +0.067                 6%        14/25
+interface residues predicted unfolded (-)              +0.011    -0.056 to +0.076                 6%        15/25
+hydrogen-bond density (-)                              -0.014    -0.077 to +0.046                -7%        15/25
+apolar fraction (+)                                    -0.014    -0.081 to +0.055                -7%        12/25
+uncharged fraction (+)                                 -0.037    -0.086 to +0.011               -19%        10/25
+
+the descriptor with the largest Shapley value, by complex: size 9, hot-spot fraction 4, interface residues predicted unfolded 3, least compact chain 3, polar share at 5-10 A 2, hydrogen-bond density 2, apolar fraction 1, uncharged fraction 1
+
+the five best ensembles of the 256:
+  -1.463   size, hot-spot fraction, least compact chain, polar share at 5-10 A, interface residues predicted unfolded
+  -1.463   size, hot-spot fraction, least compact chain, polar share at 5-10 A
+  -1.481   size, apolar fraction, hot-spot fraction, least compact chain
+  -1.482   size, least compact chain, polar share at 5-10 A, interface residues predicted unfolded
+  -1.484   size, hot-spot fraction, least compact chain, interface residues predicted unfolded
+  size alone -1.568;  all 8 -1.582
+
+each complex read with the ensemble that is best on the other 24: -1.537 (size alone -1.568); higher than size alone in 14 complexes, lower in 10 (Wilcoxon p = 0.456)
+  ensembles chosen: 16 x [size, hot-spot fraction, least compact chain, polar share at 5-10 A, interface residues predicted unfolded]; 8 x [size, hot-spot fraction, least compact chain, polar share at 5-10 A]; 1 x [size, least compact chain, polar share at 5-10 A, interface residues predicted unfolded]

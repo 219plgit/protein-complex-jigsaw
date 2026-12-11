@@ -1,0 +1,157 @@
+{
+ "buried_surface, equal trees": {
+  "assembly_trees": 7282800,
+  "support_ring_beta2_beta3_beta4": 0.02857142857142857,
+  "rank_among_three_beta": 1,
+  "of": 35,
+  "best_three": [
+   "beta1",
+   "beta2",
+   "beta3"
+  ],
+  "best_three_support": 0.02857142857142857,
+  "probability_that_each_beta_is_first": {
+   "beta1": 0.14285714285714285,
+   "beta2": 0.14285714285714285,
+   "beta3": 0.14285714285714285,
+   "beta4": 0.14285714285714285,
+   "beta5": 0.14285714285714285,
+   "beta6": 0.14285714285714285,
+   "beta7": 0.14285714285714285
+  },
+  "probability_that_each_beta_is_last": {
+   "beta1": 0.14285714285714285,
+   "beta2": 0.14285714285714285,
+   "beta3": 0.14285714285714285,
+   "beta4": 0.14285714285714285,
+   "beta5": 0.14285714285714285,
+   "beta6": 0.14285714285714285,
+   "beta7": 0.14285714285714285
+  },
+  "rank_of_beta7_as_last": 1
+ },
+ "buried_surface, weight of the article": {
+  "assembly_trees": 7282800,
+  "support_ring_beta2_beta3_beta4": 0.030775864295951562,
+  "rank_among_three_beta": 4,
+  "of": 35,
+  "best_three": [
+   "beta2",
+   "beta6",
+   "beta7"
+  ],
+  "best_three_support": 0.03190171248521549,
+  "probability_that_each_beta_is_first": {
+   "beta1": 0.13462243873483762,
+   "beta2": 0.1531213282781079,
+   "beta3": 0.14102325951928607,
+   "beta4": 0.1437416816372959,
+   "beta5": 0.13725960720497973,
+   "beta6": 0.145000208088174,
+   "beta7": 0.14523147653731888
+  },
+  "probability_that_each_beta_is_last": {
+   "beta1": 0.15243305233905588,
+   "beta2": 0.13222254348277396,
+   "beta3": 0.14304809556602682,
+   "beta4": 0.14389606648375347,
+   "beta5": 0.14801615968471435,
+   "beta6": 0.14003260093356104,
+   "beta7": 0.14035148151011453
+  },
+  "rank_of_beta7_as_last": 5
+ },
+ "buried_surface, join weight time": {
+  "assembly_trees": 7282800,
+  "support_ring_beta2_beta3_beta4": 0.030050560330600586,
+  "rank_among_three_beta": 2,
+  "of": 35,
+  "best_three": [
+   "beta2",
+   "beta3",
+   "beta7"
+  ],
+  "best_three_support": 0.030199921148114373,
+  "probability_that_each_beta_is_first": {
+   "beta1": 0.14097246742185546,
+   "beta2": 0.14852813226931263,
+   "beta3": 0.14425336806931655,
+   "beta4": 0.14219219905689334,
+   "beta5": 0.1389699098865502,
+   "beta6": 0.14215575882818446,
+   "beta7": 0.14292816446788745
+  },
+  "probability_that_each_beta_is_last": {
+   "beta1": 0.14487893601828233,
+   "beta2": 0.1381123022550454,
+   "beta3": 0.1412029942955238,
+   "beta4": 0.14397372788188553,
+   "beta5": 0.14590737680584923,
+   "beta6": 0.14308738572794155,
+   "beta7": 0.14283727701547222
+  },
+  "rank_of_beta7_as_last": 5
+ },
+ "atom_pairs, weight of the article": {
+  "assembly_trees": 7282800,
+  "support_ring_beta2_beta3_beta4": 0.03178120921861009,
+  "rank_among_three_beta": 6,
+  "of": 35,
+  "best_three": [
+   "beta2",
+   "beta6",
+   "beta7"
+  ],
+  "best_three_support": 0.03462598544479258,
+  "probability_that_each_beta_is_first": {
+   "beta1": 0.12761361514383085,
+   "beta2": 0.15961518720948337,
+   "beta3": 0.13856446168752298,
+   "beta4": 0.14556980601969297,
+   "beta5": 0.13251165477490628,
+   "beta6": 0.14865386353797852,
+   "beta7": 0.14747141162658503
+  },
+  "probability_that_each_beta_is_last": {
+   "beta1": 0.15911321564569272,
+   "beta2": 0.1264115725264984,
+   "beta3": 0.14504113976396785,
+   "beta4": 0.14302783590525703,
+   "beta5": 0.1519453788981575,
+   "beta6": 0.13631847948472586,
+   "beta7": 0.13814237777570063
+  },
+  "rank_of_beta7_as_last": 5
+ },
+ "atom_pairs, join weight time": {
+  "assembly_trees": 7282800,
+  "support_ring_beta2_beta3_beta4": 0.03035302443062595,
+  "rank_among_three_beta": 4,
+  "of": 35,
+  "best_three": [
+   "beta2",
+   "beta3",
+   "beta7"
+  ],
+  "best_three_support": 0.030790454311413498,
+  "probability_that_each_beta_is_first": {
+   "beta1": 0.1384775516902349,
+   "beta2": 0.15096278447366357,
+   "beta3": 0.14406237568874553,
+   "beta4": 0.14218251151806702,
+   "beta5": 0.13695122702332638,
+   "beta6": 0.14362444291109971,
+   "beta7": 0.14373910669486298
+  },
+  "probability_that_each_beta_is_last": {
+   "beta1": 0.14674807535673767,
+   "beta2": 0.13646879049481653,
+   "beta3": 0.14152185110147245,
+   "beta4": 0.14435464031424536,
+   "beta5": 0.147197836031475,
+   "beta6": 0.1416423228914158,
+   "beta7": 0.14206648380983727
+  },
+  "rank_of_beta7_as_last": 4
+ }
+}

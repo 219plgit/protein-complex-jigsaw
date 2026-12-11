@@ -1,0 +1,2952 @@
+{
+ "atom pairs": {
+  "complexes": {
+   "1A0R": {
+    "chains": 3,
+    "interfaces": 2,
+    "independent_loops": 0,
+    "assembly_trees": 2,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 1,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 1,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 2,
+     "recovered": 0.5,
+     "reported": 1,
+     "perfect": 0.5
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 1,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.4988,
+     "reported": 1,
+     "perfect": 0.4988
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.49895,
+     "reported": 1,
+     "perfect": 0.49895
+    },
+    "uniform, expected": {
+     "recovered": 0.4934,
+     "reported": 1,
+     "perfect": 0.4934
+    }
+   },
+   "1IKN": {
+    "chains": 3,
+    "interfaces": 3,
+    "independent_loops": 1,
+    "assembly_trees": 3,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 1,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 1,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 1,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 1,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.3312,
+     "reported": 1,
+     "perfect": 0.3312
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.34765,
+     "reported": 1,
+     "perfect": 0.34765
+    },
+    "uniform, expected": {
+     "recovered": 0.3288,
+     "reported": 1,
+     "perfect": 0.3288
+    }
+   },
+   "1VCB": {
+    "chains": 3,
+    "interfaces": 2,
+    "independent_loops": 0,
+    "assembly_trees": 2,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 2,
+     "recovered": 0.5,
+     "reported": 1,
+     "perfect": 0.5
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.49995,
+     "reported": 1,
+     "perfect": 0.49995
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.55315,
+     "reported": 1,
+     "perfect": 0.55315
+    },
+    "uniform, expected": {
+     "recovered": 0.49485,
+     "reported": 1,
+     "perfect": 0.49485
+    }
+   },
+   "2AZE": {
+    "chains": 3,
+    "interfaces": 3,
+    "independent_loops": 1,
+    "assembly_trees": 3,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.38875,
+     "reported": 1,
+     "perfect": 0.38875
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.52305,
+     "reported": 1,
+     "perfect": 0.52305
+    },
+    "uniform, expected": {
+     "recovered": 0.33555,
+     "reported": 1,
+     "perfect": 0.33555
+    }
+   },
+   "2E9X": {
+    "chains": 4,
+    "interfaces": 6,
+    "independent_loops": 3,
+    "assembly_trees": 15,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.4298,
+     "reported": 2,
+     "perfect": 0.06935
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.47845,
+     "reported": 2,
+     "perfect": 0.0767
+    },
+    "uniform, expected": {
+     "recovered": 0.399,
+     "reported": 2,
+     "perfect": 0.06665
+    }
+   },
+   "1KF6": {
+    "chains": 4,
+    "interfaces": 5,
+    "independent_loops": 2,
+    "assembly_trees": 12,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.5401,
+     "reported": 2,
+     "perfect": 0.091
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.6575,
+     "reported": 2,
+     "perfect": 0.1078
+    },
+    "uniform, expected": {
+     "recovered": 0.5072,
+     "reported": 2,
+     "perfect": 0.08555
+    }
+   },
+   "2BQ1": {
+    "chains": 4,
+    "interfaces": 3,
+    "independent_loops": 0,
+    "assembly_trees": 5,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 5,
+     "recovered": 0.8,
+     "reported": 2,
+     "perfect": 0.2
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.8038,
+     "reported": 2,
+     "perfect": 0.20285
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.8139,
+     "reported": 2,
+     "perfect": 0.2049
+    },
+    "uniform, expected": {
+     "recovered": 0.7936,
+     "reported": 2,
+     "perfect": 0.19525
+    }
+   },
+   "2QSP": {
+    "chains": 4,
+    "interfaces": 6,
+    "independent_loops": 3,
+    "assembly_trees": 15,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.5014,
+     "reported": 2,
+     "perfect": 0.10545
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.6895,
+     "reported": 2,
+     "perfect": 0.1762
+    },
+    "uniform, expected": {
+     "recovered": 0.39895,
+     "reported": 2,
+     "perfect": 0.0646
+    }
+   },
+   "3FH6": {
+    "chains": 4,
+    "interfaces": 5,
+    "independent_loops": 2,
+    "assembly_trees": 12,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.9476,
+     "reported": 2,
+     "perfect": 0.26685
+    },
+    "PCJ with time, expected": {
+     "recovered": 1.05075,
+     "reported": 2,
+     "perfect": 0.29535
+    },
+    "uniform, expected": {
+     "recovered": 0.92635,
+     "reported": 2,
+     "perfect": 0.2538
+    }
+   },
+   "1S5B": {
+    "chains": 6,
+    "interfaces": 10,
+    "independent_loops": 5,
+    "assembly_trees": 435,
+    "pairwise size rule": {
+     "trees": 2,
+     "recovered": 2.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 2,
+     "recovered": 2.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 7,
+     "recovered": 1.8571428571428572,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 2.3119,
+     "reported": 4,
+     "perfect": 0.04885
+    },
+    "PCJ with time, expected": {
+     "recovered": 2.32205,
+     "reported": 4,
+     "perfect": 0.05415
+    },
+    "uniform, expected": {
+     "recovered": 2.32615,
+     "reported": 4,
+     "perfect": 0.0463
+    }
+   },
+   "3VYT": {
+    "chains": 6,
+    "interfaces": 7,
+    "independent_loops": 2,
+    "assembly_trees": 117,
+    "pairwise size rule": {
+     "trees": 4,
+     "recovered": 1.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 2,
+     "recovered": 2.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 19,
+     "recovered": 0.631578947368421,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 4,
+     "recovered": 1.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 1.3068,
+     "reported": 4,
+     "perfect": 0.01875
+    },
+    "PCJ with time, expected": {
+     "recovered": 1.61805,
+     "reported": 4,
+     "perfect": 0.02755
+    },
+    "uniform, expected": {
+     "recovered": 1.30825,
+     "reported": 4,
+     "perfect": 0.0189
+    }
+   },
+   "4HI0": {
+    "chains": 6,
+    "interfaces": 8,
+    "independent_loops": 3,
+    "assembly_trees": 175,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 11,
+     "recovered": 2.0,
+     "reported": 4,
+     "perfect": 0.09090909090909091
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.8071,
+     "reported": 4,
+     "perfect": 0.0069
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.99395,
+     "reported": 4,
+     "perfect": 0.01245
+    },
+    "uniform, expected": {
+     "recovered": 0.78095,
+     "reported": 4,
+     "perfect": 0.00615
+    }
+   },
+   "4IGC": {
+    "chains": 6,
+    "interfaces": 10,
+    "independent_loops": 5,
+    "assembly_trees": 432,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 3,
+     "recovered": 1.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.622,
+     "reported": 4,
+     "perfect": 0.00325
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.6277,
+     "reported": 4,
+     "perfect": 0.002
+    },
+    "uniform, expected": {
+     "recovered": 0.5594,
+     "reported": 4,
+     "perfect": 0.0027
+    }
+   },
+   "3UKU": {
+    "chains": 7,
+    "interfaces": 11,
+    "independent_loops": 5,
+    "assembly_trees": 1594,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 22,
+     "recovered": 1.0909090909090908,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.3764,
+     "reported": 3,
+     "perfect": 0.00405
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.4491,
+     "reported": 3,
+     "perfect": 0.00395
+    },
+    "uniform, expected": {
+     "recovered": 0.334,
+     "reported": 3,
+     "perfect": 0.0021
+    }
+   },
+   "4GWP": {
+    "chains": 7,
+    "interfaces": 12,
+    "independent_loops": 6,
+    "assembly_trees": 2000,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 7,
+     "recovered": 1.2857142857142858,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.37465,
+     "reported": 3,
+     "perfect": 0.0049
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.5453,
+     "reported": 3,
+     "perfect": 0.00545
+    },
+    "uniform, expected": {
+     "recovered": 0.37745,
+     "reported": 3,
+     "perfect": 0.005
+    }
+   },
+   "1ES7": {
+    "chains": 4,
+    "interfaces": 5,
+    "independent_loops": 2,
+    "assembly_trees": 12,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.6991,
+     "reported": 2,
+     "perfect": 0.1775
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.72835,
+     "reported": 2,
+     "perfect": 0.2025
+    },
+    "uniform, expected": {
+     "recovered": 0.66765,
+     "reported": 2,
+     "perfect": 0.1665
+    }
+   },
+   "1GPQ": {
+    "chains": 4,
+    "interfaces": 5,
+    "independent_loops": 2,
+    "assembly_trees": 12,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.71755,
+     "reported": 2,
+     "perfect": 0.1952
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.77855,
+     "reported": 2,
+     "perfect": 0.24085
+    },
+    "uniform, expected": {
+     "recovered": 0.6707,
+     "reported": 2,
+     "perfect": 0.1684
+    }
+   },
+   "1HEZ": {
+    "chains": 5,
+    "interfaces": 4,
+    "independent_loops": 0,
+    "assembly_trees": 14,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 3.0,
+     "reported": 3,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 3.0,
+     "reported": 3,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 14,
+     "recovered": 1.2857142857142858,
+     "reported": 3,
+     "perfect": 0.14285714285714285
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 3.0,
+     "reported": 3,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 1.2767,
+     "reported": 3,
+     "perfect": 0.1412
+    },
+    "PCJ with time, expected": {
+     "recovered": 1.706,
+     "reported": 3,
+     "perfect": 0.2695
+    },
+    "uniform, expected": {
+     "recovered": 1.2853,
+     "reported": 3,
+     "perfect": 0.1434
+    }
+   },
+   "1W88": {
+    "chains": 5,
+    "interfaces": 8,
+    "independent_loops": 4,
+    "assembly_trees": 72,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 2,
+     "recovered": 0.0,
+     "reported": 1,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.2246,
+     "reported": 1,
+     "perfect": 0.2246
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.37745,
+     "reported": 1,
+     "perfect": 0.37745
+    },
+    "uniform, expected": {
+     "recovered": 0.20745,
+     "reported": 1,
+     "perfect": 0.20745
+    }
+   },
+   "1DU3": {
+    "chains": 6,
+    "interfaces": 9,
+    "independent_loops": 4,
+    "assembly_trees": 312,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 2,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 8,
+     "recovered": 3.75,
+     "reported": 4,
+     "perfect": 0.75
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 1.2835,
+     "reported": 4,
+     "perfect": 0.0647
+    },
+    "PCJ with time, expected": {
+     "recovered": 1.51895,
+     "reported": 4,
+     "perfect": 0.09905
+    },
+    "uniform, expected": {
+     "recovered": 1.21925,
+     "reported": 4,
+     "perfect": 0.0576
+    }
+   },
+   "1RLB": {
+    "chains": 6,
+    "interfaces": 12,
+    "independent_loops": 7,
+    "assembly_trees": 615,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 3.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 2,
+     "recovered": 1.5,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 1.1153,
+     "reported": 4,
+     "perfect": 0.0116
+    },
+    "PCJ with time, expected": {
+     "recovered": 1.3285,
+     "reported": 4,
+     "perfect": 0.02275
+    },
+    "uniform, expected": {
+     "recovered": 1.05325,
+     "reported": 4,
+     "perfect": 0.0099
+    }
+   }
+  },
+  "totals": {
+   "pairwise size rule": {
+    "recovered": 31.0,
+    "reported": 52,
+    "perfect": 9.0,
+    "complexes": 21
+   },
+   "subcomplex size rule": {
+    "recovered": 31.0,
+    "reported": 52,
+    "perfect": 9.0,
+    "complexes": 21
+   },
+   "PCJ, most probable": {
+    "recovered": 23.20105946684894,
+    "reported": 52,
+    "perfect": 5.183766233766233,
+    "complexes": 21
+   },
+   "PCJ with time, most probable": {
+    "recovered": 31.0,
+    "reported": 52,
+    "perfect": 9.0,
+    "complexes": 21
+   },
+   "PCJ, expected": {
+    "recovered": 16.057,
+    "reported": 52,
+    "perfect": 3.3557,
+    "complexes": 21
+   },
+   "PCJ with time, expected": {
+    "recovered": 18.60685,
+    "reported": 52,
+    "perfect": 4.1014,
+    "complexes": 21
+   },
+   "uniform, expected": {
+    "recovered": 15.4675,
+    "reported": 52,
+    "perfect": 3.15285,
+    "complexes": 21
+   }
+  },
+  "totals_without_loops": {
+   "pairwise size rule": {
+    "recovered": 5.0,
+    "reported": 7,
+    "complexes": 4
+   },
+   "subcomplex size rule": {
+    "recovered": 5.0,
+    "reported": 7,
+    "complexes": 4
+   },
+   "PCJ, most probable": {
+    "recovered": 3.085714285714286,
+    "reported": 7,
+    "complexes": 4
+   },
+   "PCJ with time, most probable": {
+    "recovered": 5.0,
+    "reported": 7,
+    "complexes": 4
+   },
+   "PCJ, expected": {
+    "recovered": 3.07925,
+    "reported": 7,
+    "complexes": 4
+   },
+   "PCJ with time, expected": {
+    "recovered": 3.572,
+    "reported": 7,
+    "complexes": 4
+   },
+   "uniform, expected": {
+    "recovered": 3.0671500000000003,
+    "reported": 7,
+    "complexes": 4
+   }
+  },
+  "totals_with_loops": {
+   "pairwise size rule": {
+    "recovered": 26.0,
+    "reported": 45,
+    "complexes": 17
+   },
+   "subcomplex size rule": {
+    "recovered": 26.0,
+    "reported": 45,
+    "complexes": 17
+   },
+   "PCJ, most probable": {
+    "recovered": 20.115345181134654,
+    "reported": 45,
+    "complexes": 17
+   },
+   "PCJ with time, most probable": {
+    "recovered": 26.0,
+    "reported": 45,
+    "complexes": 17
+   },
+   "PCJ, expected": {
+    "recovered": 12.97775,
+    "reported": 45,
+    "complexes": 17
+   },
+   "PCJ with time, expected": {
+    "recovered": 15.03485,
+    "reported": 45,
+    "complexes": 17
+   },
+   "uniform, expected": {
+    "recovered": 12.40035,
+    "reported": 45,
+    "complexes": 17
+   }
+  },
+  "published_by_Peterson_et_al": {
+   "per_complex": {
+    "1A0R": {
+     "subcomplex BSA": [
+      1,
+      1
+     ],
+     "final generation, GOAP": [
+      1,
+      1
+     ],
+     "consensus, GOAP": [
+      1,
+      1
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      1,
+      1
+     ]
+    },
+    "1IKN": {
+     "subcomplex BSA": [
+      0,
+      1
+     ],
+     "final generation, GOAP": [
+      1,
+      1
+     ],
+     "consensus, GOAP": [
+      1,
+      1
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      0,
+      1
+     ]
+    },
+    "1VCB": {
+     "subcomplex BSA": [
+      1,
+      1
+     ],
+     "final generation, GOAP": [
+      1,
+      1
+     ],
+     "consensus, GOAP": [
+      1,
+      1
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      1,
+      1
+     ]
+    },
+    "2AZE": {
+     "subcomplex BSA": [
+      1,
+      1
+     ],
+     "final generation, GOAP": [
+      1,
+      1
+     ],
+     "consensus, GOAP": [
+      1,
+      1
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      1,
+      1
+     ]
+    },
+    "2E9X": {
+     "subcomplex BSA": [
+      1,
+      2
+     ],
+     "final generation, GOAP": [
+      0,
+      2
+     ],
+     "consensus, GOAP": [
+      0,
+      2
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      2,
+      2
+     ]
+    },
+    "1KF6": {
+     "subcomplex BSA": [
+      0,
+      2
+     ],
+     "final generation, GOAP": [
+      1,
+      2
+     ],
+     "consensus, GOAP": [
+      1,
+      2
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      1,
+      2
+     ]
+    },
+    "2BQ1": {
+     "subcomplex BSA": [
+      2,
+      2
+     ],
+     "final generation, GOAP": [
+      0,
+      2
+     ],
+     "consensus, GOAP": [
+      0,
+      2
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      2,
+      2
+     ]
+    },
+    "2QSP": {
+     "subcomplex BSA": [
+      2,
+      2
+     ],
+     "final generation, GOAP": [
+      2,
+      2
+     ],
+     "consensus, GOAP": [
+      2,
+      2
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      1,
+      2
+     ]
+    },
+    "3FH6": {
+     "subcomplex BSA": [
+      2,
+      2
+     ],
+     "final generation, GOAP": [
+      0,
+      2
+     ],
+     "consensus, GOAP": [
+      1,
+      2
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      0,
+      2
+     ]
+    },
+    "1S5B": {
+     "subcomplex BSA": [
+      4,
+      4
+     ],
+     "final generation, GOAP": [
+      3,
+      4
+     ],
+     "consensus, GOAP": [
+      3,
+      4
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      4,
+      4
+     ]
+    },
+    "3VYT": {
+     "subcomplex BSA": [
+      4,
+      4
+     ],
+     "final generation, GOAP": [
+      2,
+      4
+     ],
+     "consensus, GOAP": [
+      2,
+      4
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      1,
+      4
+     ]
+    },
+    "4HI0": {
+     "subcomplex BSA": [
+      1,
+      4
+     ],
+     "final generation, GOAP": [
+      4,
+      4
+     ],
+     "consensus, GOAP": [
+      4,
+      4
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      0,
+      4
+     ]
+    },
+    "4IGC": {
+     "subcomplex BSA": [
+      0,
+      4
+     ],
+     "final generation, GOAP": [
+      4,
+      4
+     ],
+     "consensus, GOAP": [
+      4,
+      4
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      0,
+      4
+     ]
+    },
+    "3UKU": {
+     "subcomplex BSA": [
+      2,
+      5
+     ],
+     "final generation, GOAP": [
+      2,
+      5
+     ],
+     "consensus, GOAP": [
+      2,
+      5
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      2,
+      5
+     ]
+    },
+    "4GWP": {
+     "subcomplex BSA": [
+      4,
+      5
+     ],
+     "final generation, GOAP": [
+      0,
+      5
+     ],
+     "consensus, GOAP": [
+      0,
+      5
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      0,
+      5
+     ]
+    },
+    "1ES7": {
+     "subcomplex BSA": [
+      2,
+      2
+     ],
+     "final generation, GOAP": [
+      2,
+      2
+     ],
+     "consensus, GOAP": [
+      2,
+      2
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      2,
+      2
+     ]
+    },
+    "1GPQ": {
+     "subcomplex BSA": [
+      2,
+      2
+     ],
+     "final generation, GOAP": [
+      2,
+      2
+     ],
+     "consensus, GOAP": [
+      2,
+      2
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      2,
+      2
+     ]
+    },
+    "1HEZ": {
+     "subcomplex BSA": [
+      3,
+      3
+     ],
+     "final generation, GOAP": [
+      3,
+      3
+     ],
+     "consensus, GOAP": [
+      3,
+      3
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      3,
+      3
+     ]
+    },
+    "1W88": {
+     "subcomplex BSA": [
+      2,
+      3
+     ],
+     "final generation, GOAP": [
+      1,
+      3
+     ],
+     "consensus, GOAP": [
+      1,
+      3
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      3,
+      3
+     ]
+    },
+    "1DU3": {
+     "subcomplex BSA": [
+      4,
+      4
+     ],
+     "final generation, GOAP": [
+      3,
+      4
+     ],
+     "consensus, GOAP": [
+      3,
+      4
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      2,
+      4
+     ]
+    },
+    "1RLB": {
+     "subcomplex BSA": [
+      4,
+      4
+     ],
+     "final generation, GOAP": [
+      2,
+      4
+     ],
+     "consensus, GOAP": [
+      3,
+      4
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      4,
+      4
+     ]
+    }
+   },
+   "totals": {
+    "subcomplex BSA": {
+     "steps_correct": 42,
+     "steps": 58,
+     "perfect": 13,
+     "complexes": 21
+    },
+    "final generation, GOAP": {
+     "steps_correct": 35,
+     "steps": 58,
+     "perfect": 10,
+     "complexes": 21
+    },
+    "consensus, GOAP": {
+     "steps_correct": 37,
+     "steps": 58,
+     "perfect": 10,
+     "complexes": 21
+    },
+    "lowest RMSD, OPUS-PSP": {
+     "steps_correct": 32,
+     "steps": 58,
+     "perfect": 11,
+     "complexes": 21
+    }
+   }
+  }
+ },
+ "buried surface": {
+  "complexes": {
+   "1A0R": {
+    "chains": 3,
+    "interfaces": 2,
+    "independent_loops": 0,
+    "assembly_trees": 2,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 2,
+     "recovered": 0.5,
+     "reported": 1,
+     "perfect": 0.5
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.4988,
+     "reported": 1,
+     "perfect": 0.4988
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.52495,
+     "reported": 1,
+     "perfect": 0.52495
+    },
+    "uniform, expected": {
+     "recovered": 0.4934,
+     "reported": 1,
+     "perfect": 0.4934
+    }
+   },
+   "1IKN": {
+    "chains": 3,
+    "interfaces": 3,
+    "independent_loops": 1,
+    "assembly_trees": 3,
+    "pairwise size rule": {
+     "trees": 2,
+     "recovered": 0.0,
+     "reported": 1,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 1,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 1,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 1,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.32135,
+     "reported": 1,
+     "perfect": 0.32135
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.30905,
+     "reported": 1,
+     "perfect": 0.30905
+    },
+    "uniform, expected": {
+     "recovered": 0.3288,
+     "reported": 1,
+     "perfect": 0.3288
+    }
+   },
+   "1VCB": {
+    "chains": 3,
+    "interfaces": 2,
+    "independent_loops": 0,
+    "assembly_trees": 2,
+    "pairwise size rule": {
+     "trees": 2,
+     "recovered": 0.5,
+     "reported": 1,
+     "perfect": 0.5
+    },
+    "subcomplex size rule": {
+     "trees": 2,
+     "recovered": 0.5,
+     "reported": 1,
+     "perfect": 0.5
+    },
+    "PCJ, most probable": {
+     "trees": 2,
+     "recovered": 0.5,
+     "reported": 1,
+     "perfect": 0.5
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.49995,
+     "reported": 1,
+     "perfect": 0.49995
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.49855,
+     "reported": 1,
+     "perfect": 0.49855
+    },
+    "uniform, expected": {
+     "recovered": 0.49485,
+     "reported": 1,
+     "perfect": 0.49485
+    }
+   },
+   "2AZE": {
+    "chains": 3,
+    "interfaces": 3,
+    "independent_loops": 1,
+    "assembly_trees": 3,
+    "pairwise size rule": {
+     "trees": 2,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.38485,
+     "reported": 1,
+     "perfect": 0.38485
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.5099,
+     "reported": 1,
+     "perfect": 0.5099
+    },
+    "uniform, expected": {
+     "recovered": 0.33555,
+     "reported": 1,
+     "perfect": 0.33555
+    }
+   },
+   "2E9X": {
+    "chains": 4,
+    "interfaces": 6,
+    "independent_loops": 3,
+    "assembly_trees": 15,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 3,
+     "recovered": 1.3333333333333333,
+     "reported": 2,
+     "perfect": 0.3333333333333333
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.4338,
+     "reported": 2,
+     "perfect": 0.0701
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.4871,
+     "reported": 2,
+     "perfect": 0.07905
+    },
+    "uniform, expected": {
+     "recovered": 0.399,
+     "reported": 2,
+     "perfect": 0.06665
+    }
+   },
+   "1KF6": {
+    "chains": 4,
+    "interfaces": 5,
+    "independent_loops": 2,
+    "assembly_trees": 12,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.5446,
+     "reported": 2,
+     "perfect": 0.0921
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.68345,
+     "reported": 2,
+     "perfect": 0.11515
+    },
+    "uniform, expected": {
+     "recovered": 0.5072,
+     "reported": 2,
+     "perfect": 0.08555
+    }
+   },
+   "2BQ1": {
+    "chains": 4,
+    "interfaces": 3,
+    "independent_loops": 0,
+    "assembly_trees": 5,
+    "pairwise size rule": {
+     "trees": 2,
+     "recovered": 1.5,
+     "reported": 2,
+     "perfect": 0.5
+    },
+    "subcomplex size rule": {
+     "trees": 2,
+     "recovered": 1.5,
+     "reported": 2,
+     "perfect": 0.5
+    },
+    "PCJ, most probable": {
+     "trees": 5,
+     "recovered": 0.8,
+     "reported": 2,
+     "perfect": 0.2
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.8038,
+     "reported": 2,
+     "perfect": 0.20285
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.8319,
+     "reported": 2,
+     "perfect": 0.2124
+    },
+    "uniform, expected": {
+     "recovered": 0.7936,
+     "reported": 2,
+     "perfect": 0.19525
+    }
+   },
+   "2QSP": {
+    "chains": 4,
+    "interfaces": 6,
+    "independent_loops": 3,
+    "assembly_trees": 15,
+    "pairwise size rule": {
+     "trees": 2,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 2,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.5001,
+     "reported": 2,
+     "perfect": 0.10385
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.6974,
+     "reported": 2,
+     "perfect": 0.17465
+    },
+    "uniform, expected": {
+     "recovered": 0.39895,
+     "reported": 2,
+     "perfect": 0.0646
+    }
+   },
+   "3FH6": {
+    "chains": 4,
+    "interfaces": 5,
+    "independent_loops": 2,
+    "assembly_trees": 12,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.97265,
+     "reported": 2,
+     "perfect": 0.2816
+    },
+    "PCJ with time, expected": {
+     "recovered": 1.1283,
+     "reported": 2,
+     "perfect": 0.3463
+    },
+    "uniform, expected": {
+     "recovered": 0.92635,
+     "reported": 2,
+     "perfect": 0.2538
+    }
+   },
+   "1S5B": {
+    "chains": 6,
+    "interfaces": 10,
+    "independent_loops": 5,
+    "assembly_trees": 435,
+    "pairwise size rule": {
+     "trees": 6,
+     "recovered": 2.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 5,
+     "recovered": 1.8,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 2.32295,
+     "reported": 4,
+     "perfect": 0.04995
+    },
+    "PCJ with time, expected": {
+     "recovered": 2.3293,
+     "reported": 4,
+     "perfect": 0.0536
+    },
+    "uniform, expected": {
+     "recovered": 2.32615,
+     "reported": 4,
+     "perfect": 0.0463
+    }
+   },
+   "3VYT": {
+    "chains": 6,
+    "interfaces": 7,
+    "independent_loops": 2,
+    "assembly_trees": 117,
+    "pairwise size rule": {
+     "trees": 4,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 2,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 5,
+     "recovered": 3.2,
+     "reported": 4,
+     "perfect": 0.4
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 1.31955,
+     "reported": 4,
+     "perfect": 0.0197
+    },
+    "PCJ with time, expected": {
+     "recovered": 1.6728,
+     "reported": 4,
+     "perfect": 0.03465
+    },
+    "uniform, expected": {
+     "recovered": 1.30825,
+     "reported": 4,
+     "perfect": 0.0189
+    }
+   },
+   "4HI0": {
+    "chains": 6,
+    "interfaces": 8,
+    "independent_loops": 3,
+    "assembly_trees": 175,
+    "pairwise size rule": {
+     "trees": 2,
+     "recovered": 2.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 9,
+     "recovered": 0.4444444444444444,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 11,
+     "recovered": 2.0,
+     "reported": 4,
+     "perfect": 0.09090909090909091
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.81245,
+     "reported": 4,
+     "perfect": 0.00705
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.97865,
+     "reported": 4,
+     "perfect": 0.01295
+    },
+    "uniform, expected": {
+     "recovered": 0.78095,
+     "reported": 4,
+     "perfect": 0.00615
+    }
+   },
+   "4IGC": {
+    "chains": 6,
+    "interfaces": 10,
+    "independent_loops": 5,
+    "assembly_trees": 432,
+    "pairwise size rule": {
+     "trees": 2,
+     "recovered": 0.5,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 3,
+     "recovered": 1.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.6191,
+     "reported": 4,
+     "perfect": 0.00325
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.61405,
+     "reported": 4,
+     "perfect": 0.00165
+    },
+    "uniform, expected": {
+     "recovered": 0.5594,
+     "reported": 4,
+     "perfect": 0.0027
+    }
+   },
+   "3UKU": {
+    "chains": 7,
+    "interfaces": 11,
+    "independent_loops": 5,
+    "assembly_trees": 1594,
+    "pairwise size rule": {
+     "trees": 2,
+     "recovered": 1.5,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 10,
+     "recovered": 0.7,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.3732,
+     "reported": 3,
+     "perfect": 0.0039
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.4422,
+     "reported": 3,
+     "perfect": 0.0043
+    },
+    "uniform, expected": {
+     "recovered": 0.334,
+     "reported": 3,
+     "perfect": 0.0021
+    }
+   },
+   "4GWP": {
+    "chains": 7,
+    "interfaces": 12,
+    "independent_loops": 6,
+    "assembly_trees": 2000,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "PCJ, most probable": {
+     "trees": 7,
+     "recovered": 1.2857142857142858,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 3,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.3835,
+     "reported": 3,
+     "perfect": 0.00495
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.6293,
+     "reported": 3,
+     "perfect": 0.00835
+    },
+    "uniform, expected": {
+     "recovered": 0.37745,
+     "reported": 3,
+     "perfect": 0.005
+    }
+   },
+   "1ES7": {
+    "chains": 4,
+    "interfaces": 5,
+    "independent_loops": 2,
+    "assembly_trees": 12,
+    "pairwise size rule": {
+     "trees": 2,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 2,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.7135,
+     "reported": 2,
+     "perfect": 0.18475
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.778,
+     "reported": 2,
+     "perfect": 0.22865
+    },
+    "uniform, expected": {
+     "recovered": 0.66765,
+     "reported": 2,
+     "perfect": 0.1665
+    }
+   },
+   "1GPQ": {
+    "chains": 4,
+    "interfaces": 5,
+    "independent_loops": 2,
+    "assembly_trees": 12,
+    "pairwise size rule": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 2.0,
+     "reported": 2,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 0.0,
+     "reported": 2,
+     "perfect": 0.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.7138,
+     "reported": 2,
+     "perfect": 0.1925
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.77995,
+     "reported": 2,
+     "perfect": 0.23915
+    },
+    "uniform, expected": {
+     "recovered": 0.6707,
+     "reported": 2,
+     "perfect": 0.1684
+    }
+   },
+   "1HEZ": {
+    "chains": 5,
+    "interfaces": 4,
+    "independent_loops": 0,
+    "assembly_trees": 14,
+    "pairwise size rule": {
+     "trees": 2,
+     "recovered": 3.0,
+     "reported": 3,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 2,
+     "recovered": 3.0,
+     "reported": 3,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 14,
+     "recovered": 1.2857142857142858,
+     "reported": 3,
+     "perfect": 0.14285714285714285
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 3.0,
+     "reported": 3,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 1.2767,
+     "reported": 3,
+     "perfect": 0.1412
+    },
+    "PCJ with time, expected": {
+     "recovered": 1.6762,
+     "reported": 3,
+     "perfect": 0.25905
+    },
+    "uniform, expected": {
+     "recovered": 1.2853,
+     "reported": 3,
+     "perfect": 0.1434
+    }
+   },
+   "1W88": {
+    "chains": 5,
+    "interfaces": 8,
+    "independent_loops": 4,
+    "assembly_trees": 72,
+    "pairwise size rule": {
+     "trees": 3,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 2,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 3,
+     "recovered": 0.3333333333333333,
+     "reported": 1,
+     "perfect": 0.3333333333333333
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 1.0,
+     "reported": 1,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 0.22425,
+     "reported": 1,
+     "perfect": 0.22425
+    },
+    "PCJ with time, expected": {
+     "recovered": 0.37185,
+     "reported": 1,
+     "perfect": 0.37185
+    },
+    "uniform, expected": {
+     "recovered": 0.20745,
+     "reported": 1,
+     "perfect": 0.20745
+    }
+   },
+   "1DU3": {
+    "chains": 6,
+    "interfaces": 9,
+    "independent_loops": 4,
+    "assembly_trees": 312,
+    "pairwise size rule": {
+     "trees": 2,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "subcomplex size rule": {
+     "trees": 2,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 8,
+     "recovered": 3.75,
+     "reported": 4,
+     "perfect": 0.75
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 1.26305,
+     "reported": 4,
+     "perfect": 0.06245
+    },
+    "PCJ with time, expected": {
+     "recovered": 1.42955,
+     "reported": 4,
+     "perfect": 0.0866
+    },
+    "uniform, expected": {
+     "recovered": 1.21925,
+     "reported": 4,
+     "perfect": 0.0576
+    }
+   },
+   "1RLB": {
+    "chains": 6,
+    "interfaces": 12,
+    "independent_loops": 7,
+    "assembly_trees": 615,
+    "pairwise size rule": {
+     "trees": 6,
+     "recovered": 2.0,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "subcomplex size rule": {
+     "trees": 1,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "PCJ, most probable": {
+     "trees": 5,
+     "recovered": 1.4,
+     "reported": 4,
+     "perfect": 0.0
+    },
+    "PCJ with time, most probable": {
+     "trees": 1,
+     "recovered": 4.0,
+     "reported": 4,
+     "perfect": 1.0
+    },
+    "PCJ, expected": {
+     "recovered": 1.10695,
+     "reported": 4,
+     "perfect": 0.01145
+    },
+    "PCJ with time, expected": {
+     "recovered": 1.31,
+     "reported": 4,
+     "perfect": 0.02095
+    },
+    "uniform, expected": {
+     "recovered": 1.05325,
+     "reported": 4,
+     "perfect": 0.0099
+    }
+   }
+  },
+  "totals": {
+   "pairwise size rule": {
+    "recovered": 35.0,
+    "reported": 52,
+    "perfect": 11.0,
+    "complexes": 21
+   },
+   "subcomplex size rule": {
+    "recovered": 36.77777777777778,
+    "reported": 52,
+    "perfect": 13.333333333333334,
+    "complexes": 21
+   },
+   "PCJ, most probable": {
+    "recovered": 25.554761904761904,
+    "reported": 52,
+    "perfect": 5.917099567099567,
+    "complexes": 21
+   },
+   "PCJ with time, most probable": {
+    "recovered": 33.0,
+    "reported": 52,
+    "perfect": 10.0,
+    "complexes": 21
+   },
+   "PCJ, expected": {
+    "recovered": 16.0889,
+    "reported": 52,
+    "perfect": 3.36085,
+    "complexes": 21
+   },
+   "PCJ with time, expected": {
+    "recovered": 18.68245,
+    "reported": 52,
+    "perfect": 4.09175,
+    "complexes": 21
+   },
+   "uniform, expected": {
+    "recovered": 15.4675,
+    "reported": 52,
+    "perfect": 3.15285,
+    "complexes": 21
+   }
+  },
+  "totals_without_loops": {
+   "pairwise size rule": {
+    "recovered": 6.0,
+    "reported": 7,
+    "complexes": 4
+   },
+   "subcomplex size rule": {
+    "recovered": 6.0,
+    "reported": 7,
+    "complexes": 4
+   },
+   "PCJ, most probable": {
+    "recovered": 3.085714285714286,
+    "reported": 7,
+    "complexes": 4
+   },
+   "PCJ with time, most probable": {
+    "recovered": 6.0,
+    "reported": 7,
+    "complexes": 4
+   },
+   "PCJ, expected": {
+    "recovered": 3.07925,
+    "reported": 7,
+    "complexes": 4
+   },
+   "PCJ with time, expected": {
+    "recovered": 3.5316,
+    "reported": 7,
+    "complexes": 4
+   },
+   "uniform, expected": {
+    "recovered": 3.0671500000000003,
+    "reported": 7,
+    "complexes": 4
+   }
+  },
+  "totals_with_loops": {
+   "pairwise size rule": {
+    "recovered": 29.0,
+    "reported": 45,
+    "complexes": 17
+   },
+   "subcomplex size rule": {
+    "recovered": 30.77777777777778,
+    "reported": 45,
+    "complexes": 17
+   },
+   "PCJ, most probable": {
+    "recovered": 22.46904761904762,
+    "reported": 45,
+    "complexes": 17
+   },
+   "PCJ with time, most probable": {
+    "recovered": 27.0,
+    "reported": 45,
+    "complexes": 17
+   },
+   "PCJ, expected": {
+    "recovered": 13.00965,
+    "reported": 45,
+    "complexes": 17
+   },
+   "PCJ with time, expected": {
+    "recovered": 15.15085,
+    "reported": 45,
+    "complexes": 17
+   },
+   "uniform, expected": {
+    "recovered": 12.40035,
+    "reported": 45,
+    "complexes": 17
+   }
+  },
+  "published_by_Peterson_et_al": {
+   "per_complex": {
+    "1A0R": {
+     "subcomplex BSA": [
+      1,
+      1
+     ],
+     "final generation, GOAP": [
+      1,
+      1
+     ],
+     "consensus, GOAP": [
+      1,
+      1
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      1,
+      1
+     ]
+    },
+    "1IKN": {
+     "subcomplex BSA": [
+      0,
+      1
+     ],
+     "final generation, GOAP": [
+      1,
+      1
+     ],
+     "consensus, GOAP": [
+      1,
+      1
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      0,
+      1
+     ]
+    },
+    "1VCB": {
+     "subcomplex BSA": [
+      1,
+      1
+     ],
+     "final generation, GOAP": [
+      1,
+      1
+     ],
+     "consensus, GOAP": [
+      1,
+      1
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      1,
+      1
+     ]
+    },
+    "2AZE": {
+     "subcomplex BSA": [
+      1,
+      1
+     ],
+     "final generation, GOAP": [
+      1,
+      1
+     ],
+     "consensus, GOAP": [
+      1,
+      1
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      1,
+      1
+     ]
+    },
+    "2E9X": {
+     "subcomplex BSA": [
+      1,
+      2
+     ],
+     "final generation, GOAP": [
+      0,
+      2
+     ],
+     "consensus, GOAP": [
+      0,
+      2
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      2,
+      2
+     ]
+    },
+    "1KF6": {
+     "subcomplex BSA": [
+      0,
+      2
+     ],
+     "final generation, GOAP": [
+      1,
+      2
+     ],
+     "consensus, GOAP": [
+      1,
+      2
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      1,
+      2
+     ]
+    },
+    "2BQ1": {
+     "subcomplex BSA": [
+      2,
+      2
+     ],
+     "final generation, GOAP": [
+      0,
+      2
+     ],
+     "consensus, GOAP": [
+      0,
+      2
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      2,
+      2
+     ]
+    },
+    "2QSP": {
+     "subcomplex BSA": [
+      2,
+      2
+     ],
+     "final generation, GOAP": [
+      2,
+      2
+     ],
+     "consensus, GOAP": [
+      2,
+      2
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      1,
+      2
+     ]
+    },
+    "3FH6": {
+     "subcomplex BSA": [
+      2,
+      2
+     ],
+     "final generation, GOAP": [
+      0,
+      2
+     ],
+     "consensus, GOAP": [
+      1,
+      2
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      0,
+      2
+     ]
+    },
+    "1S5B": {
+     "subcomplex BSA": [
+      4,
+      4
+     ],
+     "final generation, GOAP": [
+      3,
+      4
+     ],
+     "consensus, GOAP": [
+      3,
+      4
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      4,
+      4
+     ]
+    },
+    "3VYT": {
+     "subcomplex BSA": [
+      4,
+      4
+     ],
+     "final generation, GOAP": [
+      2,
+      4
+     ],
+     "consensus, GOAP": [
+      2,
+      4
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      1,
+      4
+     ]
+    },
+    "4HI0": {
+     "subcomplex BSA": [
+      1,
+      4
+     ],
+     "final generation, GOAP": [
+      4,
+      4
+     ],
+     "consensus, GOAP": [
+      4,
+      4
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      0,
+      4
+     ]
+    },
+    "4IGC": {
+     "subcomplex BSA": [
+      0,
+      4
+     ],
+     "final generation, GOAP": [
+      4,
+      4
+     ],
+     "consensus, GOAP": [
+      4,
+      4
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      0,
+      4
+     ]
+    },
+    "3UKU": {
+     "subcomplex BSA": [
+      2,
+      5
+     ],
+     "final generation, GOAP": [
+      2,
+      5
+     ],
+     "consensus, GOAP": [
+      2,
+      5
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      2,
+      5
+     ]
+    },
+    "4GWP": {
+     "subcomplex BSA": [
+      4,
+      5
+     ],
+     "final generation, GOAP": [
+      0,
+      5
+     ],
+     "consensus, GOAP": [
+      0,
+      5
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      0,
+      5
+     ]
+    },
+    "1ES7": {
+     "subcomplex BSA": [
+      2,
+      2
+     ],
+     "final generation, GOAP": [
+      2,
+      2
+     ],
+     "consensus, GOAP": [
+      2,
+      2
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      2,
+      2
+     ]
+    },
+    "1GPQ": {
+     "subcomplex BSA": [
+      2,
+      2
+     ],
+     "final generation, GOAP": [
+      2,
+      2
+     ],
+     "consensus, GOAP": [
+      2,
+      2
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      2,
+      2
+     ]
+    },
+    "1HEZ": {
+     "subcomplex BSA": [
+      3,
+      3
+     ],
+     "final generation, GOAP": [
+      3,
+      3
+     ],
+     "consensus, GOAP": [
+      3,
+      3
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      3,
+      3
+     ]
+    },
+    "1W88": {
+     "subcomplex BSA": [
+      2,
+      3
+     ],
+     "final generation, GOAP": [
+      1,
+      3
+     ],
+     "consensus, GOAP": [
+      1,
+      3
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      3,
+      3
+     ]
+    },
+    "1DU3": {
+     "subcomplex BSA": [
+      4,
+      4
+     ],
+     "final generation, GOAP": [
+      3,
+      4
+     ],
+     "consensus, GOAP": [
+      3,
+      4
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      2,
+      4
+     ]
+    },
+    "1RLB": {
+     "subcomplex BSA": [
+      4,
+      4
+     ],
+     "final generation, GOAP": [
+      2,
+      4
+     ],
+     "consensus, GOAP": [
+      3,
+      4
+     ],
+     "lowest RMSD, OPUS-PSP": [
+      4,
+      4
+     ]
+    }
+   },
+   "totals": {
+    "subcomplex BSA": {
+     "steps_correct": 42,
+     "steps": 58,
+     "perfect": 13,
+     "complexes": 21
+    },
+    "final generation, GOAP": {
+     "steps_correct": 35,
+     "steps": 58,
+     "perfect": 10,
+     "complexes": 21
+    },
+    "consensus, GOAP": {
+     "steps_correct": 37,
+     "steps": 58,
+     "perfect": 10,
+     "complexes": 21
+    },
+    "lowest RMSD, OPUS-PSP": {
+     "steps_correct": 32,
+     "steps": 58,
+     "perfect": 11,
+     "complexes": 21
+    }
+   }
+  }
+ }
+}
