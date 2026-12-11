@@ -40,7 +40,7 @@ git tag -a "${TAG}" -m "Protein Complex Jigsaw ${TAG}: PCJ Flow core, Method -> 
 git push origin "$(git branch --show-current)" --follow-tags   # the release branch, not main
 gh release create "${TAG}" dist/protein_complex_jigsaw-${VERSION}-py3-none-any.whl \
   --title "Protein Complex Jigsaw ${TAG}" \
-  --notes-file RELEASE_NOTES_v5.10.md
+  --notes-file docs/release_notes/RELEASE_NOTES_v5.10.md
 
 echo "Done. Release: https://github.com/219plgit/protein-complex-jigsaw/releases/tag/${TAG}"
 echo "Zenodo archives the GitHub release automatically once the integration is enabled."

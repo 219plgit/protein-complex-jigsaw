@@ -1,0 +1,46 @@
+{
+ "weighting": "equal",
+ "runs": {
+  "recursive_flow_wl_equal_22": {
+   "mean_tv": 0.023806476601012948,
+   "tree_kl": 0.020105962978254524,
+   "ess_exact": 0.9596263890557605,
+   "logZ_error": -0.35698258761090074,
+   "seed": 22,
+   "steps": 3000,
+   "ablate": "wl"
+  },
+  "recursive_flow_wl_equal_23": {
+   "mean_tv": 0.023585402684244413,
+   "tree_kl": 0.018953287506854294,
+   "ess_exact": 0.962091551406764,
+   "logZ_error": 0.013472200597107076,
+   "seed": 23,
+   "steps": 3000,
+   "ablate": "wl"
+  },
+  "recursive_flow_wl_equal_24": {
+   "mean_tv": 0.023446051847443063,
+   "tree_kl": 0.019782622282345695,
+   "ess_exact": 0.9605536633556091,
+   "logZ_error": -0.0843633401743773,
+   "seed": 24,
+   "steps": 3000,
+   "ablate": "wl"
+  }
+ },
+ "ensembles": {
+  "wl_base0_3000": {
+   "mean_tv": 0.023165742360971832,
+   "tree_kl": 0.018631217308882647,
+   "ess_exact": 0.9626418655625083,
+   "logZ_error": -0.1426233041636351
+  },
+  "all": {
+   "mean_tv": 0.023165742360971832,
+   "tree_kl": 0.018631217308882647,
+   "ess_exact": 0.9626418655625083,
+   "logZ_error": -0.1426233041636351
+  }
+ }
+}

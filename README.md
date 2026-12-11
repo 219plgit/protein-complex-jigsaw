@@ -19,12 +19,37 @@ neural GFlowNets that were checked against the exact answers.
 
 Counts are exact for the accepted model. They are not measured frequencies of assembly pathways in the cell.
 
+## Quickstart
+
+With the repository cloned and the package installed (next section), one command gives a complete answer on a bundled example:
+
+```bash
+pcjigsaw-analyse examples/analyse/eif3_interactions.csv --nucleus Prt1 --bottlenecks
+```
+
+For a complex of your own, either write one interface per row in a CSV file (`protein_a,protein_b`) or take the interfaces from a
+structure file:
+
+```bash
+pcjigsaw-contacts 7ARC.cif --out interfaces.csv          # heavy-atom contacts within 5 A, one row an interface
+pcjigsaw-analyse interfaces.csv --bottlenecks --json results.json
+```
+
+`--json` writes every number as JSON for a pipeline; without it the report is printed. `pcjigsaw-analyse --help` lists the
+options, and the table below explains them.
+
 ## Install
 
 ```bash
 python -m pip install -e .            # exact engine, command line, teaching material
 python -m pip install -e ".[dev]"     # adds the test suite:  pytest -q
 python -m pip install -e ".[dev,gfn]" # adds PyTorch, needed only by research/pcj_gfn
+```
+
+Or in a container, which needs nothing installed but Docker:
+
+```bash
+docker build -t pcjigsaw . && docker run --rm pcjigsaw
 ```
 
 ## Analyse your own complex
@@ -170,6 +195,28 @@ of a chosen subcomplex and the reason when it cannot form, and shows what removi
 dependency changes. `jigsaw_eif3.html` and `jigsaw_vamp2.html` are included. The page uses the same terms as the
 article and as `pcjigsaw-analyse`. For VAMP2 the modular view shows the interface-only model (5,412 assembly trees,
 Supplementary Table S2), as stated on the page; `pcjigsaw-analyse` gives the models with binding dependencies.
+
+## What is where
+
+```
+src/pcjigsaw/            the package: the exact engine, the command line, the contact extraction
+src/scijigsaw/           the earlier package name, kept for the commands that were published under it
+                         (pcjigsaw-count, -bench, -extract, -render, -tiles); the engine itself is in pcjigsaw
+tests/                   the test suite (pytest -q)
+examples/                interface tables, structures and small scripts that use the package
+education/               the printable pieces, exercises and answer keys
+research/pcj_gfn/        the neural GFlowNets, their runs and their results
+benchmark/, analysis/    the data and scripts of the comparisons in the article
+docs/release_notes/      the notes of every release
+legacy/                  files kept for the record, not part of the tool
+sj_visual.py             the browser view (python sj_visual.py eif3 writes jigsaw_eif3.html)
+sj_prob.py, sj_navigate.py, sj_session.py, sj_cryoem.py
+                         modules of the first version, still used by the browser view and the examples
+run_*.py, eif3_*.py, make_figure2_lambda.py, scijigsaw_gtex_weighting.py, jigsaw_rapamycin_frb_demo.py
+                         the one-off scripts of the case studies, each writing the numbers of one section
+reproduce_all.py         runs the case studies in order
+verify_paper.py          checks every number of the article against the code (167 checks)
+```
 
 ## Terms used in earlier versions
 

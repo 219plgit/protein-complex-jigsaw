@@ -10,7 +10,8 @@ from torch import nn
 from common_v2 import *
 ap = argparse.ArgumentParser(); ap.add_argument("--mode", required=True); ap.add_argument("--seed", type=int, required=True)
 ap.add_argument("--steps", type=int, default=600); ap.add_argument("--batch", type=int, default=4); ap.add_argument("--graphs", type=int, default=96)
-ap.add_argument("--minutes", type=float, default=0); ap.add_argument("--beta", type=float, default=1.0, help="multiplies the 7ARC interface scores (stronger weights)"); ap.add_argument("--ablate", default="none", help="none | scalars (no graph encoder: four numbers describing S) | wl (no learned encoder: the four numbers and fixed Weisfeiler-Lehman features of S) | size (log F depends on the size of S only)"); ap.add_argument("--smoke", action="store_true")
+ap.add_argument("--minutes", type=float, default=0); ap.add_argument("--beta", type=float, default=1.0, help="multiplies the 7ARC interface scores (stronger weights)"); ap.add_argument("--ablate", default="none", help="none | scalars (no graph encoder: four numbers describing S) | wl (no learned encoder: the four numbers and fixed Weisfeiler-Lehman features of S) | wl2 (a richer refinement: four rounds, three channels, sums as well as means) | size (log F depends on the size of S only)"); ap.add_argument("--smoke", action="store_true")
+ap.add_argument("--exact-base", type=int, default=0, help="subcomplexes of this size or fewer take their exact log Z from the recursion itself, which is cheap there (the number of subsets of size k is polynomial); the network then learns only the sizes whose cost motivates a sampler. 0 keeps the published behaviour")
 ap.add_argument("--join-weight", default="interfaces", help="interfaces (the weighting of the manuscript) | time (crossing scores divided by the time of the join)")
 ap.add_argument("--scores", default=None, help="JSON file with a score for each interface of 7ARC, in place of the atom pairs (flow mode)")
 ap.add_argument("--outdir", default="results"); ap.add_argument("--equal", action="store_true", help="no weights: every score is set to zero, so that every assembly tree has the same weight (flow mode)")
@@ -27,7 +28,10 @@ class Recursive(Encoder):
         super().__init__(3, d); self.heads = 4; self.flow = nn.Sequential(nn.Linear(2 * d + 4, hidden), nn.ReLU(), nn.Linear(hidden, 1))
         if Recursive.ablate == "wl":                  # fixed Weisfeiler-Lehman features in place of the learned encoder (12,289 parameters are used)
             self.flow_wl = nn.Sequential(nn.Linear(4 + 3 * 30, hidden), nn.ReLU(), nn.Linear(hidden, 1))
-    ablate = "none"
+        if Recursive.ablate == "wl2":                 # a richer fixed refinement: four rounds, three channels, four pooled statistics
+            n2 = 4 + 4 * 3 * 31                   # the features span orders of magnitude, so they are standardised before the head
+            self.flow_wl2 = nn.Sequential(nn.LayerNorm(n2), nn.Linear(n2, hidden), nn.ReLU(), nn.Linear(hidden, hidden), nn.ReLU(), nn.Linear(hidden, 1))
+    ablate = "none"; exact_base = 0; exact_logZ = None
     @staticmethod
     def wl_features(A, AW, M, deg, strength, k, rounds=3):
         """Weisfeiler-Lehman refinement with fixed aggregation (nothing is learned here). Each subunit starts from its number of interfaces
@@ -41,6 +45,23 @@ class Recursive(Encoder):
             out += [mean, mx, sd]
             if r < rounds: h = torch.cat([0.5 * (h + torch.bmm(A, h) / d), torch.bmm(AW, h) / d], -1) * M[..., None]
         return torch.cat(out, 1)
+    @staticmethod
+    def wl2_features(A, AW, M, deg, strength, k, rounds=4):
+        """As wl_features, with three things added and nothing learned: a third starting channel, a signed logarithm of the summed score
+        of a subunit inside the subcomplex, which keeps large and small interfaces apart where the linear scale saturates; a fourth round
+        of refinement; and a signed logarithm of the sum of each channel over the subunits, beside their mean, maximum and spread, which
+        keeps the size of the subcomplex in every channel. The scores can be negative (the weighting with time) and a plain sum makes the
+        policy overflow, hence the signed logarithm in both places. 4 statistics x 3 x 31 channels, 372 numbers in all."""
+        slog = lambda x: torch.sign(x) * torch.log1p(x.abs())
+        h = torch.stack([deg / 4.0, strength / 4.0, slog(strength)], -1) * M[..., None]
+        d = deg.clamp(min=1.0)[..., None]; out = []
+        for r in range(rounds + 1):
+            tot = (h * M[..., None]).sum(1); mean = tot / k[:, None]
+            mx = (h + (M[..., None] - 1) * 1e4).max(1).values
+            sd = ((((h - mean[:, None, :]) ** 2) * M[..., None]).sum(1) / k[:, None]).sqrt()
+            out += [mean, mx, sd, slog(tot)]
+            if r < rounds: h = torch.cat([0.5 * (h + torch.bmm(A, h) / d), torch.bmm(AW, h) / d], -1) * M[..., None]
+        return torch.cat(out, 1)
     def log_flow(self, P, idx, chunk=4096):
         """log F for a tensor of subcomplex bitmasks; exactly 0 for a single subunit."""
         outs = []
@@ -50,6 +71,8 @@ class Recursive(Encoder):
             sc = torch.stack([torch.log(k), e / k, (e - k + 1) / k, (A * P.tW[None]).sum((1, 2)) / (2 * e.clamp(min=1))], 1)
             if self.ablate == "wl":                   # four numbers and fixed Weisfeiler-Lehman features; no learned encoder
                 outs.append(self.flow_wl(torch.cat([sc, self.wl_features(A, A * P.tW[None], M, deg, strength, k)], 1)).squeeze(-1) * (k - 1.0)); continue
+            if self.ablate == "wl2":                  # the richer refinement
+                outs.append(self.flow_wl2(torch.cat([sc, self.wl2_features(A, A * P.tW[None], M, deg, strength, k)], 1)).squeeze(-1) * (k - 1.0)); continue
             if self.ablate != "none":                 # ablations: the graph encoder is not used
                 if self.ablate == "size": sc = sc * torch.tensor([1.0, 0.0, 0.0, 0.0])
                 outs.append(self.flow(torch.cat([torch.zeros(len(M), 2 * self.proj.out_features), sc], 1)).squeeze(-1) * (k - 1.0)); continue
@@ -61,7 +84,13 @@ class Recursive(Encoder):
                 out, _ = layer(h, h, h, attn_mask=bias, need_weights=False); h = norm(h + out)
             mean = (M[..., None] * h).sum(1) / k[:, None]; mx = (h + (M[..., None] - 1) * 1e4).max(1).values
             outs.append(self.flow(torch.cat([mean, mx, sc], 1)).squeeze(-1) * (k - 1.0))
-        return torch.cat(outs)
+        out = torch.cat(outs)
+        if self.exact_base:                           # the base of the recursion is taken exactly where it is cheap to have it
+            k = P.bits[idx].sum(1); small = k <= self.exact_base
+            if bool(small.any()):
+                fixed = torch.tensor([self.exact_logZ[int(m)] for m in idx[small].tolist()], dtype=out.dtype)
+                out = torch.where(small, torch.zeros_like(out), out) + torch.zeros_like(out).masked_scatter(small, fixed)
+        return out
     def forward(self, P, m, a_idx, b_idx):            # same interface as the other networks: scores of the splits of state m
         f = self.log_flow(P, torch.cat([a_idx, b_idx])); return torch.from_numpy(P.states[m][2]) + f[:len(a_idx)] + f[len(a_idx):]
 
@@ -72,9 +101,10 @@ class Table(nn.Module):
         with torch.no_grad(): self.t[ms] = model.log_flow(P, ms)
     def forward(self, P, m, a_idx, b_idx): return torch.from_numpy(P.states[m][2]) + self.t[a_idx] + self.t[b_idx]
 
-Recursive.ablate = a.ablate; model = Recursive(); abl = ("" if a.ablate == "none" else a.ablate + "_") + ("" if a.beta == 1.0 else f"beta{a.beta:g}_") + ("" if a.join_weight == "interfaces" else a.join_weight + "_") + ("" if not a.scores else os.path.splitext(os.path.basename(a.scores))[0] + "_") + ("equal_" if a.equal else ""); os.makedirs(a.outdir, exist_ok=True); opt = torch.optim.Adam(model.parameters(), lr=1e-3); hist = []; desc = {}
+Recursive.ablate = a.ablate; Recursive.exact_base = a.exact_base; model = Recursive(); abl = ("" if a.ablate == "none" else a.ablate + "_") + ("" if a.beta == 1.0 else f"beta{a.beta:g}_") + ("" if a.join_weight == "interfaces" else a.join_weight + "_") + ("" if not a.scores else os.path.splitext(os.path.basename(a.scores))[0] + "_") + ("equal_" if a.equal else ""); os.makedirs(a.outdir, exist_ok=True); opt = torch.optim.Adam(model.parameters(), lr=1e-3); hist = []; desc = {}
 if a.mode == "flow":
     P = arc(a.beta); steps = 5 if a.smoke else a.steps; done = 0; start = 0; ck = f"{a.outdir}/recursive_flow_{abl}{a.seed}.ckpt"
+    if a.exact_base: Recursive.exact_logZ = P.logZ; abl = f"base{a.exact_base}_" + abl; ck = f"{a.outdir}/recursive_flow_{abl}{a.seed}.ckpt"
     if os.path.exists(ck):                              # resume an interrupted run (the random stream restarts at the checkpoint)
         c = torch.load(ck); model.load_state_dict(c["model"]); opt.load_state_dict(c["opt"]); start = c["step"]; hist = c["hist"]; t0 -= c["elapsed"]; print("resumed at step", start, flush=True)
     for step in range(start, steps):
@@ -119,6 +149,7 @@ else:
     desc = dict(train_networks=len(G), sizes=[6, 14], steps=steps, subcomplexes_per_step=64)
 train_s = time.time() - t0; model.eval(); out = dict(arch="recursive", beta=a.beta, ablate=a.ablate, mode=a.mode, seed=a.seed, parameters=nparams(model), train_seconds=round(train_s, 1), **desc)
 if a.ablate == "wl": out["parameters_used"] = nparams(model.flow_wl)
+if a.ablate == "wl2": out["parameters_used"] = nparams(model.flow_wl2)
 if a.mode == "distill": out["benchmark_tv"] = eval_benchmark(model, benchmark_graphs())
 P = arc(a.beta); te = time.time(); T = Table(model, P); r = evaluate(T, P, P.reach, states=(P.choice[:200] if a.smoke else None)); out["arc"] = r; out["eval_seconds"] = round(time.time() - te, 1)
 z = float(T.t[P.full]); out.update(exact_logZ=P.logZ[P.full], learned_logZ=z, logZ_error=z - P.logZ[P.full])

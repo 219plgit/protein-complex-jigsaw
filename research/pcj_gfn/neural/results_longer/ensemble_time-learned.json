@@ -1,0 +1,46 @@
+{
+ "weighting": "time-learned",
+ "runs": {
+  "recursive_flow_wl_time_learned_7arc_22": {
+   "mean_tv": 0.033737919636813336,
+   "tree_kl": 0.03466452119990864,
+   "ess_exact": 0.9275447789776623,
+   "logZ_error": 0.22925965602237497,
+   "seed": 22,
+   "steps": 3000,
+   "ablate": "wl"
+  },
+  "recursive_flow_wl_time_learned_7arc_23": {
+   "mean_tv": 0.03744266868762529,
+   "tree_kl": 0.04490978185618175,
+   "ess_exact": 0.9092893561524531,
+   "logZ_error": -0.1997354764239141,
+   "seed": 23,
+   "steps": 3000,
+   "ablate": "wl"
+  },
+  "recursive_flow_wl_time_learned_7arc_24": {
+   "mean_tv": 0.04072300255848632,
+   "tree_kl": 0.059123406235867995,
+   "ess_exact": 0.8876356403823283,
+   "logZ_error": -0.7213552731768438,
+   "seed": 24,
+   "steps": 3000,
+   "ablate": "wl"
+  }
+ },
+ "ensembles": {
+  "wl_base0_3000": {
+   "mean_tv": 0.03383019426789796,
+   "tree_kl": 0.03292077396283494,
+   "ess_exact": 0.9329026629248763,
+   "logZ_error": -0.23061163609188284
+  },
+  "all": {
+   "mean_tv": 0.03383019426789796,
+   "tree_kl": 0.03292077396283494,
+   "ess_exact": 0.9329026629248763,
+   "logZ_error": -0.23061163609188284
+  }
+ }
+}
