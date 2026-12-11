@@ -205,18 +205,8 @@ Fixes the real-structure benchmark harness, which had never been executed.
   accession and a structure identifier. The layout is mirrored horizontally so a
   long-edge duplex flip lands each reverse on its own tile. The three columns
   (`accession`, `pdb`, `class`) are optional additions to the protein table.
-- Teacher tiles now label each connector with the partner protein it mates with.
-  Previously a connector showed only a numbered, coloured badge, so the sheet said
-  which connector it was but not where it went, and the pairing had to be looked
-  up in the key table.
-- The teacher key page printed "None/5" in the n/N column for boards without
-  structure-derived coverage (that is, for every curated board, including the
-  VAMP2 example). It now prints an em dash, matching the tiles themselves.
-- Printable kits now carry the board name in the sheet header, so the teacher
-  and student sets read "VAMP2 board \u2014 Scientific Jigsaw cut-out kit
-  (teacher answer key / student class set)" rather than a generic title. The
-  name is the protein with the most encoded interfaces and is used only when
-  that maximum is unique; `--title` still overrides it.
+- Changes to the printable-piece output of the time. That output is no longer part
+  of the release (see the notes for v5.12).
 
 ## v1.6.0
 
@@ -255,20 +245,11 @@ All reported counts are unchanged.
 
 ## v1.5.0
 
-Physical output: build the complex with scissors.
+Printable output from the same model.
 
-- New `scijigsaw-tiles` prints an **easy-to-cut set of tiles** (multi-page A4 PDF,
-  or a single SVG) in which every protein is a separate tile. Each interface is a
-  complementary **tab and socket with its own keyed shape** (round / wedge /
-  square, four sizes), so a tab fits only its true partner — the kit is
-  self-correcting, a *control of error* in cardboard.
-- Two variants from the same cut geometry: a **student** set (protein name only —
-  a puzzle) and a **teacher** answer key that adds the connector number, coverage
-  n/N, and the precedence (bridge, *seat last*) and exclusion (dashed,
-  *either/or*) cues that `scijigsaw-count` enumerates, with an assembly-key page.
-- Topology, colour and evolutionary rings are reused from the renderer; only the
-  layout differs. Tests include a page-collision check (overlapping pieces cannot
-  be cut) and a check that the student set carries no solution labels.
+- Added a command that printed the model as separate pieces, each interface a
+  complementary tab and socket. That command and its output are no longer part of
+  the release (see the notes for v5.12); the board renderer is unchanged.
 
 Reproducibility and robustness release accompanying the manuscript.
 

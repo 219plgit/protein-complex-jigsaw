@@ -1,0 +1,6 @@
+held-out targets: 16 subunits x3; and 7ARC (16 subunits, real), built in 26 s
+uniform choice, the policy with no network: 16 0.534, 7ARC 0.553
+
+mean total variation against the exact split probabilities, by the largest network in training
+trained up to  pool build   16 subunits          7ARC
+12                     0 s         0.065         0.057

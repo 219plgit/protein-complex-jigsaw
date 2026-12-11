@@ -1,0 +1,47 @@
+550 pairs of interfaces that close at different steps, over 25 complexes
+ratio of the sizes       pairs    share
+within 10%                  31     5.6%
+10-50%                     141    25.6%
+1.5-2x                      67    12.2%
+over 2x                    311    56.5%
+
+share of pairs ordered correctly (0.5 is a coin toss); the direction of each quantity from the other complexes
+                             within 10%         10-50%         1.5-2x        over 2x
+buried surface              0.226( 31)    0.674(141)    0.851( 67)    0.855(311)
+apolar fraction             0.774( 31)    0.738(141)    0.851( 67)    0.534(311)
+hot-spot fraction           0.839( 31)    0.489(141)    0.642( 67)    0.659(311)
+uncharged fraction          0.774( 31)    0.659(138)    0.697( 66)    0.569(311)
+hydrogen-bond density       0.700( 30)    0.333(141)    0.266( 64)    0.408(306)
+least compact chain         0.533( 30)    0.659(123)    0.807( 57)    0.622(262)
+structured                  0.452( 31)    0.674(141)    0.672( 67)    0.542(308)
+hb share                    0.500( 30)    0.319(141)    0.328( 64)    0.569(306)
+segments                    0.483( 29)    0.647(139)    0.818( 66)    0.858(310)
+mean run                    0.516( 31)    0.582(141)    0.642( 67)    0.627(311)
+longest run                 0.481( 27)    0.444(133)    0.604( 53)    0.808(307)
+segments per residue        0.484( 31)    0.418(141)    0.358( 67)    0.373(311)
+longest helix               0.100( 30)    0.500(134)    0.820( 61)    0.690(258)
+
+near ties (sizes within 10%): the pairs, and the complexes they come from
+
+the near ties by complex: 1D09 9, 1RLB 7, 3VYT 4, 4IGC 3, 3UKU 2, 4GWP 2, 1VCB 1, 1IKN 1, 2BQ1 1, 2E9X 1
+                         pairs correct   p, pairs          complexes    p, sign   95% interval
+  buried surface               7 of 31      0.003      2 of 10      0.289   0.03--0.59
+  apolar fraction             24 of 31      0.003      7 of 10      0.344   0.53--0.96
+  hot-spot fraction           26 of 31    1.9e-04      9 of 10      0.021   0.62--1.00
+  uncharged fraction          24 of 31      0.003      5 of 10      1.000   0.38--0.93
+  hydrogen-bond density       21 of 30      0.043      5 of 10      1.000   0.26--0.93
+  least compact chain         16 of 30      0.856      4 of 10      1.000   0.15--0.90
+  structured                  14 of 31      0.720      5 of 10      1.000   0.13--0.85
+  hb share                    15 of 30      1.000      4 of 10      1.000   0.16--0.82
+  segments                    14 of 29      1.000      5 of 10      1.000   0.16--0.88
+  mean run                    16 of 31      1.000      4 of 10      0.754   0.17--0.81
+  longest run                 13 of 27      1.000      3 of  8      0.727   0.00--0.82
+  segments per residue        15 of 31      1.000      6 of 10      0.754   0.19--0.83
+  longest helix                3 of 30    8.4e-06      0 of  9      0.016   0.02--0.28
+
+  p, pairs: two-sided binomial over the pairs, which treats them as independent and is therefore optimistic.
+  p, sign: two-sided sign test over the complexes, counting each complex once, for the complexes it decides.
+  95% interval: 10,000 resamples of the complexes with replacement, of the share of pairs ordered correctly.
+  Measures that order the pairs as buried surface does carry its decision rather than information of their own.
+
+The quantities of segment_features.json are reported only for the complexes whose structures were available when it ran.

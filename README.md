@@ -13,9 +13,8 @@ competitions between partners, each with its source) and computes, exactly:
 - how scores (interface size, abundance) change the probabilities of the allowed pathways, without removing any;
 - what happens when a subunit or an interface is removed.
 
-The same accepted model is drawn as printable jigsaw-like pieces with exercises and answer keys
-(method → tool → education). For complexes too large for the exact calculation, `research/pcj_gfn/` contains
-neural GFlowNets that were checked against the exact answers.
+For complexes too large for the exact calculation, `research/pcj_gfn/` contains neural GFlowNets that were
+checked against the exact answers.
 
 Counts are exact for the accepted model. They are not measured frequencies of assembly pathways in the cell.
 
@@ -31,7 +30,7 @@ For a complex of your own, either write one interface per row in a CSV file (`pr
 structure file:
 
 ```bash
-pcjigsaw-contacts 7ARC.cif --out interfaces.csv          # heavy-atom contacts within 5 A, one row an interface
+pcjigsaw-contacts 7ARC.cif.gz --out interfaces.csv       # heavy-atom contacts within 5 A, one row an interface
 pcjigsaw-analyse interfaces.csv --bottlenecks --json results.json
 ```
 
@@ -41,9 +40,15 @@ options, and the table below explains them.
 ## Install
 
 ```bash
-python -m pip install -e .            # exact engine, command line, teaching material
+python -m pip install -e .            # the exact engine and the command line
 python -m pip install -e ".[dev]"     # adds the test suite:  pytest -q
 python -m pip install -e ".[dev,gfn]" # adds PyTorch, needed only by research/pcj_gfn
+```
+
+To install a released version without cloning, naming the tag you want:
+
+```bash
+python -m pip install "git+https://github.com/219plgit/protein-complex-jigsaw@v5.12"
 ```
 
 Or in a container, which needs nothing installed but Docker:
@@ -144,8 +149,6 @@ subunits take minutes. More examples are in `examples/analyse/README.md`.
 
 ```bash
 pcjigsaw-render examples/vamp2/proteins.csv examples/vamp2/interactions.csv --out board.svg   # the model drawn as pieces
-pcjigsaw-tiles  examples/vamp2/proteins.csv examples/vamp2/interactions.csv --out kit.pdf     # printable pieces, student and teacher sets
-pcjigsaw-teach  vamp2 my_pack/        # worksheets and answer keys, every number computed exactly
 pcjigsaw-variant vamp2 --label "syntaxin-1A not available" --unavailable Syntaxin-1A          # built-in models
 pcjigsaw-count all                    # built-in models: VAMP2, NLRP3 inflammasome, 30S subunit
 pcjigsaw-bench                        # how strongly binding dependencies reduce the number of binding orders
@@ -201,10 +204,9 @@ Supplementary Table S2), as stated on the page; `pcjigsaw-analyse` gives the mod
 ```
 src/pcjigsaw/            the package: the exact engine, the command line, the contact extraction
 src/scijigsaw/           the earlier package name, kept for the commands that were published under it
-                         (pcjigsaw-count, -bench, -extract, -render, -tiles); the engine itself is in pcjigsaw
+                         (pcjigsaw-count, -bench, -extract, -render); the engine itself is in pcjigsaw
 tests/                   the test suite (pytest -q)
 examples/                interface tables, structures and small scripts that use the package
-education/               the printable pieces, exercises and answer keys
 research/pcj_gfn/        the neural GFlowNets, their runs and their results
 benchmark/, analysis/    the data and scripts of the comparisons in the article
 docs/release_notes/      the notes of every release
@@ -228,5 +230,5 @@ dependency, *exclusion* for competition. The package was first distributed as `s
 ## Citation and licence
 
 Please cite the manuscript and the version of the software you used; see `CITATION.cff`.
-*Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways*
-(Liò and Liò). Repository: https://github.com/219plgit/protein-complex-jigsaw. MIT licence, see `LICENSE`.
+*Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways* (Liò).
+Repository: https://github.com/219plgit/protein-complex-jigsaw. MIT licence, see `LICENSE`.

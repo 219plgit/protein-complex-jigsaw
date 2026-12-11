@@ -124,31 +124,3 @@ def _render(argv=None):
     print(board.report())
     print(f"\nwrote {path}")
 
-
-@_friendly
-def _tiles(argv=None):
-    """scijigsaw-tiles : interaction table -> printable cut-out kit(s)."""
-    ap = argparse.ArgumentParser(
-        description="Print an easy-to-cut set of tiles for building the complex by hand.")
-    ap.add_argument("proteins")
-    ap.add_argument("interactions")
-    ap.add_argument("--out", default="tiles.pdf",
-                    help="output file; .pdf gives multi-page A4 with an instruction/key "
-                         "page, .svg a single stacked sheet")
-    ap.add_argument("--variant", choices=["student", "teacher", "backs", "both"], default="both",
-                    help="'student' = names only (a puzzle); 'teacher' = the answer key "
-                         "with connector numbers, coverage and precedence/exclusion cues; "
-                         "'both' writes _student and _teacher files")
-    ap.add_argument("--title", default=None)
-    a = ap.parse_args(argv)
-
-    from .tiles import tiles
-    kit, paths = tiles(a.proteins, a.interactions, a.out, a.variant, a.title)
-    print(f"pieces     {len(kit.tiles)}")
-    print(f"connectors {len(kit.connectors)}  "
-          f"(each interface has its own connector shape; a tab fits only its socket)")
-    for p in paths:
-        print(f"wrote {p}")
-    print("\n  Print at 100% and cut on the solid lines. The student set carries only")
-    print("  protein names; matching connector shapes make it self-correcting. The")
-    print("  teacher set adds the numbers, coverage and the precedence/exclusion answer.")

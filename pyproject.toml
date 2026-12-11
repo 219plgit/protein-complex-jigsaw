@@ -4,14 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "protein-complex-jigsaw"
-version = "5.11"
+version = "5.12"
 description = "Protein Complex Jigsaw: exact generative flow over admissible protein-complex assembly mechanisms"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
   { name = "Pietro Liò", email = "pl219@cam.ac.uk" },
-  { name = "Maria Teresa Liò", email = "maria.lio@edu.unifi.it" },
 ]
 keywords = ["bioinformatics", "protein complexes", "assembly", "GFlowNet", "generative flow", "variant interpretation"]
 classifiers = [
@@ -42,18 +41,15 @@ pcjigsaw-count   = "scijigsaw.cli:_assembly"
 pcjigsaw-bench   = "scijigsaw.cli:_bench"
 pcjigsaw-extract = "scijigsaw.cli:_extract"
 pcjigsaw-render  = "scijigsaw.cli:_render"
-pcjigsaw-tiles   = "scijigsaw.cli:_tiles"
 pcjigsaw-variant = "pcjigsaw.cli:variant_main"
 pcjigsaw-analyse = "pcjigsaw.analyse:main"
 pcjigsaw-contacts = "pcjigsaw.contacts:main"
-pcjigsaw-teach   = "pcjigsaw.education.cli:main"
 
 # Backward-compatible command aliases for existing users and old notebooks.
 scijigsaw-count   = "scijigsaw.cli:_assembly"
 scijigsaw-bench   = "scijigsaw.cli:_bench"
 scijigsaw-extract = "scijigsaw.cli:_extract"
 scijigsaw-render  = "scijigsaw.cli:_render"
-scijigsaw-tiles   = "scijigsaw.cli:_tiles"
 
 [project.urls]
 Repository = "https://github.com/219plgit/protein-complex-jigsaw"
@@ -61,10 +57,6 @@ Issues     = "https://github.com/219plgit/protein-complex-jigsaw/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
-
-[tool.setuptools.package-data]
-"pcjigsaw.education" = ["data/*.json", "data/models/*.json", "data/models/*/*.csv", "data/models/*/*.json",
-                        "data/vamp2_board/*.csv", "data/gflownet/*.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -1,13 +1,13 @@
 # Reproducing the results of the manuscript
 
-*Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways* (Liò and Liò).
+*Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways* (Liò).
 `RESULTS_INDEX.csv` lists, for each reported result, the script, the command and the output. Outputs given as `(printed)` are printed by the command; the logs of the runs behind the manuscript are in the folder `verification_logs/` of the reproducibility package that accompanies the submission.
 
 ## Where things are
 
 | Path | Contents |
 |---|---|
-| `src/`, `examples/`, `education/`, `tests/` | the exact engine, encodings, teaching material and tests |
+| `src/`, `examples/`, `tests/` | the exact engine, the encodings and the tests |
 | `reproduce_all.py`, `verify_paper.py`, `scripts/` | counts, supports and checks for eIF3, VAMP2/SNARE and the proteasome; GTEx weighting; disassembly |
 | `research/pcj_gfn/` | exact calculation on 7ARC; PCJ-GFN and the models compared with it (`neural/`, `check/`); networks of different size and density (`sweep/`); interfaces removed (`incomplete/`); interface composition (`composition/`); complex I modules (`modules/`); the GFlowNet that proposes joins, 7ARC and the complete complex I (`joinflow/`). Results, logs and trained models are included. |
 | `figures/` | Figures 1 and 2 of the main text |

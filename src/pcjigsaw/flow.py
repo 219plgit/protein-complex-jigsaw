@@ -17,7 +17,7 @@ counts valid while moving the new computational surface into ``pcjigsaw``.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from functools import lru_cache
+from functools import wraps
 import math
 import random
 from typing import Callable, FrozenSet, Hashable, Iterable, Mapping, Protocol, Sequence
@@ -30,6 +30,53 @@ MergeWeight = Callable[[Subset, Subset, Subset], float]
 
 def _unit_weight(*_args) -> float:
     return 1.0
+
+
+def _memoise(method):
+    """Memoise a method in a cache owned by the instance.
+
+    ``functools.lru_cache`` on a method keeps its arguments, ``self`` among them, in a cache that belongs to the class, so an
+    analysis stays in memory for as long as the process runs.  A script that compares many evidence models in one process holds
+    every one of them.  The cache here lives in the instance, so it is released with the analysis.
+    """
+    name = "_memo_" + method.__name__
+
+    @wraps(method)
+    def wrapper(self, *args):
+        cache = self.__dict__.get(name)
+        if cache is None:
+            cache = self.__dict__[name] = {}
+        try:
+            hit = cache.get(args, _MISS)
+        except TypeError:                              # an unhashable argument: compute without caching
+            return method(self, *args)
+        if hit is not _MISS:
+            return hit
+        value = cache[args] = method(self, *args)
+        return value
+
+    return wrapper
+
+
+_MISS = object()
+
+
+def _log_sum_exp(terms: Sequence[float]) -> float:
+    """log of a sum of exponentials, computed so that large terms do not overflow. -inf when there is nothing to sum."""
+    terms = [t for t in terms if t > -math.inf]
+    if not terms:
+        return -math.inf
+    top = max(terms)
+    if top == math.inf:
+        return math.inf
+    return top + math.log(sum(math.exp(t - top) for t in terms))
+
+
+def _probabilities_from_logs(logs: Sequence[float]) -> list[float]:
+    total = _log_sum_exp(logs)
+    if total == -math.inf:
+        return [0.0] * len(logs)
+    return [math.exp(t - total) if t > -math.inf else 0.0 for t in logs]
 
 
 def _finite_nonnegative(value: float, label: str = "weight") -> float:
@@ -153,7 +200,7 @@ class ExactSeedFlow:
             out.append(u)
         return tuple(sorted(out))
 
-    @lru_cache(maxsize=None)
+    @_memoise
     def flow(self, state: Subset = frozenset()) -> float:
         state = frozenset(state)
         self._visited.add(state)
@@ -167,19 +214,37 @@ class ExactSeedFlow:
                 total += w * self.flow(nxt)
         return total
 
+    @_memoise
+    def log_flow(self, state: Subset = frozenset()) -> float:
+        """``log(flow(state))``, summed so that weights too large for a double do not overflow."""
+        state = frozenset(state)
+        if state == self.full:
+            return 0.0
+        terms = []
+        for u in self.admissible_additions(state):
+            w = _finite_nonnegative(self.step_weight(state, u), "step weight")
+            if w:
+                terms.append(math.log(w) + self.log_flow(state | {u}))
+        return _log_sum_exp(terms)
+
     def transitions(self, state: Subset = frozenset()) -> tuple[SeedStep, ...]:
         state = frozenset(state)
         z = self.flow(state)
-        if z <= 0:
+        if z <= 0 and not math.isnan(z):
             return ()
-        rows = []
+        candidates = []
         for u in self.admissible_additions(state):
             nxt = state | {u}
             w = _finite_nonnegative(self.step_weight(state, u), "step weight")
             q = self.flow(nxt)
-            mass = w * q
-            if mass > 0:
-                rows.append(SeedStep(state, u, nxt, w, q, mass / z))
+            candidates.append((u, nxt, w, q, w * q))
+        masses = [c[4] for c in candidates]
+        if math.isfinite(z) and all(math.isfinite(x) for x in masses):
+            probs = [x / z if x > 0 else 0.0 for x in masses]
+        else:                                          # the products overflowed a double; the same sum in log space does not
+            probs = _probabilities_from_logs([math.log(c[2]) + self.log_flow(c[1]) if c[2] > 0 else -math.inf
+                                              for c in candidates])
+        rows = [SeedStep(state, u, nxt, w, q, p) for (u, nxt, w, q, mass), p in zip(candidates, probs) if p > 0]
         return tuple(rows)
 
     def sample_history(self, rng: random.Random | None = None) -> tuple[Component, ...]:
@@ -295,7 +360,7 @@ class ExactMergerFlow:
             out.append((A, B))
         return tuple(out)
 
-    @lru_cache(maxsize=None)
+    @_memoise
     def flow(self, subset: Subset | None = None) -> float:
         subset = self.full if subset is None else frozenset(subset)
         self._visited.add(subset)
@@ -310,18 +375,38 @@ class ExactMergerFlow:
                 total += w * self.flow(A) * self.flow(B)
         return total
 
+    @_memoise
+    def log_flow(self, subset: Subset | None = None) -> float:
+        """``log(flow(subset))``, summed so that weights too large for a double do not overflow."""
+        subset = self.full if subset is None else frozenset(subset)
+        if len(subset) == 1:
+            return 0.0
+        if not self.valid_intermediate(subset):
+            return -math.inf
+        terms = []
+        for A, B in self.admissible_splits(subset):
+            w = _finite_nonnegative(self.merge_weight(A, B, subset), "merge weight")
+            if w:
+                terms.append(math.log(w) + self.log_flow(A) + self.log_flow(B))
+        return _log_sum_exp(terms)
+
     def splits(self, parent: Subset | None = None) -> tuple[MergerSplit, ...]:
         parent = self.full if parent is None else frozenset(parent)
         z = self.flow(parent)
-        if z <= 0:
+        if z <= 0 and not math.isnan(z):
             return ()
-        rows = []
+        candidates = []
         for A, B in self.admissible_splits(parent):
             w = _finite_nonnegative(self.merge_weight(A, B, parent), "merge weight")
             fa, fb = self.flow(A), self.flow(B)
-            mass = w * fa * fb
-            if mass > 0:
-                rows.append(MergerSplit(parent, A, B, w, fa, fb, mass / z))
+            candidates.append((A, B, w, fa, fb, w * fa * fb))
+        masses = [c[5] for c in candidates]
+        if math.isfinite(z) and all(math.isfinite(x) for x in masses):
+            probs = [x / z if x > 0 else 0.0 for x in masses]
+        else:                                          # the products overflowed a double; the same sum in log space does not
+            probs = _probabilities_from_logs([math.log(c[2]) + self.log_flow(c[0]) + self.log_flow(c[1]) if c[2] > 0
+                                              else -math.inf for c in candidates])
+        rows = [MergerSplit(parent, A, B, w, fa, fb, p) for (A, B, w, fa, fb, mass), p in zip(candidates, probs) if p > 0]
         return tuple(rows)
 
     def sample_tree(self, rng: random.Random | None = None, subset: Subset | None = None):
@@ -346,7 +431,7 @@ class ExactMergerFlow:
             self.sample_tree(rng, chosen.right),
         )
 
-    @lru_cache(maxsize=None)
+    @_memoise
     def _containing_flow(self, event: Subset, parent: Subset) -> float:
         event, parent = frozenset(event), frozenset(parent)
         if not event.issubset(parent):
@@ -371,6 +456,10 @@ class ExactMergerFlow:
         """
         event = frozenset(event)
         z = self.flow(self.full)
+        if not math.isfinite(z):
+            raise ValueError(
+                "the total reward overflowed a double: support cannot be read as a ratio. Scale the merge weights (their "
+                "logarithms shifted by a constant leave every probability unchanged) or read log_flow, which does not overflow")
         if z <= 0:
             return {"subset": sorted(event), "flow_containing": 0.0,
                     "flow_total": 0.0, "support": float("nan"),

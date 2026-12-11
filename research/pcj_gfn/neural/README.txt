@@ -51,6 +51,41 @@ Python 3, NumPy, PyTorch (CPU is enough; all runs were made on two CPU cores).
                   averages log F over the runs found in those folders (a geometric mean of the flows; the policy depends on
                   differences of log F, and the runs differ most in the level), prints each run and the ensembles, and takes each
                   run's description, exact base, weighting and beta from its .json so that runs of one kind are not read as another
+  transfer_wl.py  one sampler for many complexes: can PCJ-WLGFN be read on a complex it was never trained on?  Its features are
+                  fixed Weisfeiler-Lehman statistics of a subcomplex, so the same parameters apply to any interface network.
+                  log F is regressed on the exact log Z of the training complexes (the distillation above) and the policy is then
+                  compared with the exact split probabilities of a complex that was not trained on.
+                  python3 transfer_wl.py [--steps 3000] [--seeds 22 23 24] [--loo-seeds 1] -> transfer_wl.json, transfer_wl.txt
+                  Each of the 25 complexes with reported subcomplexes left out in turn, trained on the other 24: mean total
+                  variation 0.011 against 0.105 for uniform choice, lower in 23 of 25 (the two others have a single split and both
+                  give 0.000); on the largest, 1D09 with 12 subunits and 1,219 states, 0.064 against 0.340.
+                  7ARC, never trained on, from three pools (three seeds, 3,000 steps, 6-7 s of training each):
+                    the 25 real complexes (3-12 subunits)      mean TV 0.086-0.101, tree KL 0.69-1.17 nats, log Z error +3.6..+5.3
+                    96 synthetic networks (6-14 subunits)      mean TV 0.039-0.050, tree KL 0.11-0.21,      log Z error +0.3..+1.9
+                    both pools together (121 networks)         mean TV 0.041-0.048, tree KL 0.12-0.23,      log Z error +0.9..+1.4
+                  Uniform choice on 7ARC is 0.553; the same network trained on 7ARC itself reaches 0.026-0.028 in 39 minutes
+                  (results_longer/) and PCJ-GFN 0.029-0.031 in about 100 minutes.  What decides the accuracy is the range of sizes
+                  the pool covers, not whether its networks are real: adding the real complexes to the synthetic pool changes
+                  nothing, and the real pool alone, which stops at 12 subunits, is the weakest of the three on a 16-subunit complex.
+                  The class is taken from the source of train_recursive.py, so this script cannot drift from the published model.
+  transfer_sizes.py   how far above its training sizes can the sampler be read?  The largest training network is varied and
+                  everything else held fixed; the sampler is read on networks of 12, 14 and 16 subunits that are in no pool, and
+                  on 7ARC.  python3 transfer_sizes.py [--min-subunits 6] [--max-subunits 8 10 12 14 16] [--graphs 48] [--steps 3000]
+                  -> transfer_sizes.json, transfer_sizes.txt.  Mean total variation, three seeds, 48 networks per pool:
+                    trained up to      12 subunits  14 subunits  16 subunits  7ARC
+                     8 subunits            0.043       0.057        0.067     0.074
+                    10 subunits            0.040       0.052        0.059     0.057
+                    12 subunits            0.041       0.051        0.058     0.055
+                    14 subunits            0.037       0.047        0.053     0.042
+                    16 subunits            0.038       0.048        0.054     0.046
+                  Uniform choice is 0.358, 0.455, 0.535 and 0.553 on the same four targets.  Extrapolation is gentle: a pool that
+                  stops at 8 subunits, read on twice that size, is about 1.6 times less accurate than the best pool and still
+                  seven times better than no network, and covering the target size brings nothing (16 is no better than 14).
+                  Two controls explain why the pool of real complexes in transfer_wl.py does worse (0.086-0.101 on 7ARC): with 25
+                  synthetic networks of 6 to 12 subunits, the range of the real pool, the result is 0.057
+                  (transfer_sizes_control_6to12.*), and with 25 of 4 to 7 subunits, where the mass of the real pool lies, it is
+                  0.105 (transfer_sizes_control_4to7.*).  What matters is therefore how large the training networks typically are,
+                  not whether they are real complexes and not the largest size the pool happens to reach.
   aggregate.py    ranges over seeds -> results/summary_neural.json
   run_all.sh      the first set of runs (seeds 19, 20, 21) -> results/
   queue.tsv, run_queue.sh   the second set, 41 runs -> results_rerun/ : seeds 22, 23, 24 of every model; same-seed repeats

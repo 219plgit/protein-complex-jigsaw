@@ -314,4 +314,23 @@ shapley_descriptors_test.py   Shapley values of eight descriptors: the gain in m
                         it gives -1.537, higher than size alone in 14 complexes and lower in 10 (p 0.46).
                         With co-folding predictions (--table results.csv, --af3 DIR or --boltz DIR) the predicted confidence of
                         each pair joins as a ninth player, on the complexes whose pairs all have a prediction
-                        (shapley_with_confidence.json, .txt).  No result of this is included.
+                        (shapley_with_confidence.json, .txt), computed from the predictions the user supplies.
+segment_features.py     the segments an interface is built of: runs of residues in contact along a chain, from the annotations of the
+                        deposited files (python3 segment_features.py STRUCTURES_DIR -> segment_features.json; 365 interfaces of the
+                        28 complexes).  Per interface: the number of segments, the mean and longest run, how many runs lie in a
+                        helix, a strand or neither, and the longest run inside a helix or a strand.  Interfaces are fragmented: 8.8
+                        to 44.5 runs per chain, mean run 1.6 to 3.3 residues, so the patches of contact are short everywhere.
+near_ties_test.py       when does the size of an interface decide the order, and what decides it when the sizes are alike?  Every
+                        pair of interfaces of one complex that close at different steps is one trial (550 pairs over the 25
+                        complexes), grouped by the ratio of the two buried surfaces; the direction of every quantity comes from the
+                        other 24 complexes.  Buried surface orders 0.855 of the pairs beyond twofold, 0.851 at 1.5 to 2 times,
+                        0.674 at 10 to 50% and 7 of 31 within 10%, where the smaller interface closes first in 24.  At those near
+                        ties the composition orders instead: hot-spot fraction 26 of 31 (binomial p < 0.001), apolar and uncharged
+                        fractions 24 of 31 (p = 0.003), hydrogen-bond density 21 of 30 (p = 0.043).  Per complex, the hot-spot
+                        fraction holds a majority in 9 of the 10 complexes with near ties, the apolar fraction in 7, buried surface
+                        in 2.  Cautions: the 31 pairs come from 10 complexes, 1D09 nine of them and 1RLB seven; conditioning on
+                        equal size can invert a weak signal, which is what the buried-surface row shows; and the hot-spot fraction
+                        names the same interface as the apolar fraction in 29 of the 31 pairs.  The segments add nothing where size
+                        fails (their number follows size: 0.858 beyond twofold, 0.483 at the near ties; mean run, longest run and
+                        segments per residue are at chance), and the one inversion among them, the shorter longest helical run
+                        closing first in 27 of 30, picks the same interface as the failing size rule in 23 of them.

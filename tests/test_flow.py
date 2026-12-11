@@ -151,3 +151,70 @@ def test_typed_encodings_do_not_add_the_seed():
     assert ExactSeedFlow(eif3).flow() == 6
     assert ExactMergerFlow(eif3).flow() == 14
     assert eif3.n_orders_permitted(contact_connected=True) == 6
+
+
+def test_probabilities_survive_weights_too_large_for_a_double():
+    """Merge weights of 1e200 overflow the product of three of them; the probabilities are still 1/2 and 1/3.
+
+    Before this was fixed the total flow became inf and every probability NaN, which is worse than an error: a script would
+    carry the NaN into a report.
+    """
+    path = AssemblyLike(requires={"A": set(), "B": set(), "C": set()},
+                        contacts=[("A", "B"), ("B", "C")], units=["A", "B", "C"])
+    f = ExactMergerFlow(path, merge_weight=lambda A, B, S: 1e200)
+    rows = f.splits()
+    assert len(rows) == 2
+    assert all(math.isclose(r.probability, 0.5) for r in rows)
+    assert math.isclose(sum(r.probability for r in rows), 1.0)
+
+    triangle = AssemblyLike(requires={"A": set(), "B": set(), "C": set()},
+                            contacts=[("A", "B"), ("B", "C"), ("A", "C")], units=["A", "B", "C"])
+    g = ExactMergerFlow(triangle, merge_weight=lambda A, B, S: 1e200)
+    rows = g.splits()
+    assert len(rows) == 3
+    assert all(math.isclose(r.probability, 1 / 3) for r in rows)
+
+    s = ExactSeedFlow(triangle, step_weight=lambda state, u: 1e200)
+    rows = s.transitions()
+    assert math.isclose(sum(r.probability for r in rows), 1.0)
+    assert all(math.isclose(r.probability, 1 / 3) for r in rows)
+
+
+def test_log_flow_agrees_with_the_logarithm_of_the_flow():
+    m = AssemblyLike(requires={"A": set(), "B": set(), "C": set()},
+                     contacts=[("A", "B"), ("B", "C")], units=["A", "B", "C"])
+    f = ExactMergerFlow(m)
+    assert f.flow() > 0 and math.isclose(f.log_flow(), math.log(f.flow()))
+    s = ExactSeedFlow(m)
+    assert s.flow() > 0 and math.isclose(s.log_flow(), math.log(s.flow()))
+
+    weighted = ExactMergerFlow(m, merge_weight=lambda A, B, S: 2.0 + len(S))
+    assert math.isclose(weighted.log_flow(), math.log(weighted.flow()))
+
+    # a model with no admissible tree: the logarithm of nothing is minus infinity, not an error
+    blocked = AssemblyLike(requires={"A": set(), "B": set(), "C": {"A", "B"}, "D": {"C"}})
+    assert ExactMergerFlow(blocked).flow() == 0.0
+    assert ExactMergerFlow(blocked).log_flow() == -math.inf
+
+
+def test_support_says_so_rather_than_returning_a_number_when_the_total_overflows():
+    import pytest
+    m = AssemblyLike(requires={"A": set(), "B": set(), "C": set()},
+                     contacts=[("A", "B"), ("B", "C")], units=["A", "B", "C"])
+    f = ExactMergerFlow(m, merge_weight=lambda A, B, S: 1e200)
+    with pytest.raises(ValueError, match="overflowed"):
+        f.support(("A", "B"))
+
+
+def test_an_analysis_is_released_when_it_goes_out_of_scope():
+    """The method caches belong to the instance, so a script that compares many models does not keep them all."""
+    import gc
+    import weakref
+    m = AssemblyLike(requires={"A": set(), "B": set(), "C": {"A", "B"}})
+    f = ExactMergerFlow(m)
+    f.flow()
+    f.support(("A", "B"))
+    ref = weakref.ref(f)
+    del f
+    gc.collect()
+    assert ref() is None

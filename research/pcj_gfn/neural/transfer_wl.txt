@@ -1,0 +1,42 @@
+25 complexes with a connected interface network and a choice of splits: 1A0R(3), 1BXR(8), 1D09(12), 1DU3(6), 1ES7(4), 1GPQ(4), 1HEZ(5), 1IKN(3), 1KF6(4), 1KRA(9), 1RLB(6), 1S5B(6), 1VCB(3), 1W88(5), 2AZE(3), 2BQ1(4), 2E9X(4), 2NS1(6), 2QSP(4), 3FH6(4), 3UKU(7), 3VYT(6), 4GWP(7), 4HI0(6), 4IGC(6)
+
+each complex left out: mean total variation against the exact split probabilities (0.5 is a coin toss)
+complex   chains    states  left out   uniform
+1A0R           3         1     0.000     0.000
+1BXR           8        60     0.036     0.162
+1D09          12      1219     0.064     0.340
+1DU3           6        32     0.008     0.120
+1ES7           4         5     0.009     0.049
+1GPQ           4         5     0.010     0.061
+1HEZ           5         6     0.005     0.080
+1IKN           3         1     0.002     0.014
+1KF6           4         5     0.005     0.056
+1KRA           9       375     0.028     0.276
+1RLB           6        40     0.006     0.137
+1S5B           6        37     0.011     0.123
+1VCB           3         1     0.000     0.000
+1W88           5        15     0.005     0.090
+2AZE           3         1     0.002     0.048
+2BQ1           4         3     0.001     0.044
+2E9X           4         5     0.003     0.089
+2NS1           6        42     0.009     0.126
+2QSP           4         5     0.006     0.083
+3FH6           4         5     0.003     0.051
+3UKU           7        59     0.016     0.155
+3VYT           6        17     0.010     0.104
+4GWP           7        64     0.020     0.164
+4HI0           6        23     0.006     0.122
+4IGC           6        37     0.014     0.130
+better than uniform choice in 23 of 25 complexes; mean 0.011 against 0.105
+
+7ARC (16 subunits, 46 interfaces), no training on it
+  trained on real complexes     seed 22: mean TV 0.1009, tree KL 1.17 nats, log Z error +5.34, 6 s of training
+  trained on real complexes     seed 23: mean TV 0.0859, tree KL 0.69 nats, log Z error +3.58, 6 s of training
+  trained on real complexes     seed 24: mean TV 0.0880, tree KL 0.75 nats, log Z error +4.95, 6 s of training
+  trained on synthetic networks seed 22: mean TV 0.0387, tree KL 0.11 nats, log Z error +0.28, 6 s of training
+  trained on synthetic networks seed 23: mean TV 0.0504, tree KL 0.21 nats, log Z error +1.92, 7 s of training
+  trained on synthetic networks seed 24: mean TV 0.0474, tree KL 0.19 nats, log Z error +0.28, 7 s of training
+  trained on real and synthetic seed 22: mean TV 0.0408, tree KL 0.12 nats, log Z error +1.00, 6 s of training
+  trained on real and synthetic seed 23: mean TV 0.0484, tree KL 0.18 nats, log Z error +1.39, 7 s of training
+  trained on real and synthetic seed 24: mean TV 0.0453, tree KL 0.23 nats, log Z error +0.92, 7 s of training
+  uniform choice on 7ARC: mean TV 0.553

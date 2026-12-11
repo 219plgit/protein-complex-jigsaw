@@ -64,3 +64,17 @@ def test_wrong_chain_fails_loudly(tmp_path):
     """Silence here would be worse than an error."""
     with pytest.raises(SystemExit):
         _run(tmp_path, "7DDO", chains="A,B")
+
+
+def test_compressed_structure_reads_as_the_plain_file(tmp_path):
+    """A .cif.gz or .pdb.gz downloaded from the PDB gives exactly the interfaces of the uncompressed file."""
+    import gzip
+    import shutil as sh
+
+    from pcjigsaw.contacts import chain_interfaces
+
+    plain = os.path.join(EXP, "2XHE.pdb")
+    packed = tmp_path / "2XHE.pdb.gz"
+    with open(plain, "rb") as src, gzip.open(packed, "wb") as dst:
+        sh.copyfileobj(src, dst)
+    assert chain_interfaces(str(packed)) == chain_interfaces(plain)

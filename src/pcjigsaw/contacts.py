@@ -1,7 +1,7 @@
 """Interfaces between the chains of a deposited or predicted structure: ``pcjigsaw-contacts``.
 
-Reads one structure of a complex (mmCIF or PDB format) and writes one row per pair of chains that are in contact,
-ready for ``pcjigsaw-analyse``.  The rule is that of the manuscript: heavy atoms of polymer residues within the
+Reads one structure of a complex (mmCIF or PDB format, compressed with gzip or not) and writes one row per pair of chains
+that are in contact, ready for ``pcjigsaw-analyse``.  The rule is that of the manuscript: heavy atoms of polymer residues within the
 cut-off (5 A by default); a pair of chains is an interface when each chain has at least three residues in contact.
 
 The asymmetric unit of a crystal structure is not always the biological assembly: give the assembly file when the
@@ -96,6 +96,14 @@ def chain_interfaces(path, cutoff=5.0, min_residues_in_contact=3, min_chain_resi
     mass, 6.3 M^0.73), ``assembly_score``, their combination weighted by importance (see assembly_scores), and ``atom_pairs_12``,
     the number of pairs of heavy atoms of the two chains within 12 A: a size that also counts the atoms behind those in contact."""
     from Bio.PDB import MMCIFParser, PDBParser, NeighborSearch
+    if str(path).lower().endswith(".gz"):          # files downloaded from the PDB are usually compressed
+        import gzip, shutil, tempfile
+        inner = os.path.splitext(os.path.basename(path))[0]
+        with tempfile.TemporaryDirectory() as tmp:
+            plain = os.path.join(tmp, inner or "structure.cif")
+            with gzip.open(path, "rb") as src, open(plain, "wb") as dst:
+                shutil.copyfileobj(src, dst)
+            return chain_interfaces(plain, cutoff, min_residues_in_contact, min_chain_residues, buried_surface, descriptors)
     cif = os.path.splitext(path)[1].lower() in (".cif", ".mmcif")
     structure = (MMCIFParser(QUIET=True) if cif else PDBParser(QUIET=True)).get_structure("s", path)
     model = next(iter(structure))

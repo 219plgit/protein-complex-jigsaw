@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
 """
-jigsaw_extract.py -- ADVANCED TIER of the Scientific Jigsaw.
+Interfaces and competitions from structures: ``pcjigsaw-extract``.
 
-    structures (PDB / mmCIF / AlphaFold)  -->  interactions.csv  -->  the puzzle
+    structures (PDB / mmCIF / AlphaFold)  -->  interactions.csv  -->  a model
 
-The simple tier hands the student a curated interactions.csv: someone has
-ALREADY decided that AP180 and SNAP25 compete. The advanced tier makes the
-student decide -- and every decision is contestable, exposed as a flag, and
-visibly reshapes the puzzle:
+A curated interactions.csv states that AP180 and SNAP25 compete; this module
+derives such statements from coordinates instead, and every decision it makes
+is exposed as a flag and visibly reshapes the model:
 
     --contact-cutoff   what distance counts as a contact?      (default 5.0 A)
     --overlap          what shared-residue fraction makes two
@@ -16,10 +15,9 @@ visibly reshapes the puzzle:
                        cut a socket at all?                    (default 70)
     --n-sub            subsites per interface ladder           (default 5)
 
-Loosen the cutoff and separate sites MERGE: competitors appear that are not
-real. Tighten it and a real competition VANISHES. The student watches their own
-methodological choice reshape the biology. That is the lesson; the picture is
-just where it lands.
+Loosen the cutoff and separate sites merge: competitions appear that are not
+real. Tighten it and a real competition vanishes. The choice of cut-off is
+therefore part of the evidence, and the report states the values used.
 
 THE RULE FOR COMPETITION
 ------------------------
@@ -302,7 +300,7 @@ def _cli():
         print("    has quietly become an arrow diagram.")
 
     print(f"\nwrote {a.out}")
-    print("Now re-run with a different --contact-cutoff and watch the puzzle change.")
+    print("Re-run with a different --contact-cutoff to see how the model depends on it.")
 
 
 
