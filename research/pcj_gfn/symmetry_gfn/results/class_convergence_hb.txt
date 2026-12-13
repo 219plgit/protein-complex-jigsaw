@@ -1,0 +1,28 @@
+hb: 4 subunits, 6 interfaces, 10 subcomplexes of two or more chains in 6 classes (2 symmetries)
+
+classes of intermediates, most visited first (visit = share of trees through at least one member)
+class                   size  copies    equal   scored  sampler      gain
+A+B                        2       2    0.333    0.399    0.399    +0.066
+A+B+D                      3       2    0.400    0.399    0.399    -0.001
+A+B+C                      3       2    0.400    0.381    0.381    -0.019
+B+C                        2       2    0.333    0.358    0.358    +0.025
+B+D                        2       1    0.200    0.140    0.140    -0.060
+A+C                        2       1    0.200    0.131    0.131    -0.069
+
+largest gains from the scores (candidate preferences rather than bottlenecks)
+  A+B                    size 2, equal 0.333 -> scored 0.399 (sampler 0.399)
+  B+C                    size 2, equal 0.333 -> scored 0.358 (sampler 0.358)
+  A+B+D                  size 3, equal 0.400 -> scored 0.399 (sampler 0.399)
+  A+B+C                  size 3, equal 0.400 -> scored 0.381 (sampler 0.381)
+  B+D                    size 2, equal 0.200 -> scored 0.140 (sampler 0.140)
+
+sampler against the exact answer: mean absolute error 0.0001 over 6 classes, largest 0.0003; on the 6 most visited, largest 0.0003
+rank agreement: Spearman 1.000 over all classes, 1.000 over the 6 most visited; the most visited class is also first under the sampler: True
+
+convergence of the first join (7 splits of the whole complex)
+  A+B                    visited by 0.399 of trees; 5 of 7 first joins can reach it, 1 with probability above a half (those carry 0.107 of the first joins)
+  A+B+D                  visited by 0.399 of trees; 2 of 7 first joins can reach it, 2 with probability above a half (those carry 0.399 of the first joins)
+  A+B+C                  visited by 0.381 of trees; 2 of 7 first joins can reach it, 2 with probability above a half (those carry 0.381 of the first joins)
+  B+C                    visited by 0.358 of trees; 5 of 7 first joins can reach it, 1 with probability above a half (those carry 0.083 of the first joins)
+  B+D                    visited by 0.140 of trees; 3 of 7 first joins can reach it, 1 with probability above a half (those carry 0.030 of the first joins)
+  A+C                    visited by 0.131 of trees; 3 of 7 first joins can reach it, 1 with probability above a half (those carry 0.030 of the first joins)

@@ -1,0 +1,16 @@
+25 complexes; training pool of 96 networks of 6 to 14 subunits; 3 seeds
+the unit of analysis is the complex: one mean total variation per complex, the mean of its seeds
+spread over seeds within a complex: median 0.0015, largest 0.0070 (never pooled with the complexes)
+
+all 25 complexes
+  mean TV 0.0072 against 0.1050 for uniform choice; better in 23 of 25
+  Spearman with chains             +0.956
+  Spearman with states             +0.952
+  Spearman with nearest_distance   -0.691
+  Spearman with mean_distance      -0.933
+
+the 12 complexes inside the size range of the pool (6 to 14 subunits): 1BXR(8), 1D09(12), 1DU3(6), 1KRA(9), 1RLB(6), 1S5B(6), 2NS1(6), 3UKU(7), 3VYT(6), 4GWP(7), 4HI0(6), 4IGC(6)
+  nearest_distance   Spearman +0.888 (p=0.0003); with chains held fixed +0.538 (p=0.0898); permuting within equal chain counts +0.538 (p=0.1937)
+  nearest_same_size  Spearman +0.888 (p=0.0002); with chains held fixed +0.538 (p=0.0894); permuting within equal chain counts +0.538 (p=0.1897)
+  nearest_within_one Spearman +0.888 (p=0.0003); with chains held fixed +0.538 (p=0.0912); permuting within equal chain counts +0.538 (p=0.1890)
+  networks of the same size available: 1BXR:11, 1D09:11, 1DU3:14, 1KRA:10, 1RLB:14, 1S5B:14, 2NS1:14, 3UKU:8, 3VYT:14, 4GWP:8, 4HI0:14, 4IGC:14

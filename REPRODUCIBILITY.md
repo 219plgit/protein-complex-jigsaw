@@ -62,4 +62,15 @@ samples, so log Z and the effective sample size agree with the stored ones withi
   by the agreement of six runs with three backward policies on log Z, by the effective sample size, and by comparing every sampled
   subcomplex of three to six chains with the exact calculation (`joinflow/check_small_exact.py`).
 - Section numbers quoted inside older scripts refer to earlier drafts of the manuscript; `RESULTS_INDEX.csv` gives the current ones.
+- The experiments on transfer, on the diagnostics of transfer error, on the classes of intermediates and on
+  the three training objectives are in `research/pcj_gfn/neural/` and `research/pcj_gfn/symmetry_gfn/`, with
+  their stored runs beside them as `.json` and `.txt`. `research/pcj_gfn/neural/verify_transfer_results.py`
+  recomputes every number of those experiments from the stored runs and checks that it occurs in the
+  manuscript. It reads the stored runs by paths relative to this repository and takes the two `.tex` files
+  of the submission as `--main` and `--supp`; with neither given it recomputes the values and prints them.
+- Rank correlations in those scripts use the average rank for tied values, the convention Spearman's
+  coefficient is defined with. This matters wherever the number of subunits or of chains is held fixed,
+  because both repeat values; see the note in `RELEASE_NOTES_v5.13.md`.
+- Training runs are stochastic. The scripts take `--seeds`, the reported runs used 22, 23 and 24, and the
+  stored `.json` files hold the per-seed values, so the statistics can be recomputed without retraining.
 - Versions used for the last check: Python 3.13, NumPy 2.5, SciPy 1.18, PyTorch 2.15 (CPU), pandas 3.0, matplotlib 3.11, networkx 3.7, Biopython 1.88.

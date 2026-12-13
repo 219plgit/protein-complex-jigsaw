@@ -1,0 +1,10 @@
+11 structures; chains [28]; interfaces 70 to 80
+every structure has the same number of chains, so chain count cannot confound this comparison
+
+55 pairs
+  the difference in interface count against the distance   +0.695
+  the difference in interface count against the divergence +0.231
+
+the species relabelled, 20000 permutations
+  distance against sequence divergence                        +0.448 (p=0.0023)
+  the same with the difference in interface count held fixed  +0.411 (p=0.0099)

@@ -1,0 +1,203 @@
+{
+ "method": "PCJ with time",
+ "complexes": [
+  "1A0R",
+  "1IKN",
+  "1VCB",
+  "2AZE",
+  "2E9X",
+  "1KF6",
+  "2BQ1",
+  "2QSP",
+  "3FH6",
+  "1S5B",
+  "3VYT",
+  "4HI0",
+  "4IGC",
+  "3UKU",
+  "4GWP",
+  "1ES7",
+  "1GPQ",
+  "1HEZ",
+  "1W88",
+  "1DU3",
+  "1RLB"
+ ],
+ "reported": 52,
+ "every_subset": {
+  "": 32.0,
+  "apolar fraction": 35.0,
+  "hot-spot fraction": 30.0,
+  "uncharged fraction": 37.0,
+  "hydrogen-bond density": 34.0,
+  "least compact chain": 35.0,
+  "apolar fraction|hot-spot fraction": 32.0,
+  "apolar fraction|uncharged fraction": 35.0,
+  "apolar fraction|hydrogen-bond density": 34.0,
+  "apolar fraction|least compact chain": 35.0,
+  "hot-spot fraction|uncharged fraction": 34.0,
+  "hot-spot fraction|hydrogen-bond density": 34.0,
+  "hot-spot fraction|least compact chain": 35.0,
+  "uncharged fraction|hydrogen-bond density": 37.0,
+  "uncharged fraction|least compact chain": 35.0,
+  "hydrogen-bond density|least compact chain": 35.0,
+  "apolar fraction|hot-spot fraction|uncharged fraction": 34.0,
+  "apolar fraction|hot-spot fraction|hydrogen-bond density": 35.0,
+  "apolar fraction|hot-spot fraction|least compact chain": 35.0,
+  "apolar fraction|uncharged fraction|hydrogen-bond density": 36.0,
+  "apolar fraction|uncharged fraction|least compact chain": 35.0,
+  "apolar fraction|hydrogen-bond density|least compact chain": 35.0,
+  "hot-spot fraction|uncharged fraction|hydrogen-bond density": 34.0,
+  "hot-spot fraction|uncharged fraction|least compact chain": 37.0,
+  "hot-spot fraction|hydrogen-bond density|least compact chain": 35.0,
+  "uncharged fraction|hydrogen-bond density|least compact chain": 35.0,
+  "apolar fraction|hot-spot fraction|uncharged fraction|hydrogen-bond density": 34.0,
+  "apolar fraction|hot-spot fraction|uncharged fraction|least compact chain": 37.0,
+  "apolar fraction|hot-spot fraction|hydrogen-bond density|least compact chain": 35.0,
+  "apolar fraction|uncharged fraction|hydrogen-bond density|least compact chain": 35.0,
+  "hot-spot fraction|uncharged fraction|hydrogen-bond density|least compact chain": 38.0,
+  "apolar fraction|hot-spot fraction|uncharged fraction|hydrogen-bond density|least compact chain": 38.0
+ },
+ "best_by_size": {
+  "0": {
+   "subset": [],
+   "recovered": 32.0
+  },
+  "1": {
+   "subset": [
+    "uncharged fraction"
+   ],
+   "recovered": 37.0
+  },
+  "2": {
+   "subset": [
+    "uncharged fraction",
+    "hydrogen-bond density"
+   ],
+   "recovered": 37.0
+  },
+  "3": {
+   "subset": [
+    "hot-spot fraction",
+    "uncharged fraction",
+    "least compact chain"
+   ],
+   "recovered": 37.0
+  },
+  "4": {
+   "subset": [
+    "hot-spot fraction",
+    "uncharged fraction",
+    "hydrogen-bond density",
+    "least compact chain"
+   ],
+   "recovered": 38.0
+  },
+  "5": {
+   "subset": [
+    "apolar fraction",
+    "hot-spot fraction",
+    "uncharged fraction",
+    "hydrogen-bond density",
+    "least compact chain"
+   ],
+   "recovered": 38.0
+  }
+ },
+ "chosen_in_fold": {
+  "recovered": 36.0,
+  "subsets": {
+   "1A0R": [
+    "uncharged fraction"
+   ],
+   "1IKN": [
+    "uncharged fraction",
+    "hydrogen-bond density"
+   ],
+   "1VCB": [
+    "uncharged fraction",
+    "hydrogen-bond density"
+   ],
+   "2AZE": [
+    "apolar fraction",
+    "hot-spot fraction",
+    "uncharged fraction",
+    "least compact chain"
+   ],
+   "2E9X": [
+    "hot-spot fraction",
+    "uncharged fraction",
+    "least compact chain"
+   ],
+   "1KF6": [
+    "uncharged fraction"
+   ],
+   "2BQ1": [
+    "uncharged fraction"
+   ],
+   "2QSP": [
+    "uncharged fraction"
+   ],
+   "3FH6": [
+    "hot-spot fraction",
+    "uncharged fraction",
+    "least compact chain"
+   ],
+   "1S5B": [
+    "hot-spot fraction",
+    "uncharged fraction",
+    "least compact chain"
+   ],
+   "3VYT": [
+    "hot-spot fraction",
+    "uncharged fraction",
+    "least compact chain"
+   ],
+   "4HI0": [
+    "hot-spot fraction",
+    "uncharged fraction",
+    "least compact chain"
+   ],
+   "4IGC": [
+    "uncharged fraction"
+   ],
+   "3UKU": [
+    "uncharged fraction"
+   ],
+   "4GWP": [
+    "uncharged fraction"
+   ],
+   "1ES7": [
+    "hot-spot fraction",
+    "uncharged fraction",
+    "least compact chain"
+   ],
+   "1GPQ": [
+    "uncharged fraction"
+   ],
+   "1HEZ": [
+    "hot-spot fraction",
+    "uncharged fraction",
+    "least compact chain"
+   ],
+   "1W88": [
+    "hot-spot fraction",
+    "uncharged fraction",
+    "least compact chain"
+   ],
+   "1DU3": [
+    "hot-spot fraction",
+    "uncharged fraction",
+    "least compact chain"
+   ],
+   "1RLB": [
+    "apolar fraction",
+    "hot-spot fraction",
+    "hydrogen-bond density",
+    "least compact chain"
+   ]
+  }
+ },
+ "all_five": 38.0,
+ "size_alone": 32.0
+}

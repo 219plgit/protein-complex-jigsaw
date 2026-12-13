@@ -1,0 +1,301 @@
+{
+ "complexes": {
+  "1A0R": {
+   "chains": 3,
+   "states": 1,
+   "sampler": 0.00026857852935791016,
+   "uniform": 0.0,
+   "interface rule": 0.029655814170837402,
+   "buried area": 0.042730093002319336,
+   "balanced split": 0.0,
+   "largest interface": 0.5,
+   "exact (check)": 0.0
+  },
+  "1BXR": {
+   "chains": 8,
+   "states": 60,
+   "sampler": 0.018197649468978245,
+   "uniform": 0.16186124086380005,
+   "interface rule": 0.14538025856018066,
+   "buried area": 0.20392504334449768,
+   "balanced split": 0.28818851709365845,
+   "largest interface": 0.6445283889770508,
+   "exact (check)": 2.0714166382163057e-08
+  },
+  "1D09": {
+   "chains": 12,
+   "states": 1219,
+   "sampler": 0.032071078196167946,
+   "uniform": 0.3395772874355316,
+   "interface rule": 0.36388516426086426,
+   "buried area": 0.4295903146266937,
+   "balanced split": 0.5103442072868347,
+   "largest interface": 0.9008774757385254,
+   "exact (check)": 6.143443442852003e-08
+  },
+  "1DU3": {
+   "chains": 6,
+   "states": 32,
+   "sampler": 0.005617711537828048,
+   "uniform": 0.12005621194839478,
+   "interface rule": 0.17090848088264465,
+   "buried area": 0.2026817798614502,
+   "balanced split": 0.21350742876529694,
+   "largest interface": 0.7232838869094849,
+   "exact (check)": 1.30385160446167e-08
+  },
+  "1ES7": {
+   "chains": 4,
+   "states": 5,
+   "sampler": 0.0019800682396938405,
+   "uniform": 0.04899580031633377,
+   "interface rule": 0.1647966504096985,
+   "buried area": 0.24562950432300568,
+   "balanced split": 0.07943432033061981,
+   "largest interface": 0.6652266979217529,
+   "exact (check)": 3.725290298461914e-09
+  },
+  "1GPQ": {
+   "chains": 4,
+   "states": 5,
+   "sampler": 0.0017626953388874729,
+   "uniform": 0.060638539493083954,
+   "interface rule": 0.2961689531803131,
+   "buried area": 0.4503301680088043,
+   "balanced split": 0.08897194266319275,
+   "largest interface": 0.6786035299301147,
+   "exact (check)": 1.1548399569960566e-08
+  },
+  "1HEZ": {
+   "chains": 5,
+   "states": 6,
+   "sampler": 0.003544487447167436,
+   "uniform": 0.08015873283147812,
+   "interface rule": 0.11780688911676407,
+   "buried area": 0.1495857685804367,
+   "balanced split": 0.16349206864833832,
+   "largest interface": 0.5571427941322327,
+   "exact (check)": 8.692343733684993e-09
+  },
+  "1IKN": {
+   "chains": 3,
+   "states": 1,
+   "sampler": 0.0005537519852320353,
+   "uniform": 0.014419689774513245,
+   "interface rule": 0.0665273517370224,
+   "buried area": 0.10536269843578339,
+   "balanced split": 0.014419689774513245,
+   "largest interface": 0.6742262244224548,
+   "exact (check)": 0.0
+  },
+  "1KF6": {
+   "chains": 4,
+   "states": 5,
+   "sampler": 0.0026657913889115057,
+   "uniform": 0.0558120496571064,
+   "interface rule": 0.2641373574733734,
+   "buried area": 0.38796308636665344,
+   "balanced split": 0.08310137689113617,
+   "largest interface": 0.6732258796691895,
+   "exact (check)": 7.078051478259795e-09
+  },
+  "1KRA": {
+   "chains": 9,
+   "states": 375,
+   "sampler": 0.018487078448136646,
+   "uniform": 0.27617987990379333,
+   "interface rule": 0.36583536863327026,
+   "buried area": 0.4584040641784668,
+   "balanced split": 0.40599504113197327,
+   "largest interface": 0.8359994888305664,
+   "exact (check)": 4.018120591808838e-08
+  },
+  "1RLB": {
+   "chains": 6,
+   "states": 40,
+   "sampler": 0.008122018072754145,
+   "uniform": 0.13671432435512543,
+   "interface rule": 0.20829281210899353,
+   "buried area": 0.2791827619075775,
+   "balanced split": 0.2199513167142868,
+   "largest interface": 0.74571692943573,
+   "exact (check)": 1.9627623970563945e-08
+  },
+  "1S5B": {
+   "chains": 6,
+   "states": 37,
+   "sampler": 0.007962915115058422,
+   "uniform": 0.12280109524726868,
+   "interface rule": 0.17021864652633667,
+   "buried area": 0.21733202040195465,
+   "balanced split": 0.21070437133312225,
+   "largest interface": 0.7031708359718323,
+   "exact (check)": 1.8009764346516022e-08
+  },
+  "1VCB": {
+   "chains": 3,
+   "states": 1,
+   "sampler": 1.4270345369974772e-05,
+   "uniform": 0.0,
+   "interface rule": 0.0016212165355682373,
+   "buried area": 0.002338901162147522,
+   "balanced split": 0.0,
+   "largest interface": 0.5,
+   "exact (check)": 0.0
+  },
+  "1W88": {
+   "chains": 5,
+   "states": 15,
+   "sampler": 0.004545638492951791,
+   "uniform": 0.09035559743642807,
+   "interface rule": 0.21309545636177063,
+   "buried area": 0.2705802321434021,
+   "balanced split": 0.1508619636297226,
+   "largest interface": 0.681698739528656,
+   "exact (check)": 1.3969838619232178e-08
+  },
+  "2AZE": {
+   "chains": 3,
+   "states": 1,
+   "sampler": 0.0018056134382883708,
+   "uniform": 0.0483212023973465,
+   "interface rule": 0.19885055720806122,
+   "buried area": 0.27801287174224854,
+   "balanced split": 0.0483212023973465,
+   "largest interface": 0.6911373138427734,
+   "exact (check)": 1.4901161193847656e-08
+  },
+  "2BQ1": {
+   "chains": 4,
+   "states": 3,
+   "sampler": 0.001374005456455052,
+   "uniform": 0.04444444179534912,
+   "interface rule": 0.05402759835124016,
+   "buried area": 0.05830637738108635,
+   "balanced split": 0.10000000149011612,
+   "largest interface": 0.5333333611488342,
+   "exact (check)": 0.0
+  },
+  "2E9X": {
+   "chains": 4,
+   "states": 5,
+   "sampler": 0.0016388306394219398,
+   "uniform": 0.0889493077993393,
+   "interface rule": 0.3147357702255249,
+   "buried area": 0.537103533744812,
+   "balanced split": 0.12323502451181412,
+   "largest interface": 0.773815929889679,
+   "exact (check)": 3.3341347460691395e-08
+  },
+  "2NS1": {
+   "chains": 6,
+   "states": 42,
+   "sampler": 0.008840548805892467,
+   "uniform": 0.12611454725265503,
+   "interface rule": 0.21939460933208466,
+   "buried area": 0.2959311902523041,
+   "balanced split": 0.2064792364835739,
+   "largest interface": 0.7423201203346252,
+   "exact (check)": 1.8216226749245834e-08
+  },
+  "2QSP": {
+   "chains": 4,
+   "states": 5,
+   "sampler": 0.0027734810331215463,
+   "uniform": 0.08288389444351196,
+   "interface rule": 0.2736062705516815,
+   "buried area": 0.4656137526035309,
+   "balanced split": 0.11716960370540619,
+   "largest interface": 0.766710102558136,
+   "exact (check)": 2.421438694000244e-08
+  },
+  "3FH6": {
+   "chains": 4,
+   "states": 5,
+   "sampler": 0.004996796138584614,
+   "uniform": 0.051166605204343796,
+   "interface rule": 0.2064138948917389,
+   "buried area": 0.3150702118873596,
+   "balanced split": 0.08358951658010483,
+   "largest interface": 0.6408080458641052,
+   "exact (check)": 9.685754420729609e-09
+  },
+  "3UKU": {
+   "chains": 7,
+   "states": 59,
+   "sampler": 0.011810053139925003,
+   "uniform": 0.15522901713848114,
+   "interface rule": 0.2153370976448059,
+   "buried area": 0.28641006350517273,
+   "balanced split": 0.263389527797699,
+   "largest interface": 0.6998575925827026,
+   "exact (check)": 2.177953106752284e-08
+  },
+  "3VYT": {
+   "chains": 6,
+   "states": 17,
+   "sampler": 0.008128604386001825,
+   "uniform": 0.10435549169778824,
+   "interface rule": 0.30250057578086853,
+   "buried area": 0.41037583351135254,
+   "balanced split": 0.2116907835006714,
+   "largest interface": 0.7191917300224304,
+   "exact (check)": 1.2052409736895697e-08
+  },
+  "4GWP": {
+   "chains": 7,
+   "states": 64,
+   "sampler": 0.013826344783107439,
+   "uniform": 0.16422182321548462,
+   "interface rule": 0.2297893464565277,
+   "buried area": 0.3164764642715454,
+   "balanced split": 0.26631468534469604,
+   "largest interface": 0.7059593200683594,
+   "exact (check)": 2.3290340323001146e-08
+  },
+  "4HI0": {
+   "chains": 6,
+   "states": 23,
+   "sampler": 0.00919372138256828,
+   "uniform": 0.12192969024181366,
+   "interface rule": 0.16605596244335175,
+   "buried area": 0.20400437712669373,
+   "balanced split": 0.21017710864543915,
+   "largest interface": 0.6686314940452576,
+   "exact (check)": 2.1055988952412008e-08
+  },
+  "4IGC": {
+   "chains": 6,
+   "states": 37,
+   "sampler": 0.008747772624095282,
+   "uniform": 0.12961602210998535,
+   "interface rule": 0.2971407175064087,
+   "buried area": 0.41118329763412476,
+   "balanced split": 0.20338760316371918,
+   "largest interface": 0.7268468737602234,
+   "exact (check)": 1.935011439968548e-08
+  }
+ },
+ "rules": [
+  "uniform",
+  "interface rule",
+  "buried area",
+  "balanced split",
+  "largest interface",
+  "exact (check)"
+ ],
+ "in_range": [
+  "1BXR",
+  "1D09",
+  "1DU3",
+  "1KRA",
+  "1RLB",
+  "1S5B",
+  "2NS1",
+  "3UKU",
+  "3VYT",
+  "4GWP",
+  "4HI0",
+  "4IGC"
+ ]
+}

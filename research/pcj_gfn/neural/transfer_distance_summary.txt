@@ -1,0 +1,21 @@
+the 12 complexes inside the size range (6 to 14 subunits)
+complex   chains    mean TV   WL nearest    summary
+1BXR           8     0.0182        1.602      0.390
+1D09          12     0.0321        1.746      0.475
+1DU3           6     0.0056        0.954      0.331
+1KRA           9     0.0185        1.975      0.396
+1RLB           6     0.0081        1.272      0.661
+1S5B           6     0.0080        0.959      0.000
+2NS1           6     0.0088        1.353      0.661
+3UKU           7     0.0118        1.318      0.283
+3VYT           6     0.0081        0.924      0.000
+4GWP           7     0.0138        1.389      0.000
+4HI0           6     0.0092        0.967      0.000
+4IGC           6     0.0087        1.274      0.000
+
+mean total variation against each distance, and against each with the other held fixed
+  WL distance                      +0.888 (p=0.0003)
+  summary distance (size, density) +0.229 (p=0.4676)
+  WL with the summary held fixed   +0.910 (p=0.0003)
+  summary with WL held fixed       -0.479 (p=0.1379)
+  the two distances agree at Spearman +0.476; WL against chains +0.852, summary against chains +0.296

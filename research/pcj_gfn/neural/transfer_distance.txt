@@ -1,0 +1,34 @@
+25 complexes, trained on synthetic networks alone
+seed 22: 96 networks, 4 s of training
+seed 23: 96 networks, 6 s of training
+seed 24: 96 networks, 5 s of training
+1A0R      3 chains  mean TV 0.000 (uniform 0.000)  nearest 3.1580  mean 8.0310
+1BXR      8 chains  mean TV 0.018 (uniform 0.162)  nearest 1.6015  mean 4.3547
+1D09     12 chains  mean TV 0.032 (uniform 0.340)  nearest 1.7463  mean 3.9627
+1DU3      6 chains  mean TV 0.006 (uniform 0.120)  nearest 0.9536  mean 4.6281
+1ES7      4 chains  mean TV 0.002 (uniform 0.049)  nearest 2.1496  mean 6.5001
+1GPQ      4 chains  mean TV 0.002 (uniform 0.061)  nearest 2.1596  mean 6.4878
+1HEZ      5 chains  mean TV 0.004 (uniform 0.080)  nearest 1.2974  mean 6.2897
+1IKN      3 chains  mean TV 0.001 (uniform 0.014)  nearest 3.0715  mean 7.7564
+1KF6      4 chains  mean TV 0.003 (uniform 0.056)  nearest 2.1064  mean 6.5445
+1KRA      9 chains  mean TV 0.018 (uniform 0.276)  nearest 1.9750  mean 4.1104
+1RLB      6 chains  mean TV 0.008 (uniform 0.137)  nearest 1.2723  mean 4.6988
+1S5B      6 chains  mean TV 0.008 (uniform 0.123)  nearest 0.9586  mean 4.7032
+1VCB      3 chains  mean TV 0.000 (uniform 0.000)  nearest 3.1605  mean 8.0349
+1W88      5 chains  mean TV 0.005 (uniform 0.090)  nearest 1.6508  mean 5.4350
+2AZE      3 chains  mean TV 0.002 (uniform 0.048)  nearest 3.0866  mean 7.6742
+2BQ1      4 chains  mean TV 0.001 (uniform 0.044)  nearest 2.1525  mean 7.0794
+2E9X      4 chains  mean TV 0.002 (uniform 0.089)  nearest 2.1878  mean 6.4703
+2NS1      6 chains  mean TV 0.009 (uniform 0.126)  nearest 1.3530  mean 4.6615
+2QSP      4 chains  mean TV 0.003 (uniform 0.083)  nearest 2.2064  mean 6.4848
+3FH6      4 chains  mean TV 0.005 (uniform 0.051)  nearest 2.1363  mean 6.5059
+3UKU      7 chains  mean TV 0.012 (uniform 0.155)  nearest 1.3184  mean 4.0016
+3VYT      6 chains  mean TV 0.008 (uniform 0.104)  nearest 0.9238  mean 4.7839
+4GWP      7 chains  mean TV 0.014 (uniform 0.164)  nearest 1.3892  mean 4.0613
+4HI0      6 chains  mean TV 0.009 (uniform 0.122)  nearest 0.9674  mean 4.6962
+4IGC      6 chains  mean TV 0.009 (uniform 0.130)  nearest 1.2738  mean 4.6739
+Spearman of mean TV with nearest_distance: -0.691
+Spearman of mean TV with mean_distance:    -0.933
+Spearman of mean TV with chains:           +0.965
+Spearman of mean TV with states:           +0.949
+better than uniform choice in 23 of 25 complexes; mean 0.007 against 0.105

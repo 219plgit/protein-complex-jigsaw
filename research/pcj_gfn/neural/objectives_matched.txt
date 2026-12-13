@@ -1,0 +1,13 @@
+6 networks of 6, 7, 7, 7, 8, 8 subunits; 45 s of training for each objective and seed
+  network 0 ( 6 subunits,   10 states): uniform 0.110; fm 0.001 (4930/4868 steps); db 0.000 (3538/3520 steps); tb 0.001 (4391/4328 steps)
+  network 1 ( 7 subunits,   42 states): uniform 0.143; fm 0.003 (3753/3730 steps); db 0.004 (2844/2795 steps); tb 0.010 (3349/3367 steps)
+  network 2 ( 7 subunits,   38 states): uniform 0.155; fm 0.002 (3536/3387 steps); db 0.002 (2840/2905 steps); tb 0.004 (3064/3361 steps)
+  network 3 ( 7 subunits,   72 states): uniform 0.163; fm 0.004 (3352/3349 steps); db 0.005 (2761/2678 steps); tb 0.017 (3277/3113 steps)
+  network 4 ( 8 subunits,  121 states): uniform 0.196; fm 0.008 (2786/2755 steps); db 0.009 (2198/2262 steps); tb 0.018 (2651/2565 steps)
+  network 5 ( 8 subunits,  164 states): uniform 0.196; fm 0.006 (2442/2391 steps); db 0.007 (1986/1970 steps); tb 0.019 (2304/2321 steps)
+
+mean over the 6 networks
+  fm  0.0037   better than uniform in 6 of 6
+  db  0.0047   better than uniform in 6 of 6
+  tb  0.0114   better than uniform in 6 of 6
+  best on each network: db 1, fm 5

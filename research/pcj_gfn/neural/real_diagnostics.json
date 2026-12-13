@@ -1,0 +1,202 @@
+{
+ "1A0R": {
+  "chains": 3,
+  "states": 1,
+  "mean_tv": 0.00026857852935791016,
+  "policy_entropy": 0.6931469319174624,
+  "flow_residual": 0.0004502931488881703,
+  "wl_distance": 3.158005961316677
+ },
+ "1BXR": {
+  "chains": 8,
+  "states": 60,
+  "mean_tv": 0.018197649468978245,
+  "policy_entropy": 1.275103705313537,
+  "flow_residual": 0.008601396640808548,
+  "wl_distance": 1.601533488307431
+ },
+ "1D09": {
+  "chains": 12,
+  "states": 1219,
+  "mean_tv": 0.032071078196167946,
+  "policy_entropy": 1.8337744536040654,
+  "flow_residual": 0.008981197584716057,
+  "wl_distance": 1.7463392286228272
+ },
+ "1DU3": {
+  "chains": 6,
+  "states": 32,
+  "mean_tv": 0.005617711537828048,
+  "policy_entropy": 1.2364310756221837,
+  "flow_residual": 0.001726618022196589,
+  "wl_distance": 0.9535818575490268
+ },
+ "1ES7": {
+  "chains": 4,
+  "states": 5,
+  "mean_tv": 0.0019800682396938405,
+  "policy_entropy": 1.0530556949810317,
+  "flow_residual": 0.0005809485091366381,
+  "wl_distance": 2.1496172207339557
+ },
+ "1GPQ": {
+  "chains": 4,
+  "states": 5,
+  "mean_tv": 0.0017626953388874729,
+  "policy_entropy": 1.0495978583729921,
+  "flow_residual": 0.0006383020415454322,
+  "wl_distance": 2.159595868409633
+ },
+ "1HEZ": {
+  "chains": 5,
+  "states": 6,
+  "mean_tv": 0.003544487447167436,
+  "policy_entropy": 0.9138603560178754,
+  "flow_residual": 0.002036057773693013,
+  "wl_distance": 1.2974313976318683
+ },
+ "1IKN": {
+  "chains": 3,
+  "states": 1,
+  "mean_tv": 0.0005537519852320353,
+  "policy_entropy": 1.0981434323529229,
+  "flow_residual": 0.0005093284260005526,
+  "wl_distance": 3.071486020125162
+ },
+ "1KF6": {
+  "chains": 4,
+  "states": 5,
+  "mean_tv": 0.0026657913889115057,
+  "policy_entropy": 1.0520605617087926,
+  "flow_residual": 0.000980497327441311,
+  "wl_distance": 2.1064279143538616
+ },
+ "1KRA": {
+  "chains": 9,
+  "states": 375,
+  "mean_tv": 0.018487078448136646,
+  "policy_entropy": 1.7512681151470104,
+  "flow_residual": 0.006597397039364653,
+  "wl_distance": 1.9750029350952516
+ },
+ "1RLB": {
+  "chains": 6,
+  "states": 40,
+  "mean_tv": 0.008122018072754145,
+  "policy_entropy": 1.3941360651915424,
+  "flow_residual": 0.005242799214787122,
+  "wl_distance": 1.2722597961502506
+ },
+ "1S5B": {
+  "chains": 6,
+  "states": 37,
+  "mean_tv": 0.007962915115058422,
+  "policy_entropy": 1.3012879114240319,
+  "flow_residual": 0.004537122997020856,
+  "wl_distance": 0.9586329265676318
+ },
+ "1VCB": {
+  "chains": 3,
+  "states": 1,
+  "mean_tv": 1.4270345369974772e-05,
+  "policy_entropy": 0.693147180099665,
+  "flow_residual": 0.0006490480065634768,
+  "wl_distance": 3.1605486064668966
+ },
+ "1W88": {
+  "chains": 5,
+  "states": 15,
+  "mean_tv": 0.004545638492951791,
+  "policy_entropy": 1.2164576723713518,
+  "flow_residual": 0.003503235071611989,
+  "wl_distance": 1.6508329336767893
+ },
+ "2AZE": {
+  "chains": 3,
+  "states": 1,
+  "mean_tv": 0.0018056134382883708,
+  "policy_entropy": 1.0937226689828154,
+  "flow_residual": 0.0010229885053966885,
+  "wl_distance": 3.086614401222228
+ },
+ "2BQ1": {
+  "chains": 4,
+  "states": 3,
+  "mean_tv": 0.001374005456455052,
+  "policy_entropy": 0.814067103531538,
+  "flow_residual": 0.00052596732735881,
+  "wl_distance": 2.1524699793632402
+ },
+ "2E9X": {
+  "chains": 4,
+  "states": 5,
+  "mean_tv": 0.0016388306394219398,
+  "policy_entropy": 1.2371726044507658,
+  "flow_residual": 0.0058226633219226965,
+  "wl_distance": 2.1877663012937107
+ },
+ "2NS1": {
+  "chains": 6,
+  "states": 42,
+  "mean_tv": 0.008840548805892467,
+  "policy_entropy": 1.4074468372197293,
+  "flow_residual": 0.005788022258821113,
+  "wl_distance": 1.353002654899201
+ },
+ "2QSP": {
+  "chains": 4,
+  "states": 5,
+  "mean_tv": 0.0027734810331215463,
+  "policy_entropy": 1.2377274759688712,
+  "flow_residual": 0.0033036088628625435,
+  "wl_distance": 2.206350405130994
+ },
+ "3FH6": {
+  "chains": 4,
+  "states": 5,
+  "mean_tv": 0.004996796138584614,
+  "policy_entropy": 1.0569068658934757,
+  "flow_residual": 0.001954137125291688,
+  "wl_distance": 2.1362959591493795
+ },
+ "3UKU": {
+  "chains": 7,
+  "states": 59,
+  "mean_tv": 0.011810053139925003,
+  "policy_entropy": 1.3507504503453969,
+  "flow_residual": 0.005593425073325677,
+  "wl_distance": 1.3183892025918733
+ },
+ "3VYT": {
+  "chains": 6,
+  "states": 17,
+  "mean_tv": 0.008128604386001825,
+  "policy_entropy": 1.160279691467473,
+  "flow_residual": 0.007360140963867318,
+  "wl_distance": 0.9238354889087546
+ },
+ "4GWP": {
+  "chains": 7,
+  "states": 64,
+  "mean_tv": 0.013826344783107439,
+  "policy_entropy": 1.3829872574414086,
+  "flow_residual": 0.0058975694768489935,
+  "wl_distance": 1.389246771372808
+ },
+ "4HI0": {
+  "chains": 6,
+  "states": 23,
+  "mean_tv": 0.00919372138256828,
+  "policy_entropy": 1.1969400269205754,
+  "flow_residual": 0.004632430006772469,
+  "wl_distance": 0.9674231107754366
+ },
+ "4IGC": {
+  "chains": 6,
+  "states": 37,
+  "mean_tv": 0.008747772624095282,
+  "policy_entropy": 1.2821973116345327,
+  "flow_residual": 0.003977671604074016,
+  "wl_distance": 1.2738224362791457
+ }
+}

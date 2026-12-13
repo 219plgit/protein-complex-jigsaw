@@ -1,0 +1,53 @@
+120 held-out networks of 6 to 14 subunits; training pool of 96, with the distance measured to 32
+seed 22: 5 s of training
+seed 23: 5 s of training
+seed 24: 5 s of training
+distances in 268 s
+
+error over the 120 held-out networks: mean 0.0271, against 0.2788 for uniform choice; better in 120
+spread over the three seeds within a network: median 0.0021
+
+rank correlation with the error (the network is the unit)
+  wl_distance        +0.388 (p=0.0001)
+  summary_distance   +0.243 (p=0.0079)
+  policy_entropy     +0.930 (p=0.0000)
+  flow_residual      +0.887 (p=0.0000)
+  subunits           +0.974 (p=0.0000)
+  states             +0.955 (p=0.0000)
+
+the distance with each of the others held fixed
+  wl given summary_distance +0.340 (p=0.0003)
+  wl given policy_entropy -0.131 (p=0.1553)
+  wl given flow_residual +0.367 (p=0.0000)
+  wl given subunits     +0.009 (p=0.9287)
+  wl given states       -0.132 (p=0.1460)
+
+and each of the others with the distance held fixed
+  summary_distance given wl +0.142 (p=0.1231)
+  policy_entropy given wl +0.919 (p=0.0000)
+  flow_residual given wl +0.885 (p=0.0000)
+  subunits     given wl +0.969 (p=0.0000)
+  states       given wl +0.948 (p=0.0000)
+
+each predictor with the number of subunits held fixed
+  wl_distance        +0.009 (p=0.9223)
+  summary_distance   +0.161 (p=0.0809)
+  policy_entropy     -0.310 (p=0.0003)
+  flow_residual      +0.764 (p=0.0000)
+
+each predictor with the number of states held fixed
+  wl_distance        -0.132 (p=0.1502)
+  summary_distance   +0.028 (p=0.7693)
+  policy_entropy     -0.498 (p=0.0000)
+  flow_residual      +0.818 (p=0.0000)
+
+within each group of equal size
+   6 subunits (n=10)  wl +0.58   residual +0.25
+   7 subunits (n=16)  wl -0.29   residual +0.78
+   8 subunits (n=18)  wl +0.46   residual +0.72
+   9 subunits (n=10)  wl -0.26   residual +0.50
+  10 subunits (n=10)  wl +0.70   residual +0.62
+  11 subunits (n=19)  wl +0.12   residual +0.80
+  12 subunits (n=12)  wl +0.24   residual +0.66
+  13 subunits (n=15)  wl -0.54   residual +0.89
+  14 subunits (n=10)  wl -0.37   residual +0.98

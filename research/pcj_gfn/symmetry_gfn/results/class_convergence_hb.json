@@ -1,0 +1,163 @@
+{
+ "net": "hb",
+ "subunits": 4,
+ "interfaces": 6,
+ "subcomplexes": 15,
+ "seed": 22,
+ "exact_logZ_weighted": 2.8103297795090585,
+ "exact_logZ_equal": 2.70805020110221,
+ "symmetries": 2,
+ "classes": {
+  "subcomplexes": 10,
+  "classes": 6,
+  "labels_joining_several_symmetry_classes": 0
+ },
+ "sampler": {
+  "kind": "gfn_wl",
+  "minutes": 0.5,
+  "steps": 4785,
+  "train_seconds": 30.0,
+  "parameters": 12289,
+  "mean_tv": 0.0003691659077377261,
+  "visit_weighted_tv": 0.00039051058236732824,
+  "tv_full": 0.0004153655326670381,
+  "tree_kl": 6.509301961218071e-07,
+  "ess_exact": 0.999998698370081,
+  "pair_corr": 0.999996279591553,
+  "pair_max_err": 0.00031751593867845873
+ },
+ "rows": [
+  {
+   "example": "A+B",
+   "size": 2,
+   "copies": 2,
+   "visit_weighted": 0.399410473956602,
+   "visit_equal": 0.33333330253759996,
+   "visit_sampled": 0.39946963402755176,
+   "gain_from_scores": 0.06607717141900205,
+   "one_copy_weighted": 0.2535993985175171
+  },
+  {
+   "example": "A+B+D",
+   "size": 3,
+   "copies": 2,
+   "visit_weighted": 0.39920626394450665,
+   "visit_equal": 0.39999997168779355,
+   "visit_sampled": 0.39930615529738445,
+   "gain_from_scores": -0.0007937077432869089,
+   "one_copy_weighted": 0.20140373706817627
+  },
+  {
+   "example": "A+B+C",
+   "size": 3,
+   "copies": 2,
+   "visit_weighted": 0.38076513819396496,
+   "visit_equal": 0.39999997168779355,
+   "visit_sampled": 0.38050789996189005,
+   "gain_from_scores": -0.019234833493828596,
+   "one_copy_weighted": 0.18921509385108948
+  },
+  {
+   "example": "B+C",
+   "size": 2,
+   "copies": 2,
+   "visit_weighted": 0.35833793462842234,
+   "visit_equal": 0.33333330253759996,
+   "visit_sampled": 0.35843929375553596,
+   "gain_from_scores": 0.025004632090822376,
+   "one_copy_weighted": 0.2191455466570389
+  },
+  {
+   "example": "B+D",
+   "size": 2,
+   "copies": 1,
+   "visit_weighted": 0.14047665815985644,
+   "visit_equal": 0.1999999632438021,
+   "visit_sampled": 0.14043308871632776,
+   "gain_from_scores": -0.059523305083945655,
+   "one_copy_weighted": 0.1404766600225016
+  },
+  {
+   "example": "A+C",
+   "size": 2,
+   "copies": 1,
+   "visit_weighted": 0.1312908068958949,
+   "visit_equal": 0.1999999632438021,
+   "visit_sampled": 0.13115999179368965,
+   "gain_from_scores": -0.0687091563479072,
+   "one_copy_weighted": 0.13129080875854005
+  }
+ ],
+ "recovery": {
+  "classes": 6,
+  "top": 6,
+  "max_abs_error": 0.0002572382320749078,
+  "mean_abs_error": 0.00011533888812500133,
+  "spearman_all": 1.0,
+  "max_abs_error_top": 0.0002572382320749078,
+  "spearman_top": 1.0,
+  "top_class_is_first_under_the_sampler": true
+ },
+ "convergence": [
+  {
+   "example": "A+B",
+   "copies": 2,
+   "visit_weighted": 0.399410473956602,
+   "first_splits": 7,
+   "first_splits_that_can_reach_it": 5,
+   "first_splits_reaching_it_above_half": 1,
+   "probability_of_those_splits": 0.1070643961429596,
+   "most_likely_route_visit": 1.0
+  },
+  {
+   "example": "A+B+D",
+   "copies": 2,
+   "visit_weighted": 0.39920626394450665,
+   "first_splits": 7,
+   "first_splits_that_can_reach_it": 2,
+   "first_splits_reaching_it_above_half": 2,
+   "probability_of_those_splits": 0.3992062658071518,
+   "most_likely_route_visit": 1.0
+  },
+  {
+   "example": "A+B+C",
+   "copies": 2,
+   "visit_weighted": 0.38076513819396496,
+   "first_splits": 7,
+   "first_splits_that_can_reach_it": 2,
+   "first_splits_reaching_it_above_half": 2,
+   "probability_of_those_splits": 0.3807651400566101,
+   "most_likely_route_visit": 1.0
+  },
+  {
+   "example": "B+C",
+   "copies": 2,
+   "visit_weighted": 0.35833793462842234,
+   "first_splits": 7,
+   "first_splits_that_can_reach_it": 5,
+   "first_splits_reaching_it_above_half": 1,
+   "probability_of_those_splits": 0.08344832062721252,
+   "most_likely_route_visit": 1.0
+  },
+  {
+   "example": "B+D",
+   "copies": 1,
+   "visit_weighted": 0.14047665815985644,
+   "first_splits": 7,
+   "first_splits_that_can_reach_it": 3,
+   "first_splits_reaching_it_above_half": 1,
+   "probability_of_those_splits": 0.029515879228711128,
+   "most_likely_route_visit": 1.0
+  },
+  {
+   "example": "A+C",
+   "copies": 1,
+   "visit_weighted": 0.1312908068958949,
+   "first_splits": 7,
+   "first_splits_that_can_reach_it": 3,
+   "first_splits_reaching_it_above_half": 1,
+   "probability_of_those_splits": 0.029515879228711128,
+   "most_likely_route_visit": 1.0
+  }
+ ]
+}

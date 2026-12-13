@@ -7,7 +7,7 @@ authors:
     given-names: "Pietro"
     email: "pl219@cam.ac.uk"
     orcid: "https://orcid.org/0000-0002-0540-5053"
-version: "5.12"
+version: "5.13"
 date-released: "2026-12-11"
 url: "https://github.com/219plgit/protein-complex-jigsaw"
 repository-code: "https://github.com/219plgit/protein-complex-jigsaw"
