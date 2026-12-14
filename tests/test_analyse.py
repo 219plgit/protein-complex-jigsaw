@@ -253,6 +253,55 @@ def test_sensitivity_command_line(capsys):
     assert "[Tif34 + Tif35] is better supported than [Prt1 + Tif34]" in out
 
 
+def _three_descriptor_table(tmp_path):
+    import csv as _csv
+    rows = list(_csv.DictReader(open(os.path.join(EX, "eif3_af3_interactions.csv"))))
+    out = []
+    for i, r in enumerate(rows):
+        v = float(r["interface_residues"])
+        out.append({"protein_a": r["protein_a"], "protein_b": r["protein_b"],
+                    "interface_residues": int(v), "atom_pairs": int(v * 7 + (i * 13) % 61 - 30),
+                    "apolar_fraction": round(0.30 + 0.04 * (i % 9), 3)})
+    p = tmp_path / "three.csv"
+    with open(p, "w", newline="") as fh:
+        w = _csv.DictWriter(fh, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
+    return str(p)
+
+
+def test_descriptor_shapley_adds_up_to_what_the_descriptors_gain(tmp_path):
+    from pcjigsaw.analyse import descriptor_shapley
+    import csv as _csv
+    path = _three_descriptor_table(tmp_path)
+    m = read_model(path)
+    cols = {}
+    for row in _csv.DictReader(open(path)):
+        k = frozenset((row["protein_a"], row["protein_b"]))
+        for c in ("interface_residues", "atom_pairs", "apolar_fraction"):
+            cols.setdefault(c, {})[k] = float(row[c])
+    r = descriptor_shapley(m, cols, [["Prt1", "Tif34", "Tif35"]])
+    assert r["models_evaluated"] == 8 and r["adds_up"]
+    assert abs(sum(x["shapley"] for x in r["descriptors"]) - r["gain_of_all_descriptors"]) < 1e-3
+    assert [x["descriptor"] for x in r["descriptors"]] == sorted(
+        (x["descriptor"] for x in r["descriptors"]), key=lambda n: -dict(
+            (y["descriptor"], y["shapley"]) for y in r["descriptors"])[n])
+
+
+def test_descriptor_shapley_needs_columns_and_observed(tmp_path):
+    from pcjigsaw.analyse import descriptor_shapley
+    m = read_model(os.path.join(EX, "eif3_af3_interactions.csv"))
+    assert "note" in descriptor_shapley(m, {}, [["Prt1", "Tif34"]])
+    assert "note" in descriptor_shapley(m, {"a": {}}, [])
+
+
+def test_descriptor_shapley_is_printed_when_asked(tmp_path, capsys):
+    path = _three_descriptor_table(tmp_path)
+    assert main([path, "--observed", "Prt1+Tif34+Tif35", "--descriptor-column", "interface_residues",
+                 "--descriptor-column", "apolar_fraction"]) == 0
+    text = capsys.readouterr().out
+    assert "over all 4 subsets of the 2 columns" in text
+    assert "The values add up to the gain." in text
+
+
 def test_evidence_shapley_adds_up_to_the_support():
     from pcjigsaw.analyse import evidence_shapley
     m = read_model(os.path.join(EX, "eif3_af3_interactions.csv"))

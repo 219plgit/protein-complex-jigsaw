@@ -1351,6 +1351,77 @@ def sensitivity(model: Model, computational, intermediates, steps=6, scale=1.0, 
     return out
 
 
+def descriptor_shapley(model: Model, descriptors, observed, scale=1.0, limit=10):
+    """What each descriptor of an interface contributes to the support of the subcomplexes seen in experiments.
+
+    A descriptor is a column of the interface table: the number of interface residues, the atom pairs, the
+    buried area, anything measured of an interface. Taking the descriptors as players, the value of a set of
+    them is the mean log support of the named subcomplexes when the score of an interface is the product of
+    those descriptors, with the unweighted model as the empty set. The Shapley value of a descriptor is then
+    what it adds, averaged over every set it can join, and the values add up to what the whole set adds.
+
+    This is the per-complex form of the question: not which descriptors go with assembly order across many
+    complexes, but which of them account for what is observed in *this* one. A descriptor can come out
+    negative, meaning the support of the observed subcomplexes is higher without it.
+
+    ``descriptors`` maps a name to {frozenset((a, b)): value}. Values are standardised across the interfaces
+    of this complex, as log1p then z-score clipped to 1.5, so that one descriptor cannot dominate by its
+    units. Every subset is evaluated, so ``limit`` refuses more than ten descriptors.
+    """
+    import math as _m
+    names = sorted(descriptors)
+    d = len(names)
+    if d == 0: return {"note": "name a column with --descriptor-column"}
+    if d > limit:
+        return {"note": "%d descriptors: every subset would be %d models; the limit is %d" % (d, 1 << d, 1 << limit)}
+    seen = [sorted(x) for x in observed]
+    if not seen: return {"note": "name the subcomplexes seen in experiments with --observed"}
+
+    z = {}
+    for nm in names:                                   # standardised within this complex
+        vals = {k: _m.log1p(max(v, 0.0)) for k, v in descriptors[nm].items()}
+        mu = sum(vals.values()) / len(vals)
+        sd = max((sum((v - mu) ** 2 for v in vals.values()) / len(vals)) ** 0.5, 1e-9)
+        z[nm] = {k: max(-1.5, min(1.5, (v - mu) / sd)) for k, v in vals.items()}
+
+    def value(bits):
+        chosen = [names[i] for i in range(d) if bits >> i & 1]
+        sc = {}
+        for e in model.interfaces:
+            k = frozenset(e)
+            sc[k] = _m.exp(sum(z[nm].get(k, 0.0) for nm in chosen)) if chosen else 1.0
+        sub = Model(names=list(model.names), interfaces=list(model.interfaces),
+                    dependencies=list(model.dependencies), competitions=list(model.competitions),
+                    scores=sc, any_dependencies=list(model.any_dependencies), join_weight=model.join_weight)
+        eng = _Engine(sub, scale); md = eng.modular()
+        tot = md["F"].get(eng.full, 0)
+        if not tot: return float("nan")
+        out = []
+        for ev in seen:
+            g, gw = eng.modular_support(eng.mask(ev))
+            p = gw if md["weighted"] else (g / tot)     # the weighted share is already a fraction
+            out.append(_m.log(max(p, 1e-12)))
+        return sum(out) / len(out)
+
+    v = {bits: value(bits) for bits in range(1 << d)}
+    from math import factorial
+    phi = [0.0] * d
+    for bits in range(1 << d):
+        for i in range(d):
+            if bits >> i & 1: continue
+            k = bin(bits).count("1")
+            w = factorial(k) * factorial(d - k - 1) / factorial(d)
+            phi[i] += w * (v[bits | (1 << i)] - v[bits])
+    gain = v[(1 << d) - 1] - v[0]
+    return {"subcomplexes": [list(x) for x in seen], "models_evaluated": 1 << d,
+            "unweighted_mean_log_support": round(v[0], 4),
+            "all_descriptors_mean_log_support": round(v[(1 << d) - 1], 4),
+            "gain_of_all_descriptors": round(gain, 4),
+            "descriptors": sorted(({"descriptor": names[i], "shapley": round(phi[i], 4)} for i in range(d)),
+                                  key=lambda r: -r["shapley"]),
+            "adds_up": abs(sum(phi) - gain) < 1e-9}
+
+
 def evidence_shapley(model: Model, intermediates, scale=1.0, limit=14):
     """How much of the support of a subcomplex each interface is responsible for.
 
@@ -1743,6 +1814,21 @@ def report(out, source=""):
                 L.append(f"    {r.get('probability_with_scores', r['share_of_trees']):.3f}  {grp(small)} joins the rest")
         if "note_exact" in b: L.append("  Note: " + b["note_exact"])
         L.append("  These are bottlenecks of the interface network; the rate-limiting step in the cell also depends on rates and supply.")
+    if "descriptor_shapley" in out:
+        e = out["descriptor_shapley"]
+        if "note" in e:
+            L.append("What each descriptor contributes: " + e["note"])
+        else:
+            L.append("What each descriptor of an interface contributes to the support of the subcomplexes seen in")
+            L.append("  experiments, over all %d subsets of the %d columns (mean log support %.4f unweighted, %.4f with"
+                     % (e["models_evaluated"], len(e["descriptors"]), e["unweighted_mean_log_support"],
+                        e["all_descriptors_mean_log_support"]))
+            L.append("  all of them, a gain of %+.4f):" % e["gain_of_all_descriptors"])
+            for x in e["descriptors"]:
+                L.append("  %+.4f  %s" % (x["shapley"], x["descriptor"]))
+            L.append("  The values add up to the gain%s. A negative value means the observed subcomplexes are better"
+                     % ("" if e["adds_up"] else " (they do not: this is a fault)"))
+            L.append("  supported without that descriptor. The values describe this complex, not descriptors in general.")
     if "evidence_shapley" in out:
         e = out["evidence_shapley"]
         if "note" in e:
@@ -1797,6 +1883,10 @@ def main(argv=None):
     ap.add_argument("--computational", action="append", default=[], metavar="A+B", help="interface supported by computation only (repeat)")
     ap.add_argument("--evidence-column", help="column of the interactions table; interfaces whose value starts with 'comp' or 'pred' are computational-only")
     ap.add_argument("--sensitivity-steps", type=int, default=6, help="grid points from 0 to 1 for rho and gamma (default 6)")
+    ap.add_argument("--descriptor-column", action="append", default=[], metavar="COL", help="additional output: "
+                    "with --observed, what this column of the interface table contributes to the support of the "
+                    "subcomplexes seen in experiments, as a Shapley value over every subset of the named columns "
+                    "(repeat for each descriptor)")
     ap.add_argument("--evidence-shapley", action="store_true", help="additional output: with --intermediate, "
                     "divide the support of the named subcomplex between the interfaces, by evaluating every subset of "
                     "them (Shapley values). A set from which the complete complex cannot form counts as zero support")
@@ -1849,6 +1939,20 @@ def main(argv=None):
         mods = [[x.strip() for x in s.split("+")] for s in a.module]
         out = analyse(model, a.nucleus, inter, a.remove_each_interface, a.unavailable, a.score_scale, mods, a.bottlenecks)
         if a.reliability: out["reliability"] = reliability(model)
+        if a.descriptor_column:
+            cols = {}
+            with open(a.interactions, newline="") as fh:
+                for row in csv.DictReader(fh):
+                    if (row.get("status") or "").strip().lower() == "refused": continue
+                    key = frozenset((row[a.columns[0]].strip(), row[a.columns[1]].strip()))
+                    for c in a.descriptor_column:
+                        if c not in row: raise ValueError("unknown column: %r" % c)
+                        try: cols.setdefault(c, {})[key] = float(row[c])
+                        except (TypeError, ValueError): pass
+            missing = [c for c in a.descriptor_column if len(cols.get(c, {})) < len(model.interfaces)]
+            if missing: raise ValueError("column(s) without a number on every interface: %s" % ", ".join(missing))
+            out["descriptor_shapley"] = descriptor_shapley(model, cols, [x.split("+") for x in a.observed],
+                                                           a.score_scale)
         if a.evidence_shapley:
             out["evidence_shapley"] = evidence_shapley(model, inter, a.score_scale, a.shapley_limit)
         if a.sensitivity:

@@ -1,6 +1,6 @@
 # Release notes, version 5.14
 
-One additional output and one correction to the command line. Everything reported in the article is
+Two additional outputs and one correction to the command line. Everything reported in the article is
 unchanged: the exact calculation, its results and the research code behind them are the same as in 5.13.
 
 ## Added
