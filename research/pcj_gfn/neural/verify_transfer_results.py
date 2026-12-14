@@ -191,6 +191,31 @@ for ab, label in (("none", "PCJ-GFN"), ("wl", "PCJ-WLGFN"), ("scalars", "no enco
         add("results*/recursive_distill*.json", "%s on 7ARC, seeds 22-24" % label,
             "%.3f--%.3f" % (min(v), max(v)))
 
+# Section S10.18: what the Weisfeiler-Lehman distance measures, and what to use instead
+d = load("neural/wl_state_distance.json")["summary"]
+add("wl_state_distance.json", "distance with the error, all states", "%+.2f" % d["spearman_all_states"])
+add("wl_state_distance.json", "the same, subcomplex size held fixed",
+    "%+.2f" % d["spearman_given_subcomplex_size"])
+add("wl_state_distance.json", "same-size distance, size held fixed",
+    "%+.2f" % d["spearman_same_size_given_subcomplex_size"])
+
+d = load("neural/design_trust_region.json")["summary"]
+c = load("neural/combinatorial_trust.json")["table"]
+for i, n in enumerate((12, 14, 16)):
+    add("design_trust_region.json", "mean error at %d subunits" % n,
+        "%.4f" % d["size_%d" % n]["mean_error"])
+    add("design_trust_region.json", "mean WL distance with the error, %d subunits" % n,
+        "%+.2f" % d["within_%d" % n]["mean_wl"])
+    add("combinatorial_trust.json", "algebraic connectivity with the error, %d subunits" % n,
+        "%+.2f" % c["algebraic_connectivity"]["within"][i])
+
+d = load("neural/subunit_reliability.json")["summary"]
+for n in (12, 14, 16):
+    add("subunit_reliability.json", "distance from the cut, %d subunits" % n,
+        "%+.2f" % d["fiedler"]["size_%d" % n]["median"])
+    add("subunit_reliability.json", "interfaces of a subunit, %d subunits" % n,
+        "%+.2f" % d["degree"]["size_%d" % n]["median"])
+
 if not text:
     print("%-34s %-44s %s" % ("source", "quantity", "value"))
     for src, what, val in checks:

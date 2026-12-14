@@ -1,0 +1,26 @@
+seed 22 distilled in 4 s
+seed 23 distilled in 5 s
+seed 24 distilled in 5 s
+
+12 subunits: 30 networks
+   done
+
+14 subunits: 30 networks
+   done
+
+16 subunits: 30 networks
+   done
+
+across the subunits of one network, Spearman of each score with the measured error
+                  12 subunits             14 subunits             16 subunits             
+fiedler           +0.514  (29 of 30 >0)   +0.580  (29 of 30 >0)   +0.477  (29 of 30 >0)   
+degree            -0.522  (1 of 30 >0)    -0.489  (0 of 30 >0)    -0.438  (0 of 30 >0)    
+strength          -0.035  (14 of 30 >0)   -0.049  (12 of 30 >0)   +0.103  (19 of 30 >0)   
+triangles         -0.325  (5 of 30 >0)    -0.302  (3 of 30 >0)    -0.277  (8 of 30 >0)    
+lambda2_without   +0.561  (30 of 30 >0)   +0.417  (29 of 30 >0)   +0.390  (30 of 30 >0)   
+
+pooled within networks, fiedler:           +0.520
+pooled within networks, degree:            -0.484
+pooled within networks, strength:          +0.029
+pooled within networks, triangles:         -0.265
+pooled within networks, lambda2_without:   +0.433

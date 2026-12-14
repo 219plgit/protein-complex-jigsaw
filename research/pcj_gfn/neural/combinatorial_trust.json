@@ -1,0 +1,178 @@
+{
+ "results": "design_trust_region.json",
+ "sizes": [
+  12,
+  14,
+  16
+ ],
+ "table": {
+  "interfaces": {
+   "within": [
+    -0.677,
+    -0.632,
+    -0.688
+   ],
+   "given_loops": [
+    NaN,
+    NaN,
+    NaN
+   ]
+  },
+  "loops": {
+   "within": [
+    -0.677,
+    -0.632,
+    -0.688
+   ],
+   "given_loops": [
+    NaN,
+    NaN,
+    NaN
+   ]
+  },
+  "log_spanning_trees": {
+   "within": [
+    -0.638,
+    -0.641,
+    -0.677
+   ],
+   "given_loops": [
+    0.371,
+    -0.143,
+    0.139
+   ]
+  },
+  "algebraic_connectivity": {
+   "within": [
+    -0.531,
+    -0.711,
+    -0.753
+   ],
+   "given_loops": [
+    0.163,
+    -0.428,
+    -0.425
+   ]
+  },
+  "spectral_gap": {
+   "within": [
+    -0.592,
+    -0.349,
+    -0.465
+   ],
+   "given_loops": [
+    -0.411,
+    -0.096,
+    -0.23
+   ]
+  },
+  "bridges": {
+   "within": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "given_loops": [
+    NaN,
+    NaN,
+    NaN
+   ]
+  },
+  "degree_spread": {
+   "within": [
+    -0.646,
+    -0.446,
+    -0.528
+   ],
+   "given_loops": [
+    -0.534,
+    -0.207,
+    -0.351
+   ]
+  },
+  "min_degree": {
+   "within": [
+    -0.197,
+    -0.142,
+    -0.343
+   ],
+   "given_loops": [
+    0.313,
+    0.19,
+    0.209
+   ]
+  },
+  "triangles": {
+   "within": [
+    -0.622,
+    -0.4,
+    -0.469
+   ],
+   "given_loops": [
+    0.018,
+    0.574,
+    0.567
+   ]
+  },
+  "modular": {
+   "within": [
+    0.539,
+    0.639,
+    0.674
+   ],
+   "given_loops": [
+    0.101,
+    0.42,
+    0.356
+   ]
+  },
+  "[exact] log_trees": {
+   "within": [
+    -0.612,
+    -0.696,
+    -0.705
+   ],
+   "given_loops": [
+    0.183,
+    -0.38,
+    -0.212
+   ]
+  },
+  "[exact] choice_states": {
+   "within": [
+    -0.612,
+    -0.696,
+    -0.705
+   ],
+   "given_loops": [
+    0.183,
+    -0.38,
+    -0.212
+   ]
+  },
+  "[WL] nearest_distance": {
+   "within": [
+    -0.52,
+    -0.307,
+    -0.464
+   ],
+   "given_loops": [
+    -0.222,
+    0.158,
+    0.012
+   ]
+  },
+  "[WL] mean_distance": {
+   "within": [
+    -0.644,
+    -0.572,
+    -0.699
+   ],
+   "given_loops": [
+    -0.188,
+    -0.018,
+    -0.267
+   ]
+  }
+ }
+}

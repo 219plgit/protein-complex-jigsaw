@@ -1,0 +1,20 @@
+180 networks at [12, 14, 16] subunits, errors taken from design_trust_region.json
+
+Spearman with the error, within each size (the number of subunits explains nothing):
+                                   12       14       16   | loops
+interfaces                     -0.677   -0.632   -0.688   +nan +nan +nan
+loops                          -0.677   -0.632   -0.688   +nan +nan +nan
+log_spanning_trees             -0.638   -0.641   -0.677   +0.37 -0.14 +0.14
+algebraic_connectivity         -0.531   -0.711   -0.753   +0.16 -0.43 -0.42
+spectral_gap                   -0.592   -0.349   -0.465   -0.41 -0.10 -0.23
+bridges                          +nan     +nan     +nan   +nan +nan +nan
+degree_spread                  -0.646   -0.446   -0.528   -0.53 -0.21 -0.35
+min_degree                     -0.197   -0.142   -0.343   +0.31 +0.19 +0.21
+triangles                      -0.622   -0.400   -0.469   +0.02 +0.57 +0.57
+modular                        +0.539   +0.639   +0.674   +0.10 +0.42 +0.36
+[exact] log_trees              -0.612   -0.696   -0.705   +0.18 -0.38 -0.21
+[exact] choice_states          -0.612   -0.696   -0.705   +0.18 -0.38 -0.21
+[WL] nearest_distance          -0.520   -0.307   -0.464   -0.22 +0.16 +0.01
+[WL] mean_distance             -0.644   -0.572   -0.699   -0.19 -0.02 -0.27
+
+strongest of the cheap descriptors, by mean |rho| over the three sizes: loops 0.67, interfaces 0.67, algebraic_connectivity 0.67

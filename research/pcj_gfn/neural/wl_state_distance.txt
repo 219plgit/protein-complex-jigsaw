@@ -1,0 +1,23 @@
+25 complexes, 2063 states with a choice
+seed 22: 120000 training subcomplexes, 4 s of distillation
+   16 s in all
+seed 23: 120000 training subcomplexes, 6 s of distillation
+   17 s in all
+seed 24: 108661 training subcomplexes, 6 s of distillation
+   16 s in all
+
+2063 states in all
+Spearman of distance with error, over all states      +0.589
+   with the size of the subcomplex held fixed         +0.067
+   with the size of the complex held fixed            +0.531
+
+distance to training subcomplexes of the same size (2063 of 2063 states have one)
+Spearman with error                                   +0.654
+   with the size of the subcomplex held fixed         -0.017
+error over the nearest half 0.0155, over the farthest half 0.0336 (ratio 2.2)
+risk-coverage: {10: 0.0015, 20: 0.0029, 30: 0.0056, 40: 0.0109, 50: 0.0156, 60: 0.0181, 70: 0.0206, 80: 0.0219, 90: 0.0234, 100: 0.0246}
+
+within each complex of at least eight states: median +0.845, positive in 13 of 13
+within each subcomplex size: {3: 0.108, 4: 0.501, 5: 0.433, 6: -0.078, 7: -0.254, 8: -0.684, 9: -0.736, 10: -0.192}
+error over the nearest half of states 0.0161, over the farthest half 0.0330 (ratio 2.0)
+risk-coverage (percent of states kept, nearest first): {10: 0.0015, 20: 0.0029, 30: 0.0056, 40: 0.0118, 50: 0.0162, 60: 0.0197, 70: 0.022, 80: 0.0233, 90: 0.0239, 100: 0.0246}

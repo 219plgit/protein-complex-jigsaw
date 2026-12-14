@@ -48,7 +48,7 @@ python -m pip install -e ".[dev,gfn]" # adds PyTorch, needed only by research/pc
 To install a released version without cloning, naming the tag you want:
 
 ```bash
-python -m pip install "git+https://github.com/219plgit/protein-complex-jigsaw@v5.12"
+python -m pip install "git+https://github.com/219plgit/protein-complex-jigsaw@v5.14"
 ```
 
 Or in a container, which needs nothing installed but Docker:

@@ -253,6 +253,85 @@ def test_sensitivity_command_line(capsys):
     assert "[Tif34 + Tif35] is better supported than [Prt1 + Tif34]" in out
 
 
+def test_evidence_shapley_adds_up_to_the_support():
+    from pcjigsaw.analyse import evidence_shapley
+    m = read_model(os.path.join(EX, "eif3_af3_interactions.csv"))
+    r = evidence_shapley(m, [["Prt1", "Tif34", "Tif35"]])
+    assert r["models_evaluated"] == 2 ** r["interfaces"] == 128
+    one = r["subcomplexes"][0]
+    assert one["adds_up"] and abs(one["sum_of_values"] - one["support"]) < 1e-9
+    top = one["interfaces"][0]["interface"]
+    assert sorted(top) == ["Tif34", "Tif35"]            # an interface of the subcomplex itself leads
+    assert any(x["shapley"] < 0 for x in one["interfaces"])   # and one that routes around it is negative
+
+
+def test_evidence_shapley_of_a_triangle_is_shared_equally():
+    from pcjigsaw.analyse import Model, evidence_shapley
+    m = Model(names=["A", "B", "C"], interfaces=[("A", "B"), ("B", "C"), ("A", "C")])
+    r = evidence_shapley(m, [["A", "B"]])
+    v = [x["shapley"] for x in r["subcomplexes"][0]["interfaces"]]
+    assert v[0] > v[1] and abs(v[1] - v[2]) < 1e-6      # the pair's own interface leads; the other two tie
+    assert abs(sum(v) - r["subcomplexes"][0]["support"]) < 1e-5   # the printed values are rounded
+
+
+def test_evidence_shapley_refuses_too_many_interfaces():
+    from pcjigsaw.analyse import evidence_shapley
+    m = read_model(os.path.join(EX, "eif3_af3_interactions.csv"))
+    assert "note" in evidence_shapley(m, [["Prt1", "Tif34"]], limit=3)
+    assert "note" in evidence_shapley(m, [])            # nothing named
+
+
+def test_evidence_shapley_is_printed_when_asked(capsys):
+    args = [os.path.join(EX, "eif3_af3_interactions.csv"), "--intermediate", "Prt1+Tif34+Tif35",
+            "--evidence-shapley"]
+    assert main(args) == 0
+    text = capsys.readouterr().out
+    assert "divided between the 7 interfaces over all 128 subsets" in text
+    assert "The values add up to the support." in text
+
+
+def test_reliability_ranks_the_periphery_as_least_sound():
+    from pcjigsaw.analyse import Model, reliability
+    # a path: the two ends are peripheral, the middle subunit holds it together
+    names = ["A", "B", "C", "D", "E"]
+    m = Model(names=names, interfaces=[("A", "B"), ("B", "C"), ("C", "D"), ("D", "E")])
+    r = reliability(m)
+    assert [x["rank"] for x in r["subunits"]] == [1, 2, 3, 4, 5]
+    assert sorted(r["least_reliable"][:2]) == ["A", "E"]
+    assert r["most_reliable"][0] == "C"
+    assert 0 < r["algebraic_connectivity"] < 1
+
+
+def test_reliability_agrees_with_the_eif3_network():
+    from pcjigsaw.analyse import reliability
+    r = reliability(read_model(os.path.join(EX, "eif3_af3_interactions.csv")))
+    by = {x["subunit"]: x for x in r["subunits"]}
+    assert by["Prt1"]["interfaces"] == 4 and by["Prt1"]["rank"] == len(r["subunits"])
+    assert sorted(r["least_reliable"][:2]) == ["Nip1", "Tif34"]
+    assert sorted(x["rank"] for x in r["subunits"]) == list(range(1, len(r["subunits"]) + 1))
+
+
+def test_reliability_needs_three_subunits():
+    from pcjigsaw.analyse import Model, reliability
+    assert "note" in reliability(Model(names=["A", "B"], interfaces=[("A", "B")]))
+
+
+def test_reliability_is_printed_when_asked(capsys):
+    args = [os.path.join(EX, "eif3_af3_interactions.csv"), "--score-column", "interface_residues",
+            "--reliability"]
+    assert main(args) == 0
+    text = capsys.readouterr().out
+    assert "Reliability of an approximate answer around each subunit" in text
+    assert "it does not say whether the accepted model is right" in text
+
+
+def test_a_computational_interface_without_a_plus_is_reported(capsys):
+    args = [os.path.join(EX, "eif3_af3_interactions.csv"), "--score-column", "interface_residues",
+            "--intermediate", "Tif34+Tif35", "--sensitivity", "--computational", "Prt1", "--sensitivity-steps", "2"]
+    assert main(args) == 2
+    assert "must be given as A+B: 'Prt1'" in capsys.readouterr().err
+
+
 def test_fast_supports_equal_the_engine_and_guided_search_agrees_with_all_corners():
     from pcjigsaw.analyse import sensitivity, _Engine, _FastSupport
     rng = random.Random(11); seen = 0; equal = 0; total = 0

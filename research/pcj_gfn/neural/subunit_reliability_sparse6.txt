@@ -1,0 +1,14 @@
+
+across the subunits of one network, Spearman of each score with the measured error
+                  12 subunits             14 subunits             16 subunits             
+fiedler           +0.647  (30 of 30 >0)   +0.595  (30 of 30 >0)   +0.585  (30 of 30 >0)   
+degree            -0.776  (0 of 30 >0)    -0.583  (0 of 30 >0)    -0.589  (0 of 30 >0)    
+strength          +0.018  (16 of 30 >0)   -0.138  (9 of 30 >0)    -0.076  (10 of 30 >0)   
+triangles         -0.478  (1 of 30 >0)    -0.540  (4 of 27 >0)    -0.343  (3 of 25 >0)    
+lambda2_without   +0.619  (30 of 30 >0)   +0.495  (30 of 30 >0)   +0.483  (30 of 30 >0)   
+
+pooled within networks, fiedler:           +0.558
+pooled within networks, degree:            -0.603
+pooled within networks, strength:          -0.117
+pooled within networks, triangles:         -0.350
+pooled within networks, lambda2_without:   +0.467

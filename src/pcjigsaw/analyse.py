@@ -1252,6 +1252,8 @@ def sensitivity(model: Model, computational, intermediates, steps=6, scale=1.0, 
     edges = list(model.interfaces); ne = len(edges)
     comp = {tuple(sorted(e)) for e in computational}
     for e in comp:
+        if len(e) != 2:
+            raise ValueError("a computational interface must be given as A+B: %r" % ("+".join(e),))
         if e not in edges: raise ValueError(f"computational interface not in the model: {e[0]}+{e[1]}")
     is_comp = [e in comp for e in edges]; eng = _Engine(model, scale); base = [model.scores[frozenset(e)] for e in edges]
     for names in intermediates:
@@ -1347,6 +1349,128 @@ def sensitivity(model: Model, computational, intermediates, steps=6, scale=1.0, 
         out["comparison"] = dict(better=list(first), than=list(second), difference_at_declared_scores=abs(declared[0] - declared[1]),
                                  lower_bound_of_difference=lo_d, holds_up_to=frontier)
     return out
+
+
+def evidence_shapley(model: Model, intermediates, scale=1.0, limit=14):
+    """How much of the support of a subcomplex each interface is responsible for.
+
+    ``--remove-each-interface`` asks what happens when one interface is taken away. This asks the same
+    question of every subset of the interfaces at once, and divides the support of a named subcomplex
+    between them as a Shapley value (Shapley, 1953): for interface *i*, the gain it brings when it
+    joins a set of interfaces, averaged over every order in which the set could have been assembled.
+
+    The value of a set *S* of interfaces is the support of the subcomplex in the model that has only those
+    interfaces, and **it is zero whenever the complete complex cannot form from them**. That convention is
+    what makes the division well defined, and it is a choice: it charges an interface both for the
+    pathways it opens and for merely holding the complex together, which is usually what a reader wants of
+    evidence, but it means an interface that only connects the network scores above one that only reorders
+    the pathways. The empty set has value zero, so the values add up exactly to the support under the whole
+    model, and that identity is reported as a check.
+
+    Every subset is evaluated, so the cost is 2^(interfaces); ``limit`` refuses a model with more.
+    """
+    names = [tuple(sorted(e)) for e in model.interfaces]
+    m = len(names)
+    if m > limit:
+        return {"note": "%d interfaces: every subset would be %d models; the limit is %d"
+                        % (m, 1 << m, 1 << limit)}
+    wanted = [sorted(x) for x in intermediates]
+    if not wanted:
+        return {"note": "name a subcomplex with --intermediate"}
+    from math import factorial
+    value = {}
+    for bits in range(1 << m):
+        keep = [names[i] for i in range(m) if bits >> i & 1]
+        sub = Model(names=list(model.names), interfaces=[tuple(e) for e in keep],
+                    dependencies=list(model.dependencies), competitions=list(model.competitions),
+                    scores={k: v for k, v in model.scores.items() if tuple(sorted(k)) in set(keep)},
+                    any_dependencies=list(model.any_dependencies), join_weight=model.join_weight)
+        eng = _Engine(sub, scale)
+        md = eng.modular() if eng.n <= 22 else None
+        total = md["F"].get(eng.full, 0) if md else 0
+        row = {}
+        for ev in wanted:
+            if not total:
+                row[tuple(ev)] = 0.0                       # the complete complex cannot form from these
+            else:
+                g, gw = eng.modular_support(eng.mask(ev))
+                row[tuple(ev)] = (gw / md["Fw"][eng.full]) if md["weighted"] else (g / total)
+        value[bits] = row
+    out = {"convention": "a set of interfaces from which the complete complex cannot form has value zero",
+           "interfaces": m, "models_evaluated": 1 << m, "subcomplexes": []}
+    for ev in wanted:
+        key = tuple(ev)
+        phi = [0.0] * m
+        for bits in range(1 << m):
+            for i in range(m):
+                if bits >> i & 1:
+                    continue
+                w = factorial(bin(bits).count("1")) * factorial(m - bin(bits).count("1") - 1) / factorial(m)
+                phi[i] += w * (value[bits | (1 << i)][key] - value[bits][key])
+        full = value[(1 << m) - 1][key]
+        out["subcomplexes"].append({
+            "subunits": list(ev), "support": round(full, 6),
+            "interfaces": sorted(({"interface": list(names[i]), "shapley": round(phi[i], 6)}
+                                  for i in range(m)), key=lambda r: -r["shapley"]),
+            "sum_of_values": round(sum(phi), 6),
+            "adds_up": abs(sum(phi) - full) < 1e-9})
+    return out
+
+
+def reliability(model: Model):
+    """How far an approximate answer can be trusted around each subunit of a complex.
+
+    The exact calculation reaches about twenty densely connected subunits.  Above that a complex is studied
+    with a sampler, and the useful question becomes where in the complex its answer is sound.  This reports,
+    for every subunit, three properties of the interface network that were measured against the error of a
+    sampler distilled on generated networks (``research/pcj_gfn/neural/subunit_reliability.py``):
+
+    * ``interfaces``: how many interfaces the subunit has.  More interfaces went with a smaller error, in
+      89 of 90 networks of twelve to sixteen subunits (Spearman -0.44 to -0.52 across the subunits of one
+      network).
+    * ``distance_from_cut``: how far it sits from the weakest cut of the network, by the eigenvector of the
+      second eigenvalue of the Laplacian.  Farther went with a larger error, in 87 of 90 networks (+0.48 to
+      +0.58).
+    * ``connectivity_without``: the algebraic connectivity of the network with the subunit removed.  A
+      subunit whose removal leaves the network as well connected is peripheral, and peripheral subunits
+      carried the larger error, in 89 of 90 networks (+0.39 to +0.56).
+
+    The three agree: the approximate answer is least sound around peripheral subunits.  ``rank`` is 1 for
+    the least reliable, by the mean of the three rankings.  ``algebraic_connectivity`` is the same quantity
+    for the whole network, which predicted the error of a sampler better than the Weisfeiler-Lehman distance
+    to its training pool and as well as quantities that need the exact calculation.
+
+    This is a property of the interface network, not of the exact result, and it says nothing about whether
+    the accepted model itself is right.
+    """
+    import numpy as np
+    names = list(model.names); n = len(names)
+    if n < 3:
+        return {"note": "at least three subunits are needed"}
+    index = {x: i for i, x in enumerate(names)}
+    adj = np.zeros((n, n))
+    for x, y in model.interfaces:
+        adj[index[x], index[y]] = adj[index[y], index[x]] = 1.0
+    lap = np.diag(adj.sum(1)) - adj
+    ev, evec = np.linalg.eigh(lap)
+    fiedler = np.abs(evec[:, 1])
+    without = []
+    for i in range(n):
+        keep = [j for j in range(n) if j != i]
+        a = adj[np.ix_(keep, keep)]
+        without.append(float(np.sort(np.linalg.eigvalsh(np.diag(a.sum(1)) - a))[1]))
+    order = lambda v: np.argsort(np.argsort(v)).astype(float)   # 0 for the smallest
+    score = order(-adj.sum(1)) + order(fiedler) + order(np.array(without))
+    rows = [{"subunit": names[i], "interfaces": int(adj[i].sum()),
+             "distance_from_cut": round(float(fiedler[i]), 4),
+             "connectivity_without": round(without[i], 4), "score": float(score[i])}
+            for i in range(n)]
+    for r, i in zip(sorted(rows, key=lambda r: -r["score"]), range(1, n + 1)):
+        r["rank"] = i                                            # 1 = least reliable
+    rows.sort(key=lambda r: r["rank"])
+    return {"algebraic_connectivity": round(float(np.sort(ev)[1]), 4), "subunits": rows,
+            "least_reliable": [r["subunit"] for r in rows[:3]],
+            "most_reliable": [r["subunit"] for r in rows[-3:]][::-1]}
 
 
 def _bottlenecks(model, eng, md, scale):
@@ -1619,6 +1743,34 @@ def report(out, source=""):
                 L.append(f"    {r.get('probability_with_scores', r['share_of_trees']):.3f}  {grp(small)} joins the rest")
         if "note_exact" in b: L.append("  Note: " + b["note_exact"])
         L.append("  These are bottlenecks of the interface network; the rate-limiting step in the cell also depends on rates and supply.")
+    if "evidence_shapley" in out:
+        e = out["evidence_shapley"]
+        if "note" in e:
+            L.append("Support divided between the interfaces: " + e["note"])
+        else:
+            for r in e["subcomplexes"]:
+                L.append("Support of [" + " + ".join(r["subunits"]) + f"] = {r['support']:.4f}, divided between the "
+                         f"{e['interfaces']} interfaces over all {e['models_evaluated']} subsets of them:")
+                for x in r["interfaces"]:
+                    L.append("  %+.4f  %s - %s" % (x["shapley"], x["interface"][0], x["interface"][1]))
+                L.append("  The values add up to the support%s. A subset of interfaces from which the complete complex"
+                         % ("" if r["adds_up"] else " (they do not: this is a fault)"))
+                L.append("  cannot form counts as zero, so an interface is credited both for the pathways it opens and")
+                L.append("  for holding the complex together; a negative value means it opens pathways that avoid the")
+                L.append("  subcomplex.")
+    if "reliability" in out:
+        r = out["reliability"]
+        if "note" in r:
+            L.append("Reliability of an approximate answer: " + r["note"])
+        else:
+            L.append(f"Reliability of an approximate answer around each subunit (algebraic connectivity {r['algebraic_connectivity']:.3f}):")
+            L.append("  rank  subunit               interfaces  from the cut  connectivity without it")
+            for x in r["subunits"]:
+                L.append("  %4d  %-20s %10d %13.4f %24.4f"
+                         % (x["rank"], x["subunit"], x["interfaces"], x["distance_from_cut"], x["connectivity_without"]))
+            L.append("  Rank 1 is where an approximate answer is least sound: peripheral subunits, with few interfaces, far from")
+            L.append("  the weakest cut of the network, whose removal leaves it as well connected. This reads the interface network")
+            L.append("  only; it does not say whether the accepted model is right.")
     L.append("Counts are exact for the accepted model; they are not measured frequencies in the cell.")
     return "\n".join(L)
 
@@ -1645,6 +1797,14 @@ def main(argv=None):
     ap.add_argument("--computational", action="append", default=[], metavar="A+B", help="interface supported by computation only (repeat)")
     ap.add_argument("--evidence-column", help="column of the interactions table; interfaces whose value starts with 'comp' or 'pred' are computational-only")
     ap.add_argument("--sensitivity-steps", type=int, default=6, help="grid points from 0 to 1 for rho and gamma (default 6)")
+    ap.add_argument("--evidence-shapley", action="store_true", help="additional output: with --intermediate, "
+                    "divide the support of the named subcomplex between the interfaces, by evaluating every subset of "
+                    "them (Shapley values). A set from which the complete complex cannot form counts as zero support")
+    ap.add_argument("--shapley-limit", type=int, default=14, metavar="N", help="with --evidence-shapley: refuse a "
+                    "model with more than N interfaces, since every subset is evaluated (default 14)")
+    ap.add_argument("--reliability", action="store_true", help="additional output: for each subunit, how far an approximate answer "
+                    "can be trusted around it, from the interface network alone (no exact calculation, no sampler). Useful above the "
+                    "size the exact calculation reaches")
     ap.add_argument("--bottlenecks", action="store_true", help="report (1) interfaces and subunits that every pathway needs, (2) the best-supported "
                     "subcomplex of each size and any obligatory intermediate, (3) the last join")
     ap.add_argument("--same", action="append", default=[], metavar="A+C", help="identical subunits (repeat for each kind): gives the symmetries of the "
@@ -1688,6 +1848,9 @@ def main(argv=None):
         inter = [[x.strip() for x in s.split("+")] for s in a.intermediate]
         mods = [[x.strip() for x in s.split("+")] for s in a.module]
         out = analyse(model, a.nucleus, inter, a.remove_each_interface, a.unavailable, a.score_scale, mods, a.bottlenecks)
+        if a.reliability: out["reliability"] = reliability(model)
+        if a.evidence_shapley:
+            out["evidence_shapley"] = evidence_shapley(model, inter, a.score_scale, a.shapley_limit)
         if a.sensitivity:
             comp = [tuple(x.strip() for x in s.split("+")) for s in a.computational]
             if a.evidence_column:

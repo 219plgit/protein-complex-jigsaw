@@ -1,0 +1,24 @@
+training pool: 96 networks of 6 to 14 subunits, 3000 distillation steps
+seed 22: 5 s of distillation, 86549 training subcomplexes
+seed 23: 5 s of distillation, 85521 training subcomplexes
+seed 24: 4 s of distillation, 76838 training subcomplexes
+
+12 subunits: 60 networks
+   127 s
+
+14 subunits: 60 networks
+   212 s
+
+16 subunits: 60 networks (beyond the training range)
+   605 s
+
+12 subunits: mean error 0.0360 (sd 0.0041) over 60 networks
+14 subunits: mean error 0.0450 (sd 0.0052) over 60 networks
+16 subunits: mean error 0.0527 (sd 0.0067) over 60 networks
+
+within each size, Spearman of error with the distance (the size can explain nothing):
+   12 subunits  {'nearest_wl': -0.52, 'mean_wl': -0.644, 'nearest_feature': -0.147, 'loops': -0.677, 'modular_gap': 0.0045}
+   14 subunits  {'nearest_wl': -0.307, 'mean_wl': -0.572, 'nearest_feature': -0.175, 'loops': -0.632, 'modular_gap': 0.0062}
+   16 subunits  {'nearest_wl': -0.464, 'mean_wl': -0.699, 'nearest_feature': -0.358, 'loops': -0.688, 'modular_gap': 0.0086}
+
+at 16 subunits, error over the networks nearest the training pool: {25: 0.0568, 50: 0.0558, 75: 0.054, 100: 0.0527}
